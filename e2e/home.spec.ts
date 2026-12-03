@@ -12,3 +12,8 @@ test("/en shows English title", async ({ page }) => {
   await page.goto("/en");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Én: your Vietnam trip planner");
 });
+
+test("non-prefixed path goes through locale proxy", async ({ page }) => {
+  await page.goto("/da-lat");
+  await expect(page).toHaveURL(/\/vi\/da-lat$/);
+});

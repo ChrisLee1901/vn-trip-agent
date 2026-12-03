@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 const NGROK = /^https:\/\/[a-z0-9-]+\.ngrok-free\.(app|dev)$/;
-const LOCAL = /^http:\/\/127\.0\.0\.1(:\d+)?$/;
+const LOCAL = /^http:\/\/127\.0\.0\.1:\d+$/;
 
 const schema = z
   .object({
