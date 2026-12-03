@@ -60,17 +60,17 @@ uv run --project kaggle python kaggle/build_notebooks.py   # sinh lại serve.ip
 
 ## Biến môi trường
 
-| Biến | Nơi đặt | Dùng cho |
-|---|---|---|
-| `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | Vercel, `.env.local` | llama-server trên Kaggle qua ngrok |
-| `LIVE_PASSCODE` | Vercel | Mở khóa chat live (live gate) |
-| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Vercel | Rate limit, link chia sẻ `trip:<id>` |
-| `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`, `LANGFUSE_BASE_URL` | Vercel | Tracing |
-| `NEXT_PUBLIC_SITE_URL` | Vercel | Metadata, URL chia sẻ |
-| `TAVILY_API_KEY` | chỉ `.env.local` (không đặt trên Vercel) | `pnpm digest` dựng web digest |
-| `ALLOW_LOCAL_LLM` | CI, local | Cho phép `http://127.0.0.1:*` (fake LLM) |
-| `NGROK_AUTHTOKEN`, `NGROK_DOMAIN`, `LLM_API_KEY`, `HF_TOKEN` | Kaggle Secrets | Notebook serve |
-| `VERCEL_AUTOMATION_BYPASS_SECRET` | GitHub Secrets | Playwright trên preview |
+| Biến                                                              | Nơi đặt                                  | Dùng cho                                 |
+| ----------------------------------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL`                        | Vercel, `.env.local`                     | llama-server trên Kaggle qua ngrok       |
+| `LIVE_PASSCODE`                                                   | Vercel                                   | Mở khóa chat live (live gate)            |
+| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`              | Vercel                                   | Rate limit, link chia sẻ `trip:<id>`     |
+| `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`, `LANGFUSE_BASE_URL` | Vercel                                   | Tracing                                  |
+| `NEXT_PUBLIC_SITE_URL`                                            | Vercel                                   | Metadata, URL chia sẻ                    |
+| `TAVILY_API_KEY`                                                  | chỉ `.env.local` (không đặt trên Vercel) | `pnpm digest` dựng web digest            |
+| `ALLOW_LOCAL_LLM`                                                 | CI, local                                | Cho phép `http://127.0.0.1:*` (fake LLM) |
+| `NGROK_AUTHTOKEN`, `NGROK_DOMAIN`, `LLM_API_KEY`, `HF_TOKEN`      | Kaggle Secrets                           | Notebook serve                           |
+| `VERCEL_AUTOMATION_BYPASS_SECRET`                                 | GitHub Secrets                           | Playwright trên preview                  |
 
 ## Kaggle
 

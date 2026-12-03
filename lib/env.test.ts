@@ -1,0 +1,16 @@
+import { describe, expect, it } from "vitest";
+import { parseEnv } from "./env";
+
+describe("parseEnv", () => {
+  it("accepts ngrok url", () => {
+    expect(parseEnv({ LLM_BASE_URL: "https://abc.ngrok-free.dev" }).LLM_MODEL).toBe("qwen");
+  });
+  it("rejects other hosts", () => {
+    expect(() => parseEnv({ LLM_BASE_URL: "https://evil.com" })).toThrow(/LLM_BASE_URL/);
+  });
+  it("allows local only with ALLOW_LOCAL_LLM", () => {
+    const LLM_BASE_URL = "http://127.0.0.1:8089";
+    expect(parseEnv({ LLM_BASE_URL, ALLOW_LOCAL_LLM: "1" }).ALLOW_LOCAL_LLM).toBe(true);
+    expect(() => parseEnv({ LLM_BASE_URL })).toThrow(/LLM_BASE_URL/);
+  });
+});
