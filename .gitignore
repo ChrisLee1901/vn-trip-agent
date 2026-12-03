@@ -10,3 +10,9 @@ playwright-report/
 *.tsbuildinfo
 next-env.d.ts
 coverage/
+
+# kaggle (python)
+.venv/
+__pycache__/
+.pytest_cache/
+kaggle/bench_results.json

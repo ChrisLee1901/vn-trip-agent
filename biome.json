@@ -6,6 +6,7 @@
       "!.next",
       "!.superpowers",
       "!docs",
+      "!kaggle",
       "!node_modules",
       "!test-results",
       "!playwright-report",
