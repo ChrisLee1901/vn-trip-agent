@@ -42,3 +42,11 @@ def test_sampling():
         assert cfg["sampling"] == {
             "temperature": 0.7, "top_p": 0.8, "top_k": 20, "min_p": 0, "presence_penalty": 1.5,
         }
+
+
+def test_gpu_pinning():
+    from models import gpu_env
+
+    assert gpu_env(MODELS["qwen35-9b"]) == {"CUDA_VISIBLE_DEVICES": "0"}
+    assert gpu_env(MODELS["qwen36-35b-a3b"]) == {}
+    assert gpu_env(MODELS["qwen35-35b-a3b"]) == {}

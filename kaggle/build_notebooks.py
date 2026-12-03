@@ -33,7 +33,7 @@ RUN = r"""# [2] bench every model: llama-bench, server, 30 cases x3, cache probe
 import glob, json, os, subprocess, sys, time, urllib.request
 
 sys.path.insert(0, "/kaggle/working")
-from models import MODELS, llama_server_cmd
+from models import MODELS, gpu_env, llama_server_cmd
 from bench import cache_probe, run_cases
 
 PORT, KEY = 8080, os.environ["BENCH_KEY"]
@@ -55,18 +55,19 @@ for key, cfg in MODELS.items():
         continue
     gguf = sorted(hits)[0]
     r = results[key] = {"gguf": os.path.basename(gguf)}
-    cmd = ["llama-bench", "-m", gguf, "-ngl", "99", "-fa", "1", "-p", "512", "-n", "128", "-d", "0,32768,65536", "-o", "json"]
-    if cfg["tensor_split"]:
-        cmd += ["-ts", cfg["tensor_split"]]
-    p = subprocess.run([f"{BIN_DIR}/{cmd[0]}"] + cmd[1:], capture_output=True, text=True, env=ENV)
+    srv = None
     try:
-        r["llama_bench"] = json.loads(p.stdout)
-    except ValueError:
-        r["llama_bench"] = {"error": (p.stdout + p.stderr)[-500:]}
-    t0 = time.time()
-    log = open(f"/kaggle/temp/llama-{key}.log", "w")
-    srv = subprocess.Popen(llama_server_cmd(BIN_DIR, gguf, cfg, PORT, "BENCH_KEY"), stdout=log, stderr=subprocess.STDOUT, env=ENV)
-    try:
+        cmd = [f"{BIN_DIR}/llama-bench", "-m", gguf, "-ngl", "99", "-fa", "1", "-p", "512", "-n", "128", "-d", "0,32768,65536", "-o", "json"]
+        if cfg["tensor_split"]:
+            cmd += ["-ts", cfg["tensor_split"]]
+        p = subprocess.run(cmd, capture_output=True, text=True, env=ENV | gpu_env(cfg))
+        try:
+            r["llama_bench"] = json.loads(p.stdout)
+        except ValueError:
+            r["llama_bench"] = {"error": (p.stdout + p.stderr)[-500:]}
+        t0 = time.time()
+        log = open(f"/kaggle/temp/llama-{key}.log", "w")
+        srv = subprocess.Popen(llama_server_cmd(BIN_DIR, gguf, cfg, PORT, "BENCH_KEY"), stdout=log, stderr=subprocess.STDOUT, env=ENV | gpu_env(cfg))
         while True:
             if srv.poll() is not None:
                 raise RuntimeError(f"llama-server exited with {srv.returncode}, see /kaggle/temp/llama-{key}.log")
@@ -81,11 +82,12 @@ for key, cfg in MODELS.items():
         r["vram_mib"] = vram_mib()
         r["cases"] = run_cases(f"http://127.0.0.1:{PORT}", KEY, CASES, cfg["sampling"], k=3)
         r["cache"] = cache_probe(f"http://127.0.0.1:{PORT}", KEY)
-    except Exception as e:
+    except Exception as e:  # incl. OSError for a missing binary: record it, go on to the next model
         r["error"] = repr(e)
     finally:
-        srv.terminate()  # the bench stops its own server; nothing here keeps the notebook alive
-        srv.wait(timeout=60)
+        if srv:
+            srv.terminate()  # the bench stops its own server; nothing here keeps the notebook alive
+            srv.wait(timeout=60)
     print(key, {k: v for k, v in r.items() if k not in ("llama_bench", "cases")}, r.get("cases", {}).get("pass_pow_k"))
     json.dump(results, open("bench_results.json", "w"), indent=2, ensure_ascii=False)
 

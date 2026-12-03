@@ -46,3 +46,8 @@ def test_bench_command_and_no_keepalive():
     assert "cache_probe" in run and "bench_results.json" in run
     for bad in ("while True:\n    time.sleep", "ngrok", "-ctk"):
         assert bad not in run
+
+
+def test_gpu_env_used_for_bench_and_server():
+    run = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [2]"))
+    assert run.count("ENV | gpu_env(cfg)") == 2

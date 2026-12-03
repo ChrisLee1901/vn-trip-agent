@@ -40,8 +40,14 @@ MODELS: dict[str, ModelCfg] = {
 }
 
 
+def gpu_env(cfg: ModelCfg) -> dict[str, str]:
+    """Single-GPU models are pinned to GPU 0, otherwise llama.cpp splits them across both T4s."""
+    return {} if cfg["tensor_split"] else {"CUDA_VISIBLE_DEVICES": "0"}
+
+
 def llama_server_cmd(bin_dir: str, gguf: str, cfg: ModelCfg, port: int, api_key_env: str) -> list[str]:
-    """api_key_env names the env var holding the key; the caller writes it to the file below."""
+    """api_key_env is the NAME of the env var holding the key; it is also the key file name
+    (/kaggle/temp/<api_key_env>.key), which the caller writes from that env var."""
     cmd = [
         f"{bin_dir}/llama-server", "-m", gguf, "--host", "127.0.0.1", "--port", str(port),
         "--jinja", "-ngl", "99", "-c", str(cfg["ctx"]), "-fa", "on", "--parallel", "1",
