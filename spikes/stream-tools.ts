@@ -397,21 +397,30 @@ if (mode === "stream") {
       }),
     });
     r.status = res.status;
-    const dec = new TextDecoder();
-    // @ts-expect-error async iteration of web streams works in Node
-    for await (const chunk of res.body) {
-      const now = performance.now();
-      r.maxGapMs = Math.max(r.maxGapMs, Math.round(now - last));
-      last = now;
-      r.chunks++;
-      if (dec.decode(chunk, { stream: true }).includes("[DONE]")) r.sawDone = true;
+    r.ok = res.ok;
+    const key = process.env.LLM_API_KEY || "\u0000";
+    if (!res.ok) {
+      r.error = short(`HTTP ${res.status}: ${(await res.text()).replaceAll(key, "***")}`);
+    } else {
+      const dec = new TextDecoder();
+      let tail = ""; // [DONE] may be split across chunks
+      // @ts-expect-error async iteration of web streams works in Node
+      for await (const chunk of res.body) {
+        const now = performance.now();
+        r.maxGapMs = Math.max(r.maxGapMs, Math.round(now - last));
+        last = now;
+        r.chunks++;
+        tail += dec.decode(chunk, { stream: true });
+        if (tail.includes("[DONE]")) r.sawDone = true;
+        tail = tail.slice(-16);
+      }
     }
   } catch (e) {
     r.cut = true;
     r.error = short(String(e).replaceAll(process.env.LLM_API_KEY || "\u0000", "***"));
   }
   r.durationS = Math.round((performance.now() - t0) / 100) / 10;
-  r.cut = r.cut || !r.sawDone;
+  r.cut = r.ok !== false && (r.cut || !r.sawDone); // a non-2xx reply is a failure, not a cut stream
   console.log("SUMMARY", JSON.stringify(r, null, 2));
   save("long", r);
 } else {

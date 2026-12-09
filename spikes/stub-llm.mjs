@@ -15,6 +15,10 @@ createServer((req, res) => {
   req.on("data", (c) => (body += c));
   req.on("end", async () => {
     const j = JSON.parse(body || "{}");
+    if (process.env.STUB_STATUS) {
+      res.writeHead(Number(process.env.STUB_STATUS));
+      return res.end("denied sk-secret-key");
+    }
     const names = (j.tools ?? []).map((t) => t.function.name);
     const done = j.messages.filter((m) => m.role === "tool").length;
     const plan = names.includes("get_weather")
@@ -38,7 +42,11 @@ createServer((req, res) => {
         );
         await sleep(Number(process.env.STUB_CHUNK_MS ?? 50));
       }
-      return res.end("data: [DONE]\n\n");
+      if (process.env.STUB_SPLIT_DONE) {
+        res.write("data: [DO");
+        await sleep(30);
+      }
+      return res.end(process.env.STUB_SPLIT_DONE ? "NE]\n\n" : "data: [DONE]\n\n");
     }
     res.writeHead(200, { "content-type": "text/event-stream" });
     const base = { id: "c1", object: "chat.completion.chunk", model: "stub" };

@@ -35,7 +35,7 @@ def test_discovers_dataset_and_bounds_runtime():
 
 def test_no_secret_printing():
     code = "\n".join(_src(c) for c in _nb()["cells"] if c["cell_type"] == "code")
-    assert 'replace(token, "***")' in code and "from None" in code
+    assert 'replace(token, "***").replace(domain, "***")' in code and "from None" in code
     for line in code.splitlines():
         if "print(" in line:
             assert "token" not in line and "get_secret" not in line

@@ -96,7 +96,7 @@ try:
         ngrok.connect(PORT, "http", domain=domain)
     except Exception as e:
         # pyngrok puts the authtoken in its exception text: report only the type and the ERR_NGROK code
-        msg = str(e).replace(token, "***")
+        msg = str(e).replace(token, "***").replace(domain, "***")
         code = re.search(r"ERR_NGROK_\d+", msg)
         raise RuntimeError(f"ngrok setup failed: {type(e).__name__} {code.group() if code else msg[-300:]}") from None
     print("tunnel up")  # the URL is never printed: CLAUDE.md forbids publishing it
