@@ -65,6 +65,8 @@ env = {**os.environ, "LD_LIBRARY_PATH": os.path.dirname(exe) + ":" + os.environ.
 print(subprocess.run([exe, "--version"], capture_output=True, text=True, env=env))
 ```
 
+Lưu ý `pnpm smoke:llm --long`: đừng chạy ngay trước demo. Nó dùng `ignore_eos` và `max_tokens` 60000 trên một slot duy nhất; nếu server không nhận ra client đã ngắt, nó có thể sinh tiếp vài phút. Kiểm tra `/health` hoặc chờ xong rồi mới demo.
+
 Ghi chú: chưa đo thời gian phiên sống khi tab mở nhưng rảnh quá 3 phút. Nếu sau này đo thấy Kaggle cắt sớm, ghi số đo vào đây rồi sửa ADR 0003; không thêm vòng giữ cell hay keep-alive.
 
 ## Sau demo
@@ -80,13 +82,13 @@ Ghi chú: chưa đo thời gian phiên sống khi tab mở nhưng rảnh quá 3 
 | Run All đứng ở "Waiting for GPU" lâu | Hàng đợi GPU T4 x2 của Kaggle | Bắt đầu sớm hơn, thử lại vài phút sau; kiểm tra quota GPU hằng tuần. |
 | Output in `ngrok 334` / `ERR_NGROK_334` | Domain đang online ở nơi khác (phiên cũ chưa dừng) | Stop session ở phiên cũ, hoặc đóng endpoint ở dashboard ngrok (Endpoints), rồi chạy lại. Notebook đã tự tắt server khi lỗi. |
 | `ERR_NGROK_3200` khi gọi URL | Tunnel không online: notebook chưa `READY`, đã hết `DEMO_MINUTES`, hoặc phiên bị Kaggle cắt | Xem notebook còn chạy không; chạy lại bằng tay. Không có tự khởi động lại. |
-| 401 / `unauthorized` | `LLM_API_KEY` trên Kaggle khác với `.env.local` hoặc Vercel | Đặt lại ba nơi giống nhau, redeploy Vercel, chạy lại notebook. `pnpm smoke:llm` sẽ báo FAIL ở bước health. |
+| 401 / `unauthorized` | `LLM_API_KEY` trên Kaggle khác với `.env.local` hoặc Vercel | Đặt lại ba nơi giống nhau, redeploy Vercel, chạy lại notebook. `pnpm smoke:llm` sẽ FAIL, thường ở bước chat/tool với HTTP 401; health/models vẫn có thể PASS vì llama-server có thể để hai endpoint này công khai. |
 | Cell [5] lỗi `llama-server exited`, `llama.log` có CUDA OOM | Hết VRAM (35B cần khoảng 11,8 + 11,3 GiB trên hai GPU) | Kiểm tra accelerator là T4 x2 chứ không phải T4 đơn, và không còn tiến trình cũ (cell [4] đã `pkill`). Dự phòng: đặt `MODEL_KEY = "qwen35-9b"` ở cell [1] (một GPU, khoảng 8 GiB), ngân sách context của 9B là 32k. |
-| `wait_health` hết 900 s, `llm: false` hoặc `/health` không 200 | `llama-server` chết (thiếu `.so`, hết VRAM, GGUF tải lỗi) hoặc nạp model quá lâu | Đọc `/kaggle/temp/llama.log`. Kiểm tra dataset `llamacpp-sm75-bin` có đủ file `.so`. |
+| `wait_health` hết 900 s, `llm: false` hoặc `/health` không 200 | `llama-server` chết (thiếu `.so`, hết VRAM, GGUF tải lỗi) hoặc nạp model quá lâu | Đọc `/kaggle/temp/llama.log`. Kiểm tra dataset `llamacpp-sm75-bin` có đủ file `.so`. (`llm: false` hiển thị ở badge trạng thái và API của app, notebook không in dòng này.) |
 | `FileNotFoundError: dataset llamacpp-sm75-bin not attached` | Chưa Add Input | Gắn dataset rồi chạy lại. |
 | Tải GGUF từ Hugging Face chậm hoặc lỗi | Internet Off, hoặc HF giới hạn tốc độ | Bật Internet; thêm secret `HF_TOKEN`. Đo ở ADR 0001: tải khoảng 107 s. |
 | `llama.log`: `Setting 'enable_thinking' via --chat-template-kwargs is deprecated. Use --reasoning on / --reasoning off` | Cờ cũ để tắt thinking | Vô hại hiện tại. Khi nâng llama.cpp thì đổi sang `--reasoning off`. |
-| `llama.log`: `Wrong type supplied for parameter 'tool_choice', using default value: type must be string, but is object` | Request gửi `tool_choice` dạng object (smoke dùng dạng này), server bỏ qua và dùng mặc định | **Rủi ro cho Phase 3, chưa xử lý ở đây:** agent ép `toolChoice` về `submit_itinerary` từ step 12 có thể bị server bỏ qua. Phase 3 phải kiểm bằng request thật rồi quyết định (ví dụ dùng dạng chuỗi `required`). |
+| `llama.log`: `Wrong type supplied for parameter 'tool_choice', using default value: type must be string, but is object` | Request gửi `tool_choice` dạng object (smoke tool call trong notebook, `smoke_tool_call` ở `kaggle/src/serve.py`, dùng dạng này; `scripts/smoke-llm.ts` gửi `"auto"`), server bỏ qua và dùng mặc định | **Rủi ro cho Phase 3, chưa xử lý ở đây:** agent ép `toolChoice` về `submit_itinerary` từ step 12 có thể bị server bỏ qua. Phase 3 phải kiểm bằng request thật rồi quyết định (ví dụ dùng dạng chuỗi `required`). |
 | Chat trả lời có `<think>...</think>` | Cờ tắt thinking không được build chấp nhận | Xem `llama.log` và cờ `--reasoning-budget 0` / `--chat-template-kwargs`; `pnpm smoke:llm` bước chat sẽ FAIL. |
 | `kaggle_secrets` báo thiếu secret | Secret chưa bật "Attached" | Add-ons > Secrets, tick các secret. |
 
@@ -98,5 +100,5 @@ ADR 0003 **cấm** dùng chạy batch (`kaggle kernels push`, Save & Run All, co
 
 - Chỉ chính chủ bật notebook, chỉ để demo hoặc chạy eval, trong phiên tương tác (CLAUDE.md luật 5).
 - Không viết code hay cell giữ notebook sống: không vòng lặp giữ cell, không in output định kỳ, không giả lập input, không ping từ ngoài vào tunnel, không tự khởi động lại, không lập lịch.
-- Không công khai URL tunnel: domain chỉ nằm trong Kaggle Secrets và env Vercel; `READY` không in domain; notebook commit không có output. `/api/chat` nằm sau live gate (`LIVE_PASSCODE`).
+- Không công khai URL tunnel: domain chỉ nằm trong Kaggle Secrets và env Vercel; `READY` không in domain; notebook commit không có output. Không lưu hay publish phiên bản notebook kèm output (log pyngrok có thể chứa domain). `/api/chat` nằm sau live gate (`LIVE_PASSCODE`).
 - Xong là dừng: cell "Stop now" rồi Stop session. Nguyên văn ToS chưa kiểm được (xem ADR 0003), nên giữ hướng thận trọng.
