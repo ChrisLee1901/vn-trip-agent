@@ -1,0 +1,2033 @@
+[
+ {
+  "ref": "node/1001114513",
+  "name": "Bảo Tàng Địa Chất",
+  "nameEn": "Museum of Geology",
+  "lat": 10.785,
+  "lon": 106.70768,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/10259377070",
+  "name": "Phòng Tranh",
+  "lat": 10.81013,
+  "lon": 106.73121,
+  "tags": {
+   "tourism": "gallery"
+  }
+ },
+ {
+  "ref": "node/10831380266",
+  "name": "Maitrism",
+  "lat": 10.75681,
+  "lon": 106.68931,
+  "tags": {
+   "tourism": "information",
+   "historic": "yes",
+   "opening_hours": "24/7"
+  }
+ },
+ {
+  "ref": "node/11040495502",
+  "name": "Annam Gallery",
+  "lat": 10.79003,
+  "lon": 106.68884,
+  "tags": {
+   "tourism": "gallery",
+   "opening_hours": "Mo-Su 09:00-20:00"
+  }
+ },
+ {
+  "ref": "node/11056363251",
+  "name": "Di tích lịch sử Gò Ô Môi",
+  "lat": 10.73385,
+  "lon": 106.74111,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/11056491238",
+  "name": "Bia tưởng niệm Liệt Sĩ xã Phước Khánh",
+  "lat": 10.67676,
+  "lon": 106.78871,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/11274966991",
+  "name": "Đài tưởng niệm Liệt sỹ Bình Thạnh",
+  "lat": 10.80326,
+  "lon": 106.69524,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/11343699081",
+  "name": "CBES Mini Museum",
+  "lat": 10.79259,
+  "lon": 106.7718,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/11430381711",
+  "name": "Cambodia Bus Companies (many)",
+  "lat": 10.76781,
+  "lon": 106.69153,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11515859469",
+  "name": "Enjoy Massage Therapy;Góc Nhật Bản",
+  "nameEn": "Japanese Corners",
+  "lat": 10.78036,
+  "lon": 106.70466,
+  "tags": {
+   "tourism": "attraction",
+   "shop": "massage"
+  }
+ },
+ {
+  "ref": "node/11700124145",
+  "name": "Bia Truyền thống Vườn Lài",
+  "lat": 10.76497,
+  "lon": 106.67271,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/11708010270",
+  "name": "Đường Sách",
+  "lat": 10.78057,
+  "lon": 106.69969,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11827013649",
+  "name": "Some Rockets And Military Vehicles",
+  "lat": 10.80222,
+  "lon": 106.6487,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11828383887",
+  "name": "MI-8",
+  "lat": 10.80522,
+  "lon": 106.66094,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/11828383888",
+  "name": "BOMBER A-37",
+  "lat": 10.80487,
+  "lon": 106.66072,
+  "tags": {
+   "historic": "aircraft",
+   "wikidata": "Q488204"
+  }
+ },
+ {
+  "ref": "node/11828383890",
+  "name": "PLANE UH-1",
+  "lat": 10.80504,
+  "lon": 106.66083,
+  "tags": {
+   "historic": "aircraft",
+   "wikidata": "Q154106"
+  }
+ },
+ {
+  "ref": "node/11828383891",
+  "name": "MI-24",
+  "lat": 10.80512,
+  "lon": 106.66105,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/11828383892",
+  "name": "RECONNAISSANCE PLANE U17. NO 764",
+  "lat": 10.80495,
+  "lon": 106.66078,
+  "tags": {
+   "historic": "aircraft",
+   "wikidata": "Q1057123"
+  }
+ },
+ {
+  "ref": "node/11828383893",
+  "name": "JET PLANE MIG-21",
+  "lat": 10.80499,
+  "lon": 106.66094,
+  "tags": {
+   "historic": "aircraft",
+   "wikidata": "Q150609"
+  }
+ },
+ {
+  "ref": "node/11828383897",
+  "name": "INTERCEPTING BOMBER F5 NO 7579",
+  "lat": 10.80491,
+  "lon": 106.6609,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/12098937304",
+  "name": "Tượng đài chiến thắng Bắc Thủ Đức",
+  "lat": 10.85482,
+  "lon": 106.73934,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/12288965901",
+  "name": "Bãi chờ ra ca đi nhậu",
+  "nameEn": "Bãi chờ đi nhậu sau ca làm",
+  "lat": 10.85343,
+  "lon": 106.79653,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12351093402",
+  "name": "Ben Nghe Street Food",
+  "lat": 10.77762,
+  "lon": 106.69782,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12505622801",
+  "name": "cầu lê văn việt",
+  "lat": 10.84364,
+  "lon": 106.80647,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12505622803",
+  "name": "Cầu",
+  "lat": 10.82952,
+  "lon": 106.80371,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12505622901",
+  "name": "fpt",
+  "lat": 10.83557,
+  "lon": 106.80825,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12505622902",
+  "name": "cty lập thành",
+  "lat": 10.83236,
+  "lon": 106.80611,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12505625301",
+  "name": "Sámung",
+  "lat": 10.82843,
+  "lon": 106.80219,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12568787480",
+  "name": "Bia tưởng niệm Nam Bộ Kháng chiến",
+  "lat": 10.74903,
+  "lon": 106.68352,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/12901443422",
+  "name": "Vân Đường Phủ (Nhà cụ Vương Hồng Sển)",
+  "lat": 10.80522,
+  "lon": 106.69924,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/12985242501",
+  "name": "Khu Đô Thị Palm Marina City Novaland - Cổng Chính",
+  "lat": 10.78929,
+  "lon": 106.82195,
+  "tags": {
+   "historic": "city_gate"
+  }
+ },
+ {
+  "ref": "node/13253059391",
+  "name": "level 48 view is free and sufficient, level 75 bar forces to buy one item per person - roughly 300.000 Dong per item - watery cocktails",
+  "lat": 10.79504,
+  "lon": 106.72174,
+  "tags": {
+   "tourism": "viewpoint",
+   "opening_hours": "Mo-Su 10:00-22:00",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "node/13336584701",
+  "name": "Quang San Art Museum",
+  "lat": 10.81807,
+  "lon": 106.73007,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Tu-Su 09:00-16:30"
+  }
+ },
+ {
+  "ref": "node/13437582047",
+  "name": "Phở Bình",
+  "lat": 10.79089,
+  "lon": 106.68708,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "restaurant"
+  }
+ },
+ {
+  "ref": "node/13663839301",
+  "name": "Ring",
+  "lat": 10.77178,
+  "lon": 106.70658,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/13711065242",
+  "name": "Saigon Centre - Cổng Nam Kỳ Khởi Nghĩa - Điểm Đón Trả",
+  "nameEn": "Saigon Centre - Nam Ky Khoi Nghia Gate - Pick-up and Drop-off Point",
+  "lat": 10.77257,
+  "lon": 106.70068,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "08:00-21:00"
+  }
+ },
+ {
+  "ref": "node/13922170019",
+  "name": "Miếu Ngũ Hành",
+  "lat": 10.75611,
+  "lon": 106.67709,
+  "tags": {
+   "historic": "wayside_shrine"
+  }
+ },
+ {
+  "ref": "node/14014006893",
+  "name": "The Commons Thu Thiem",
+  "lat": 10.78229,
+  "lon": 106.71332,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14141800201",
+  "name": "Cây Di Sản Việt Nam - Cây Tung",
+  "nameEn": "Vietnam Heritage Tree - Tetrameles",
+  "lat": 10.78699,
+  "lon": 106.7073,
+  "tags": {
+   "natural": "tree",
+   "wikidata": "Q15281786"
+  }
+ },
+ {
+  "ref": "node/14159026501",
+  "name": "Tượng Thánh Mátthêu Lê Văn Gẫm (1813-1847)",
+  "nameEn": "Statue of Saint Matthew Lê Văn Gẫm (1813-1847)",
+  "lat": 10.76869,
+  "lon": 106.68923,
+  "tags": {
+   "historic": "memorial",
+   "wikidata": "Q11771424"
+  }
+ },
+ {
+  "ref": "node/1769477948",
+  "name": "Tượng An Dương Vương",
+  "nameEn": "Statue of An Duong Vuong",
+  "lat": 10.75985,
+  "lon": 106.66892,
+  "tags": {
+   "tourism": "artwork",
+   "historic": "yes"
+  }
+ },
+ {
+  "ref": "node/1770193841",
+  "name": "Hồ Con Rùa",
+  "nameEn": "Turtle Lake",
+  "lat": 10.78259,
+  "lon": 106.69589,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/1771088897",
+  "name": "Bia Tưởng Niệm Trận Đánh Tòa Đại Sứ Mỹ",
+  "lat": 10.78297,
+  "lon": 106.70083,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/2230447361",
+  "name": "Nhà Thiếu Nhi Quận 1",
+  "lat": 10.78499,
+  "lon": 106.69868,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/2297794195",
+  "name": "Bảo Tàng TMA",
+  "lat": 10.85588,
+  "lon": 106.63149,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/2410639584",
+  "name": "Tượng Đức Bà Hòa Bình",
+  "lat": 10.77926,
+  "lon": 106.69963,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/2624268215",
+  "name": "Station Mall",
+  "lat": 10.80117,
+  "lon": 106.73316,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/2891024263",
+  "name": "Tượng Trận Đánh Cư Xá Brink",
+  "nameEn": "1964 Brink Hotel Bombing Memorial",
+  "lat": 10.77761,
+  "lon": 106.70373,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/3116339965",
+  "name": "Lăng Lê Văn Duyệt",
+  "lat": 10.80308,
+  "lon": 106.70662,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "node/3230436393",
+  "name": "Nam Thiên Nhất Trụ",
+  "lat": 10.84346,
+  "lon": 106.76279,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q10748482"
+  }
+ },
+ {
+  "ref": "node/3482730475",
+  "name": "Tank 390",
+  "lat": 10.77816,
+  "lon": 106.69555,
+  "tags": {
+   "historic": "tank"
+  }
+ },
+ {
+  "ref": "node/3482730476",
+  "name": "Tank 843",
+  "lat": 10.77821,
+  "lon": 106.69584,
+  "tags": {
+   "historic": "tank"
+  }
+ },
+ {
+  "ref": "node/3812282642",
+  "name": "Đài Kỷ Niệm Thích Quảng Đức",
+  "lat": 10.77499,
+  "lon": 106.68662,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/4110078089",
+  "name": "Bảo Tàng FITO",
+  "nameEn": "FITO Museum of traditional Vietnamese medicine",
+  "lat": 10.77628,
+  "lon": 106.67197,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 08:30-17:00"
+  }
+ },
+ {
+  "ref": "node/4111509589",
+  "name": "Công Viên Ven Sông An Phú Hưng",
+  "nameEn": "An Phu Hung River Park",
+  "lat": 10.73625,
+  "lon": 106.71,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/411926448",
+  "name": "Bia ghi công Mặt trận Cầu Kiệu",
+  "lat": 10.7932,
+  "lon": 106.68604,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/4122275990",
+  "name": "Tượng Bồ Tát Thích Quảng Đức",
+  "lat": 10.77545,
+  "lon": 106.68675,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/4131348295",
+  "name": "Tara & Kys Art Gallery",
+  "lat": 10.77641,
+  "lon": 106.70487,
+  "tags": {
+   "tourism": "gallery"
+  }
+ },
+ {
+  "ref": "node/4131498489",
+  "name": "Bảo Tàng Tư Nhân Đức Minh",
+  "lat": 10.84084,
+  "lon": 106.76555,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/4131725789",
+  "name": "Địa Đạo Phú Thọ Hòa",
+  "lat": 10.78422,
+  "lon": 106.63127,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4187322590",
+  "name": "Lăng Trương Vĩnh Ký",
+  "lat": 10.75569,
+  "lon": 106.68156,
+  "tags": {
+   "historic": "tomb"
+  }
+ },
+ {
+  "ref": "node/4196982091",
+  "name": "Hội quán 99",
+  "lat": 10.90428,
+  "lon": 106.70301,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4220779696",
+  "name": "Tượng đài Công Nông Binh",
+  "lat": 10.76769,
+  "lon": 106.67439,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/4223398172",
+  "name": "Khu Du Lịch Bình Qưới",
+  "lat": 10.8295,
+  "lon": 106.73925,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4355457194",
+  "name": "마누라집",
+  "lat": 10.74907,
+  "lon": 106.72973,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/4441523937",
+  "name": "Trung Tâm Mua Sắm Nguyễn Kim Gò Vấp",
+  "lat": 10.82985,
+  "lon": 106.6779,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/4450362196",
+  "name": "Nam Thành Thánh Thất",
+  "nameEn": "Nam Thành Holy See",
+  "lat": 10.76398,
+  "lon": 106.68952,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q470364"
+  }
+ },
+ {
+  "ref": "node/4452998291",
+  "name": "Cảng cát lái",
+  "lat": 10.76382,
+  "lon": 106.79346,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/4596372690",
+  "name": "Trung Tâm Mua Sắm Russian",
+  "nameEn": "RUSSIAN Clothes Market",
+  "lat": 10.76174,
+  "lon": 106.69509,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 09:00-21:00"
+  }
+ },
+ {
+  "ref": "node/4720321393",
+  "name": "គុយទាវ Hong Phat",
+  "lat": 10.77147,
+  "lon": 106.68334,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4746301227",
+  "name": "Cà Phê Điêu Thuyền",
+  "lat": 10.84398,
+  "lon": 106.65533,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "cafe"
+  }
+ },
+ {
+  "ref": "node/4813087459",
+  "name": "Đài Tưởng Niệm Liệt Sĩ Quận 8",
+  "lat": 10.70655,
+  "lon": 106.62708,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/4828147520",
+  "name": "Dốc Shakespeare",
+  "lat": 10.87975,
+  "lon": 106.79781,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/4960234436",
+  "name": "Cầu vượt Sóng Thần",
+  "lat": 10.87588,
+  "lon": 106.75112,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/5137981655",
+  "name": "Disco Travel - Du lịch Quốc Tế Khám Phá",
+  "nameEn": "DISCO TRAVEL",
+  "lat": 10.81517,
+  "lon": 106.67348,
+  "tags": {
+   "tourism": "attraction",
+   "shop": "travel_agency",
+   "opening_hours": "Mo-Fr 08:30-17:00"
+  }
+ },
+ {
+  "ref": "node/5211390921",
+  "name": "Hiền tài là nguyên khí quốc gia",
+  "lat": 10.78588,
+  "lon": 106.70265,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/5238614066",
+  "name": "F5E Fighter Aircraft",
+  "lat": 10.77853,
+  "lon": 106.69504,
+  "tags": {
+   "historic": "aircraft",
+   "wikidata": "Q123171253"
+  }
+ },
+ {
+  "ref": "node/5309941724",
+  "name": "Tượng đài Trần Văn Ơn",
+  "nameEn": "Tran Van On's Statue",
+  "lat": 10.77671,
+  "lon": 106.69942,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/5378089323",
+  "name": "Sculpture Garden",
+  "nameEn": "Sculpture garden",
+  "lat": 10.77473,
+  "lon": 106.69382,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5382283921",
+  "name": "Tanaka Tei",
+  "lat": 10.80079,
+  "lon": 106.64346,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/5382619022",
+  "name": "LOTTE Mart Cộng Hòa",
+  "nameEn": "LOTTE Mart Cong Hoa",
+  "lat": 10.80086,
+  "lon": 106.65299,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/5388462723",
+  "name": "Công viên bờ sông Sài Gòn",
+  "lat": 10.77167,
+  "lon": 106.70974,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5433188023",
+  "name": "Cầu Đi Bộ Số 7",
+  "nameEn": "Foot Bridge",
+  "lat": 10.74583,
+  "lon": 106.65433,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "24/7"
+  }
+ },
+ {
+  "ref": "node/6045632728",
+  "name": "Động vật bò sát",
+  "nameEn": "Reptiles",
+  "lat": 10.79013,
+  "lon": 106.70588,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6045633938",
+  "name": "Hươu cao cổ",
+  "nameEn": "Giraffes",
+  "lat": 10.7881,
+  "lon": 106.7078,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6045633961",
+  "name": "Cá sấu",
+  "nameEn": "Crocodile",
+  "lat": 10.78626,
+  "lon": 106.70848,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6045634869",
+  "name": "Voi",
+  "nameEn": "Elephants",
+  "lat": 10.78865,
+  "lon": 106.70717,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6315671636",
+  "name": "Tượng Đài Tượng Niệm - Công Viên Văn Lang",
+  "lat": 10.75638,
+  "lon": 106.66727,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/6361818785",
+  "name": "Đài Tưởng Niệm Liệt Sỹ Ấp Doi",
+  "lat": 10.85571,
+  "lon": 106.67364,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/6536295071",
+  "name": "Parkson Hùng Vương",
+  "lat": 10.75578,
+  "lon": 106.6629,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 09:00-22:00"
+  }
+ },
+ {
+  "ref": "node/6788701449",
+  "name": "vòng xoay",
+  "lat": 10.83947,
+  "lon": 106.81082,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6909743958",
+  "name": "Tượng Quách Thị Trang",
+  "nameEn": "Quach Thi Trang",
+  "lat": 10.77629,
+  "lon": 106.69902,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/6990220513",
+  "name": "Immolation de Thích Quảng Đức",
+  "lat": 10.77504,
+  "lon": 106.6868,
+  "tags": {
+   "historic": "yes"
+  }
+ },
+ {
+  "ref": "node/7501051345",
+  "name": "Bia Kỷ Niệm Lễ Độc Lập",
+  "nameEn": "Independence Day Memorial Stele",
+  "lat": 10.78028,
+  "lon": 106.6979,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/7501164417",
+  "name": "Đức Mẹ Maria",
+  "nameEn": "Statue of Mary",
+  "lat": 10.78185,
+  "lon": 106.70337,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/7513022915",
+  "name": "Di Tích Chuồng Chim Bồ Câu Người Ấn Tamil",
+  "nameEn": "Tamil Pigeon Cases since 1920",
+  "lat": 10.77402,
+  "lon": 106.7014,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "node/7532265269",
+  "name": "Bia Kỷ Niệm Sự Kiện Đấu Tranh Ngày 19/3/1950",
+  "nameEn": "Commemorative plaque about the patriotic events on 19 March 1950",
+  "lat": 10.76873,
+  "lon": 106.69579,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/9584911952",
+  "name": "Saigon Mall Cao Thắng",
+  "lat": 10.76925,
+  "lon": 106.683,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/9585835375",
+  "name": "Trung Tâm Mua Sắm Nowzone - Nguyễn Văn Cừ",
+  "lat": 10.76434,
+  "lon": 106.68243,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/9586890718",
+  "name": "Trung tâm mua sắm Sài Gòn Garden",
+  "lat": 10.77336,
+  "lon": 106.70387,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/9586916912",
+  "name": "Giga Mall Phạm Văn Đồng",
+  "lat": 10.82767,
+  "lon": 106.72154,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Fr 09:30-22:00"
+  }
+ },
+ {
+  "ref": "node/9587268685",
+  "name": "Khu du lịch Văn Thánh",
+  "lat": 10.79829,
+  "lon": 106.71563,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/9587419906",
+  "name": "Phòng Trưng Bày Chloe",
+  "lat": 10.72405,
+  "lon": 106.72057,
+  "tags": {
+   "tourism": "gallery"
+  }
+ },
+ {
+  "ref": "node/9587566626",
+  "name": "Vincom Plus Nam Long Quận 7",
+  "lat": 10.74381,
+  "lon": 106.73258,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/9587618753",
+  "name": "Vincom Quận 2",
+  "lat": 10.7883,
+  "lon": 106.76575,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/9593358298",
+  "name": "Chợ Đêm Man Thiện",
+  "lat": 10.85008,
+  "lon": 106.79632,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "relation/11084516",
+  "name": "Công viên 30/4",
+  "nameEn": "April 30 Park",
+  "lat": 10.77922,
+  "lon": 106.69737,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q66585294"
+  }
+ },
+ {
+  "ref": "relation/14939719",
+  "name": "Công viên 23 tháng 9",
+  "nameEn": "September 23 Park",
+  "lat": 10.76957,
+  "lon": 106.69394,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q10752046",
+   "opening_hours": "24/7"
+  }
+ },
+ {
+  "ref": "relation/17583697",
+  "name": "Công viên Hoàng Văn Thụ",
+  "nameEn": "Hoang Van Thu Park",
+  "lat": 10.80251,
+  "lon": 106.66452,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q66424095"
+  }
+ },
+ {
+  "ref": "relation/17758150",
+  "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+  "nameEn": "History Museum of Ho Chi Minh City",
+  "lat": 10.78796,
+  "lon": 106.70492,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q6941045",
+   "opening_hours": "Tu-Su 08:00-11:30, 13:00-17:00"
+  }
+ },
+ {
+  "ref": "relation/20675274",
+  "name": "Nhà đậu xe Aeon Mall Tân Phú Celadon;Commercial_AEONMallTanPhu Storie 4",
+  "lat": 10.80142,
+  "lon": 106.61686,
+  "tags": {
+   "amenity": "parking",
+   "shop": "mall",
+   "opening_hours": "Mo-Fr 10:00-22:00; PH,Sa-Su 09:00-22:00"
+  }
+ },
+ {
+  "ref": "relation/2552505",
+  "name": "Chợ Bình Tây",
+  "nameEn": "Binh Tay Market",
+  "lat": 10.74933,
+  "lon": 106.65107,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "marketplace"
+  }
+ },
+ {
+  "ref": "way/1019040791",
+  "name": "Bảo tàng Phụ nữ Nam Bộ",
+  "nameEn": "Southern Vietnam Women Museum",
+  "lat": 10.78417,
+  "lon": 106.6874,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 07:30-11:00,13:30-16:30;",
+   "fee": "no"
+  }
+ },
+ {
+  "ref": "way/1023704926",
+  "name": "Nhà Truyền Thống Thủ Đức",
+  "lat": 10.85098,
+  "lon": 106.76021,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/1056572948",
+  "name": "Công viên Bến Bạch Đằng",
+  "lat": 10.77823,
+  "lon": 106.70763,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q32226383"
+  }
+ },
+ {
+  "ref": "way/1116582922",
+  "name": "Bảo tàng Tôn Đức Thắng",
+  "nameEn": "Ton Duc Thang Museum",
+  "lat": 10.77742,
+  "lon": 106.70637,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/1125567704",
+  "name": "Xưởng đóng tàu Ba Son",
+  "nameEn": "Saigon Naval Shipyard",
+  "lat": 10.78297,
+  "lon": 106.70875,
+  "tags": {
+   "historic": "yes"
+  }
+ },
+ {
+  "ref": "way/1139091053",
+  "name": "Bảo tàng Quân đoàn 4",
+  "lat": 10.88377,
+  "lon": 106.74282,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/1152214346",
+  "name": "Pico Plaza",
+  "lat": 10.80075,
+  "lon": 106.65322,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/1216969595",
+  "name": "Bia tưởng niệm liệt sĩ phường An Lạc",
+  "lat": 10.72656,
+  "lon": 106.61226,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "way/1221686026",
+  "name": "Chùa Giác Lâm",
+  "lat": 10.77803,
+  "lon": 106.64923,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q3360457"
+  }
+ },
+ {
+  "ref": "way/1226734708",
+  "name": "Parc Mall",
+  "lat": 10.74073,
+  "lon": 106.67914,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Fr 10:00-22:00; Sa-Su 09:00-22:00"
+  }
+ },
+ {
+  "ref": "way/1265945865",
+  "name": "Vườn bướm",
+  "nameEn": "Butterfly garden",
+  "lat": 10.78763,
+  "lon": 106.70646,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/1272651080",
+  "name": "Chùa Ngọc Hoàng",
+  "nameEn": "Jade Emperor Pagoda",
+  "lat": 10.79153,
+  "lon": 106.69769,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q6121304"
+  }
+ },
+ {
+  "ref": "way/1275969816",
+  "name": "Vườn hồng hạc",
+  "lat": 10.78805,
+  "lon": 106.70624,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/1313270534",
+  "name": "Nhà bia liệt sĩ phường Tân Tạo A",
+  "lat": 10.74612,
+  "lon": 106.58778,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/1313270569",
+  "name": "Nhà bia ghi danh liệt sĩ phường Bình Trị Đông B",
+  "lat": 10.75288,
+  "lon": 106.60822,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/1314190858",
+  "name": "Nhà bia ghi danh Anh hùng Liệt sĩ phường Hiệp Bình Phước",
+  "lat": 10.86116,
+  "lon": 106.72348,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/1354146316",
+  "name": "Satra Centre Mall",
+  "lat": 10.74368,
+  "lon": 106.64835,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/137151910",
+  "name": "Sông Sài Gòn",
+  "nameEn": "Saigon River",
+  "lat": 10.95894,
+  "lon": 106.64476,
+  "tags": {
+   "natural": "water",
+   "wikidata": "Q1060805"
+  }
+ },
+ {
+  "ref": "way/1388259750",
+  "name": "Trung tâm Thương Mại An Đông Plaza",
+  "lat": 10.75784,
+  "lon": 106.67331,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/1429659971",
+  "name": "Bia tưởng niệm các anh hùng, liệt sĩ Phường Thạnh Lộc (Cũ)",
+  "lat": 10.87804,
+  "lon": 106.67824,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/1431226292",
+  "name": "Nhà truyền thống chiến khu An Phú Đông",
+  "lat": 10.86181,
+  "lon": 106.69245,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/1457808651",
+  "name": "Nhà đèn Chợ Quán",
+  "lat": 10.75328,
+  "lon": 106.68591,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "way/1491439860",
+  "name": "Thiên đường giải trí Thỏ Trắng",
+  "lat": 10.78496,
+  "lon": 106.66548,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "way/1518107504",
+  "name": "Bót Dây Thép",
+  "lat": 10.84433,
+  "lon": 106.79346,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/1527137541",
+  "name": "Saigon Garden",
+  "lat": 10.77333,
+  "lon": 106.70379,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/165491103",
+  "name": "Công viên Chi Lăng",
+  "nameEn": "Chi Lang Park",
+  "lat": 10.7778,
+  "lon": 106.70158,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q66439466"
+  }
+ },
+ {
+  "ref": "way/165518961",
+  "name": "Trưng bày Từ Dinh Norodom đến Dinh Độc Lập",
+  "nameEn": "Exhibition From Norodon Palace to Independence Palace",
+  "lat": 10.77658,
+  "lon": 106.69728,
+  "tags": {
+   "tourism": "museum",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "way/165887838",
+  "name": "Bảo tàng Chiến dịch Hồ Chí Minh",
+  "nameEn": "Ho Chi Minh Campaign Museum",
+  "lat": 10.78698,
+  "lon": 106.70424,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/186249226",
+  "name": "Bảo tàng Chứng tích Chiến tranh",
+  "nameEn": "War Remnants Museum",
+  "lat": 10.77938,
+  "lon": 106.69219,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q703871",
+   "opening_hours": "Mo-Su 07:30-12:00, 13:30-17:00",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "way/187895174",
+  "name": "chung cư 42 Nguyễn Huệ",
+  "nameEn": "Cafe house",
+  "lat": 10.77411,
+  "lon": 106.70422,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/187895181",
+  "name": "Công viên Bách Tùng Diệp",
+  "nameEn": "Bach Tung Diep Park",
+  "lat": 10.7765,
+  "lon": 106.6992,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q66423823"
+  }
+ },
+ {
+  "ref": "way/187895187",
+  "name": "Lucky Plaza",
+  "lat": 10.77414,
+  "lon": 106.7045,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/187949849",
+  "name": "Đền Sri Mariamman",
+  "nameEn": "Sri Mariamman Temple",
+  "lat": 10.77229,
+  "lon": 106.69556,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q4448947"
+  }
+ },
+ {
+  "ref": "way/188114097",
+  "name": "Crescent Mall",
+  "lat": 10.72899,
+  "lon": 106.71869,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/197995330",
+  "name": "Bảo tàng Không quân phía Nam",
+  "nameEn": "Vietnam People's Air Force Museum",
+  "lat": 10.80519,
+  "lon": 106.66064,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/198047406",
+  "name": "Đài tưởng niệm liệt sĩ quận Tân Bình",
+  "lat": 10.80364,
+  "lon": 106.63613,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/263505858",
+  "name": "Đền thờ Vua Hùng",
+  "nameEn": "Hùng Kings Temple",
+  "lat": 10.78724,
+  "lon": 106.70571,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q10841729"
+  }
+ },
+ {
+  "ref": "way/286297477",
+  "name": "Cầu Mống",
+  "nameEn": "Mong Bridge",
+  "lat": 10.76807,
+  "lon": 106.70367,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "yes",
+   "wikidata": "Q16481264"
+  }
+ },
+ {
+  "ref": "way/289968620",
+  "name": "Trung Tâm Mua Sắm Nowzone",
+  "lat": 10.76434,
+  "lon": 106.68246,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/290487269",
+  "name": "Đền tưởng niệm Bến Nọc",
+  "lat": 10.84906,
+  "lon": 106.80398,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "way/32735038",
+  "name": "Thảo Cầm Viên Sài Gòn",
+  "nameEn": "Saigon Zoo and Botanical Gardens",
+  "lat": 10.78781,
+  "lon": 106.70646,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q3162430"
+  }
+ },
+ {
+  "ref": "way/32735046",
+  "name": "Công viên Văn hóa Đầm Sen",
+  "lat": 10.76433,
+  "lon": 106.63853,
+  "tags": {
+   "tourism": "theme_park",
+   "wikidata": "Q2056423",
+   "opening_hours": "Mo,We-Sa 09:00-17:00; PH,Su 08:30-18:00; Tu closed"
+  }
+ },
+ {
+  "ref": "way/32735082",
+  "name": "Công viên Lê Văn Tám",
+  "nameEn": "Le Van Tam Park",
+  "lat": 10.78824,
+  "lon": 106.69376,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q10752054"
+  }
+ },
+ {
+  "ref": "way/341504305",
+  "name": "Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
+  "nameEn": "Ho Chi Minh City Hall",
+  "lat": 10.7766,
+  "lon": 106.70096,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "townhall",
+   "wikidata": "Q2227195",
+   "opening_hours": "Mo-Fr 07:30-17:00"
+  }
+ },
+ {
+  "ref": "way/362000989",
+  "name": "SC VivoCity",
+  "lat": 10.72993,
+  "lon": 106.70339,
+  "tags": {
+   "shop": "mall",
+   "wikidata": "Q56193353",
+   "opening_hours": "Mo-Su 10:00-22:00"
+  }
+ },
+ {
+  "ref": "way/367930334",
+  "name": "Vincom Plaza Thủ Đức",
+  "lat": 10.84997,
+  "lon": 106.76516,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/372306543",
+  "name": "Đài tưởng niệm liệt sỹ quận Phú Nhuận",
+  "lat": 10.79247,
+  "lon": 106.68042,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "way/376923094",
+  "name": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
+  "nameEn": "Southeastern Armed Forces Museum",
+  "lat": 10.79937,
+  "lon": 106.66599,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q18207723"
+  }
+ },
+ {
+  "ref": "way/377269807",
+  "name": "Saigon Airport Plaza",
+  "lat": 10.81503,
+  "lon": 106.66635,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/377269808",
+  "name": "Saigon Mall Gò Vấp",
+  "lat": 10.83146,
+  "lon": 106.67674,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/377269817",
+  "name": "GO! Go Vap",
+  "lat": 10.82557,
+  "lon": 106.68024,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/39514793",
+  "name": "Bưu điện Trung tâm Sài Gòn",
+  "nameEn": "Saigon Central Post Office",
+  "lat": 10.77998,
+  "lon": 106.70002,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "heritage",
+   "amenity": "post_office",
+   "wikidata": "Q2227270",
+   "opening_hours": "Mo-Su 07:00-22:00"
+  }
+ },
+ {
+  "ref": "way/39514795",
+  "name": "Chợ Bến Thành",
+  "nameEn": "Ben Thanh Market",
+  "lat": 10.77257,
+  "lon": 106.69802,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "marketplace",
+   "wikidata": "Q3232879",
+   "opening_hours": "Mo-Su 06:00-18:00"
+  }
+ },
+ {
+  "ref": "way/39598493",
+  "name": "Dinh Độc Lập",
+  "nameEn": "Independence Palace",
+  "lat": 10.77702,
+  "lon": 106.6954,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "building",
+   "wikidata": "Q933384",
+   "opening_hours": "Mo-Su 08:00-18:00"
+  }
+ },
+ {
+  "ref": "way/39619627",
+  "name": "Nhà thờ Thánh Jeanne d'Arc",
+  "nameEn": "Church of St Joan of Arc",
+  "lat": 10.75704,
+  "lon": 106.66737,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/430290607",
+  "name": "Vincom Megamall Thảo Điền",
+  "lat": 10.80237,
+  "lon": 106.74088,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Fr 10:00-22:00; Sa,Su 09:30-22:00"
+  }
+ },
+ {
+  "ref": "way/446047310",
+  "name": "Vincom Plaza Quang Trung",
+  "lat": 10.82948,
+  "lon": 106.67254,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/463548000",
+  "name": "Khu du lịch Suối Tiên",
+  "nameEn": "Suoi Tien Theme Park",
+  "lat": 10.86191,
+  "lon": 106.80379,
+  "tags": {
+   "tourism": "theme_park",
+   "wikidata": "Q2930683",
+   "opening_hours": "08:00-17:00"
+  }
+ },
+ {
+  "ref": "way/465070593",
+  "name": "Hồ Con Rùa",
+  "nameEn": "Turtle Lake",
+  "lat": 10.78261,
+  "lon": 106.69593,
+  "tags": {
+   "amenity": "fountain",
+   "natural": "water",
+   "wikidata": "Q10771949"
+  }
+ },
+ {
+  "ref": "way/472074784",
+  "name": "Công viên Bến Bạch Đằng",
+  "nameEn": "Bach Dang Wharf Park",
+  "lat": 10.77228,
+  "lon": 106.70649,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q32226383"
+  }
+ },
+ {
+  "ref": "way/494789249",
+  "name": "Chùa Vĩnh Nghiêm",
+  "nameEn": "Vinh Nghiem Pagoda",
+  "lat": 10.79036,
+  "lon": 106.68229,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q7932538"
+  }
+ },
+ {
+  "ref": "way/500888743",
+  "name": "Công viên Tao Đàn",
+  "nameEn": "Tao Dan Park",
+  "lat": 10.77451,
+  "lon": 106.69265,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q10752055"
+  }
+ },
+ {
+  "ref": "way/503561771",
+  "name": "Chùa Linh Phước",
+  "lat": 10.88229,
+  "lon": 106.76694,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q10748461"
+  }
+ },
+ {
+  "ref": "way/504157823",
+  "name": "ÆON MALL Bình Tân",
+  "lat": 10.7427,
+  "lon": 106.61193,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Fr 10:00-22:00; PH,Sa-Su 09:00-22:00"
+  }
+ },
+ {
+  "ref": "way/509015321",
+  "name": "Vincom Plaza Ba Tháng Hai",
+  "lat": 10.77629,
+  "lon": 106.68084,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/516639140",
+  "name": "Nhà tưởng niệm Nguyễn An Ninh",
+  "lat": 10.85671,
+  "lon": 106.61277,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/556234623",
+  "name": "Vạn Hạnh Mall",
+  "lat": 10.77057,
+  "lon": 106.66956,
+  "tags": {
+   "shop": "mall",
+   "wikidata": "Q141898297",
+   "opening_hours": "Mo-Su 09:30-22:00"
+  }
+ },
+ {
+  "ref": "way/57727327",
+  "name": "LOTTE Mart Quận 7",
+  "lat": 10.74108,
+  "lon": 106.70209,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/58202472",
+  "name": "Toà Nhà Parkson CT Plaza",
+  "lat": 10.81305,
+  "lon": 106.6657,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/585932824",
+  "name": "Chùa Ấn Quang",
+  "nameEn": "An Quang Pagoda",
+  "lat": 10.76583,
+  "lon": 106.67168,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q482355"
+  }
+ },
+ {
+  "ref": "way/587505132",
+  "name": "TTTM RomeA",
+  "lat": 10.77803,
+  "lon": 106.69012,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/60118189",
+  "name": "Nhà thờ Tân Định",
+  "nameEn": "Tân Định Church",
+  "lat": 10.78835,
+  "lon": 106.69066,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q7682043"
+  }
+ },
+ {
+  "ref": "way/605774020",
+  "name": "SALA Shopping Mall Thiso mall",
+  "lat": 10.77205,
+  "lon": 106.72195,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/613756783",
+  "name": "Sân vận động Quân khu 7",
+  "nameEn": "Quân khu 7 Stadium",
+  "lat": 10.80185,
+  "lon": 106.66735,
+  "tags": {
+   "leisure": "stadium",
+   "wikidata": "Q2770718"
+  }
+ },
+ {
+  "ref": "way/665450065",
+  "name": "Sân vận động Thống Nhất",
+  "nameEn": "Thong Nhat Stadium",
+  "lat": 10.7607,
+  "lon": 106.66328,
+  "tags": {
+   "leisure": "stadium",
+   "wikidata": "Q2051647"
+  }
+ },
+ {
+  "ref": "way/665759768",
+  "name": "Gigamall",
+  "lat": 10.82787,
+  "lon": 106.72163,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Sa,Su,PH off"
+  }
+ },
+ {
+  "ref": "way/675945696",
+  "name": "Đài tưởng niệm Căn cứ Hố Bần",
+  "lat": 10.73504,
+  "lon": 106.62601,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "way/683113614",
+  "name": "Đình Lý Nhơn",
+  "lat": 10.76163,
+  "lon": 106.69816,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "way/686792754",
+  "name": "Centre Mall Phạm Hùng",
+  "lat": 10.73359,
+  "lon": 106.67456,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/695895031",
+  "name": "Chủ tịch Hồ Chí Minh",
+  "nameEn": "Ho Chi Minh Statue",
+  "lat": 10.77603,
+  "lon": 106.70154,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "way/723041514",
+  "name": "Trung Tâm Thương Mại Estella",
+  "nameEn": "Estella Place",
+  "lat": 10.80176,
+  "lon": 106.74857,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/723912448",
+  "name": "Cantavil Mall",
+  "lat": 10.80146,
+  "lon": 106.74696,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/77183584",
+  "name": "Chuồng khỉ",
+  "lat": 10.78794,
+  "lon": 106.70684,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/801710792",
+  "name": "Nhà hát Thành phố",
+  "nameEn": "Saigon Opera House",
+  "lat": 10.77671,
+  "lon": 106.70322,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "theatre",
+   "wikidata": "Q1949129"
+  }
+ },
+ {
+  "ref": "way/801950766",
+  "name": "Nhà thờ Đức Bà Sài Gòn",
+  "nameEn": "Saigon Notre Dame Cathedral",
+  "lat": 10.77974,
+  "lon": 106.69905,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "heritage",
+   "amenity": "place_of_worship",
+   "wikidata": "Q428129"
+  }
+ },
+ {
+  "ref": "way/802105071",
+  "name": "Bảo tàng Thành phố Hồ Chí Minh",
+  "nameEn": "Museum of Ho Chi Minh City",
+  "lat": 10.77592,
+  "lon": 106.69967,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/802125674",
+  "name": "Saigon Centre",
+  "lat": 10.77295,
+  "lon": 106.70066,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/802125677",
+  "name": "Toà Nhà Saigon Centre",
+  "lat": 10.77324,
+  "lon": 106.70088,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/802157425",
+  "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+  "nameEn": "Ho Chi Minh City Fine Arts Museum",
+  "lat": 10.76965,
+  "lon": 106.69925,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q2756351",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "way/806860787",
+  "name": "Chợ Dân Sinh",
+  "nameEn": "Dan Sinh market",
+  "lat": 10.76654,
+  "lon": 106.69817,
+  "tags": {
+   "shop": "mall",
+   "wikidata": "Q10748771"
+  }
+ },
+ {
+  "ref": "way/806860791",
+  "name": "Biệt thự Nguyễn Văn Hảo",
+  "lat": 10.76873,
+  "lon": 106.69684,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/808022726",
+  "name": "Bảo tàng Hồ Chí Minh",
+  "nameEn": "Ho Chi Minh Museum",
+  "lat": 10.76825,
+  "lon": 106.70681,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q10743440",
+   "opening_hours": "Mo,Fr 08:00-12:00; Tu-Th,Sa,Su 08:00-12:00,14:00-16:30"
+  }
+ },
+ {
+  "ref": "way/808033616",
+  "name": "Khu Di tích Bến Nhà Rồng",
+  "nameEn": "Nha Rong Port Historic Site",
+  "lat": 10.76824,
+  "lon": 106.70659,
+  "tags": {
+   "historic": "yes"
+  }
+ },
+ {
+  "ref": "way/907280822",
+  "name": "Nhà thờ Huyện Sỹ",
+  "nameEn": "Huyện Sỹ Church (St. Philip the Apostle)",
+  "lat": 10.76861,
+  "lon": 106.68896,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q10800886"
+  }
+ }
+]

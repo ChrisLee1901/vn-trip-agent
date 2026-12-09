@@ -1,0 +1,291 @@
+# POI Nha Trang, tuyển tay từ nha-trang.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12. Quy ước: xem ha-noi.yaml.
+wikivoyage: Nha Trang
+radiusKm: 15
+pois:
+  - slug: thap-ba-ponagar
+    osm: way/146780347
+    wikidata: Q600269
+    nameVi: Tháp Bà Ponagar
+    nameEn: Po Nagar Cham Towers
+    category: culture
+    durationMin: 60
+    priceVnd: 30000
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Giá + giờ theo nguồn dưới (08/2026); trang khác cùng site ghi 06:00–17:30, có hướng dẫn cũ ghi 25.000đ.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/nha-trang-things-to-do-beyond-the-beach",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: chua-long-son
+    osm: way/196896036
+    nameVi: Chùa Long Sơn
+    nameEn: Long Son Pagoda
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: miễn phí (nguồn dưới); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/nha-trang-things-to-do-beyond-the-beach",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: hon-chong
+    osm: way/792392852
+    nameVi: Hòn Chồng
+    nameEn: Hon Chong Promontory
+    category: nature
+    durationMin: 45
+    priceVnd: 22000
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: giá 22.000đ (nguồn dưới); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/nha-trang-things-to-do-beyond-the-beach",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: bao-tang-hai-duong-hoc
+    osm: relation/15662995
+    nameVi: Bảo tàng Hải dương học (Viện Hải dương học)
+    nameEn: National Oceanographic Museum
+    category: culture
+    durationMin: 90
+    priceVnd: 40000
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: bài 06/2025 (mia.vn); tag OSM cũng ghi Mo-Su 06:00-18:00. Có thể nghỉ ngày lễ.
+    provenance:
+      {
+        url: "https://mia.vn/cam-nang-du-lich/bao-tang-hai-duong-hoc-nha-trang-dai-duong-thu-nho-giua-long-thanh-pho-2559",
+        checkedAt: "2026-12",
+        license: "facts cited; © mia.vn",
+      }
+  - slug: vinwonders
+    osm: way/1353575545
+    nameVi: VinWonders Nha Trang
+    nameEn: VinWonders Nha Trang
+    category: sight
+    durationMin: 420
+    priceVnd: 1080000
+    open: "08:30"
+    close: "20:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: chỉ có giá đại lý US$40,95 ≈ 1.080.000đ (không chắc là vé người lớn); giờ công viên 08:30–20:00 theo đại lý. Cáp treo khứ hồi 200.000đ tính riêng.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/vinwonders-nha-trang-tickets-the-cable-car-to-hon-tre",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: tam-bun-thap-ba
+    osm: way/397966701
+    nameVi: Tắm bùn khoáng Tháp Bà
+    nameEn: Thap Ba Hot Springs mud bath
+    category: nature
+    durationMin: 120
+    priceVnd: 500000
+    open: "07:00"
+    close: "19:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Giá 350.000–500.000đ (nguồn dưới, lấy cận trên); giờ theo tag OSM (Mo-Su 07:00-19:30).
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/nha-trang-things-to-do-beyond-the-beach",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: cho-dam
+    osm: relation/21159862
+    nameVi: Chợ Đầm
+    nameEn: Dam Market
+    category: shopping
+    durationMin: 60
+    priceVnd: 0
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: chưa có nguồn giờ; khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/relation/21159862",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: nha-tho-nui
+    osm: way/162818208
+    wikidata: Q2942901
+    nameVi: Nhà thờ Núi (Chính tòa Nha Trang)
+    nameEn: Nha Trang Cathedral (Christ the King)
+    category: sight
+    durationMin: 30
+    priceVnd: 0
+    open: "08:00"
+    close: "16:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Giờ theo tag OSM (08:00-11:00, 14:00-16:00; nghỉ trưa). unverified: miễn phí do người tuyển đánh giá.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/162818208",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: bai-bien-tran-phu
+    osm: way/232454020
+    nameVi: Bãi biển Trần Phú (Tháp Trầm Hương)
+    nameEn: Nha Trang Beach (Tram Huong Tower)
+    category: nature
+    durationMin: 120
+    priceVnd: 0
+    open: "05:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: bãi biển công cộng; khung giờ do người tuyển đặt. Toạ độ: Tháp Trầm Hương trên bãi.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Nha_Trang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: bao-tang-yersin
+    osm: way/1193057654
+    nameVi: Bảo tàng Alexandre Yersin
+    nameEn: Alexandre Yersin Museum
+    category: culture
+    durationMin: 45
+    priceVnd: 26000
+    open: "07:30"
+    close: "17:00"
+    closedWeekdays: [0]
+    closedTet: false
+    indoor: true
+    # unverified: Wikivoyage (sửa 2016): T2–T6 07:30–11:30, 14:00–17:00, T7 chỉ sáng; tag OSM giống. Nghỉ CN.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Nha_Trang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: nha-trang-center
+    osm: way/650959852
+    nameVi: Trung tâm thương mại Nha Trang Center
+    nameEn: Nha Trang Center mall
+    category: shopping
+    durationMin: 60
+    priceVnd: 0
+    open: "09:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Giờ theo tag OSM (Mo-Su 09:00-22:00). Không thu vé vào.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/650959852",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: banh-can-37
+    osm: node/11402285438
+    nameVi: Bánh căn Huyền Hương 37
+    nameEn: Huyen Huong Banh Can 37
+    category: food
+    durationMin: 30
+    priceVnd: 40000
+    open: "06:00"
+    close: "10:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: giá 25.000–40.000đ/đĩa theo Wikivoyage (sửa 2023-12, lấy cận trên); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Nha_Trang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: lac-canh
+    osm: node/3093670170
+    nameVi: Bò nướng Lạc Cảnh
+    nameEn: Lac Canh grilled beef
+    category: food
+    durationMin: 75
+    priceVnd: 250000
+    open: "11:00"
+    close: "21:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: giá 50.000–250.000đ (Wikivoyage, sửa 2022; lấy cận trên); Wikivoyage ghi 07:00–21:00, tag OSM 11:00-23:00 (dùng giao).
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Nha_Trang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: cong-vien-phu-dong
+    osm: way/406136497
+    nameVi: Công viên Phù Đổng
+    nameEn: Phu Dong Park (beachfront)
+    category: nature
+    durationMin: 45
+    priceVnd: 0
+    open: "06:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: công viên công cộng ven biển; khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/406136497",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: louisiane-brewhouse
+    osm: way/385195311
+    nameVi: Louisiane Brewhouse
+    nameEn: Louisiane Brewhouse
+    category: night
+    durationMin: 90
+    priceVnd: 0
+    open: "17:00"
+    close: "23:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: Wikivoyage ghi mở 08:00–23:00, giá 30.000–600.000đ (không ngày sửa); priceVnd=0 vì không thu vé vào, đồ uống tính riêng; khung tối do người tuyển chọn.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Nha_Trang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }

@@ -6,7 +6,9 @@
     "province": "Hà Nội",
     "lat": 21.0283,
     "lon": 105.854,
-    "aliases": ["Hanoi"]
+    "aliases": [
+      "Hanoi"
+    ]
   },
   {
     "id": "ha-long",
@@ -15,7 +17,11 @@
     "province": "Quảng Ninh",
     "lat": 20.9454,
     "lon": 107.1073,
-    "aliases": ["Halong", "Ha Long Bay", "Quảng Ninh"]
+    "aliases": [
+      "Halong",
+      "Ha Long Bay",
+      "Quảng Ninh"
+    ]
   },
   {
     "id": "ninh-binh",
@@ -24,7 +30,11 @@
     "province": "Ninh Bình",
     "lat": 20.2572,
     "lon": 105.9719,
-    "aliases": ["Hà Nam", "Nam Định", "Tràng An"]
+    "aliases": [
+      "Hà Nam",
+      "Nam Định",
+      "Tràng An"
+    ]
   },
   {
     "id": "sa-pa",
@@ -33,7 +43,11 @@
     "province": "Lào Cai",
     "lat": 22.3154,
     "lon": 103.84,
-    "aliases": ["Sapa", "Lào Cai", "Yên Bái"]
+    "aliases": [
+      "Sapa",
+      "Lào Cai",
+      "Yên Bái"
+    ]
   },
   {
     "id": "hue",
@@ -42,7 +56,9 @@
     "province": "Huế",
     "lat": 16.553,
     "lon": 107.69,
-    "aliases": ["Thừa Thiên Huế"]
+    "aliases": [
+      "Thừa Thiên Huế"
+    ]
   },
   {
     "id": "da-nang",
@@ -51,7 +67,9 @@
     "province": "Đà Nẵng",
     "lat": 16.0685,
     "lon": 108.224,
-    "aliases": ["Danang"]
+    "aliases": [
+      "Danang"
+    ]
   },
   {
     "id": "hoi-an",
@@ -60,7 +78,9 @@
     "province": "Đà Nẵng",
     "lat": 15.888,
     "lon": 108.3368,
-    "aliases": ["Quảng Nam"]
+    "aliases": [
+      "Quảng Nam"
+    ]
   },
   {
     "id": "da-lat",
@@ -69,7 +89,12 @@
     "province": "Lâm Đồng",
     "lat": 11.9083,
     "lon": 108.4572,
-    "aliases": ["Dalat", "Lâm Đồng", "Đắk Nông", "Bình Thuận"]
+    "aliases": [
+      "Dalat",
+      "Lâm Đồng",
+      "Đắk Nông",
+      "Bình Thuận"
+    ]
   },
   {
     "id": "nha-trang",
@@ -78,7 +103,10 @@
     "province": "Khánh Hòa",
     "lat": 12.2085,
     "lon": 109.2871,
-    "aliases": ["Khánh Hòa", "Ninh Thuận"]
+    "aliases": [
+      "Khánh Hòa",
+      "Ninh Thuận"
+    ]
   },
   {
     "id": "ho-chi-minh",

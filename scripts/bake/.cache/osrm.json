@@ -1,0 +1,182 @@
+{
+  "ha-long|ha-noi": {
+    "km": 162,
+    "min": 117
+  },
+  "ha-noi|ninh-binh": {
+    "km": 94,
+    "min": 76
+  },
+  "ha-noi|sa-pa": {
+    "km": 328,
+    "min": 282
+  },
+  "ha-noi|hue": {
+    "km": 684,
+    "min": 550
+  },
+  "da-nang|ha-noi": {
+    "km": 773,
+    "min": 628
+  },
+  "ha-noi|hoi-an": {
+    "km": 797,
+    "min": 641
+  },
+  "da-lat|ha-noi": {
+    "km": 1408,
+    "min": 1137
+  },
+  "ha-noi|nha-trang": {
+    "km": 1280,
+    "min": 1034
+  },
+  "ha-noi|ho-chi-minh": {
+    "km": 1496,
+    "min": 1137
+  },
+  "ha-long|ninh-binh": {
+    "km": 178,
+    "min": 131
+  },
+  "ha-long|sa-pa": {
+    "km": 484,
+    "min": 389
+  },
+  "ha-long|hue": {
+    "km": 769,
+    "min": 608
+  },
+  "da-nang|ha-long": {
+    "km": 858,
+    "min": 682
+  },
+  "ha-long|hoi-an": {
+    "km": 882,
+    "min": 699
+  },
+  "da-lat|ha-long": {
+    "km": 1493,
+    "min": 1191
+  },
+  "ha-long|nha-trang": {
+    "km": 1365,
+    "min": 1091
+  },
+  "ha-long|ho-chi-minh": {
+    "km": 1581,
+    "min": 1194
+  },
+  "ninh-binh|sa-pa": {
+    "km": 417,
+    "min": 351
+  },
+  "hue|ninh-binh": {
+    "km": 593,
+    "min": 484
+  },
+  "da-nang|ninh-binh": {
+    "km": 681,
+    "min": 554
+  },
+  "hoi-an|ninh-binh": {
+    "km": 707,
+    "min": 576
+  },
+  "da-lat|ninh-binh": {
+    "km": 1315,
+    "min": 1063
+  },
+  "nha-trang|ninh-binh": {
+    "km": 1191,
+    "min": 968
+  },
+  "ho-chi-minh|ninh-binh": {
+    "km": 1401,
+    "min": 1062
+  },
+  "hue|sa-pa": {
+    "km": 1007,
+    "min": 815
+  },
+  "da-nang|sa-pa": {
+    "km": 1095,
+    "min": 885
+  },
+  "hoi-an|sa-pa": {
+    "km": 1121,
+    "min": 908
+  },
+  "da-lat|sa-pa": {
+    "km": 1730,
+    "min": 1395
+  },
+  "nha-trang|sa-pa": {
+    "km": 1605,
+    "min": 1300
+  },
+  "ho-chi-minh|sa-pa": {
+    "km": 1816,
+    "min": 1394
+  },
+  "da-nang|hue": {
+    "km": 98,
+    "min": 96
+  },
+  "hoi-an|hue": {
+    "km": 124,
+    "min": 118
+  },
+  "da-lat|hue": {
+    "km": 733,
+    "min": 605
+  },
+  "hue|nha-trang": {
+    "km": 608,
+    "min": 510
+  },
+  "ho-chi-minh|hue": {
+    "km": 945,
+    "min": 734
+  },
+  "da-nang|hoi-an": {
+    "km": 33,
+    "min": 32
+  },
+  "da-lat|da-nang": {
+    "km": 636,
+    "min": 520
+  },
+  "da-nang|nha-trang": {
+    "km": 510,
+    "min": 425
+  },
+  "da-nang|ho-chi-minh": {
+    "km": 862,
+    "min": 651
+  },
+  "da-lat|hoi-an": {
+    "km": 620,
+    "min": 510
+  },
+  "hoi-an|nha-trang": {
+    "km": 494,
+    "min": 415
+  },
+  "ho-chi-minh|hoi-an": {
+    "km": 852,
+    "min": 661
+  },
+  "da-lat|nha-trang": {
+    "km": 148,
+    "min": 157
+  },
+  "da-lat|ho-chi-minh": {
+    "km": 286,
+    "min": 215
+  },
+  "ho-chi-minh|nha-trang": {
+    "km": 408,
+    "min": 315
+  }
+}

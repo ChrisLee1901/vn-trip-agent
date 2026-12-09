@@ -1,0 +1,312 @@
+[
+ {
+  "ref": "node/11377884269",
+  "name": "Muong Hoa Valley",
+  "lat": 22.31449,
+  "lon": 103.87737,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/11377886669",
+  "name": "Khu Du Lịch Cầu Kính Rồng Mây",
+  "nameEn": "Rong May Glass Bridge",
+  "lat": 22.3727,
+  "lon": 103.75729,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12768302901",
+  "name": "Buddha",
+  "lat": 22.35252,
+  "lon": 103.76525,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/13084344806",
+  "name": "Cuu Hop Lop",
+  "lat": 22.35181,
+  "lon": 103.81746,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13084364009",
+  "name": "Po Mu",
+  "lat": 22.34422,
+  "lon": 103.82044,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13282179820",
+  "name": "Đinh Núi Phan Xi Phăng",
+  "nameEn": "Fansipan Mountain Peak",
+  "lat": 22.30308,
+  "lon": 103.77544,
+  "tags": {
+   "natural": "peak",
+   "wikidata": "Q123782"
+  }
+ },
+ {
+  "ref": "node/14229884501",
+  "name": "Bamboo forest",
+  "lat": 22.29378,
+  "lon": 103.90067,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/14364181201",
+  "name": "O Quy Ho",
+  "lat": 22.35174,
+  "lon": 103.76489,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14369374001",
+  "name": "Eglise Notre Dame du Rosaire, 1926",
+  "lat": 22.3353,
+  "lon": 103.84212,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/1500165429",
+  "name": "Viewpoint blocked October 2026",
+  "lat": 22.32722,
+  "lon": 103.84856,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/2024643568",
+  "name": "Tu viện Tả Phìn",
+  "lat": 22.37738,
+  "lon": 103.85132,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "node/2027787358",
+  "name": "View Point, altitute 2143m",
+  "lat": 22.33434,
+  "lon": 103.77977,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/2440165326",
+  "name": "Trạm Tôn",
+  "nameEn": "Tram Ton pass",
+  "lat": 22.35507,
+  "lon": 103.76072,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/3223469462",
+  "name": "Waterfall Quy Khach",
+  "lat": 22.2941,
+  "lon": 103.90538,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/3668724311",
+  "name": "Bảo Tàng Sapa",
+  "nameEn": "Sa Pa Museum",
+  "lat": 22.33554,
+  "lon": 103.8401,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "07:00-19:00",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "node/4252023719",
+  "name": "Waterfall",
+  "lat": 22.36085,
+  "lon": 103.7903,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/4370771787",
+  "name": "Heaven's Gate",
+  "lat": 22.35297,
+  "lon": 103.76481,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/4539038792",
+  "name": "Su Pan",
+  "lat": 22.29366,
+  "lon": 103.92284,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4539039789",
+  "name": "Hau Thao",
+  "lat": 22.30415,
+  "lon": 103.90783,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4539039890",
+  "name": "Hâu Thào village",
+  "lat": 22.31793,
+  "lon": 103.89619,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/4561184895",
+  "name": "Heaven Sapa",
+  "lat": 22.33031,
+  "lon": 103.83597,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/5300993321",
+  "name": "Old valley path",
+  "lat": 22.39948,
+  "lon": 103.86992,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/5918784285",
+  "name": "Muong hoa valley",
+  "lat": 22.33618,
+  "lon": 103.83956,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/5918784286",
+  "name": "Terrace rice fields shin chai",
+  "lat": 22.40243,
+  "lon": 103.83665,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/6114429389",
+  "name": "Ta Van",
+  "lat": 22.30386,
+  "lon": 103.89022,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/6873081194",
+  "name": "Cave",
+  "lat": 22.35167,
+  "lon": 103.8555,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7041239590",
+  "name": "Tran Ton Pass",
+  "lat": 22.34558,
+  "lon": 103.82449,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/854823033",
+  "name": "Carved Boulder Museum",
+  "lat": 22.30407,
+  "lon": 103.89856,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/991996791",
+  "name": "Cát Cát",
+  "nameEn": "Cat Cat Village",
+  "lat": 22.32853,
+  "lon": 103.83468,
+  "tags": {
+   "tourism": "attraction",
+   "wikidata": "Q10743160"
+  }
+ },
+ {
+  "ref": "relation/7144302",
+  "name": "Vườn quốc gia Hoàng Liên",
+  "nameEn": "Hoang Lien National Park",
+  "lat": 22.24867,
+  "lon": 103.87218,
+  "tags": {
+   "leisure": "nature_reserve",
+   "wikidata": "Q1137913"
+  }
+ },
+ {
+  "ref": "way/1574003342",
+  "name": "Quảng Trường Trung Tâm",
+  "nameEn": "Town Square",
+  "lat": 22.33521,
+  "lon": 103.84147,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/672018312",
+  "name": "Cầu Treo Lao Chải San II",
+  "nameEn": "Suspension Bridge",
+  "lat": 22.30958,
+  "lon": 103.86069,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/85529099",
+  "name": "Cat Cat Bridge",
+  "lat": 22.32875,
+  "lon": 103.82945,
+  "tags": {
+   "tourism": "attraction"
+  }
+ }
+]

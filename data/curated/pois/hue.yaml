@@ -1,0 +1,273 @@
+# POI Huế, tuyển tay từ hue.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12. Quy ước: xem ha-noi.yaml.
+# Giá di tích theo bảng giá 2026 của Trung tâm Bảo tồn Di tích Cố đô Huế (qua nguồn thứ ba; chưa đọc được trang chính thức).
+wikivoyage: Hue
+radiusKm: 15
+pois:
+  - slug: dai-noi
+    osm: node/5182931945
+    wikidata: Q10769129
+    nameVi: Đại Nội (Hoàng thành Huế)
+    nameEn: Imperial City of Hue
+    category: sight
+    durationMin: 180
+    priceVnd: 200000
+    open: "07:30"
+    close: "17:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Giờ theo tag OSM (Mo-Sa 07:30-17:30; Su 06:30-17:30); Wikivoyage ghi 06:30–17:00.
+    provenance:
+      {
+        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        checkedAt: "2026-12",
+        license: "facts cited; © goodmorning-hoian.com",
+      }
+  - slug: lang-tu-duc
+    osm: relation/18005954
+    nameVi: Lăng Tự Đức
+    nameEn: Tomb of Tu Duc
+    category: culture
+    durationMin: 90
+    priceVnd: 150000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Hè 07:00–17:30, đông 07:00–17:00 (dùng giờ đông).
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/vi/lang-tu-duc-o-hue-lich-su-lo-trinh-tham-quan-ve-va-nhung-loi",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: lang-minh-mang
+    osm: relation/18005955
+    nameVi: Lăng Minh Mạng
+    nameEn: Tomb of Minh Mang
+    category: culture
+    durationMin: 90
+    priceVnd: 150000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn giá không ghi giờ; dùng giờ đông của lăng Tự Đức.
+    provenance:
+      {
+        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        checkedAt: "2026-12",
+        license: "facts cited; © goodmorning-hoian.com",
+      }
+  - slug: lang-khai-dinh
+    osm: way/175035807
+    nameVi: Lăng Khải Định
+    nameEn: Tomb of Khai Dinh
+    category: culture
+    durationMin: 60
+    priceVnd: 150000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn giá không ghi giờ; dùng giờ đông của lăng Tự Đức.
+    provenance:
+      {
+        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        checkedAt: "2026-12",
+        license: "facts cited; © goodmorning-hoian.com",
+      }
+  - slug: lang-dong-khanh
+    osm: relation/17953191
+    nameVi: Lăng Đồng Khánh
+    nameEn: Tomb of Dong Khanh
+    category: culture
+    durationMin: 45
+    priceVnd: 100000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn giá không ghi giờ; dùng giờ đông của lăng Tự Đức.
+    provenance:
+      {
+        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        checkedAt: "2026-12",
+        license: "facts cited; © goodmorning-hoian.com",
+      }
+  - slug: lang-thieu-tri
+    osm: way/264285103
+    nameVi: Lăng Thiệu Trị
+    nameEn: Tomb of Thieu Tri
+    category: culture
+    durationMin: 45
+    priceVnd: 50000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn giá không ghi giờ; dùng giờ đông của lăng Tự Đức.
+    provenance:
+      {
+        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        checkedAt: "2026-12",
+        license: "facts cited; © goodmorning-hoian.com",
+      }
+  - slug: bao-tang-co-vat
+    osm: way/695810710
+    nameVi: Bảo tàng Cổ vật Cung đình Huế
+    nameEn: Hue Royal Antiquities Museum
+    category: culture
+    durationMin: 60
+    priceVnd: 50000
+    open: "08:30"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Giờ theo tag OSM (08:30-11:00, 13:30-17:00; nghỉ trưa).
+    provenance:
+      {
+        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        checkedAt: "2026-12",
+        license: "facts cited; © goodmorning-hoian.com",
+      }
+  - slug: cung-an-dinh
+    osm: way/1172897446
+    wikidata: Q10751137
+    nameVi: Cung An Định
+    nameEn: An Dinh Palace
+    category: culture
+    durationMin: 60
+    priceVnd: 50000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: nguồn giá không ghi giờ; 07:00–17:00 do người tuyển đặt.
+    provenance:
+      {
+        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        checkedAt: "2026-12",
+        license: "facts cited; © goodmorning-hoian.com",
+      }
+  - slug: chua-thien-mu
+    osm: way/205794912
+    wikidata: Q975568
+    nameVi: Chùa Thiên Mụ
+    nameEn: Thien Mu Pagoda
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "08:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Giờ theo tag OSM (Mo-Su 08:00-18:00); Wikivoyage ghi miễn phí.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/205794912",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: cho-dong-ba
+    osm: way/161714451
+    nameVi: Chợ Đông Ba
+    nameEn: Dong Ba Market
+    category: shopping
+    durationMin: 60
+    priceVnd: 0
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: chưa tìm được nguồn giờ mở cửa; 06:00–18:00 do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/161714451",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: cau-truong-tien
+    osm: way/174759688
+    nameVi: Cầu Trường Tiền
+    nameEn: Truong Tien Bridge
+    category: night
+    durationMin: 45
+    priceVnd: 0
+    open: "18:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: cầu mở 24/7; 18:00–22:00 là khung ngắm đèn buổi tối do người tuyển đặt (Wikivoyage: đẹp nhất khi lên đèn).
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: doi-vong-canh
+    osm: way/1075018793
+    nameVi: Đồi Vọng Cảnh
+    nameEn: Vong Canh Hill
+    category: nature
+    durationMin: 45
+    priceVnd: 0
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: Wikivoyage không ghi giá/giờ; đồi mở tự do, khung giờ do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: quan-hanh
+    osm: node/4693154298
+    nameVi: Quán Hạnh (bánh khoái, nem lụi)
+    nameEn: Hanh Restaurant
+    category: food
+    durationMin: 45
+    priceVnd: 80000
+    open: "10:00"
+    close: "21:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: giá Wikivoyage ghi 01/2018 (bánh khoái 20–25k, nem lụi 80k); không có giờ, 10:00–21:00 do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: quan-chay-thanh-lieu
+    osm: node/4260153090
+    nameVi: Quán chay Thanh Liễu
+    nameEn: Thanh Lieu Vegetarian Restaurant
+    category: food
+    durationMin: 45
+    priceVnd: 50000
+    open: "09:00"
+    close: "20:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: giá lẩu 50.000đ là ghi chú cũ trên Wikivoyage (06/201x); giờ 09:00–20:00 cùng nguồn (sửa 2023-01).
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: bao-tang-ho-chi-minh-hue
+    osm: way/240266284
+    nameVi: Bảo tàng Hồ Chí Minh Thừa Thiên Huế
+    nameEn: Ho Chi Minh Museum (Hue)
+    category: culture
+    durationMin: 45
+    priceVnd: 0
+    open: "08:00"
+    close: "16:45"
+    closedWeekdays: [0]
+    closedTet: true
+    indoor: true
+    # unverified: Wikivoyage ghi "Mon-Sat, Free" (không ngày sửa); tag OSM ghi Mo-Su 08:00-11:00, 14:00-16:45 (mâu thuẫn ngày CN).
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }

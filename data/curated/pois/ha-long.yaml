@@ -1,0 +1,290 @@
+# POI Hạ Long, tuyển tay từ ha-long.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12. Quy ước: xem ha-noi.yaml.
+# Vé tham quan vịnh 290.000đ/người lớn/lượt (tuyến 2: hang Sửng Sốt, Ti Tốp, hang Luồn); tàu/tour tính riêng.
+wikivoyage: Halong
+radiusKm: 25
+pois:
+  - slug: vinh-ha-long-tuyen-2
+    osm: node/13570978422
+    nameVi: Vịnh Hạ Long – tuyến 2 (hang Sửng Sốt)
+    nameEn: Ha Long Bay route 2 (Sung Sot Cave)
+    category: nature
+    durationMin: 360
+    priceVnd: 290000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Vé vịnh 290.000đ (nguồn dưới, 10/2026). unverified: 08:00–17:00 là giờ đón/trả của tour ngày (không phải giờ mở cửa chính thức). Tàu tính riêng.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ha-long-bay-things-to-do-beyond-the-cruise-deck",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: dao-ti-top
+    osm: way/342805164
+    nameVi: Đảo Ti Tốp
+    nameEn: Ti Top Island
+    category: nature
+    durationMin: 90
+    priceVnd: 0
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Đã gồm trong vé vịnh tuyến 2 (nguồn dưới); chỉ đi được bằng tàu ban ngày. unverified: khung giờ theo tour ngày.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/luon-cave-kayaking-in-ha-long-bay-the-complete-guide",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: hang-luon
+    osm: node/3560283504
+    nameVi: Hang Luồn (đò nan)
+    nameEn: Luon Cave bamboo boat
+    category: nature
+    durationMin: 45
+    priceVnd: 50000
+    open: "09:00"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Đò nan 50.000đ/người (10/2026), cần vé vịnh tuyến 2; chỉ chạy ban ngày, tàu ngày thường tới 14:30–16:30. unverified: giờ mở do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/luon-cave-kayaking-in-ha-long-bay-the-complete-guide",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: bao-tang-quang-ninh
+    osm: node/5395107122
+    nameVi: Bảo tàng Quảng Ninh
+    nameEn: Quang Ninh Museum
+    category: culture
+    durationMin: 90
+    priceVnd: 40000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Bảng giá 2026: 40.000đ; T2–T5 08:00–12:00, 13:00–17:00, T6–CN tới 22:00. unverified: trang tự mâu thuẫn về ngày nghỉ (thứ Hai tuần cuối tháng).
+    provenance:
+      {
+        url: "https://mia.vn/cam-nang-du-lich/bao-tang-quang-ninh-ha-long-18837",
+        checkedAt: "2026-12",
+        license: "facts cited; © mia.vn",
+      }
+  - slug: cung-quy-hoach
+    osm: way/674066843
+    nameVi: Cung Quy hoạch, Hội chợ và Triển lãm Quảng Ninh
+    nameEn: Quang Ninh Planning, Fair and Exhibition Palace
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: chưa có nguồn giá/giờ (cạnh Bảo tàng Quảng Ninh); do người tuyển đặt, cần kiểm.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/674066843",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: cap-treo-nu-hoang
+    osm: relation/18623673
+    nameVi: Cáp treo Nữ Hoàng (Sun World Hạ Long)
+    nameEn: Queen Cable Car (Sun World Ha Long)
+    category: sight
+    durationMin: 120
+    priceVnd: 380000
+    open: "14:00"
+    close: "20:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: giá ~380.000đ (ghi nhận 3–4/2026); bài không ghi giờ, 14:00–20:00 (ngày thường) chỉ thấy ở trang khác cùng site.
+    provenance:
+      {
+        url: "https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/ve-sun-world-ha-long-2026-gia-ve-combo-cach-mua-tiet-kiem-18963",
+        checkedAt: "2026-12",
+        license: "facts cited; © sunparadiseland.com",
+      }
+  - slug: cong-vien-rong
+    osm: relation/18623673
+    nameVi: Công viên Rồng (Sun World Hạ Long)
+    nameEn: Dragon Park (Sun World Ha Long)
+    category: sight
+    durationMin: 120
+    priceVnd: 150000
+    open: "15:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: giá ~150.000đ/lượt (3–4/2026); bài không ghi giờ, khung giờ do người tuyển đặt. Toạ độ chung khu Sun World.
+    provenance:
+      {
+        url: "https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/ve-sun-world-ha-long-2026-gia-ve-combo-cach-mua-tiet-kiem-18963",
+        checkedAt: "2026-12",
+        license: "facts cited; © sunparadiseland.com",
+      }
+  - slug: bai-chay
+    osm: relation/19465353
+    nameVi: Bãi tắm Bãi Cháy
+    nameEn: Bai Chay Beach
+    category: nature
+    durationMin: 90
+    priceVnd: 0
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: bãi biển công cộng; khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/relation/19465353",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: nui-bai-tho
+    osm: node/4453536667
+    nameVi: Núi Bài Thơ
+    nameEn: Bai Tho Mountain
+    category: nature
+    durationMin: 90
+    priceVnd: 0
+    open: "06:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: chưa có nguồn; đường lên có thể bị hạn chế, cần kiểm.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/node/4453536667",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: cho-ha-long-2
+    osm: way/673558390
+    nameVi: Chợ Hạ Long II
+    nameEn: Ha Long II Market
+    category: shopping
+    durationMin: 45
+    priceVnd: 0
+    open: "06:00"
+    close: "13:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: nguồn dưới nói chợ Hạ Long (Lê Thánh Tông) mở từ sáng sớm tới đầu giờ chiều; chưa chắc đúng cho chợ Hạ Long II.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ha-long-bay-food-scene-what-s-served-on-board-and-on-shore",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: pho-an-hon-gai
+    osm: way/400129939
+    nameVi: Quán ăn phố Trần Quốc Nghiễn (Hòn Gai)
+    nameEn: Hon Gai local eateries (Tran Quoc Nghien St)
+    category: food
+    durationMin: 75
+    priceVnd: 200000
+    open: "10:00"
+    close: "21:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # Khu Hòn Gai 80.000–200.000đ/người (cận trên), quán người địa phương. unverified: giờ do người tuyển đặt; toạ độ: một đoạn phố.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ha-long-bay-food-scene-what-s-served-on-board-and-on-shore",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: hai-san-bai-chay
+    osm: relation/19465353
+    nameVi: Phố nhà hàng hải sản Bãi Cháy
+    nameEn: Bai Chay seafood restaurant strip
+    category: food
+    durationMin: 90
+    priceVnd: 500000
+    open: "10:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Khoảng 250.000–500.000đ/người (cận trên), đắt hơn quán địa phương 20–30%. unverified: giờ do người tuyển đặt; toạ độ theo bãi Bãi Cháy.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ha-long-bay-food-scene-what-s-served-on-board-and-on-shore",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: vincom-ha-long
+    osm: way/534551455
+    nameVi: Vincom Plaza Hạ Long
+    nameEn: Vincom Plaza Ha Long
+    category: shopping
+    durationMin: 60
+    priceVnd: 0
+    open: "09:30"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: trung tâm thương mại, không thu vé; giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/534551455",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: hon-ga-choi
+    osm: way/480056722
+    nameVi: Hòn Gà Chọi
+    nameEn: Fighting Cocks Islet
+    category: nature
+    durationMin: 30
+    priceVnd: 0
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: ngắm từ tàu, đã gồm trong vé vịnh; khung giờ theo tour ngày.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ha-long-bay-things-to-do-beyond-the-cruise-deck",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: dao-tuan-chau
+    osm: relation/19465350
+    nameVi: Đảo Tuần Châu
+    nameEn: Tuan Chau Island
+    category: sight
+    durationMin: 90
+    priceVnd: 0
+    open: "07:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: đảo nối đất liền bằng đường bộ, nơi đi tàu cao tốc (Wikivoyage); vui chơi trên đảo tính riêng, khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Halong",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }

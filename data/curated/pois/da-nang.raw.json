@@ -1,0 +1,702 @@
+[
+ {
+  "ref": "node/10603622205",
+  "name": "Pont main",
+  "lat": 16.05208,
+  "lon": 108.21564,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/10709724107",
+  "name": "Làng đá mỹ nghệ Non Nước",
+  "lat": 16.00095,
+  "lon": 108.26664,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/10709738005",
+  "name": "Làng chiếu Cẩm Nê",
+  "lat": 15.98673,
+  "lon": 108.17728,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/10709738105",
+  "name": "Làng nước mắm Nam Ô",
+  "lat": 16.11283,
+  "lon": 108.13009,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11161070774",
+  "name": "Dragon's Tail",
+  "lat": 16.06108,
+  "lon": 108.22482,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11161070775",
+  "name": "Dragon's Head",
+  "lat": 16.06125,
+  "lon": 108.22966,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11176025737",
+  "name": "Lang Bich hoa Da Nang",
+  "nameEn": "Fresco Village Da Nang",
+  "lat": 16.06071,
+  "lon": 108.22003,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11359603957",
+  "name": "Chùa Nam Sơn",
+  "lat": 15.9988,
+  "lon": 108.2051,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "node/11555496744",
+  "name": "Tượng Mẹ Nhu",
+  "lat": 16.06526,
+  "lon": 108.18335,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/11832500969",
+  "name": "Rào chắn",
+  "nameEn": "Roadblock",
+  "lat": 16.11675,
+  "lon": 108.30844,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/11934169470",
+  "name": "Queen Cobra",
+  "lat": 16.0433,
+  "lon": 108.22599,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "Mo-Su 18:00-22:00"
+  }
+ },
+ {
+  "ref": "node/12404434601",
+  "name": "Khu Văn hóa Tâm linh Đà Sơn",
+  "nameEn": "Da Son Spiritual and Cultural Complex",
+  "lat": 16.04186,
+  "lon": 108.14778,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "node/12622064034",
+  "name": "Marble Mountains Museum",
+  "lat": 16.00391,
+  "lon": 108.26603,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/12701646101",
+  "name": "Son Tra view",
+  "lat": 16.10921,
+  "lon": 108.25177,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/12701675501",
+  "name": "Small waterfall",
+  "lat": 16.11452,
+  "lon": 108.25562,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/12815941401",
+  "name": "7 wonders",
+  "lat": 16.09881,
+  "lon": 108.22441,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13525483833",
+  "name": "Hard to climb",
+  "lat": 16.00394,
+  "lon": 108.26335,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/13531850361",
+  "name": "Old Jets",
+  "lat": 16.03519,
+  "lon": 108.20378,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13677406601",
+  "name": "Memorial to the victims of the Flight 229 plane crash on March 15, 1979.",
+  "lat": 16.121,
+  "lon": 108.25723,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/13734880501",
+  "name": "Tượng Phật Phước Lý",
+  "nameEn": "Giant Buddha Statue - Da Son Spiritual Complex",
+  "lat": 16.04056,
+  "lon": 108.14894,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/14074967004",
+  "name": "Bia Nghĩa trủng Phước Ninh",
+  "lat": 16.06053,
+  "lon": 108.2179,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/14130293535",
+  "name": "Tượng đài Dũng sĩ Điện Ngọc",
+  "lat": 15.95557,
+  "lon": 108.25558,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/14331302701",
+  "name": "Đền Thờ Ngư Ông Phú Lộc",
+  "lat": 16.07467,
+  "lon": 108.1824,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q10831151"
+  }
+ },
+ {
+  "ref": "node/14335313750",
+  "name": "Go Kart Da Phuoc",
+  "lat": 16.07936,
+  "lon": 108.20643,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/1538334281",
+  "name": "Ban Co Peak",
+  "lat": 16.11893,
+  "lon": 108.272,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/1623183649",
+  "name": "Núi Sơn Trà",
+  "nameEn": "Son Tra Mountain",
+  "lat": 16.11959,
+  "lon": 108.28665,
+  "tags": {
+   "natural": "peak",
+   "wikidata": "Q7560606"
+  }
+ },
+ {
+  "ref": "node/1758586662",
+  "name": "Thuỷ Sơn",
+  "nameEn": "Mountain of Water",
+  "lat": 16.0043,
+  "lon": 108.26353,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "peak"
+  }
+ },
+ {
+  "ref": "node/4172034499",
+  "name": "Non Nuoc Beach",
+  "nameEn": "Non Nuoc Beach",
+  "lat": 16.02053,
+  "lon": 108.26174,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "beach"
+  }
+ },
+ {
+  "ref": "node/4222784590",
+  "name": "Saturday Option",
+  "lat": 16.09913,
+  "lon": 108.30118,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4706189591",
+  "name": "To Quoc Ghi Cong",
+  "lat": 16.02379,
+  "lon": 108.24773,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/4807957148",
+  "name": "Trung tâm Giải trí Phức hợp Helio Center",
+  "lat": 16.03646,
+  "lon": 108.22467,
+  "tags": {
+   "tourism": "theme_park",
+   "leisure": "amusement_arcade"
+  }
+ },
+ {
+  "ref": "node/4924323121",
+  "name": "Fishing Village and Fleet",
+  "nameEn": "Fishing Village",
+  "lat": 16.10175,
+  "lon": 108.25896,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5273998822",
+  "name": "Cầu Tiên Sơn",
+  "nameEn": "Tien Son Bridge",
+  "lat": 16.03527,
+  "lon": 108.23527,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5273998823",
+  "name": "Cầu Trần Thị Lý",
+  "nameEn": "Tran Thi Ly Bridge",
+  "lat": 16.05018,
+  "lon": 108.22938,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "24/7"
+  }
+ },
+ {
+  "ref": "node/5273999121",
+  "name": "Cầu Thuận Phước",
+  "nameEn": "Thuan Phuoc Bridge",
+  "lat": 16.09481,
+  "lon": 108.22001,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5276547123",
+  "name": "Cau Nguyen Van Troi Bridge",
+  "nameEn": "Old River Crossing Bridge",
+  "lat": 16.05109,
+  "lon": 108.22925,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5817580453",
+  "name": "Art in Paradise Da Nang 3D Museum",
+  "lat": 16.09538,
+  "lon": 108.24308,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/6512888885",
+  "name": "Cementerio militar franco-español de Y Pha Nho",
+  "nameEn": "Y Pha Nho cemetery - French-Spanish fallen soldiers",
+  "lat": 16.12233,
+  "lon": 108.22004,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/6528451001",
+  "name": "Cây đa Đò Xu",
+  "lat": 16.02768,
+  "lon": 108.22189,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "tree"
+  }
+ },
+ {
+  "ref": "node/7095169367",
+  "name": "Art Gallery",
+  "lat": 16.08572,
+  "lon": 108.21943,
+  "tags": {
+   "tourism": "gallery"
+  }
+ },
+ {
+  "ref": "node/7276380289",
+  "name": "Cầu Sông Hàn",
+  "nameEn": "Han River Bridge",
+  "lat": 16.07214,
+  "lon": 108.22681,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7301996085",
+  "name": "Chợ đêm Helio",
+  "nameEn": "Helio Night Market",
+  "lat": 16.03709,
+  "lon": 108.22482,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/8474743417",
+  "name": "Bảo tàng Phật giáo",
+  "lat": 15.99943,
+  "lon": 108.25458,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 09:00-17:00"
+  }
+ },
+ {
+  "ref": "relation/16028838",
+  "name": "Vịnh Đà Nẵng",
+  "nameEn": "Da Nang Bay",
+  "lat": 16.13717,
+  "lon": 108.18288,
+  "tags": {
+   "natural": "bay",
+   "wikidata": "Q10824826"
+  }
+ },
+ {
+  "ref": "relation/19000664",
+  "name": "Bãi biển Mỹ Khê",
+  "nameEn": "My Khe Beach",
+  "lat": 16.07561,
+  "lon": 108.25474,
+  "tags": {
+   "natural": "beach",
+   "wikidata": "Q10796763"
+  }
+ },
+ {
+  "ref": "relation/8552348",
+  "name": "Ngũ Hành Sơn",
+  "nameEn": "Marble Mountains",
+  "lat": 16.00171,
+  "lon": 108.25961,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "wood",
+   "wikidata": "Q6755207"
+  }
+ },
+ {
+  "ref": "way/1128027681",
+  "name": "Indochina Park Towers",
+  "lat": 16.06999,
+  "lon": 108.22455,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/118609193",
+  "name": "Thành Điện Hải",
+  "lat": 16.07635,
+  "lon": 108.22177,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "way/118674592",
+  "name": "Siêu thị GO!",
+  "lat": 16.06671,
+  "lon": 108.21347,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 08:00-22:00"
+  }
+ },
+ {
+  "ref": "way/118691767",
+  "name": "Bảo tàng Quân khu 5",
+  "nameEn": "Military Zone 5 Museum",
+  "lat": 16.04787,
+  "lon": 108.21736,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/1331565206",
+  "name": "Đài Tưởng niệm Liệt sỹ thành phố Đà Nẵng",
+  "lat": 16.04097,
+  "lon": 108.22432,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/1368599361",
+  "name": "Bảo tàng Đà Nẵng",
+  "nameEn": "Đà Nẵng Museum",
+  "lat": 16.07483,
+  "lon": 108.22398,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "08:00-17:00"
+  }
+ },
+ {
+  "ref": "way/1369663882",
+  "name": "AEON Mall Đà Nẵng",
+  "lat": 16.06654,
+  "lon": 108.20428,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Fr 10:00-22:00; Sa-Su 09:00-22:00"
+  }
+ },
+ {
+  "ref": "way/1473492943",
+  "name": "MM Supercentre",
+  "lat": 16.06707,
+  "lon": 108.15538,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/1474583779",
+  "name": "Nhà Trưng bày Hoàng Sa",
+  "nameEn": "Hoang Sa Exhibition House (The Museum of Paracel Islands)",
+  "lat": 16.09347,
+  "lon": 108.25121,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/1481663044",
+  "name": "Bản sao nhà sàn",
+  "nameEn": "Stilt House Replica",
+  "lat": 16.04724,
+  "lon": 108.21743,
+  "tags": {
+   "historic": "building"
+  }
+ },
+ {
+  "ref": "way/1484919510",
+  "name": "Xanh Design DN Tiệm Cây và Nước",
+  "lat": 16.02016,
+  "lon": 108.23687,
+  "tags": {
+   "tourism": "zoo"
+  }
+ },
+ {
+  "ref": "way/1539070264",
+  "name": "Phụ kiện 09",
+  "nameEn": "Phu Kien 09",
+  "lat": 16.06192,
+  "lon": 108.20923,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 07:30-22:00"
+  }
+ },
+ {
+  "ref": "way/1545957575",
+  "name": "Đồn Nam Chơn",
+  "lat": 16.16295,
+  "lon": 108.13802,
+  "tags": {
+   "historic": "fort"
+  }
+ },
+ {
+  "ref": "way/1574932306",
+  "name": "Bảo tàng Mỹ thuật Đà Nẵng",
+  "nameEn": "Da Nang Fine Arts Museum",
+  "lat": 16.07127,
+  "lon": 108.21774,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "08:00-17:00"
+  }
+ },
+ {
+  "ref": "way/1583101908",
+  "name": "Indochina Mall",
+  "lat": 16.06996,
+  "lon": 108.22481,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Fr 09:00-22:00"
+  }
+ },
+ {
+  "ref": "way/204790989",
+  "name": "Chợ Cồn",
+  "nameEn": "Con Market",
+  "lat": 16.06817,
+  "lon": 108.21453,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "marketplace"
+  }
+ },
+ {
+  "ref": "way/204836910",
+  "name": "Vinh Trung Plaza",
+  "lat": 16.06622,
+  "lon": 108.21361,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/302763993",
+  "name": "MM Mega Market Đà Nẵng",
+  "lat": 16.02475,
+  "lon": 108.22029,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 06:00-22:30"
+  }
+ },
+ {
+  "ref": "way/302765734",
+  "name": "Lotte Mart",
+  "lat": 16.03487,
+  "lon": 108.22923,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 07:30-22:30"
+  }
+ },
+ {
+  "ref": "way/302872188",
+  "name": "Bảo tàng Nghệ thuật Điêu khắc Chăm Đà Nẵng",
+  "nameEn": "Đà Nẵng Museum of Cham Sculpture",
+  "lat": 16.0602,
+  "lon": 108.22317,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q6940790",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "way/303341669",
+  "name": "Bảo tàng Hồ Chí Minh",
+  "nameEn": "Hồ Chí Minh Museum",
+  "lat": 16.04648,
+  "lon": 108.21825,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/420947244",
+  "name": "Quan Âm",
+  "nameEn": "Lady Buddha",
+  "lat": 16.09969,
+  "lon": 108.27702,
+  "tags": {
+   "tourism": "artwork",
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/554812139",
+  "name": "Tượng Bồ Câu",
+  "lat": 16.08233,
+  "lon": 108.22319,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/693393717",
+  "name": "Vincom Plaza",
+  "nameEn": "Vincom Plaza",
+  "lat": 16.0714,
+  "lon": 108.2303,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Su 09:30-22:00; Mo-Sa 10:00-22:00"
+  }
+ },
+ {
+  "ref": "way/694831926",
+  "name": "Cầu Rồng",
+  "nameEn": "Dragon Bridge",
+  "lat": 16.06117,
+  "lon": 108.2279,
+  "tags": {
+   "tourism": "attraction",
+   "wikidata": "Q5305270",
+   "opening_hours": "24/7"
+  }
+ }
+]

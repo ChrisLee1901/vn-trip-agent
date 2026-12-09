@@ -1,0 +1,588 @@
+[
+ {
+  "ref": "node/12458493963",
+  "name": "Tang  tho lao",
+  "lat": 16.48096,
+  "lon": 107.5766,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/12622178803",
+  "name": "illegal entrance to palace, climb over",
+  "lat": 16.4566,
+  "lon": 107.59814,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13408004501",
+  "name": "Le Ba Dang Art Foundation",
+  "lat": 16.46537,
+  "lon": 107.58796,
+  "tags": {
+   "tourism": "gallery"
+  }
+ },
+ {
+  "ref": "node/13503143701",
+  "name": "Thanh Toan Bridge",
+  "lat": 16.46677,
+  "lon": 107.6427,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14351300838",
+  "name": "Holy Cannons of the Citadel of Hue",
+  "nameEn": "Holy Cannons of the Citadel of Hue",
+  "lat": 16.46791,
+  "lon": 107.58123,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14379527273",
+  "name": "Cầu Trường Tiền",
+  "lat": 16.46889,
+  "lon": 107.58887,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14382913028",
+  "name": "Bến Xưa Vĩ Dạ (Sunset Café & Viewpoint)",
+  "lat": 16.47711,
+  "lon": 107.59487,
+  "tags": {
+   "tourism": "viewpoint",
+   "amenity": "cafe"
+  }
+ },
+ {
+  "ref": "node/4555491489",
+  "name": "Tượng đài Phan Bội Châu",
+  "nameEn": "Phan Boi Chau Street Monument",
+  "lat": 16.46715,
+  "lon": 107.58981,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/4617979489",
+  "name": "Rừng Rú",
+  "lat": 16.558,
+  "lon": 107.61166,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4729199352",
+  "name": "Anh Nguyen Tat Thanh",
+  "nameEn": "Anh Nguyen Tat Thanh Artwork",
+  "lat": 16.46782,
+  "lon": 107.59127,
+  "tags": {
+   "tourism": "artwork",
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/5285085021",
+  "name": "Phá Tam Giang",
+  "lat": 16.58967,
+  "lon": 107.56006,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5323683221",
+  "name": "Cầu Vĩ Dạ",
+  "nameEn": "Vi Da Bridge",
+  "lat": 16.47147,
+  "lon": 107.59975,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5326790724",
+  "name": "To Quoc Ghi Cong",
+  "nameEn": "Shrine and Graveyard",
+  "lat": 16.4725,
+  "lon": 107.64198,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "memorial",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "node/5326790725",
+  "name": "Cau Thuy Van",
+  "nameEn": "Thuy Van Bridge",
+  "lat": 16.48249,
+  "lon": 107.60409,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5326790726",
+  "name": "Cau Van Duong",
+  "nameEn": "Van Duong Bridge",
+  "lat": 16.47415,
+  "lon": 107.6079,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6535217831",
+  "name": "Bia Tiên động phương tung",
+  "lat": 16.47178,
+  "lon": 107.57827,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/9960092017",
+  "name": "Làng tránh Sình",
+  "lat": 16.52176,
+  "lon": 107.57748,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/9960139117",
+  "name": "Liễn làng Chuồn",
+  "lat": 16.50737,
+  "lon": 107.63578,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "relation/21657722",
+  "name": "Kinh thành Huế",
+  "nameEn": "Hue Citadel",
+  "lat": 16.47597,
+  "lon": 107.57269,
+  "tags": {
+   "historic": "castle",
+   "wikidata": "Q877185"
+  }
+ },
+ {
+  "ref": "relation/21660211",
+  "name": "Viện Cơ Mật - Tam Toà",
+  "lat": 16.47196,
+  "lon": 107.58365,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "relation/7049139",
+  "name": "Phá Tam Giang",
+  "lat": 16.60161,
+  "lon": 107.53543,
+  "tags": {
+   "natural": "water",
+   "wikidata": "Q10805682"
+  }
+ },
+ {
+  "ref": "relation/8537575",
+  "name": "Hồ Nội Kim Thủy",
+  "nameEn": "The Back Lake",
+  "lat": 16.47158,
+  "lon": 107.57634,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "water"
+  }
+ },
+ {
+  "ref": "relation/8541343",
+  "name": "Vòng Thành",
+  "lat": 16.47677,
+  "lon": 107.57269,
+  "tags": {
+   "historic": "citywalls"
+  }
+ },
+ {
+  "ref": "way/1108111616",
+  "name": "Rú Chá (Mangroves)",
+  "lat": 16.55608,
+  "lon": 107.61274,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "wetland",
+   "wikidata": "Q32225383"
+  }
+ },
+ {
+  "ref": "way/1167513732",
+  "name": "Ironwood Foot Bridge",
+  "lat": 16.46403,
+  "lon": 107.58575,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/1167513742",
+  "name": "Ironwood Foot Bridge",
+  "lat": 16.46364,
+  "lon": 107.58555,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/1172894102",
+  "name": "Nhà Thờ Dòng Chúa Cứu Thế Huế",
+  "nameEn": "Redemptorist Church of Hue",
+  "lat": 16.45797,
+  "lon": 107.59536,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q10800885"
+  }
+ },
+ {
+  "ref": "way/1172894104",
+  "name": "Cung An Định",
+  "nameEn": "An Dinh Palace",
+  "lat": 16.45747,
+  "lon": 107.59794,
+  "tags": {
+   "historic": "manor",
+   "charge": "50000"
+  }
+ },
+ {
+  "ref": "way/1172897446",
+  "name": "Cung An Định",
+  "nameEn": "An Dinh Palace",
+  "lat": 16.45663,
+  "lon": 107.59831,
+  "tags": {
+   "historic": "castle",
+   "wikidata": "Q10751137"
+  }
+ },
+ {
+  "ref": "way/118540998",
+  "name": "Trung tâm Nghệ thuật Điềm Phùng Thị",
+  "nameEn": "Diem Phung Thi art foundation",
+  "lat": 16.46697,
+  "lon": 107.58956,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Tu-Su 07:30-11:30; 13:30-17:00"
+  }
+ },
+ {
+  "ref": "way/1571742302",
+  "name": "Sống platform shopping center",
+  "lat": 16.46156,
+  "lon": 107.59947,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/161714451",
+  "name": "Chợ Đông Ba",
+  "nameEn": "Dong Ba Market",
+  "lat": 16.47253,
+  "lon": 107.58866,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "marketplace"
+  }
+ },
+ {
+  "ref": "way/172657563",
+  "name": "Duyệt Thị Đường",
+  "nameEn": "Duyệt Thị Royal Theatre",
+  "lat": 16.4703,
+  "lon": 107.57848,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "theatre"
+  }
+ },
+ {
+  "ref": "way/172657566",
+  "name": "Thái Miếu",
+  "nameEn": "Thai Mieu Temple",
+  "lat": 16.4699,
+  "lon": 107.58033,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "building",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/172657570",
+  "name": "Triệu Miếu",
+  "nameEn": "Trieu Mieu Temple",
+  "lat": 16.4702,
+  "lon": 107.58009,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/172763419",
+  "name": "Phủ Nội Vụ",
+  "nameEn": "Royal Treasury",
+  "lat": 16.47062,
+  "lon": 107.57976,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/173151284",
+  "name": "Tàng Thư Lâu",
+  "nameEn": "National Library of the Nguyen Dynasty",
+  "lat": 16.48092,
+  "lon": 107.57663,
+  "tags": {
+   "historic": "building"
+  }
+ },
+ {
+  "ref": "way/173614468",
+  "name": "Cửa Thượng Tứ",
+  "nameEn": "Thuong Tu Gate",
+  "lat": 16.46981,
+  "lon": 107.58419,
+  "tags": {
+   "historic": "city_gate"
+  }
+ },
+ {
+  "ref": "way/239290087",
+  "name": "Sân vận động Tự Do",
+  "nameEn": "Independence Stadium",
+  "lat": 16.46727,
+  "lon": 107.59759,
+  "tags": {
+   "leisure": "stadium",
+   "wikidata": "Q5929707"
+  }
+ },
+ {
+  "ref": "way/239568223",
+  "name": "Thương Bạc",
+  "lat": 16.46803,
+  "lon": 107.58557,
+  "tags": {
+   "historic": "building"
+  }
+ },
+ {
+  "ref": "way/240137572",
+  "name": "Thanh That Cao Bai Thua Thien Hue",
+  "nameEn": "Thua Thien Hue Caodaism Temple",
+  "lat": 16.46164,
+  "lon": 107.59767,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/264099611",
+  "name": "Cửa Hiển Nhơn",
+  "nameEn": "Hien Nhon Gate",
+  "lat": 16.47076,
+  "lon": 107.58056,
+  "tags": {
+   "historic": "city_gate"
+  }
+ },
+ {
+  "ref": "way/367959063",
+  "name": "Cửa Hậu",
+  "lat": 16.48681,
+  "lon": 107.57096,
+  "tags": {
+   "historic": "city_gate"
+  }
+ },
+ {
+  "ref": "way/367959083",
+  "name": "Trấn Bình Môn",
+  "lat": 16.48861,
+  "lon": 107.5752,
+  "tags": {
+   "historic": "city_gate"
+  }
+ },
+ {
+  "ref": "way/369017963",
+  "name": "Nha Trung Bay Nong Cu",
+  "nameEn": "Thanh Toan Museum",
+  "lat": 16.46678,
+  "lon": 107.64212,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 07:00-18:00"
+  }
+ },
+ {
+  "ref": "way/39413728",
+  "name": "Trường Tiền Plaza",
+  "lat": 16.47094,
+  "lon": 107.58775,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/531031513",
+  "name": "Đông Khuyết Đài",
+  "nameEn": "East Bastion",
+  "lat": 16.4716,
+  "lon": 107.58004,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/531031518",
+  "name": "Quốc Tử Giám",
+  "nameEn": "Imperial Academy",
+  "lat": 16.4706,
+  "lon": 107.58249,
+  "tags": {
+   "tourism": "attraction",
+   "leisure": "park"
+  }
+ },
+ {
+  "ref": "way/619851621",
+  "name": "Đông Thành Thủy Quan",
+  "lat": 16.48176,
+  "lon": 107.58026,
+  "tags": {
+   "historic": "city_gate"
+  }
+ },
+ {
+  "ref": "way/619851622",
+  "name": "Cửa Ngăn",
+  "nameEn": "Ngan Gate",
+  "lat": 16.46759,
+  "lon": 107.58138,
+  "tags": {
+   "historic": "city_gate"
+  }
+ },
+ {
+  "ref": "way/683524977",
+  "name": "Cầu ngói Thanh Toàn",
+  "nameEn": "Thanh Toan Bridge",
+  "lat": 16.46679,
+  "lon": 107.6427,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/695810694",
+  "name": "Cửa Đông Ba",
+  "lat": 16.4775,
+  "lon": 107.58375,
+  "tags": {
+   "historic": "city_gate"
+  }
+ },
+ {
+  "ref": "way/695810695",
+  "name": "Di tích Nhà Lưu niệm Chủ tịch Hồ Chí Minh",
+  "lat": 16.47562,
+  "lon": 107.58062,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/695810710",
+  "name": "Bảo tàng Cổ vật Cung đình Huế",
+  "nameEn": "Hue Royal Antiquities Museum",
+  "lat": 16.47131,
+  "lon": 107.58194,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 08:30-11:00, 13:30-17:00"
+  }
+ },
+ {
+  "ref": "way/695810733",
+  "name": "Không gian Văn hóa Lục Bộ",
+  "lat": 16.47296,
+  "lon": 107.58079,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/695810763",
+  "name": "Sở Thượng Thiện",
+  "lat": 16.47059,
+  "lon": 107.57875,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "way/695949060",
+  "name": "Ngự Y",
+  "lat": 16.47047,
+  "lon": 107.57884,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "way/749331141",
+  "name": "Vincom Plaza Huế",
+  "lat": 16.46296,
+  "lon": 107.59426,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "10:00-21:00"
+  }
+ },
+ {
+  "ref": "way/771244228",
+  "name": "Quoc Tu Dieu De",
+  "nameEn": "Dieu De National Pagoda",
+  "lat": 16.47786,
+  "lon": 107.58742,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ }
+]

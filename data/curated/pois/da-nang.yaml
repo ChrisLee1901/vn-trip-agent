@@ -1,0 +1,294 @@
+# POI Đà Nẵng, tuyển tay từ da-nang.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12. Quy ước: xem ha-noi.yaml.
+wikivoyage: Da Nang
+radiusKm: 30
+pois:
+  - slug: ba-na-hills
+    osm: way/359114064
+    wikidata: Q5004763
+    nameVi: Sun World Bà Nà Hills (Cầu Vàng)
+    nameEn: Sun World Ba Na Hills (Golden Bridge)
+    category: sight
+    durationMin: 360
+    priceVnd: 900000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn ghi "thường mở 7 hoặc 8 giờ tuỳ mùa, cáp treo dừng buổi tối"; 08:00–17:00 do người tuyển đặt. Cách trung tâm ~25–40 km.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ba-na-hills-and-the-golden-bridge-tickets-cable-car-and-what-is-actually-included",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: ngu-hanh-son
+    osm: relation/8552348
+    wikidata: Q6755207
+    nameVi: Ngũ Hành Sơn (núi Thủy Sơn)
+    nameEn: Marble Mountains (Thuy Son)
+    category: nature
+    durationMin: 120
+    priceVnd: 40000
+    open: "07:00"
+    close: "17:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Quầy vé ngừng bán 17:00; thang máy 15.000đ/chiều tính riêng.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/marble-mountains-in-da-nang-caves-pagodas-the-lift-and-the-monkeys",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: chua-linh-ung-son-tra
+    osm: way/486703049
+    nameVi: Chùa Linh Ứng (Sơn Trà)
+    nameEn: Linh Ung Pagoda (Son Tra)
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "06:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn ghi hai khung mâu thuẫn (06:00–18:00 và 06:00–21:00), khuyên đến trước 17:00; dùng 17:00.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/linh-ung-pagoda-and-the-lady-buddha-da-nang-history",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: bao-tang-dieu-khac-cham
+    osm: way/302872188
+    wikidata: Q6940790
+    nameVi: Bảo tàng Điêu khắc Chăm Đà Nẵng
+    nameEn: Museum of Cham Sculpture
+    category: culture
+    durationMin: 75
+    priceVnd: 60000
+    open: "07:30"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: giá + giờ theo listing Wikivoyage sửa 2024-08 (nghỉ trưa 11:00–13:30).
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Da_Nang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: bao-tang-my-thuat
+    osm: way/1574932306
+    nameVi: Bảo tàng Mỹ thuật Đà Nẵng
+    nameEn: Da Nang Museum of Fine Arts
+    category: culture
+    durationMin: 60
+    priceVnd: 40000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Giá theo NQ 47/2026/NQ-HĐND, áp dụng từ 10/6/2026. Giờ theo tag OSM (08:00-17:00).
+    provenance:
+      {
+        url: "https://baovanhoa.vn/van-hoa/da-nang-dieu-chinh-gia-ve-tham-quan-bao-tang-my-thuat-va-bao-tang-da-nang-co-so-2-tu-ngay-106-235311.html",
+        checkedAt: "2026-12",
+        license: "facts cited; © baovanhoa.vn",
+      }
+  - slug: cau-rong
+    osm: way/694831926
+    wikidata: Q5305270
+    nameVi: Cầu Rồng (phun lửa, phun nước)
+    nameEn: Dragon Bridge fire and water show
+    category: night
+    durationMin: 30
+    priceVnd: 0
+    open: "20:30"
+    close: "21:30"
+    closedWeekdays: [1, 2, 3, 4, 5]
+    closedTet: false
+    indoor: false
+    # Rồng phun lửa/nước 21:00 tối thứ Bảy, Chủ nhật, khoảng 15 phút.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/da-nang-things-to-do-beaches-bridges-and-the-mountains-behind-the-city",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: bien-my-khe
+    osm: relation/19000664
+    wikidata: Q10796763
+    nameVi: Bãi biển Mỹ Khê
+    nameEn: My Khe Beach
+    category: nature
+    durationMin: 120
+    priceVnd: 0
+    open: "05:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: bãi biển công cộng không thu vé (nguồn dưới); khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/da-nang-things-to-do-beaches-bridges-and-the-mountains-behind-the-city",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: cho-han
+    osm: way/204885903
+    nameVi: Chợ Hàn
+    nameEn: Han Market
+    category: shopping
+    durationMin: 60
+    priceVnd: 0
+    open: "06:00"
+    close: "19:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # Giờ theo tag OSM (Mo-Su 06:00-19:00); Wikivoyage ghi 06:00–21:00.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/204885903",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: cho-con
+    osm: way/204790989
+    nameVi: Chợ Cồn (ăn vặt)
+    nameEn: Con Market food stalls
+    category: food
+    durationMin: 60
+    priceVnd: 50000
+    open: "07:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: chưa có nguồn giờ; giá = cận trên 1 tô mì Quảng 35.000–50.000đ của nguồn dưới.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/da-nang-things-to-do-beaches-bridges-and-the-mountains-behind-the-city",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: cho-dem-son-tra
+    osm: way/1556362196
+    nameVi: Chợ đêm Sơn Trà
+    nameEn: Son Tra Night Market
+    category: night
+    durationMin: 60
+    priceVnd: 0
+    open: "18:00"
+    close: "23:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: false
+    # Giờ theo tag OSM (Mo-Su 18:00-23:00). Không thu vé vào.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/1556362196",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: nha-tho-chinh-toa
+    osm: way/404714309
+    nameVi: Nhà thờ Chính tòa Đà Nẵng (Nhà thờ Con Gà)
+    nameEn: Da Nang Cathedral
+    category: sight
+    durationMin: 20
+    priceVnd: 0
+    open: "08:00"
+    close: "16:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: chưa có nguồn giờ tham quan; ngắm từ ngoài miễn phí, khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/404714309",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: ban-dao-son-tra
+    osm: node/1623183634
+    nameVi: Bán đảo Sơn Trà
+    nameEn: Son Tra Peninsula
+    category: nature
+    durationMin: 150
+    priceVnd: 0
+    open: "06:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: đường lên bán đảo mở tự do; khung giờ do người tuyển đặt (đi buổi tối không an toàn).
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Da_Nang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: mi-quang-1a
+    osm: node/4430077491
+    nameVi: Mì Quảng 1A
+    nameEn: Mi Quang 1A
+    category: food
+    durationMin: 30
+    priceVnd: 50000
+    open: "06:30"
+    close: "21:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: giờ theo Wikivoyage (06:30–21:00, sửa 2022); giá = cận trên mì Quảng 35.000–50.000đ của trang vietnamtourism Đà Nẵng.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Da_Nang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: cho-dem-helio
+    osm: node/7301996085
+    nameVi: Chợ đêm Helio
+    nameEn: Helio Night Market
+    category: night
+    durationMin: 90
+    priceVnd: 0
+    open: "17:00"
+    close: "22:30"
+    closedWeekdays: []
+    closedTet: true
+    indoor: false
+    # unverified: Wikivoyage (sửa 2022) không ghi giờ; khung giờ do người tuyển đặt. Không thu vé vào.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Da_Nang",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: bao-tang-da-nang
+    osm: way/1368599361
+    nameVi: Bảo tàng Đà Nẵng
+    nameEn: Da Nang Museum
+    category: culture
+    durationMin: 60
+    priceVnd: 20000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: bài báo chỉ nói trụ sở 31 Trần Phú "giữ mức thu hiện hành" (không nêu số); 20.000đ là mức của cơ sở 2. Giờ theo tag OSM.
+    provenance:
+      {
+        url: "https://baovanhoa.vn/van-hoa/da-nang-dieu-chinh-gia-ve-tham-quan-bao-tang-my-thuat-va-bao-tang-da-nang-co-so-2-tu-ngay-106-235311.html",
+        checkedAt: "2026-12",
+        license: "facts cited; © baovanhoa.vn",
+      }

@@ -17,7 +17,7 @@
     "e2e": "playwright test",
     "eval:replay": "echo \"not implemented\"",
     "eval:live": "echo \"not implemented\"",
-    "bake": "node scripts/bake/destinations.ts",
+    "bake": "node scripts/bake/destinations.ts && node scripts/bake/pois.ts && node scripts/bake/climate.ts && node scripts/bake/travel.ts",
     "smoke:llm": "node --env-file-if-exists=.env.local scripts/smoke-llm.ts"
   },
   "dependencies": {

@@ -1,0 +1,292 @@
+# POI Ninh Bình, tuyển tay từ ninh-binh.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12. Quy ước: xem ha-noi.yaml.
+# Giá 2026 của báo Văn Hóa (31/3/2026) được ưu tiên hơn trang du lịch khi mâu thuẫn.
+wikivoyage: Ninh Binh
+radiusKm: 25
+pois:
+  - slug: trang-an
+    osm: way/474685617
+    nameVi: Khu du lịch sinh thái Tràng An (đi thuyền)
+    nameEn: Trang An boat tour
+    category: nature
+    durationMin: 210
+    priceVnd: 300000
+    open: "07:00"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Giá 300.000đ/khách từ 1/1/2026 (nguồn dưới; trang du lịch cũ ghi 250.000đ). Giờ: thuyền xuất bến 07:00–16:30 (Wikivoyage).
+    provenance:
+      {
+        url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+        checkedAt: "2026-12",
+        license: "facts cited; © baovanhoa.vn",
+      }
+  - slug: tam-coc
+    osm: node/4567308091
+    nameVi: Tam Cốc (đi thuyền)
+    nameEn: Tam Coc boat ride
+    category: nature
+    durationMin: 120
+    priceVnd: 195000
+    open: "07:00"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: Wikivoyage: vé vào 120.000đ/người + thuyền 150.000đ/thuyền (2 khách) → 195.000đ/người (suy ra). Chuyến cuối 16:30 mùa đông; giờ mở do người tuyển đặt.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: chua-bich-dong
+    osm: node/1540779110
+    nameVi: Chùa Bích Động
+    nameEn: Bich Dong Pagoda
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "07:30"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Miễn phí (Wikivoyage); giờ theo tag OSM (Mo-Su 07:30-16:30).
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: dong-thien-cung
+    osm: node/3189749226
+    nameVi: Động Thiên Cung (Hidden Valley)
+    nameEn: Hidden Valley (Thien Cung Cave)
+    category: nature
+    durationMin: 60
+    priceVnd: 30000
+    open: "08:00"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: vé hang 30.000đ, thuyền 50.000đ tính riêng (Wikivoyage, sửa 2024-12); giờ do người tuyển đặt. indoor: trong hang.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: hang-mua
+    osm: node/9942272682
+    nameVi: Hang Múa
+    nameEn: Mua Cave viewpoint
+    category: nature
+    durationMin: 90
+    priceVnd: 150000
+    open: "07:00"
+    close: "17:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: giá 150.000đ từ 1/4/2026 (nguồn dưới); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+        checkedAt: "2026-12",
+        license: "facts cited; © baovanhoa.vn",
+      }
+  - slug: thung-nham
+    osm: way/1362964177
+    nameVi: Vườn chim Thung Nham
+    nameEn: Thung Nham Bird Park
+    category: nature
+    durationMin: 150
+    priceVnd: 250000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: giá 250.000đ từ 1/4/2026 (nguồn dưới; Wikivoyage 01/2026 ghi 150.000đ); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+        checkedAt: "2026-12",
+        license: "facts cited; © baovanhoa.vn",
+      }
+  - slug: chua-bai-dinh
+    osm: way/449263549
+    nameVi: Chùa Bái Đính
+    nameEn: Bai Dinh Pagoda
+    category: culture
+    durationMin: 150
+    priceVnd: 0
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Vào cổng miễn phí, xe điện 30.000đ/chiều tính riêng; mở 06:00–18:00 (10/2026). Wikivoyage ghi 07:00–20:00.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/bai-dinh-pagoda-a-complete-guide-to-vietnam-s-largest-temple-complex",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: co-do-hoa-lu
+    osm: way/1362974362
+    wikidata: Q2421186
+    nameVi: Cố đô Hoa Lư (đền vua Đinh, vua Lê)
+    nameEn: Hoa Lu Ancient Capital
+    category: culture
+    durationMin: 75
+    priceVnd: 100000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn dưới ghi 100.000đ, Wikivoyage ghi 20.000đ (lấy cận trên); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ninh-binh-travel-costs-a-realistic-day-by-day-budget-for-2026",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: dao-khe-coc
+    osm: way/1467300662
+    nameVi: Đảo Khê Cốc
+    nameEn: Khe Coc Island
+    category: sight
+    durationMin: 45
+    priceVnd: 20000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: giá 20.000đ theo Wikivoyage (sửa 2025-04); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: nha-tho-phat-diem
+    wikidata: Q782099
+    nameVi: Nhà thờ đá Phát Diệm
+    nameEn: Phat Diem Cathedral
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: chưa có nguồn giá/giờ (thường không thu vé, cần kiểm). Cách Ninh Bình ~30 km.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: nha-hang-thang-long
+    osm: node/3889399634
+    nameVi: Nhà hàng Thăng Long (dê núi, cơm cháy)
+    nameEn: Thang Long Restaurant (goat, crispy rice)
+    category: food
+    durationMin: 90
+    priceVnd: 400000
+    open: "07:00"
+    close: "22:30"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # Giá 150.000–400.000đ/người (cận trên), giờ 07:00–22:30 theo Wikivoyage (sửa 2026-09).
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: cho-rong
+    osm: way/237358188
+    nameVi: Chợ Rồng Ninh Bình (bánh cuốn sáng)
+    nameEn: Rong Market (breakfast banh cuon)
+    category: food
+    durationMin: 45
+    priceVnd: 40000
+    open: "06:00"
+    close: "11:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: bánh cuốn 25.000–40.000đ ở chợ Ninh Bình (nguồn dưới, cận trên); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ninh-binh-travel-costs-a-realistic-day-by-day-budget-for-2026",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: van-long
+    osm: relation/13552106
+    wikidata: Q105723502
+    nameVi: Khu bảo tồn đất ngập nước Vân Long
+    nameEn: Van Long Nature Reserve
+    category: nature
+    durationMin: 120
+    priceVnd: 20000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: vé ~20.000đ/người lớn (nguồn dưới), thuyền tính riêng; nguồn không ghi giờ, khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/ninh-binh-co-gi-choi",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamairlines.com",
+      }
+  - slug: den-vua-dinh-tien-hoang
+    osm: way/772041809
+    nameVi: Đền vua Đinh Tiên Hoàng
+    nameEn: King Dinh Tien Hoang Temple
+    category: culture
+    durationMin: 45
+    priceVnd: 0
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: nằm trong khu Cố đô Hoa Lư (vé đã tính ở co-do-hoa-lu); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: chookies-beer-garden
+    osm: node/4829977126
+    nameVi: Chookie's Beer Garden (Tam Cốc)
+    nameEn: Chookie's Beer Garden
+    category: night
+    durationMin: 90
+    priceVnd: 0
+    open: "17:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: Wikivoyage (sửa 2026-01) ghi mở từ 09:00; priceVnd=0 vì không thu vé, đồ uống tính riêng; khung tối do người tuyển chọn.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }

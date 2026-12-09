@@ -1,0 +1,334 @@
+# POI Hà Nội, tuyển tay từ ha-noi.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12.
+# Quy ước chung (mọi file pois/*.yaml):
+# - priceVnd: vé 1 người lớn, mức cho khách quốc tế nếu có phân biệt; quán ăn = cận trên 1 suất/món chính.
+# - open/close: khung giờ khách vào được; giờ nghỉ trưa không mô hình hoá (ghi chú ở comment).
+# - durationMin, indoor, closedTet: đánh giá của người tuyển, không lấy từ nguồn.
+# - provenance.url: trang đã đọc để lấy giá + giờ. Dòng `# unverified:` = số liệu cần chủ dự án kiểm lại.
+wikivoyage: Hanoi
+radiusKm: 15
+pois:
+  - slug: van-mieu
+    wikidata: Q1202019
+    nameVi: Văn Miếu – Quốc Tử Giám
+    nameEn: Temple of Literature
+    category: culture
+    durationMin: 90
+    priceVnd: 70000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: ho-hoan-kiem
+    osm: relation/198437
+    nameVi: Hồ Hoàn Kiếm
+    nameEn: Hoan Kiem Lake
+    category: sight
+    durationMin: 60
+    priceVnd: 0
+    open: "06:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: hồ công cộng mở tự do; 06:00–22:00 là khung tham quan do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: den-ngoc-son
+    osm: way/178995262
+    nameVi: Đền Ngọc Sơn
+    nameEn: Ngoc Son Temple
+    category: culture
+    durationMin: 45
+    priceVnd: 50000
+    open: "08:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: giờ đóng 18:00 lấy từ tag OSM opening_hours (Mo-Fr 07:00-18:00); nguồn giá chỉ ghi mở 08:00.
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: lang-bac
+    osm: way/37625751
+    nameVi: Lăng Chủ tịch Hồ Chí Minh
+    nameEn: Ho Chi Minh Mausoleum
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "08:00"
+    close: "11:00"
+    closedWeekdays: [1, 5]
+    closedTet: false
+    indoor: true
+    # Giờ mùa đông (11–3) 08:00–11:00; mùa hè 07:30–10:30. Đóng bảo trì định kỳ (ví dụ 4/9–2/11/2026).
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: hoang-thanh-thang-long
+    osm: way/1582902152
+    wikidata: Q206219
+    nameVi: Hoàng thành Thăng Long
+    nameEn: Imperial Citadel of Thang Long
+    category: culture
+    durationMin: 90
+    priceVnd: 100000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: [1]
+    closedTet: false
+    indoor: false
+    # Giờ theo tag OSM (Tu-Su 08:00-17:00); giá 100.000đ theo nguồn dưới (tăng từ 70.000đ năm 2025).
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: nha-tu-hoa-lo
+    osm: way/340128580
+    nameVi: Di tích Nhà tù Hỏa Lò
+    nameEn: Hoa Lo Prison Relic
+    category: culture
+    durationMin: 75
+    priceVnd: 50000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: bao-tang-dan-toc-hoc
+    osm: way/339936730
+    nameVi: Bảo tàng Dân tộc học Việt Nam
+    nameEn: Vietnam Museum of Ethnology
+    category: culture
+    durationMin: 120
+    priceVnd: 40000
+    open: "08:30"
+    close: "17:30"
+    closedWeekdays: [1]
+    closedTet: true
+    indoor: true
+    # unverified: closedTet là đánh giá của người tuyển (bảo tàng thường nghỉ mùng 1–3 Tết).
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: bao-tang-phu-nu
+    osm: way/704147278
+    nameVi: Bảo tàng Phụ nữ Việt Nam
+    nameEn: Vietnamese Women's Museum
+    category: culture
+    durationMin: 75
+    priceVnd: 40000
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: nguồn ghi "thường mở mọi ngày, có nguồn nói nghỉ thứ Hai".
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: bao-tang-my-thuat
+    osm: way/1582902098
+    nameVi: Bảo tàng Mỹ thuật Việt Nam
+    nameEn: Vietnam National Fine Arts Museum
+    category: culture
+    durationMin: 90
+    priceVnd: 40000
+    open: "08:30"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: giá 40.000đ theo Wikivoyage (listing sửa 2025-08); giờ khớp tag OSM (Mo-Su 08:30-17:00).
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: bao-tang-lich-su-quan-su
+    osm: way/1148571536
+    nameVi: Bảo tàng Lịch sử Quân sự Việt Nam
+    nameEn: Vietnam Military History Museum
+    category: culture
+    durationMin: 120
+    priceVnd: 40000
+    open: "08:00"
+    close: "16:30"
+    closedWeekdays: [1, 5]
+    closedTet: false
+    indoor: true
+    # Nghỉ trưa 11:30–13:00. Trụ sở mới trên Đại lộ Thăng Long (xa trung tâm ~10 km).
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: chua-tran-quoc
+    osm: way/220302249
+    nameVi: Chùa Trấn Quốc
+    nameEn: Tran Quoc Pagoda
+    category: culture
+    durationMin: 45
+    priceVnd: 0
+    open: "07:30"
+    close: "17:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Giờ theo tag OSM (07:30-11:30, 13:30-17:30; nghỉ trưa). Miễn phí theo nguồn dưới.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/220302249",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: chua-mot-cot
+    osm: way/697326496
+    nameVi: Chùa Một Cột
+    nameEn: One Pillar Pagoda
+    category: sight
+    durationMin: 20
+    priceVnd: 0
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: Wikivoyage ghi miễn phí nhưng không có giờ; 07:00–17:00 do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: ho-tay
+    osm: way/9635863
+    nameVi: Hồ Tây
+    nameEn: West Lake
+    category: nature
+    durationMin: 90
+    priceVnd: 0
+    open: "06:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: hồ công cộng mở tự do; khung giờ do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: mua-roi-thang-long
+    osm: way/1190941789
+    nameVi: Nhà hát Múa rối nước Thăng Long
+    nameEn: Thang Long Water Puppet Theatre
+    category: night
+    durationMin: 60
+    priceVnd: 200000
+    open: "16:00"
+    close: "21:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Suất ~50 phút, thường 16:10, 18:30, 20:00; vé 100.000–200.000đ theo hàng ghế (lấy cận trên).
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: cho-dong-xuan
+    osm: way/1212230635
+    nameVi: Chợ Đồng Xuân
+    nameEn: Dong Xuan Market
+    category: shopping
+    durationMin: 60
+    priceVnd: 0
+    open: "06:00"
+    close: "19:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # Giờ theo tag OSM (Mo-Su 06:00-19:00). closedTet: đánh giá của người tuyển.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/1212230635",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: cho-dem-pho-co
+    osm: node/4572907889
+    nameVi: Chợ đêm phố cổ (Hàng Đào – Đồng Xuân)
+    nameEn: Old Quarter Weekend Night Market
+    category: night
+    durationMin: 90
+    priceVnd: 0
+    open: "19:00"
+    close: "22:00"
+    closedWeekdays: [1, 2, 3, 4]
+    closedTet: true
+    indoor: false
+    # Chỉ tối thứ Sáu–Chủ nhật. Giờ theo tag OSM (Fr-Su 19:00-22:00); nguồn dưới nói kéo tới nửa đêm.
+    provenance:
+      {
+        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        checkedAt: "2026-12",
+        license: "facts cited; © junglebosstours.com",
+      }
+  - slug: bun-cha-huong-lien
+    osm: node/4272727197
+    nameVi: Bún chả Hương Liên
+    nameEn: Bun Cha Huong Lien
+    category: food
+    durationMin: 45
+    priceVnd: 70000
+    open: "08:00"
+    close: "20:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # Suất bún chả 50.000–70.000đ, combo Obama 100.000–130.000đ (10/2026). Michelin ghi 08:00–20:00.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/vi/bun-cha-huong-lien-o-ha-noi-quan-bun-cha-obama-thuc-don-gia",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: pho-bat-dan
+    osm: node/5116302421
+    nameVi: Phở Gia Truyền Bát Đàn
+    nameEn: Pho Gia Truyen (Bat Dan)
+    category: food
+    durationMin: 30
+    priceVnd: 90000
+    open: "06:00"
+    close: "10:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: Michelin ghi 06:00–10:00 và 18:00–20:30 (chỉ dùng ca sáng); giá 90.000đ từ một bài báo, Foody cũ ghi 50.000đ.
+    provenance:
+      {
+        url: "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
+        checkedAt: "2026-12",
+        license: "facts cited; © Michelin Guide",
+      }

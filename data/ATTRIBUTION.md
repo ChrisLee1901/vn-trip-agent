@@ -1,0 +1,28 @@
+# Nguồn dữ liệu và giấy phép
+
+Mọi file `data/*.json` được sinh bằng `pnpm bake` từ `data/curated/*.yaml` và các nguồn dưới đây. Các nguồn mở chỉ được gọi trong `scripts/bake/*` (không bao giờ lúc runtime), tối đa 1 req/s (MediaWiki ≤ 200 req/phút), User-Agent `en-trip-agent-bake/0.1 (+https://github.com/ChrisLee1901/vn-trip-agent)`, có cache trong `scripts/bake/.cache/`.
+
+## Dữ liệu mở
+
+| Nguồn                                                                                                          | Dùng cho                                                                                                                                                                                                                             | Giấy phép                                                       |
+| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) © OpenStreetMap contributors                          | Toạ độ điểm đến (Nominatim), ứng viên POI (`data/curated/pois/*.raw.json`, Overpass mirror `ovp.dresel.systems/api-as`), toạ độ POI (raw hoặc Nominatim lookup theo `osm` ref), tag `opening_hours` dùng làm giờ mở cửa ở một số POI | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)      |
+| [Wikidata](https://www.wikidata.org/)                                                                          | Toạ độ P625 (khi POI không có ref OSM, và để đối chiếu), sitelink Wikivoyage                                                                                                                                                         | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)   |
+| [Wikivoyage](https://en.wikivoyage.org/) (tiếng Anh)                                                           | `wikivoyageUrl`; giá và giờ của một số POI (listing của trang điểm đến)                                                                                                                                                              | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Open-Meteo](https://open-meteo.com/) Historical Weather API (dữ liệu tái phân tích ERA5 của Copernicus/ECMWF) | `data/climate.json`: trung bình tháng 2016–2025                                                                                                                                                                                      | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)       |
+| [OSRM](https://project-osrm.org/) demo server `router.project-osrm.org` (dữ liệu OSM)                          | Khoảng cách và thời gian lái xe giữa các điểm đến trong `data/travel.json`                                                                                                                                                           | Phần mềm BSD-2-Clause; dữ liệu đường ODbL 1.0                   |
+
+Overture Maps chưa được dùng (ứng viên POI lấy từ Overpass mirror).
+
+## Dữ kiện giá vé và giờ mở cửa
+
+Giá vé và giờ mở cửa là dữ kiện (fact), được trích từ trang ghi trong `provenance.url` của từng POI, kiểm tra tháng 2026-12. Văn bản của các trang này thuộc bản quyền nhà xuất bản; repo chỉ lưu con số và URL. POI có số liệu chưa chắc được đánh dấu `# unverified:` trong `data/curated/pois/<destId>.yaml`.
+
+- vietnamtourism.com, junglebosstours.com, goodmorning-hoian.com, mia.vn, sunparadiseland.com, vietnambooking.com, vietnamairlines.com, guide.michelin.com
+- Báo Văn Hóa (baovanhoa.vn)
+- Trang chính thức Dinh Độc Lập (dinhdoclap.gov.vn)
+
+## Ước tính của dự án
+
+- `data/curated/travel.yaml`: hệ số thời gian và giá theo km cho xe khách, xe giường nằm, ô tô, tàu, máy bay là **ước tính tròn số** của dự án, chưa đối chiếu nhà xe, DSVN hay hãng bay. Giá thật chỉ đặt link sang vexere và dsvn.
+- `durationMin`, `indoor`, `closedTet` của POI là đánh giá của người tuyển.

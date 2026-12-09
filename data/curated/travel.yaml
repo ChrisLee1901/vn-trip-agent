@@ -1,0 +1,55 @@
+# Bảng mode/giá cho ma trận di chuyển liên điểm đến (scripts/bake/travel.ts).
+# TẤT CẢ GIÁ VÀ HỆ SỐ Ở ĐÂY LÀ ƯỚC TÍNH TRÒN SỐ (estimate), chưa đối chiếu nhà xe, DSVN hay hãng bay.
+# Giá là VND cho 1 người lớn, 1 chiều. Giá thật của xe và tàu chỉ đặt link sang vexere và dsvn.
+# Khoảng cách và thời gian lái xe gốc lấy từ OSRM (router.project-osrm.org) lúc bake.
+
+# Ô tô riêng có tài xế: giá/người = xe 4 chỗ ~12.000đ/km chia 4 khách.
+car: { timeFactor: 1.1, vndPerKm: 3000, minVnd: 100000 }
+# Xe khách / limousine ghế ngồi cho chặng ngắn.
+bus: { timeFactor: 1.25, vndPerKm: 1200, minVnd: 50000, maxKm: 350 }
+# Xe giường nằm cho chặng dài.
+sleeper_bus: { timeFactor: 1.2, vndPerKm: 700, minVnd: 200000, minKm: 250, maxKm: 1300 }
+# Tàu hỏa: chỉ khi hai điểm cùng một tuyến. km tàu ≈ km đường bộ OSRM.
+# transferMin: thời gian thêm từ ga gần nhất (Sa Pa ← ga Lào Cai, Hội An ← ga Đà Nẵng).
+train:
+  minVnd: 150000
+  minKm: 100 # chặng ngắn hơn (Đà Nẵng – Hội An) không tính tàu
+  transferMin: { sa-pa: 60, hoi-an: 45 }
+  lines:
+    - { kmh: 38, vndPerKm: 1800, stops: [ha-noi, sa-pa] } # tuyến Hà Nội – Lào Cai, toa giường nằm
+    - {
+        kmh: 50,
+        vndPerKm: 1000,
+        stops: [ha-noi, ninh-binh, hue, da-nang, hoi-an, nha-trang, ho-chi-minh],
+      } # tuyến Thống Nhất
+# Máy bay: chỉ các cặp sân bay có đường bay nội địa thẳng.
+# Thời gian = bay (khoảng cách đường chim bay / kmh + 30) + overheadMin (làm thủ tục, ra vào sân bay) + transferMin.
+flight:
+  kmh: 750
+  overheadMin: 150
+  baseVnd: 900000
+  vndPerKm: 600 # theo km đường chim bay
+  airports: # destId → {code, transferMin từ sân bay tới điểm đến}
+    ha-noi: { code: HAN, transferMin: 0 }
+    ha-long: { code: VDO, transferMin: 60 }
+    hue: { code: HUI, transferMin: 0 }
+    da-nang: { code: DAD, transferMin: 0 }
+    hoi-an: { code: DAD, transferMin: 45 }
+    da-lat: { code: DLI, transferMin: 30 }
+    nha-trang: { code: CXR, transferMin: 45 }
+    ho-chi-minh: { code: SGN, transferMin: 0 }
+  routes:
+    [
+      HAN-SGN,
+      HAN-DAD,
+      HAN-HUI,
+      HAN-DLI,
+      HAN-CXR,
+      SGN-DAD,
+      SGN-HUI,
+      SGN-DLI,
+      SGN-CXR,
+      SGN-VDO,
+      DAD-DLI,
+      DAD-CXR,
+    ]

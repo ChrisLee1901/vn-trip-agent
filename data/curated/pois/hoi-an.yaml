@@ -1,0 +1,310 @@
+# POI Hội An, tuyển tay từ hoi-an.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12. Quy ước: xem ha-noi.yaml.
+# Di tích phố cổ dùng coupon của vé tham quan chung: priceVnd = 120.000đ / 5 = 24.000đ (con số suy ra, không phải giá niêm yết riêng).
+wikivoyage: Hoi An
+radiusKm: 12
+pois:
+  - slug: chua-cau
+    osm: way/39268284
+    wikidata: Q1091054
+    nameVi: Chùa Cầu
+    nameEn: Japanese Covered Bridge
+    category: sight
+    durationMin: 20
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: hoi-quan-phuc-kien
+    osm: way/320722329
+    nameVi: Hội quán Phúc Kiến
+    nameEn: Fujian Assembly Hall
+    category: culture
+    durationMin: 30
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: hoi-quan-trieu-chau
+    osm: way/448044645
+    nameVi: Hội quán Triều Châu
+    nameEn: Chaozhou Assembly Hall
+    category: culture
+    durationMin: 20
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: hoi-quan-quang-trieu
+    osm: way/565300448
+    nameVi: Hội quán Quảng Triệu
+    nameEn: Cantonese Assembly Hall
+    category: culture
+    durationMin: 20
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: quan-cong-mieu
+    osm: way/631064893
+    nameVi: Quan Công Miếu
+    nameEn: Quan Cong Temple
+    category: culture
+    durationMin: 20
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: nha-co-tan-ky
+    osm: way/595299310
+    nameVi: Nhà cổ Tấn Ký
+    nameEn: Tan Ky Old House
+    category: culture
+    durationMin: 20
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: nha-co-phung-hung
+    osm: node/4279640089
+    nameVi: Nhà cổ Phùng Hưng
+    nameEn: Phung Hung Old House
+    category: culture
+    durationMin: 20
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: bao-tang-gom-su-mau-dich
+    osm: node/2076856032
+    nameVi: Bảo tàng Gốm sứ Mậu dịch
+    nameEn: Museum of Trade Ceramics
+    category: culture
+    durationMin: 30
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: bao-tang-van-hoa-dan-gian
+    osm: way/631074714
+    nameVi: Bảo tàng Văn hóa Dân gian
+    nameEn: Museum of Folk Culture
+    category: culture
+    durationMin: 30
+    priceVnd: 24000
+    open: "08:30"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: cho-hoi-an
+    osm: way/35952504
+    nameVi: Chợ Hội An (khu ăn uống)
+    nameEn: Hoi An Central Market food court
+    category: food
+    durationMin: 45
+    priceVnd: 45000
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: chưa có nguồn giờ, khung giờ do người tuyển đặt; giá = mì Quảng kèm nước mía ~45.000đ ở chợ (nguồn dưới).
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: banh-mi-phuong
+    osm: node/4279536690
+    nameVi: Bánh mì Phượng
+    nameEn: Banh Mi Phuong
+    category: food
+    durationMin: 20
+    priceVnd: 35000
+    open: "06:30"
+    close: "21:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # Giá bánh mì thịt 35.000đ (nguồn dưới); giờ theo tag OSM (Mo-Su 06:30-21:00).
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: banh-bao-banh-vac
+    osm: node/6114429391
+    nameVi: Bánh bao bánh vạc (Bông Hồng Trắng)
+    nameEn: White Rose Dumplings
+    category: food
+    durationMin: 30
+    priceVnd: 80000
+    open: "07:00"
+    close: "14:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: giá 60.000–80.000đ/6 cái (cận trên) theo nguồn dưới; giờ "07:00 tới đầu giờ chiều" theo Wikivoyage, 14:00 do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: cho-dem-nguyen-hoang
+    osm: node/6099308589
+    nameVi: Chợ đêm Nguyễn Hoàng
+    nameEn: Hoi An Night Market
+    category: night
+    durationMin: 60
+    priceVnd: 0
+    open: "18:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: false
+    # Giờ theo tag OSM (Mo-Su 18:00-22:00). Không thu vé vào.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/node/6099308589",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: thuyen-song-hoai
+    osm: way/35952574
+    nameVi: Thuyền thả đèn sông Hoài (bến cầu An Hội)
+    nameEn: Thu Bon River lantern boat (An Hoi bridge)
+    category: night
+    durationMin: 30
+    priceVnd: 150000
+    open: "18:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: 150.000đ/chuyến ~20 phút (nguồn dưới; giá theo thuyền, thoả thuận trước); khung giờ tối do người tuyển đặt. Toạ độ: cầu An Hội.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: lang-rau-tra-que
+    osm: node/3079969135
+    nameVi: Làng rau Trà Quế
+    nameEn: Tra Que Vegetable Village
+    category: nature
+    durationMin: 60
+    priceVnd: 0
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: "tự do dạo chơi" (nguồn dưới); khung giờ do người tuyển đặt. Lớp nấu ăn 300.000–500.000đ tính riêng.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: bien-cua-dai
+    osm: node/5403993021
+    nameVi: Bãi biển Cửa Đại
+    nameEn: Cua Dai Beach
+    category: nature
+    durationMin: 120
+    priceVnd: 0
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: bãi biển công cộng, chưa có nguồn giá/giờ riêng; khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/node/5403993021",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }

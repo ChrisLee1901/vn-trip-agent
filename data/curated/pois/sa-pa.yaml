@@ -1,0 +1,258 @@
+# POI Sa Pa, tuyển tay từ sa-pa.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12. Quy ước: xem ha-noi.yaml.
+wikivoyage: Sa Pa
+radiusKm: 15
+pois:
+  - slug: fansipan-legend
+    osm: node/4508790335
+    nameVi: Cáp treo Fansipan Legend
+    nameEn: Fansipan Legend cable car
+    category: sight
+    durationMin: 300
+    priceVnd: 900000
+    open: "07:30"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn dưới: cáp treo khứ hồi 750.000đ + tàu leo núi 150.000đ = 900.000đ (bảng cùng trang ghi 900.000đ khứ hồi); các trang khác 700.000–875.000đ. Giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/sapa-things-to-do-treks-markets-and-villages-beyond-fansipan",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: ban-cat-cat
+    osm: node/991996791
+    wikidata: Q10743160
+    nameVi: Bản Cát Cát
+    nameEn: Cat Cat Village
+    category: culture
+    durationMin: 150
+    priceVnd: 150000
+    open: "07:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: nguồn dưới (10/2026) ghi 150.000đ, Wikivoyage (sửa 2024-08) ghi 70.000đ; giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/sapa-things-to-do-treks-markets-and-villages-beyond-fansipan",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: ban-ta-van
+    osm: node/6114429389
+    nameVi: Bản Tả Van (thung lũng Mường Hoa)
+    nameEn: Ta Van Village (Muong Hoa Valley)
+    category: culture
+    durationMin: 240
+    priceVnd: 75000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Vé 75.000đ ở trạm Mường Hoa (11/2026; có hướng dẫn ghi 150.000–200.000đ). Làng mở 24/7, nên về trước khi tối; khung 07:00–17:00 do người tuyển chọn.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ta-van-village-sapa-history-what-to-see-and-a-practical",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: nha-tho-da
+    osm: node/14369374001
+    nameVi: Nhà thờ đá Sa Pa (Đức Mẹ Mân Côi)
+    nameEn: Sa Pa Stone Church (Our Lady of the Rosary)
+    category: sight
+    durationMin: 30
+    priceVnd: 0
+    open: "07:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: miễn phí, nhận cúng dường (Wikivoyage); giờ do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: bao-tang-sa-pa
+    osm: node/3668724311
+    nameVi: Bảo tàng Văn hóa Sa Pa
+    nameEn: Sa Pa Culture Museum
+    category: culture
+    durationMin: 45
+    priceVnd: 0
+    open: "07:30"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Miễn phí; mở hằng ngày 07:30–11:30, 13:30–17:00 (Wikivoyage, không ngày sửa); tag OSM ghi 07:00-19:00.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: cho-sa-pa
+    osm: node/4811351954
+    nameVi: Chợ Sa Pa
+    nameEn: Sa Pa Market
+    category: shopping
+    durationMin: 60
+    priceVnd: 0
+    open: "06:00"
+    close: "14:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # Giờ theo tag OSM (Mo-Su 06:00-14:00). Không thu vé vào.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/node/4811351954",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: sun-plaza
+    osm: way/585132225
+    nameVi: Sun Plaza Sa Pa
+    nameEn: Sun Plaza Sa Pa
+    category: shopping
+    durationMin: 45
+    priceVnd: 0
+    open: "08:00"
+    close: "21:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # unverified: trung tâm thương mại, ga tàu leo núi lên Fansipan; chưa có nguồn giờ, khung giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/way/585132225",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: thac-bac
+    osm: node/13043101392
+    nameVi: Thác Bạc
+    nameEn: Silver Waterfall
+    category: nature
+    durationMin: 45
+    priceVnd: 20000
+    open: "07:00"
+    close: "17:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: 20.000đ theo Wikivoyage (sửa 2017); giờ do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: thac-tinh-yeu
+    osm: node/2440165325
+    nameVi: Thác Tình Yêu (VQG Hoàng Liên)
+    nameEn: Love Waterfall (Hoang Lien NP)
+    category: nature
+    durationMin: 120
+    priceVnd: 70000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: vé VQG Hoàng Liên 70.000đ theo Wikivoyage (sửa 2017); giờ do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: nui-ham-rong
+    wikidata: Q10802029
+    nameVi: Núi Hàm Rồng
+    nameEn: Ham Rong Mountain
+    category: nature
+    durationMin: 90
+    priceVnd: 70000
+    open: "07:00"
+    close: "17:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: 70.000đ theo Wikivoyage (sửa 2012, rất cũ); giờ do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: ho-sa-pa
+    osm: relation/10753202
+    nameVi: Hồ Sa Pa
+    nameEn: Sa Pa Lake
+    category: nature
+    durationMin: 30
+    priceVnd: 0
+    open: "06:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: hồ công cộng (đạp vịt 40.000đ/30 phút tính riêng, Wikivoyage 2017); khung giờ do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: quang-truong-sa-pa
+    osm: way/1574003342
+    nameVi: Quảng trường Sa Pa
+    nameEn: Sa Pa Square
+    category: night
+    durationMin: 45
+    priceVnd: 0
+    open: "18:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: quảng trường mở tự do, người dân tụ tập buổi tối (Wikivoyage 2017); khung giờ do người tuyển đặt.
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+  - slug: deo-o-quy-ho
+    osm: node/14364181201
+    nameVi: Đèo Ô Quy Hồ (Cổng Trời)
+    nameEn: O Quy Ho Pass (Heaven Gate)
+    category: nature
+    durationMin: 60
+    priceVnd: 0
+    open: "07:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # unverified: điểm ngắm trên quốc lộ, chưa có nguồn giá/giờ; một số điểm dừng có thể thu phí riêng.
+    provenance:
+      {
+        url: "https://www.openstreetmap.org/node/14364181201",
+        checkedAt: "2026-12",
+        license: "ODbL 1.0",
+      }
+  - slug: nha-hang-hoa-tam
+    osm: node/5781630853
+    nameVi: Nhà hàng chay Hoa Tâm
+    nameEn: Hoa Tam Vegetarian Restaurant
+    category: food
+    durationMin: 60
+    priceVnd: 150000
+    open: "10:00"
+    close: "21:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: giá = bữa 2 người 400.000–600.000đ có đồ uống (khu Thạch Sơn, nguồn dưới) → ~150.000đ/người cho quán chay (ước lượng của người tuyển); giờ do người tuyển đặt.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/sapa-things-to-do-treks-markets-and-villages-beyond-fansipan",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: little-view
+    osm: node/5403233925
+    nameVi: Little View Restaurant
+    nameEn: Little View Restaurant
+    category: food
+    durationMin: 60
+    priceVnd: 150000
+    open: "08:30"
+    close: "21:30"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # unverified: Wikivoyage (2018) "giá thấp", không ghi số; giá ước lượng như Hoa Tâm; giờ theo tag OSM (Mo-Su 08:29-21:30).
+    provenance:
+      { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }

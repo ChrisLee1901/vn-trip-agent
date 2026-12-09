@@ -1,0 +1,545 @@
+[
+ {
+  "ref": "node/11527158960",
+  "name": "NAM MÔ ĐA BẢO PHẬT",
+  "lat": 12.30457,
+  "lon": 109.2179,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/11527179496",
+  "name": "NAM MÔ ĐA BẢO PHẬT",
+  "lat": 12.30451,
+  "lon": 109.21788,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/11929829169",
+  "name": "Làng nghề Trường Sơn",
+  "nameEn": "Truong Son craft village",
+  "lat": 12.21357,
+  "lon": 109.20053,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "Mo-Su 07:30-17:00"
+  }
+ },
+ {
+  "ref": "node/12813515691",
+  "name": "Some Motobikes",
+  "lat": 12.26574,
+  "lon": 109.18904,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/13503067816",
+  "name": "23-10-1945",
+  "lat": 12.24989,
+  "lon": 109.18452,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/13505854889",
+  "name": "1968",
+  "lat": 12.25487,
+  "lon": 109.19605,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/13508160124",
+  "name": "MiG-21",
+  "lat": 12.2349,
+  "lon": 109.19306,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13508160125",
+  "name": "Bell UH-1 Iroquois",
+  "lat": 12.23431,
+  "lon": 109.19327,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13508160126",
+  "name": "Cessna U-17",
+  "lat": 12.23422,
+  "lon": 109.1929,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13508160127",
+  "name": "L-29",
+  "lat": 12.23458,
+  "lon": 109.19314,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13508160129",
+  "name": "MiG-15",
+  "lat": 12.23469,
+  "lon": 109.19286,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13508160134",
+  "name": "CJ-6",
+  "lat": 12.23444,
+  "lon": 109.19323,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13508160135",
+  "name": "Cessna U-206",
+  "lat": 12.23434,
+  "lon": 109.19287,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13508160136",
+  "name": "MiG-21",
+  "lat": 12.23485,
+  "lon": 109.19281,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13508160140",
+  "name": "L-39",
+  "lat": 12.23492,
+  "lon": 109.19212,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/13508160143",
+  "name": "MiG-17",
+  "lat": 12.23474,
+  "lon": 109.19308,
+  "tags": {
+   "historic": "aircraft"
+  }
+ },
+ {
+  "ref": "node/13800462101",
+  "name": "Buddha",
+  "lat": 12.22479,
+  "lon": 109.2443,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/1400908663",
+  "name": "Nghĩa trang liệt sĩ Hòn Dung",
+  "lat": 12.28919,
+  "lon": 109.18477,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/14060553938",
+  "name": "AB Central Square",
+  "lat": 12.24076,
+  "lon": 109.19517,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "node/3889096567",
+  "name": "Monument Alexandre Yersin",
+  "nameEn": "Alexandre Yersin Monument",
+  "lat": 12.25895,
+  "lon": 109.19876,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/4172003998",
+  "name": "100 Eggs Mud Bath",
+  "lat": 12.1873,
+  "lon": 109.16106,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "node/4884705621",
+  "name": "Hội quán vịnh Nha Trang",
+  "nameEn": "Nha Trang Bay Clubhouse",
+  "lat": 12.27196,
+  "lon": 109.20598,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 06:00-18:00",
+   "fee": "yes",
+   "charge": "30000 VND"
+  }
+ },
+ {
+  "ref": "node/5189505622",
+  "name": "Long Thanh Art Gallery",
+  "lat": 12.25063,
+  "lon": 109.18726,
+  "tags": {
+   "tourism": "gallery"
+  }
+ },
+ {
+  "ref": "node/6861462485",
+  "name": "Park of Marital Stones",
+  "nameEn": "Park of Marital Stones",
+  "lat": 12.27078,
+  "lon": 109.20564,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7040433200",
+  "name": "Dolphin show",
+  "lat": 12.21898,
+  "lon": 109.23948,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7087673293",
+  "name": "Mai Loc Photo Gallery",
+  "lat": 12.23441,
+  "lon": 109.19462,
+  "tags": {
+   "tourism": "gallery"
+  }
+ },
+ {
+  "ref": "node/7130126788",
+  "name": "Saint-Hardy (Madonna Rock)",
+  "lat": 12.17073,
+  "lon": 109.31333,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7192331886",
+  "name": "Snake and crocodile farm",
+  "lat": 12.20372,
+  "lon": 109.16133,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7248365886",
+  "name": "Lang nghe truong son",
+  "lat": 12.21399,
+  "lon": 109.20008,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/849300563",
+  "name": "Lầu Bảo Đại",
+  "lat": 12.21031,
+  "lon": 109.21537,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "relation/15662995",
+  "name": "Bảo tàng Hải dương học Nha Trang",
+  "lat": 12.20826,
+  "lon": 109.21471,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 06:00-18:00"
+  }
+ },
+ {
+  "ref": "relation/21159862",
+  "name": "Chợ Đầm",
+  "nameEn": "Đầm Market",
+  "lat": 12.25526,
+  "lon": 109.19165,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/1050249766",
+  "name": "GO! Market",
+  "lat": 12.2564,
+  "lon": 109.17036,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 08:00-22:00"
+  }
+ },
+ {
+  "ref": "way/1193057654",
+  "name": "Bào Tàng Alexandre Yersin",
+  "nameEn": "Museum of Yersin",
+  "lat": 12.25094,
+  "lon": 109.19613,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Fr 07:30-11:30,14:00-17:00; Sa 07:30-11:30"
+  }
+ },
+ {
+  "ref": "way/1239587429",
+  "name": "Gold Coast",
+  "nameEn": "Gold Coast",
+  "lat": 12.24823,
+  "lon": 109.19512,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 08:00-22:00"
+  }
+ },
+ {
+  "ref": "way/1353575545",
+  "name": "VinWonders",
+  "lat": 12.21749,
+  "lon": 109.24114,
+  "tags": {
+   "tourism": "theme_park",
+   "opening_hours": "8:00-22:00"
+  }
+ },
+ {
+  "ref": "way/146780347",
+  "name": "Tháp Po Nagar",
+  "nameEn": "Po Nagar Cham Towers",
+  "lat": 12.26529,
+  "lon": 109.19514,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "archaeological_site",
+   "wikidata": "Q600269"
+  }
+ },
+ {
+  "ref": "way/147536067",
+  "name": "Hòn Tằm",
+  "nameEn": "Hon Tam Island",
+  "lat": 12.17479,
+  "lon": 109.24315,
+  "tags": {
+   "natural": "coastline",
+   "wikidata": "Q32200771"
+  }
+ },
+ {
+  "ref": "way/1545622602",
+  "name": "Tháp Bút",
+  "lat": 12.26759,
+  "lon": 109.20275,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/162816587",
+  "name": "Sân vận động 19 tháng 8",
+  "nameEn": "Nha Trang August 19th Stadium",
+  "lat": 12.25041,
+  "lon": 109.19285,
+  "tags": {
+   "leisure": "stadium",
+   "wikidata": "Q7023325"
+  }
+ },
+ {
+  "ref": "way/162818208",
+  "name": "Nhà thờ Chính tòa Nha Trang",
+  "nameEn": "Christ the King Cathedral, Nha Trang",
+  "lat": 12.24679,
+  "lon": 109.18813,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q2942901",
+   "opening_hours": "08:00-11:00,14:00-16:00"
+  }
+ },
+ {
+  "ref": "way/196896058",
+  "name": "Showroom",
+  "lat": 12.26537,
+  "lon": 109.19501,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/232454020",
+  "name": "Tháp Trầm Hương",
+  "nameEn": "Trầm Hương Tower",
+  "lat": 12.24056,
+  "lon": 109.19694,
+  "tags": {
+   "tourism": "attraction",
+   "wikidata": "Q97405989"
+  }
+ },
+ {
+  "ref": "way/265148348",
+  "name": "Hòn Đỏ",
+  "nameEn": "Hon Do",
+  "lat": 12.26656,
+  "lon": 109.20844,
+  "tags": {
+   "natural": "coastline",
+   "wikidata": "Q16481321"
+  }
+ },
+ {
+  "ref": "way/272268190",
+  "name": "Biệt điện Cầu Đá (Lầu Bảo Đại)",
+  "lat": 12.21032,
+  "lon": 109.21537,
+  "tags": {
+   "historic": "building"
+  }
+ },
+ {
+  "ref": "way/385512390",
+  "name": "Underwater world",
+  "lat": 12.21936,
+  "lon": 109.24086,
+  "tags": {
+   "tourism": "aquarium"
+  }
+ },
+ {
+  "ref": "way/406136497",
+  "name": "Công viên Phù Đổng",
+  "nameEn": "Phu Dong Park",
+  "lat": 12.22898,
+  "lon": 109.19961,
+  "tags": {
+   "tourism": "attraction",
+   "leisure": "park"
+  }
+ },
+ {
+  "ref": "way/471186074",
+  "name": "Ho Ca Tri Nguyen",
+  "nameEn": "Tri Nguyen Aquarium",
+  "lat": 12.19511,
+  "lon": 109.22581,
+  "tags": {
+   "tourism": "aquarium"
+  }
+ },
+ {
+  "ref": "way/650939315",
+  "name": "Vincom Plaza",
+  "lat": 12.23309,
+  "lon": 109.19725,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/650959852",
+  "name": "Nha Trang Center",
+  "nameEn": "Nha Trang Center",
+  "lat": 12.2481,
+  "lon": 109.19583,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "Mo-Su 09:00-22:00"
+  }
+ },
+ {
+  "ref": "way/753496267",
+  "name": "LotteMart",
+  "lat": 12.25196,
+  "lon": 109.17718,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/753516951",
+  "name": "Hòn Tre",
+  "nameEn": "Tre Island",
+  "lat": 12.20834,
+  "lon": 109.28305,
+  "tags": {
+   "natural": "coastline",
+   "wikidata": "Q10771174"
+  }
+ },
+ {
+  "ref": "way/759974064",
+  "name": "King's Garden",
+  "lat": 12.2193,
+  "lon": 109.24381,
+  "tags": {
+   "tourism": "zoo"
+  }
+ },
+ {
+  "ref": "way/776810898",
+  "name": "CoopMart",
+  "lat": 12.2428,
+  "lon": 109.18181,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/776810945",
+  "name": "Vincom Plaza Nha Trang",
+  "lat": 12.2484,
+  "lon": 109.18673,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/816512133",
+  "name": "Hòn Miễu",
+  "nameEn": "Mieu Island",
+  "lat": 12.19002,
+  "lon": 109.22643,
+  "tags": {
+   "natural": "coastline",
+   "wikidata": "Q32426534"
+  }
+ }
+]
