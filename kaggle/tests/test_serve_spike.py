@@ -1,0 +1,41 @@
+import importlib.util
+import json
+from pathlib import Path
+
+SPIKES = Path(__file__).resolve().parents[2] / "spikes"
+spec = importlib.util.spec_from_file_location("build_serve_spike", SPIKES / "build_serve_spike.py")
+gen = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(gen)
+
+
+def _src(c):
+    return c["source"] if isinstance(c["source"], str) else "".join(c["source"])
+
+
+def _nb():
+    return json.loads((SPIKES / "serve-spike.ipynb").read_text(encoding="utf-8"))
+
+
+def test_in_sync_with_generator():
+    assert _nb() == gen.build()
+
+
+def test_code_cells_compile():
+    for c in _nb()["cells"]:
+        if c["cell_type"] == "code":
+            compile(_src(c).replace("%%writefile", "#%%writefile", 1), "cell", "exec")
+
+
+def test_discovers_dataset_and_bounds_runtime():
+    code = "\n".join(_src(c) for c in _nb()["cells"] if c["cell_type"] == "code")
+    assert '"/kaggle/input/llamacpp-sm75-bin"' not in code.replace('glob.glob("/kaggle/input/**/llamacpp-sm75-bin"', "")
+    assert "DEMO_MINUTES" in code and "while time.time() < deadline" in code and "stop_all()" in code
+    assert "while True" not in code
+
+
+def test_no_secret_printing():
+    code = "\n".join(_src(c) for c in _nb()["cells"] if c["cell_type"] == "code")
+    assert 'replace(token, "***")' in code and "from None" in code
+    for line in code.splitlines():
+        if "print(" in line:
+            assert "token" not in line and "get_secret" not in line
