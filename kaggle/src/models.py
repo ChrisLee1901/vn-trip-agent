@@ -35,6 +35,8 @@ MODELS: dict[str, ModelCfg] = {
     },
 }
 
+DEFAULT_MODEL = "qwen36-35b-a3b"  # chosen in docs/adr/0001-model-choice.md
+
 
 def gpu_env(cfg: ModelCfg) -> dict[str, str]:
     """Single-GPU models are pinned to GPU 0, otherwise llama.cpp splits them across both T4s."""

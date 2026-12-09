@@ -54,3 +54,9 @@ def test_gpu_pinning():
 
 def test_no_dataset_field():
     assert all("dataset" not in cfg and cfg["hf_repo"] and cfg["gguf_glob"] for cfg in MODELS.values())
+
+
+def test_default_model_is_a_key():
+    from models import DEFAULT_MODEL
+
+    assert DEFAULT_MODEL in MODELS

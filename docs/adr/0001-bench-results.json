@@ -1,0 +1,3728 @@
+{
+ "qwen36-35b-a3b": {
+  "gguf": "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+  "download_s": 107.4,
+  "llama_bench": [
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen36-35b-a3b/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22349466112,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-09T16:13:50Z",
+    "avg_ns": 405825746,
+    "stddev_ns": 3890949,
+    "avg_ts": 1261.717246,
+    "stddev_ts": 11.996999,
+    "samples_ns": [
+     412235151,
+     404942412,
+     402552472,
+     403049421,
+     406349275
+    ],
+    "samples_ts": [
+     1242.01,
+     1264.38,
+     1271.88,
+     1270.32,
+     1260
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen36-35b-a3b/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22349466112,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-09T16:13:53Z",
+    "avg_ns": 2058992376,
+    "stddev_ns": 3245282,
+    "avg_ts": 62.166454,
+    "stddev_ts": 0.098113,
+    "samples_ns": [
+     2053707060,
+     2058301329,
+     2059914489,
+     2061304663,
+     2061734339
+    ],
+    "samples_ts": [
+     62.3263,
+     62.1872,
+     62.1385,
+     62.0966,
+     62.0837
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen36-35b-a3b/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22349466112,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 32768,
+    "test_time": "2026-12-09T16:14:04Z",
+    "avg_ns": 705307422,
+    "stddev_ns": 3201091,
+    "avg_ts": 725.936507,
+    "stddev_ts": 3.282723,
+    "samples_ns": [
+     710473523,
+     704118911,
+     706190529,
+     702493842,
+     703260305
+    ],
+    "samples_ts": [
+     720.646,
+     727.15,
+     725.017,
+     728.832,
+     728.038
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen36-35b-a3b/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22349466112,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 32768,
+    "test_time": "2026-12-09T16:14:29Z",
+    "avg_ns": 2414732684,
+    "stddev_ns": 3637670,
+    "avg_ts": 53.008034,
+    "stddev_ts": 0.079859,
+    "samples_ns": [
+     2413174241,
+     2409941511,
+     2413848116,
+     2417805483,
+     2418894070
+    ],
+    "samples_ts": [
+     53.0422,
+     53.1133,
+     53.0274,
+     52.9406,
+     52.9167
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen36-35b-a3b/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22349466112,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 65536,
+    "test_time": "2026-12-09T16:14:42Z",
+    "avg_ns": 987585046,
+    "stddev_ns": 12415469,
+    "avg_ts": 518.501046,
+    "stddev_ts": 6.431566,
+    "samples_ns": [
+     1008793518,
+     988390930,
+     978811269,
+     981827080,
+     980102435
+    ],
+    "samples_ts": [
+     507.537,
+     518.014,
+     523.083,
+     521.477,
+     522.394
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen36-35b-a3b/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22349466112,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 65536,
+    "test_time": "2026-12-09T16:15:40Z",
+    "avg_ns": 2753681442,
+    "stddev_ns": 3322590,
+    "avg_ts": 46.483281,
+    "stddev_ts": 0.056079,
+    "samples_ns": [
+     2757788332,
+     2749595928,
+     2755759147,
+     2754057390,
+     2751206416
+    ],
+    "samples_ts": [
+     46.414,
+     46.5523,
+     46.4482,
+     46.4769,
+     46.525
+    ]
+   }
+  ],
+  "cold_start_s": 9.0,
+  "vram_mib": [
+   11847,
+   11319
+  ],
+  "cases": {
+   "pass_at_1": 0.9333333333333333,
+   "pass_pow_k": 0.9,
+   "tool_acc": 0.9222222222222223,
+   "k": 3,
+   "cases": [
+    {
+     "id": "c01",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.2
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.16
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.9
+      }
+     ]
+    },
+    {
+     "id": "c02",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.38
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.27
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c03",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.48
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.37
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.37
+      }
+     ]
+    },
+    {
+     "id": "c04",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.47
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.35
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.36
+      }
+     ]
+    },
+    {
+     "id": "c05",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.05
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.92
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.92
+      }
+     ]
+    },
+    {
+     "id": "c06",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.13
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.02
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.03
+      }
+     ]
+    },
+    {
+     "id": "c07",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.21
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.1
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.11
+      }
+     ]
+    },
+    {
+     "id": "c08",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.22
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.09
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.09
+      }
+     ]
+    },
+    {
+     "id": "c09",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.41
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.29
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.28
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.41
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.28
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.27
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.44
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.79
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.29
+      }
+     ]
+    },
+    {
+     "id": "c12",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.78
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.18
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.25
+      }
+     ]
+    },
+    {
+     "id": "c13",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.11
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.01
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.01
+      }
+     ]
+    },
+    {
+     "id": "c14",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.52
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.37
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.37
+      }
+     ]
+    },
+    {
+     "id": "c15",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.49
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.34
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.34
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.08
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.98
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.98
+      }
+     ]
+    },
+    {
+     "id": "c17",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.12
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.0
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c18",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.22
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.08
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.09
+      }
+     ]
+    },
+    {
+     "id": "c19",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.2
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.1
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.1
+      }
+     ]
+    },
+    {
+     "id": "c20",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.46
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.33
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.33
+      }
+     ]
+    },
+    {
+     "id": "c21",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.46
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.31
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.3
+      }
+     ]
+    },
+    {
+     "id": "c22",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.54
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.85
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.86
+      }
+     ]
+    },
+    {
+     "id": "c23",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 2.18
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.38
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.4
+      }
+     ]
+    },
+    {
+     "id": "c24",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.6
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.38
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.41
+      }
+     ]
+    },
+    {
+     "id": "c25",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.31
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.11
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.11
+      }
+     ]
+    },
+    {
+     "id": "c26",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.2
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.26
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.43
+      }
+     ]
+    },
+    {
+     "id": "c27",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 2.0
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.36
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.37
+      }
+     ]
+    },
+    {
+     "id": "c28",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.59
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.38
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.39
+      }
+     ]
+    },
+    {
+     "id": "c29",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.31
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.08
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.09
+      }
+     ]
+    },
+    {
+     "id": "c30",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.94
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.96
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.71
+      }
+     ]
+    }
+   ]
+  },
+  "cache": {
+   "cache_n": 3622,
+   "prompt_n": 4,
+   "ok": true
+  }
+ },
+ "qwen35-35b-a3b": {
+  "gguf": "Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf",
+  "download_s": 104.8,
+  "llama_bench": [
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-35b-a3b/Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22230960640,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-09T16:21:27Z",
+    "avg_ns": 414924132,
+    "stddev_ns": 2080081,
+    "avg_ts": 1233.985432,
+    "stddev_ts": 6.210691,
+    "samples_ns": [
+     416275634,
+     411629686,
+     414073964,
+     416284163,
+     416357214
+    ],
+    "samples_ts": [
+     1229.95,
+     1243.84,
+     1236.49,
+     1229.93,
+     1229.71
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-35b-a3b/Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22230960640,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-09T16:21:29Z",
+    "avg_ns": 2085249021,
+    "stddev_ns": 3820333,
+    "avg_ts": 61.383721,
+    "stddev_ts": 0.112614,
+    "samples_ns": [
+     2079049797,
+     2084592382,
+     2086291557,
+     2087282294,
+     2089029077
+    ],
+    "samples_ts": [
+     61.5666,
+     61.4029,
+     61.3529,
+     61.3238,
+     61.2725
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-35b-a3b/Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22230960640,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 32768,
+    "test_time": "2026-12-09T16:21:40Z",
+    "avg_ns": 735506235,
+    "stddev_ns": 2955339,
+    "avg_ts": 696.128171,
+    "stddev_ts": 2.795835,
+    "samples_ns": [
+     738628327,
+     732235670,
+     738529833,
+     734848660,
+     733288685
+    ],
+    "samples_ts": [
+     693.177,
+     699.228,
+     693.269,
+     696.742,
+     698.224
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-35b-a3b/Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22230960640,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 32768,
+    "test_time": "2026-12-09T16:22:06Z",
+    "avg_ns": 2453536246,
+    "stddev_ns": 4729598,
+    "avg_ts": 52.169753,
+    "stddev_ts": 0.100727,
+    "samples_ns": [
+     2454412042,
+     2445662573,
+     2458499405,
+     2454523214,
+     2454583998
+    ],
+    "samples_ts": [
+     52.151,
+     52.3376,
+     52.0643,
+     52.1486,
+     52.1473
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-35b-a3b/Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22230960640,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 65536,
+    "test_time": "2026-12-09T16:22:19Z",
+    "avg_ns": 1002841201,
+    "stddev_ns": 27660094,
+    "avg_ts": 510.849468,
+    "stddev_ts": 13.598113,
+    "samples_ns": [
+     1052115010,
+     993715350,
+     990772079,
+     990952801,
+     986650768
+    ],
+    "samples_ts": [
+     486.639,
+     515.238,
+     516.769,
+     516.674,
+     518.927
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4, Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-35b-a3b/Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf",
+    "model_type": "qwen35moe 35B.A3B Q4_K - Medium",
+    "model_size": 22230960640,
+    "model_n_params": 34660610688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "1.00/1.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 65536,
+    "test_time": "2026-12-09T16:23:16Z",
+    "avg_ns": 2791561116,
+    "stddev_ns": 6001645,
+    "avg_ts": 45.852649,
+    "stddev_ts": 0.09852,
+    "samples_ns": [
+     2786603643,
+     2789260017,
+     2785955542,
+     2797881372,
+     2798105009
+    ],
+    "samples_ts": [
+     45.9341,
+     45.8903,
+     45.9447,
+     45.7489,
+     45.7452
+    ]
+   }
+  ],
+  "cold_start_s": 9.0,
+  "vram_mib": [
+   11841,
+   11213
+  ],
+  "cases": {
+   "pass_at_1": 0.9333333333333333,
+   "pass_pow_k": 0.8666666666666667,
+   "tool_acc": 0.9111111111111111,
+   "k": 3,
+   "cases": [
+    {
+     "id": "c01",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.3
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.19
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.94
+      }
+     ]
+    },
+    {
+     "id": "c02",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.17
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.04
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.05
+      }
+     ]
+    },
+    {
+     "id": "c03",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.56
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.46
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.46
+      }
+     ]
+    },
+    {
+     "id": "c04",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.58
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.44
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.44
+      }
+     ]
+    },
+    {
+     "id": "c05",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.1
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.96
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.96
+      }
+     ]
+    },
+    {
+     "id": "c06",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.19
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.06
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.07
+      }
+     ]
+    },
+    {
+     "id": "c07",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.26
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.15
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.16
+      }
+     ]
+    },
+    {
+     "id": "c08",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.31
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.13
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.13
+      }
+     ]
+    },
+    {
+     "id": "c09",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.46
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.3
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.29
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.43
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.29
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.29
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.49
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.82
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.35
+      }
+     ]
+    },
+    {
+     "id": "c12",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.52
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.18
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.19
+      }
+     ]
+    },
+    {
+     "id": "c13",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.15
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.01
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.01
+      }
+     ]
+    },
+    {
+     "id": "c14",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.51
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.37
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.38
+      }
+     ]
+    },
+    {
+     "id": "c15",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.47
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.36
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.36
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.08
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.98
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.97
+      }
+     ]
+    },
+    {
+     "id": "c17",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.11
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.0
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c18",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.21
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.08
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.09
+      }
+     ]
+    },
+    {
+     "id": "c19",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.19
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.08
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.08
+      }
+     ]
+    },
+    {
+     "id": "c20",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.41
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.27
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.28
+      }
+     ]
+    },
+    {
+     "id": "c21",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.4
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.27
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.27
+      }
+     ]
+    },
+    {
+     "id": "c22",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.92
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.8
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.8
+      }
+     ]
+    },
+    {
+     "id": "c23",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 2.16
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.35
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.35
+      }
+     ]
+    },
+    {
+     "id": "c24",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.52
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.32
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.33
+      }
+     ]
+    },
+    {
+     "id": "c25",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.36
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.24
+      },
+      {
+       "valid_json": false,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 0.85
+      }
+     ]
+    },
+    {
+     "id": "c26",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.16
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.93
+      },
+      {
+       "valid_json": false,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 2.54
+      }
+     ]
+    },
+    {
+     "id": "c27",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.95
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.32
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 1.34
+      }
+     ]
+    },
+    {
+     "id": "c28",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.52
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.32
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.33
+      }
+     ]
+    },
+    {
+     "id": "c29",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.26
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.05
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.06
+      }
+     ]
+    },
+    {
+     "id": "c30",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.92
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.69
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  "cache": {
+   "cache_n": 3622,
+   "prompt_n": 4,
+   "ok": true
+  }
+ },
+ "qwen35-9b": {
+  "gguf": "Qwen3.5-9B-Q5_K_M.gguf",
+  "download_s": 31.0,
+  "llama_bench": [
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-9b/Qwen3.5-9B-Q5_K_M.gguf",
+    "model_type": "qwen35 9B Q5_K - Medium",
+    "model_size": 6566873088,
+    "model_n_params": 8953803264,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-09T14:28:51Z",
+    "avg_ns": 531068037,
+    "stddev_ns": 1722791,
+    "avg_ts": 964.103055,
+    "stddev_ts": 3.133007,
+    "samples_ns": [
+     528361138,
+     531855925,
+     531187833,
+     530898102,
+     533037190
+    ],
+    "samples_ts": [
+     969.034,
+     962.667,
+     963.877,
+     964.404,
+     960.533
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-9b/Qwen3.5-9B-Q5_K_M.gguf",
+    "model_type": "qwen35 9B Q5_K - Medium",
+    "model_size": 6566873088,
+    "model_n_params": 8953803264,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-09T14:28:55Z",
+    "avg_ns": 6528292782,
+    "stddev_ns": 466068583,
+    "avg_ts": 19.686969,
+    "stddev_ts": 1.40276,
+    "samples_ns": [
+     5958078373,
+     6228661609,
+     6498161379,
+     6823250313,
+     7133312236
+    ],
+    "samples_ts": [
+     21.4834,
+     20.5502,
+     19.6979,
+     18.7594,
+     17.944
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-9b/Qwen3.5-9B-Q5_K_M.gguf",
+    "model_type": "qwen35 9B Q5_K - Medium",
+    "model_size": 6566873088,
+    "model_n_params": 8953803264,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 32768,
+    "test_time": "2026-12-09T14:29:27Z",
+    "avg_ns": 758230192,
+    "stddev_ns": 2401124,
+    "avg_ts": 675.262093,
+    "stddev_ts": 2.138413,
+    "samples_ns": [
+     760838592,
+     758008744,
+     755244745,
+     760415010,
+     756643873
+    ],
+    "samples_ts": [
+     672.942,
+     675.454,
+     677.926,
+     673.317,
+     676.672
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-9b/Qwen3.5-9B-Q5_K_M.gguf",
+    "model_type": "qwen35 9B Q5_K - Medium",
+    "model_size": 6566873088,
+    "model_n_params": 8953803264,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 32768,
+    "test_time": "2026-12-09T14:30:17Z",
+    "avg_ns": 6789196804,
+    "stddev_ns": 324842646,
+    "avg_ts": 18.887284,
+    "stddev_ts": 0.883495,
+    "samples_ns": [
+     6476707522,
+     6553446356,
+     6686531418,
+     6962195748,
+     7267102978
+    ],
+    "samples_ts": [
+     19.7631,
+     19.5317,
+     19.143,
+     18.385,
+     17.6136
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-9b/Qwen3.5-9B-Q5_K_M.gguf",
+    "model_type": "qwen35 9B Q5_K - Medium",
+    "model_size": 6566873088,
+    "model_n_params": 8953803264,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 512,
+    "n_gen": 0,
+    "n_depth": 65536,
+    "test_time": "2026-12-09T14:30:52Z",
+    "avg_ns": 1011564955,
+    "stddev_ns": 1637754,
+    "avg_ts": 506.147498,
+    "stddev_ts": 0.817939,
+    "samples_ns": [
+     1014306005,
+     1011830811,
+     1010574873,
+     1010306739,
+     1010806350
+    ],
+    "samples_ts": [
+     504.779,
+     506.013,
+     506.642,
+     506.777,
+     506.526
+    ]
+   },
+   {
+    "build_commit": "f5e6915",
+    "build_number": 1,
+    "cpu_info": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "gpu_info": "Tesla T4",
+    "backends": "CUDA",
+    "model_filename": "/kaggle/temp/gguf-qwen35-9b/Qwen3.5-9B-Q5_K_M.gguf",
+    "model_type": "qwen35 9B Q5_K - Medium",
+    "model_size": 6566873088,
+    "model_n_params": 8953803264,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": 1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 65536,
+    "test_time": "2026-12-09T14:32:40Z",
+    "avg_ns": 7707316575,
+    "stddev_ns": 5822968,
+    "avg_ts": 16.607604,
+    "stddev_ts": 0.012535,
+    "samples_ns": [
+     7704145965,
+     7705343206,
+     7703652824,
+     7705827463,
+     7717613418
+    ],
+    "samples_ts": [
+     16.6144,
+     16.6118,
+     16.6155,
+     16.6108,
+     16.5854
+    ]
+   }
+  ],
+  "cold_start_s": 6.0,
+  "vram_mib": [
+   7991,
+   0
+  ],
+  "cases": {
+   "pass_at_1": 0.9333333333333333,
+   "pass_pow_k": 0.9,
+   "tool_acc": 0.9222222222222223,
+   "k": 3,
+   "cases": [
+    {
+     "id": "c01",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.62
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.63
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.72
+      }
+     ]
+    },
+    {
+     "id": "c02",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.46
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.42
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.49
+      }
+     ]
+    },
+    {
+     "id": "c03",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.33
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.28
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.28
+      }
+     ]
+    },
+    {
+     "id": "c04",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.26
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.11
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.07
+      }
+     ]
+    },
+    {
+     "id": "c05",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.2
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.11
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.1
+      }
+     ]
+    },
+    {
+     "id": "c06",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.32
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.23
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.22
+      }
+     ]
+    },
+    {
+     "id": "c07",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.44
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.35
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.35
+      }
+     ]
+    },
+    {
+     "id": "c08",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.43
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.36
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.35
+      }
+     ]
+    },
+    {
+     "id": "c09",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.96
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.85
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.92
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.0
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.89
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.91
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 4.24
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 4.33
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 4.2
+      }
+     ]
+    },
+    {
+     "id": "c12",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.32
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.72
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.72
+      }
+     ]
+    },
+    {
+     "id": "c13",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.2
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.78
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.78
+      }
+     ]
+    },
+    {
+     "id": "c14",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.23
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.12
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.12
+      }
+     ]
+    },
+    {
+     "id": "c15",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.16
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.06
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.08
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.19
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.12
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.09
+      }
+     ]
+    },
+    {
+     "id": "c17",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.23
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.13
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.12
+      }
+     ]
+    },
+    {
+     "id": "c18",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.49
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.38
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.37
+      }
+     ]
+    },
+    {
+     "id": "c19",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.45
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.37
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.35
+      }
+     ]
+    },
+    {
+     "id": "c20",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.96
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.86
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.89
+      }
+     ]
+    },
+    {
+     "id": "c21",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.01
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.89
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.92
+      }
+     ]
+    },
+    {
+     "id": "c22",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 4.26
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 4.17
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 4.19
+      }
+     ]
+    },
+    {
+     "id": "c23",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 2.92
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 3.12
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 3.12
+      }
+     ]
+    },
+    {
+     "id": "c24",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.24
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.09
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.08
+      }
+     ]
+    },
+    {
+     "id": "c25",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.54
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.38
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.37
+      }
+     ]
+    },
+    {
+     "id": "c26",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.86
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 3.13
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.77
+      }
+     ]
+    },
+    {
+     "id": "c27",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 3.68
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 2.01
+      },
+      {
+       "valid_json": true,
+       "right_tool": false,
+       "args_ok": false,
+       "vi_ok": true,
+       "pass": false,
+       "sec": 3.06
+      }
+     ]
+    },
+    {
+     "id": "c28",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.21
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.07
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 3.03
+      }
+     ]
+    },
+    {
+     "id": "c29",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.5
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.34
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.32
+      }
+     ]
+    },
+    {
+     "id": "c30",
+     "runs": [
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 1.63
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.12
+      },
+      {
+       "valid_json": true,
+       "right_tool": true,
+       "args_ok": true,
+       "vi_ok": true,
+       "pass": true,
+       "sec": 2.11
+      }
+     ]
+    }
+   ]
+  },
+  "cache": {
+   "cache_n": 3622,
+   "prompt_n": 4,
+   "ok": true
+  }
+ }
+}
