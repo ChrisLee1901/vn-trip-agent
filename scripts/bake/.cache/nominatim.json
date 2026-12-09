@@ -1,0 +1,42 @@
+{
+  "Hà Nội, Việt Nam": {
+    "lat": 21.0283,
+    "lon": 105.854
+  },
+  "Hạ Long, Quảng Ninh, Việt Nam": {
+    "lat": 20.9454,
+    "lon": 107.1073
+  },
+  "Ninh Bình, Việt Nam": {
+    "lat": 20.2572,
+    "lon": 105.9719
+  },
+  "Sa Pa, Lào Cai, Việt Nam": {
+    "lat": 22.3154,
+    "lon": 103.84
+  },
+  "Huế, Việt Nam": {
+    "lat": 16.553,
+    "lon": 107.69
+  },
+  "Đà Nẵng, Việt Nam": {
+    "lat": 16.0685,
+    "lon": 108.224
+  },
+  "Hội An, Đà Nẵng, Việt Nam": {
+    "lat": 15.888,
+    "lon": 108.3368
+  },
+  "Đà Lạt, Lâm Đồng, Việt Nam": {
+    "lat": 11.9083,
+    "lon": 108.4572
+  },
+  "Nha Trang, Khánh Hòa, Việt Nam": {
+    "lat": 12.2085,
+    "lon": 109.2871
+  },
+  "Thành phố Hồ Chí Minh, Việt Nam": {
+    "lat": 10.7737,
+    "lon": 106.7166
+  }
+}

@@ -1,0 +1,62 @@
+# 10 điểm đến (spec §5.2). Toạ độ KHÔNG ghi ở đây: `pnpm bake` lấy từ Nominatim (query) rồi ghi data/destinations.json.
+# province = tên 34 tỉnh sau sáp nhập 2025; tên tỉnh cũ nằm trong aliases.
+- id: ha-noi
+  nameVi: Hà Nội
+  nameEn: Hanoi
+  province: Hà Nội
+  query: Hà Nội, Việt Nam
+  aliases: [Hanoi]
+- id: ha-long
+  nameVi: Hạ Long
+  nameEn: Ha Long
+  province: Quảng Ninh
+  query: Hạ Long, Quảng Ninh, Việt Nam
+  aliases: [Halong, Ha Long Bay, Quảng Ninh]
+- id: ninh-binh
+  nameVi: Ninh Bình
+  nameEn: Ninh Binh
+  province: Ninh Bình
+  query: Ninh Bình, Việt Nam
+  aliases: [Hà Nam, Nam Định, Tràng An]
+- id: sa-pa
+  nameVi: Sa Pa
+  nameEn: Sa Pa
+  province: Lào Cai
+  query: Sa Pa, Lào Cai, Việt Nam
+  aliases: [Sapa, Lào Cai, Yên Bái]
+- id: hue
+  nameVi: Huế
+  nameEn: Hue
+  province: Huế
+  query: Huế, Việt Nam
+  aliases: [Thừa Thiên Huế]
+- id: da-nang
+  nameVi: Đà Nẵng
+  nameEn: Da Nang
+  province: Đà Nẵng
+  query: Đà Nẵng, Việt Nam
+  aliases: [Danang]
+- id: hoi-an
+  nameVi: Hội An
+  nameEn: Hoi An
+  province: Đà Nẵng
+  query: Hội An, Đà Nẵng, Việt Nam
+  aliases: [Quảng Nam]
+- id: da-lat
+  nameVi: Đà Lạt
+  nameEn: Da Lat
+  province: Lâm Đồng
+  query: Đà Lạt, Lâm Đồng, Việt Nam
+  aliases: [Dalat, Lâm Đồng, Đắk Nông, Bình Thuận]
+- id: nha-trang
+  nameVi: Nha Trang
+  nameEn: Nha Trang
+  province: Khánh Hòa
+  query: Nha Trang, Khánh Hòa, Việt Nam
+  aliases: [Khánh Hòa, Ninh Thuận]
+- id: ho-chi-minh
+  nameVi: TP. Hồ Chí Minh
+  nameEn: Ho Chi Minh City
+  province: Hồ Chí Minh
+  query: Thành phố Hồ Chí Minh, Việt Nam
+  aliases: [TP.HCM, TP HCM, TPHCM, HCM, Hồ Chí Minh, Sài Gòn, Saigon, Bà Rịa - Vũng Tàu, Bình Dương]
