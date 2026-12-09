@@ -1,6 +1,9 @@
 import { z } from "zod";
 import climateJson from "../../data/climate.json";
 import destinationsJson from "../../data/destinations.json";
+import fxJson from "../../data/fx-fallback.json";
+import holidaysJson from "../../data/holidays.json";
+import imagesJson from "../../data/images.json";
 import daLat from "../../data/pois/da-lat.json";
 import daNang from "../../data/pois/da-nang.json";
 import haLong from "../../data/pois/ha-long.json";
@@ -12,7 +15,7 @@ import nhaTrang from "../../data/pois/nha-trang.json";
 import ninhBinh from "../../data/pois/ninh-binh.json";
 import saPa from "../../data/pois/sa-pa.json";
 import travelJson from "../../data/travel.json";
-import { Destination, Poi, TravelOption } from "../trip/schema";
+import { Destination, Holiday, Poi, TravelOption } from "../trip/schema";
 import { haversineKm } from "./geo";
 import { normalize } from "./normalize";
 
@@ -83,6 +86,42 @@ export function getClimate(destId: string, month: number): z.infer<typeof Climat
 export function getTravel(from: string, to: string): TravelOption[] {
   if (from === to) return [];
   return travel[[from, to].sort().join("|")] ?? [];
+}
+
+const holidays = Holiday.array().parse(holidaysJson); // đã sắp theo ngày lúc bake
+
+/** Ngày lễ trong [start, end] (bao gồm hai đầu), YYYY-MM-DD. Dữ liệu 2026–2028. */
+export function getHolidays(start: string, end: string): Holiday[] {
+  return holidays.filter((h) => h.date >= start && h.date <= end);
+}
+
+/** Ngày thuộc kỳ nghỉ Tết Nguyên đán. shortcut: chỉ 2026–2028, thêm năm vào holidays.yaml khi có lịch mới. */
+export function isTetPeriod(date: string): boolean {
+  return holidays.some((h) => h.date === date && h.kind === "tet");
+}
+
+/** Snapshot tỷ giá (fawazahmed0) dùng khi open.er-api.com lỗi. */
+export const fxFallback = z
+  .object({
+    base: z.literal("USD"),
+    asOf: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    rates: z.record(z.string(), z.number().positive()),
+  })
+  .parse(fxJson);
+
+const Image = z.object({
+  url: z.url(),
+  width: z.number().int(),
+  height: z.number().int(),
+  author: z.string().min(1),
+  license: z.string().min(1),
+  sourceUrl: z.url(),
+});
+const images = z.record(z.string(), Image).parse(imagesJson);
+
+/** Ảnh Commons hotlink kèm credit, theo id điểm đến hoặc poiId. */
+export function getImage(id: string): z.infer<typeof Image> | undefined {
+  return images[id];
 }
 
 /** Đường vòng ×1,3, 25 km/h, +10 phút gửi xe/đi bộ. */

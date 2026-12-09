@@ -1,0 +1,122 @@
+# Ngày lễ 2026–2028 → data/holidays.json (pnpm bake). Kiểm tra 2026-12-10.
+# Quy ước: năm đã có lịch chính thức thì ghi MỌI ngày của kỳ nghỉ công chức (kể cả thứ Bảy/CN nằm trong kỳ nghỉ và ngày hoán đổi);
+# năm chưa công bố thì chỉ ghi ngày lễ theo luật (Bộ luật Lao động 2019 Điều 112, bổ sung 24/11 và 27/7), chưa có nghỉ bù/hoán đổi.
+# Ngày âm lịch → dương lịch tính bằng thuật toán âm lịch Việt Nam (Hồ Ngọc Đức, UTC+7); khớp lịch chính thức 2026 (Tết 17/2, Giỗ Tổ 26/4) và 2027 (Tết 6/2).
+# kind: tet cho mọi ngày của kỳ nghỉ Tết Nguyên đán, national cho phần còn lại.
+# Nguồn luật nền: BLLĐ 2019 Điều 112 https://pbgdpl.cantho.gov.vn/quy-dinh-thoi-gian-nghi-ngay-gio-to-hung-vuong-ngay-chien-thang-304-va-ngay-quoc-te-lao-dong-theo-bo-luat-lao-dong-nam-2019
+# 24/11 từ 01/7/2026 (Nghị quyết 28/2026/QH16): https://hatinh.gov.vn/vi/bai-viet/ngay-van-hoa-viet-nam-2411-nguoi-lao-dong-duoc-nghi-lam-huong-nguyen-luong
+# 27/7 và 24/11 vào Bộ luật Lao động, hiệu lực 01/3/2027: https://moj.gov.vn/portal/tin-tuc/chi-tiet/bo-sung-2-ngay-nghi-uoc-huong-nguyen-luong-toy2w9952f.html
+
+# 2026
+- { date: "2026-01-01", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vneconomy.vn/chinh-phu-dong-y-nghi-4-ngay-dip-tet-duong-lich-2026.htm (Công văn 12729/VPCP-KGVX)
+- { date: "2026-01-02", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vneconomy.vn/chinh-phu-dong-y-nghi-4-ngay-dip-tet-duong-lich-2026.htm (hoán đổi, làm bù 10/1)
+- { date: "2026-01-03", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vneconomy.vn/chinh-phu-dong-y-nghi-4-ngay-dip-tet-duong-lich-2026.htm
+- { date: "2026-01-04", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vneconomy.vn/chinh-phu-dong-y-nghi-4-ngay-dip-tet-duong-lich-2026.htm
+- { date: "2026-02-14", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026 (Thông báo 9441/TB-BNV)
+- { date: "2026-02-15", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- { date: "2026-02-16", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- { date: "2026-02-17", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026 (mùng 1)
+- { date: "2026-02-18", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- { date: "2026-02-19", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- { date: "2026-02-20", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- { date: "2026-02-21", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- { date: "2026-02-22", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- {
+    date: "2026-04-25",
+    nameVi: Giỗ Tổ Hùng Vương,
+    nameEn: Hung Kings' Commemoration,
+    kind: national,
+  } # https://hatinh.gov.vn/vi/bai-viet/lich-nghi-le-gio-to-hung-vuong-304-15-quoc-khanh-29-nam-2026
+- {
+    date: "2026-04-26",
+    nameVi: Giỗ Tổ Hùng Vương,
+    nameEn: Hung Kings' Commemoration,
+    kind: national,
+  } # https://hatinh.gov.vn/vi/bai-viet/lich-nghi-le-gio-to-hung-vuong-304-15-quoc-khanh-29-nam-2026 (10/3 âm lịch)
+- {
+    date: "2026-04-27",
+    nameVi: Giỗ Tổ Hùng Vương,
+    nameEn: Hung Kings' Commemoration,
+    kind: national,
+  } # https://hatinh.gov.vn/vi/bai-viet/lich-nghi-le-gio-to-hung-vuong-304-15-quoc-khanh-29-nam-2026 (nghỉ bù)
+- { date: "2026-04-30", nameVi: Ngày Chiến thắng, nameEn: Reunification Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/lich-nghi-le-gio-to-hung-vuong-304-15-quoc-khanh-29-nam-2026
+- { date: "2026-05-01", nameVi: Quốc tế Lao động, nameEn: International Labour Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/lich-nghi-le-gio-to-hung-vuong-304-15-quoc-khanh-29-nam-2026
+- { date: "2026-05-02", nameVi: Quốc tế Lao động, nameEn: International Labour Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/lich-nghi-le-gio-to-hung-vuong-304-15-quoc-khanh-29-nam-2026 (cuối tuần trong kỳ nghỉ)
+- { date: "2026-05-03", nameVi: Quốc tế Lao động, nameEn: International Labour Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/lich-nghi-le-gio-to-hung-vuong-304-15-quoc-khanh-29-nam-2026 (cuối tuần trong kỳ nghỉ)
+- { date: "2026-08-29", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026 (Thông báo 9441/TB-BNV)
+- { date: "2026-08-30", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- { date: "2026-08-31", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026 (hoán đổi, làm bù 22/8)
+- { date: "2026-09-01", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- { date: "2026-09-02", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026
+- {
+    date: "2026-11-24",
+    nameVi: Ngày Văn hóa Việt Nam,
+    nameEn: Vietnamese Culture Day,
+    kind: national,
+  } # https://hatinh.gov.vn/vi/bai-viet/ngay-van-hoa-viet-nam-2411-nguoi-lao-dong-duoc-nghi-lam-huong-nguyen-luong
+
+# 2027
+- { date: "2027-01-01", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html
+- { date: "2027-01-02", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html (cuối tuần trong kỳ nghỉ)
+- { date: "2027-01-03", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html (cuối tuần trong kỳ nghỉ)
+- { date: "2027-02-04", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc (Thông báo 11483/TB-BNV, 28 tháng Chạp)
+- { date: "2027-02-05", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc
+- { date: "2027-02-06", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc (mùng 1)
+- { date: "2027-02-07", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc
+- { date: "2027-02-08", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc
+- { date: "2027-02-09", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc
+- { date: "2027-02-10", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc (mùng 5)
+- {
+    date: "2027-04-16",
+    nameVi: Giỗ Tổ Hùng Vương,
+    nameEn: Hung Kings' Commemoration,
+    kind: national,
+  } # https://www.vietnamplus.vn/to-chuc-chuoi-hoat-dong-van-hoa-nghe-thuat-dip-gio-to-hung-vuong-nam-2027-post1144218.vnp (10/3 âm lịch = 16/4); unverified: lịch nghỉ chưa công bố, chỉ ghi ngày theo luật
+- { date: "2027-04-30", nameVi: Ngày Chiến thắng, nameEn: Reunification Day, kind: national } # BLLĐ Điều 112 (URL đầu file); unverified: lịch nghỉ chưa công bố
+- { date: "2027-05-01", nameVi: Quốc tế Lao động, nameEn: International Labour Day, kind: national } # BLLĐ Điều 112 (URL đầu file); unverified: rơi vào thứ Bảy, nghỉ bù chưa công bố
+- {
+    date: "2027-07-27",
+    nameVi: Ngày Thương binh – Liệt sĩ,
+    nameEn: War Invalids and Martyrs' Day,
+    kind: national,
+  } # https://moj.gov.vn/portal/tin-tuc/chi-tiet/bo-sung-2-ngay-nghi-uoc-huong-nguyen-luong-toy2w9952f.html (hiệu lực 01/3/2027)
+- { date: "2027-09-02", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc (Thông báo 11483/TB-BNV)
+- { date: "2027-09-03", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc
+- { date: "2027-09-04", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc (cuối tuần trong kỳ nghỉ)
+- { date: "2027-09-05", nameVi: Quốc khánh, nameEn: National Day, kind: national } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc (cuối tuần trong kỳ nghỉ)
+- {
+    date: "2027-11-24",
+    nameVi: Ngày Văn hóa Việt Nam,
+    nameEn: Vietnamese Culture Day,
+    kind: national,
+  } # https://moj.gov.vn/portal/tin-tuc/chi-tiet/bo-sung-2-ngay-nghi-uoc-huong-nguyen-luong-toy2w9952f.html
+
+# 2028: chưa có lịch chính thức. Mọi dòng:
+# unverified: computed, official schedule not yet announced
+- { date: "2028-01-01", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # BLLĐ Điều 112; unverified: computed, official schedule not yet announced (thứ Bảy, nghỉ bù chưa biết)
+- { date: "2028-01-24", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # unverified: computed, official schedule not yet announced (28 tháng Chạp; giả định 2 ngày trước + 3 ngày sau)
+- { date: "2028-01-25", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # unverified: computed, official schedule not yet announced (29 tháng Chạp, tháng Chạp thiếu)
+- { date: "2028-01-26", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # unverified: computed, official schedule not yet announced (mùng 1 Mậu Thân)
+- { date: "2028-01-27", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # unverified: computed, official schedule not yet announced
+- { date: "2028-01-28", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # unverified: computed, official schedule not yet announced
+- {
+    date: "2028-04-04",
+    nameVi: Giỗ Tổ Hùng Vương,
+    nameEn: Hung Kings' Commemoration,
+    kind: national,
+  } # unverified: computed, official schedule not yet announced (10/3 âm lịch)
+- { date: "2028-04-30", nameVi: Ngày Chiến thắng, nameEn: Reunification Day, kind: national } # BLLĐ Điều 112; unverified: computed, official schedule not yet announced (Chủ nhật, nghỉ bù chưa biết)
+- { date: "2028-05-01", nameVi: Quốc tế Lao động, nameEn: International Labour Day, kind: national } # BLLĐ Điều 112; unverified: computed, official schedule not yet announced
+- {
+    date: "2028-07-27",
+    nameVi: Ngày Thương binh – Liệt sĩ,
+    nameEn: War Invalids and Martyrs' Day,
+    kind: national,
+  } # moj.gov.vn (đầu file); unverified: computed, official schedule not yet announced
+- { date: "2028-09-02", nameVi: Quốc khánh, nameEn: National Day, kind: national } # BLLĐ Điều 112; unverified: computed, official schedule not yet announced (thứ Bảy; ngày nghỉ thứ hai chưa biết)
+- {
+    date: "2028-11-24",
+    nameVi: Ngày Văn hóa Việt Nam,
+    nameEn: Vietnamese Culture Day,
+    kind: national,
+  } # moj.gov.vn (đầu file); unverified: computed, official schedule not yet announced

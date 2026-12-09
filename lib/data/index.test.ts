@@ -1,12 +1,16 @@
 import { describe, expect, it } from "vitest";
 import {
+  fxFallback,
   getClimate,
   getDestinations,
+  getHolidays,
+  getImage,
   getPoi,
   getPois,
   getTravel,
   haversineKm,
   intraCityMinutes,
+  isTetPeriod,
   resolveDestination,
 } from "./index";
 import { normalize } from "./normalize";
@@ -79,6 +83,53 @@ describe("travel", () => {
 describe("climate", () => {
   it("Da Lat rainy season is wetter than January", () => {
     expect(getClimate("da-lat", 7).rainProb).toBeGreaterThan(getClimate("da-lat", 1).rainProb);
+  });
+});
+
+describe("holidays", () => {
+  it("Tết 2027 is 4–10 Feb, kind tet", () => {
+    const tet = getHolidays("2027-02-01", "2027-02-15").filter((h) => h.kind === "tet");
+    expect(tet.map((h) => h.date)).toEqual([
+      "2027-02-04",
+      "2027-02-05",
+      "2027-02-06",
+      "2027-02-07",
+      "2027-02-08",
+      "2027-02-09",
+      "2027-02-10",
+    ]);
+  });
+  it("range is inclusive and sorted", () => {
+    const hs = getHolidays("2026-01-01", "2028-12-31");
+    expect(hs[0].date).toBe("2026-01-01");
+    expect(hs.map((h) => h.date)).toEqual(hs.map((h) => h.date).toSorted());
+    expect(getHolidays("2027-03-01", "2027-03-31")).toEqual([]);
+  });
+  it("isTetPeriod", () => {
+    expect(isTetPeriod("2027-02-06")).toBe(true);
+    expect(isTetPeriod("2027-03-06")).toBe(false);
+    expect(isTetPeriod("2027-09-02")).toBe(false); // Quốc khánh, không phải Tết
+  });
+});
+
+describe("fxFallback", () => {
+  it("USD base with plausible VND", () => {
+    expect(fxFallback.base).toBe("USD");
+    expect(fxFallback.rates.VND).toBeGreaterThan(20000);
+    expect(fxFallback.asOf).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+});
+
+describe("images", () => {
+  it("every destination has a credited, hotlinked image", () => {
+    for (const d of getDestinations()) {
+      const img = getImage(d.id);
+      expect(img?.url).toMatch(/^https:\/\/(upload|thumb)\.wikimedia\.org\/[^?]+$/);
+      expect(img?.sourceUrl).toMatch(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+      expect(img?.author).toBeTruthy();
+      expect(img?.license).toBeTruthy();
+    }
+    expect(getImage("khong-co")).toBeUndefined();
   });
 });
 
