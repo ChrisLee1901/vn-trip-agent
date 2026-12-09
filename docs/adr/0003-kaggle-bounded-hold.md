@@ -3,6 +3,7 @@
 - Trạng thái: chấp nhận
 - Ngày: 2026-12-10
 - Liên quan: CLAUDE.md luật 5 (Kaggle ToS), `kaggle/serve.ipynb` của Phase 1.
+- Tên file giữ chữ `bounded-hold` để link cũ không gãy, dù quyết định là **không** giữ cell.
 
 ## Bối cảnh
 
@@ -28,7 +29,7 @@ Chọn **D**. Chính chủ tự mở phiên tương tác và bấm Run All. Cell
 ## Hệ quả
 
 - Nếu chính chủ để tab rảnh quá lâu, Kaggle có thể cắt demo trước `DEMO_MINUTES`. Khi đó chạy lại notebook bằng tay (cold start khoảng 2 phút theo ADR 0001); notebook không tự khởi động lại.
-- `hold_until` và cell (8) "hold rồi teardown" trong plan Phase 1 được thay bằng hẹn giờ teardown cộng một cell "Stop now" để tắt tay. Spec thắng plan; cần sửa file phase cho khớp.
+- `hold_until` và cell (8) "hold rồi teardown" trong plan Phase 1 được thay bằng hẹn giờ teardown cộng một cell "Stop now" để tắt tay. Spec thắng plan; đã sửa file phase cho khớp.
 - Không dùng chạy batch (`kaggle kernels push`, Save & Run All hay commit) cho serve. Phiên batch chạy không người trông và giữ tunnel mở, nên ADR này không cho phép. Mục "thử batch" trong plan Phase 1 chỉ được dùng cho eval không mở tunnel; muốn dùng cho serve thì phải sửa ADR này.
 - Nếu đo thực tế cho thấy Kaggle tắt kernel quá sớm dù chính chủ đang mở tab, hãy ghi số đo vào runbook rồi sửa ADR. Không lặng lẽ thêm vòng giữ cell.
 - Nếu ADR sai theo hướng quá chặt, cái giá là demo có thể bị cắt giữa chừng và rơi về replay. Nếu sai theo hướng lỏng (chọn C), cái giá có thể là tài khoản Kaggle bị cảnh cáo hoặc mất quota GPU. Hướng chặt rẻ hơn.
