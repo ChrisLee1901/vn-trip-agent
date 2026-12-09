@@ -39,6 +39,7 @@ from huggingface_hub import snapshot_download
 from kaggle_secrets import UserSecretsClient
 from models import DEFAULT_MODEL, MODELS, gpu_env, llama_server_cmd
 from pyngrok import ngrok
+from pyngrok.conf import PyngrokConfig
 
 DEMO_MINUTES = int(os.environ.get("DEMO_MINUTES", "120"))  # hard stop; Stop the session yourself earlier if done
 PORT = 8080
@@ -49,6 +50,8 @@ with open("/kaggle/temp/LLM_API_KEY.key", "w") as f:  # read by llama-server via
 token = sec.get_secret("NGROK_AUTHTOKEN").strip()
 domain = sec.get_secret("NGROK_DOMAIN").strip().removeprefix("https://").removeprefix("http://").strip("/")
 
+subprocess.run(["pkill", "-f", "llama-server"])  # re-run safe: drop a server left by an earlier run of this cell
+time.sleep(3)
 gdir = f"/kaggle/temp/gguf-{DEFAULT_MODEL}"
 t0 = time.time()
 snapshot_download(repo_id=cfg["hf_repo"], allow_patterns=[cfg["gguf_glob"]], local_dir=gdir)
@@ -92,8 +95,8 @@ try:
     print(f"llama-server healthy after {int(time.time() - t0)} s")
     try:
         ngrok.kill()
-        ngrok.set_auth_token(token)
-        ngrok.connect(PORT, "http", domain=domain)
+        # token goes to the agent via config, not to ngrok.yml (persisting it fails on a re-run: "already set")
+        ngrok.connect(PORT, "http", domain=domain, pyngrok_config=PyngrokConfig(auth_token=token))
     except Exception as e:
         # pyngrok puts the authtoken in its exception text: report only the type and the ERR_NGROK code
         msg = str(e).replace(token, "***").replace(domain, "***")
