@@ -99,7 +99,11 @@ for key, cfg in MODELS.items():
     finally:
         if srv:
             srv.terminate()  # the bench stops its own server; nothing here keeps the notebook alive
-            srv.wait(timeout=60)
+            try:
+                srv.wait(timeout=60)
+            except subprocess.TimeoutExpired:  # must not escape: the results dump below would be skipped
+                srv.kill()
+                srv.wait()
         shutil.rmtree(gdir, ignore_errors=True)  # keep disk flat across models
     print(key, {k: v for k, v in r.items() if k not in ("llama_bench", "cases")}, r.get("cases", {}).get("pass_pow_k"))
     json.dump(results, open("bench_results.json", "w"), indent=2, ensure_ascii=False)

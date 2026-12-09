@@ -53,6 +53,13 @@ def test_gpu_env_used_for_bench_and_server():
     assert run.count("ENV | gpu_env(cfg)") == 2
 
 
+def test_server_stop_kills_on_timeout_and_still_dumps():
+    run = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [2]"))
+    stop = run[run.index("finally:"):]
+    assert "srv.terminate()" in stop and "srv.wait(timeout=60)" in stop
+    assert stop.index("except subprocess.TimeoutExpired:") < stop.index("srv.kill()") < stop.index("json.dump(results")
+
+
 def test_downloads_from_hf_not_datasets():
     run = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [2]"))
     assert "snapshot_download(" in run and "/kaggle/temp/gguf-" in run and "shutil.rmtree" in run

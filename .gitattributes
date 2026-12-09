@@ -1,0 +1,2 @@
+# LF everywhere so biome format passes on Windows checkouts too (core.autocrlf=true would write CRLF)
+* text=auto eol=lf

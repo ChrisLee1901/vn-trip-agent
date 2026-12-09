@@ -77,3 +77,4 @@ uv run --project kaggle python kaggle/build_notebooks.py   # sinh lại serve.ip
 - `kaggle/serve.ipynb` được sinh từ `kaggle/src/*.py` bằng `build_notebooks.py`. Sửa source rồi sinh lại, đừng sửa notebook tay (test sync sẽ fail).
 - Dataset private: `llamacpp-sm75-bin` (tái dùng từ dự án luật lao động) và một dataset GGUF cho mỗi model. Model đang dùng ghi ở `docs/adr/0001-model-choice.md`.
 - Runbook bật và tắt: `docs/runbook-kaggle.md`. Xong demo phải **Stop session**.
+- `serve.ipynb` không giữ cell chạy: server và ngrok chạy nền, `threading.Timer` tắt sau `DEMO_MINUTES` (≤ 120), không heartbeat, không tự khởi động lại (`docs/adr/0003-kaggle-bounded-hold.md`).
