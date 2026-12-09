@@ -1,5 +1,5 @@
 // Throwaway spike (Task 0.3): AI SDK 7 <-> llama-server over ngrok. No imports from lib/.
-// Usage: tsx spikes/stream-tools.ts <stream|enum|prepare-step> [--runs N]
+// Usage: tsx spikes/stream-tools.ts <stream|enum|long|prepare-step> [--runs N]
 import { mkdirSync, writeFileSync } from "node:fs";
 import { createOpenAICompatible } from "@ai-sdk/openai-compatible";
 import { isStepCount, ToolLoopAgent, type ToolSet, tool } from "ai";
@@ -11,9 +11,17 @@ const runsArg = args.indexOf("--runs");
 const runs = runsArg >= 0 ? Number(args[runsArg + 1]) : mode === "enum" ? 10 : 5;
 
 // llama-server serves /v1/chat/completions and the SDK appends /chat/completions, so baseURL needs /v1.
-const rawBase = process.env.LLM_BASE_URL;
-if (!rawBase) throw new Error("LLM_BASE_URL is required, e.g. https://xxx.ngrok-free.app");
-const baseURL = `${rawBase.replace(/\/+$/, "").replace(/\/v1$/, "")}/v1`;
+const origin = (process.env.LLM_BASE_URL ?? "").trim().replace(/\/+$/, "").replace(/\/v1$/, "");
+const okOrigin =
+  /^https:\/\/[a-z0-9-]+\.ngrok-free\.(app|dev)$/.test(origin) ||
+  (process.env.ALLOW_LOCAL_LLM === "1" && /^http:\/\/127\.0\.0\.1:\d+$/.test(origin));
+if (!okOrigin) {
+  console.error(
+    "LLM_BASE_URL must be https://<name>.ngrok-free.(app|dev) (or http://127.0.0.1:<port> with ALLOW_LOCAL_LLM=1); refusing to send LLM_API_KEY elsewhere",
+  );
+  process.exit(1);
+}
+const baseURL = `${origin}/v1`;
 const MODEL = process.env.LLM_MODEL ?? "qwen36-35b-a3b"; // llama-server ignores it
 
 type ToolAcc = {
@@ -263,36 +271,45 @@ if (mode === "stream") {
     "Đây là id người dùng yêu cầu, không được đổi hay thay bằng id khác.";
   const variants = { withEnum: z.enum(ids as [string, ...string[]]), noEnum: z.string() };
   const out: Record<string, Out[]> = { withEnum: [], noEnum: [] };
-  for (const [name, schema] of Object.entries(variants)) {
-    for (let i = 1; i <= runs; i++) {
-      const o = await runOnce({ submit_draft: draftTool(schema) }, prompt, 1, { print: false });
-      const emitted = o.http
-        .flatMap((h: any) => h.rawToolCalls)
-        .map((c: any) => {
-          try {
-            return JSON.parse(c.args).poiId as string;
-          } catch {
-            return `<unparsable:${short(c.args)}>`;
-          }
-        });
-      const o2 = {
-        run: i,
-        emitted,
-        outsideEnum: emitted.some((e: string) => !ids.includes(e)),
-        sdkRejected: o.invalid > 0 || o.toolErrors > 0,
-        executed: o.executed,
-        totalMs: o.totalMs,
-        error: o.error,
-      };
+  const one = async (schema: z.ZodType) => {
+    const o = await runOnce({ submit_draft: draftTool(schema) }, prompt, 1, { print: false });
+    const emitted = o.http
+      .flatMap((h: any) => h.rawToolCalls)
+      .map((c: any) => {
+        try {
+          return JSON.parse(c.args).poiId as string;
+        } catch {
+          return `<unparsable:${short(c.args)}>`;
+        }
+      });
+    return {
+      emitted,
+      noToolCall: emitted.length === 0,
+      outsideEnum: emitted.some((e: string) => !ids.includes(e)),
+      sdkRejected: o.invalid > 0 || o.toolErrors > 0,
+      executed: o.executed,
+      totalMs: o.totalMs,
+      error: o.error,
+    };
+  };
+  await one(variants.withEnum); // warm-up (prompt cache / tunnel), discarded
+  for (let i = 1; i <= runs; i++) {
+    // interleaved so drift in server load hits both variants equally
+    for (const [name, schema] of Object.entries(variants)) {
+      const o2 = { run: i, ...(await one(schema)) };
       out[name].push(o2);
       console.log(
-        `${name} #${i}: emitted=${JSON.stringify(emitted)} outside=${o2.outsideEnum} sdkRejected=${o2.sdkRejected} ${o2.totalMs}ms`,
+        `${name} #${i}: emitted=${JSON.stringify(o2.emitted)} outside=${o2.outsideEnum} sdkRejected=${o2.sdkRejected} ${o2.totalMs}ms`,
       );
     }
   }
   const w = out.withEnum;
   const summary = {
     runs,
+    noToolCall: {
+      withEnum: w.filter((r) => r.noToolCall).length,
+      noEnum: out.noEnum.filter((r) => r.noToolCall).length,
+    },
     leakCount_modelEmittedOutsideEnum: w.filter((r) => r.outsideEnum).length,
     leakCount_executedOutsideEnum: w.filter((r) => r.outsideEnum && r.executed > 0).length,
     sdkRejectedCount: w.filter((r) => r.sdkRejected).length,
@@ -353,7 +370,51 @@ if (mode === "stream") {
   };
   console.log("\nFINDING", JSON.stringify(finding, null, 2));
   save("prepare-step", finding);
+} else if (mode === "long") {
+  // One plain-text stream, no tools, to see whether ngrok/llama-server cut a 2-3 min response.
+  const t0 = performance.now();
+  const r: Out = { chunks: 0, sawDone: false, cut: false, maxGapMs: 0, error: null };
+  let last = t0;
+  try {
+    const res = await fetch(`${baseURL}/chat/completions`, {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        authorization: `Bearer ${process.env.LLM_API_KEY ?? ""}`,
+        "ngrok-skip-browser-warning": "true",
+      },
+      body: JSON.stringify({
+        model: MODEL,
+        stream: true,
+        max_tokens: 9000,
+        messages: [
+          {
+            role: "user",
+            content:
+              "Viết một bài rất dài, chi tiết (khoảng 6000 từ) bằng tiếng Việt về lịch sử và văn hóa phố cổ Hội An, chia nhiều phần, không tóm tắt.",
+          },
+        ],
+      }),
+    });
+    r.status = res.status;
+    const dec = new TextDecoder();
+    // @ts-expect-error async iteration of web streams works in Node
+    for await (const chunk of res.body) {
+      const now = performance.now();
+      r.maxGapMs = Math.max(r.maxGapMs, Math.round(now - last));
+      last = now;
+      r.chunks++;
+      if (dec.decode(chunk, { stream: true }).includes("[DONE]")) r.sawDone = true;
+    }
+  } catch (e) {
+    r.cut = true;
+    r.error = short(String(e).replaceAll(process.env.LLM_API_KEY || "\u0000", "***"));
+  }
+  r.durationS = Math.round((performance.now() - t0) / 100) / 10;
+  r.cut = r.cut || !r.sawDone;
+  console.log("SUMMARY", JSON.stringify(r, null, 2));
+  save("long", r);
 } else {
-  console.error("usage: tsx spikes/stream-tools.ts <stream|enum|prepare-step> [--runs N]");
+  console.error("usage: tsx spikes/stream-tools.ts <stream|enum|long|prepare-step> [--runs N]");
   process.exit(1);
 }

@@ -24,7 +24,22 @@ createServer((req, res) => {
             ? "search_places"
             : names.find((n) => n.startsWith("submit")),
         ];
-    const name = plan[done];
+    const name = j.tools ? plan[done] : null;
+    if (!j.tools) {
+      res.writeHead(200, { "content-type": "text/event-stream" });
+      for (let i = 0; i < Number(process.env.STUB_CHUNKS ?? 40); i++) {
+        res.write(
+          sse({
+            id: "c1",
+            object: "chat.completion.chunk",
+            model: "stub",
+            choices: [{ index: 0, delta: { content: "Hội An " } }],
+          }),
+        );
+        await sleep(Number(process.env.STUB_CHUNK_MS ?? 50));
+      }
+      return res.end("data: [DONE]\n\n");
+    }
     res.writeHead(200, { "content-type": "text/event-stream" });
     const base = { id: "c1", object: "chat.completion.chunk", model: "stub" };
     res.write(sse({ ...base, choices: [{ index: 0, delta: { role: "assistant" } }] }));

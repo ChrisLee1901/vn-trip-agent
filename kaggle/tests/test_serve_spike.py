@@ -39,3 +39,11 @@ def test_no_secret_printing():
     for line in code.splitlines():
         if "print(" in line:
             assert "token" not in line and "get_secret" not in line
+
+
+def test_tunnel_url_not_printed():
+    code = "\n".join(_src(c) for c in _nb()["cells"] if c["cell_type"] == "code")
+    assert 'print("tunnel up")' in code
+    for line in code.splitlines():
+        if "print(" in line:
+            assert "domain" not in line
