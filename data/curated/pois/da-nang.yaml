@@ -9,18 +9,19 @@ pois:
     nameEn: Sun World Ba Na Hills (Golden Bridge)
     category: sight
     durationMin: 360
-    priceVnd: 900000
+    priceVnd: 1000000
     open: "08:00"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # estimated: 900.000đ = vé vào cổng người lớn theo trang bán vé bên thứ ba 2026 (sunparadiseland: 650.000–1.300.000đ tuỳ loại); cáp treo chạy ~08:00–22:00 (mia.vn), dùng 08:00–17:00 cho chuyến ngày.
+    # verified: giá niêm yết 1.000.000đ/vé cáp treo (Giáo dục Việt Nam 08/07/2026; trước đây dùng 900.000đ từ trang bán vé).
+    # estimated: cáp treo chạy ~08:00–22:00 (mia.vn), dùng 08:00–17:00 cho chuyến ngày; bài báo không ghi giờ.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/ba-na-hills-and-the-golden-bridge-tickets-cable-car-and-what-is-actually-included",
+        url: "https://giaoduc.net.vn/ba-na-lan-dau-tien-tung-uu-dai-khung-danh-rieng-cho-gioi-tre-post261218.gd",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © giaoduc.net.vn",
       }
   - slug: ngu-hanh-son
     osm: relation/8552348

@@ -192,7 +192,7 @@
     "lat": 20.25048,
     "lon": 105.92334,
     "durationMin": 45,
-    "priceVnd": 20000,
+    "priceVnd": 100000,
     "open": "07:00",
     "close": "17:00",
     "closedWeekdays": [],
@@ -200,9 +200,9 @@
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+      "url": "https://dulichninhbinh.com.vn/en/item/1801",
       "checkedAt": "2026-12",
-      "license": "CC BY-SA 4.0"
+      "license": "facts cited; © dulichninhbinh.com.vn"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
   },
@@ -284,7 +284,7 @@
     "lat": 20.38582,
     "lon": 105.85645,
     "durationMin": 120,
-    "priceVnd": 30000,
+    "priceVnd": 100000,
     "open": "07:00",
     "close": "17:00",
     "closedWeekdays": [],
@@ -292,9 +292,9 @@
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/van-long-wetland-nature-reserve",
+      "url": "https://dulichninhbinh.com.vn/en/item/1801",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamairlines.com"
+      "license": "facts cited; © dulichninhbinh.com.vn"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
   },

@@ -129,12 +129,13 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # estimated: giá ~150.000đ/lượt (3–4/2026); giờ theo cáp treo Nữ Hoàng cùng khu Sun World (mở chiều–tối), 15:00–22:00.
+    # verified: giá 150.000đ/người (VTC News 12/03/2026, mở lại từ 13/3/2026).
+    # estimated: giờ theo cáp treo Nữ Hoàng cùng khu Sun World (mở chiều–tối), 15:00–22:00; bài báo không ghi giờ.
     provenance:
       {
-        url: "https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/ve-sun-world-ha-long-2026-gia-ve-combo-cach-mua-tiet-kiem-18963",
+        url: "https://vtcnews.vn/cong-vien-rong-sun-world-ha-long-mo-cua-tro-lai-gia-ve-chi-150-000-dong-ar1007257.html",
         checkedAt: "2026-12",
-        license: "facts cited; © sunparadiseland.com",
+        license: "facts cited; © vtcnews.vn",
       }
   - slug: bai-chay
     osm: relation/19465353

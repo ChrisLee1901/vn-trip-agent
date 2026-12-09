@@ -14,7 +14,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # estimated: cáp treo khứ hồi 850.000đ (sunparadiseland 09/2026) + tàu leo núi ~150.000đ = 1.000.000đ; các trang khác 700.000–900.000đ. Chuyến xuống cuối ~16:00–17:00; giờ mở 07:30 theo cẩm nang.
+    # estimated: cáp treo khứ hồi 850.000đ (trang dưới, đăng 10/03/2026, đã đọc toàn trang; tàu Mường Hoa 200.000đ tính riêng, không gộp) + tàu leo núi lên đỉnh ~150.000đ = 1.000.000đ; các trang khác 700.000–900.000đ. Chưa có báo nào ghi giá cáp lẻ (Giáo dục 09/07/2026 chỉ ghi combo cáp + buffet 1.100.000đ). Chuyến xuống cuối ~16:00–17:00; giờ mở 07:30 theo cẩm nang.
     provenance:
       {
         url: "https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/gia-ve-cap-treo-fansipan-2026-moi-nhat-cap-nhat-chi-tiet-cho-du-khach-17572",

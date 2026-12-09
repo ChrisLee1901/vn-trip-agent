@@ -28,18 +28,19 @@ pois:
     nameEn: Bao Dai Summer Palace (Palace III)
     category: culture
     durationMin: 60
-    priceVnd: 30000
+    priceVnd: 60000
     open: "07:00"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # estimated: giá 30.000đ + giờ từ bài vietnambooking 08/2023 (trang khác ghi 40.000đ); giờ đóng 17:00 theo tag OSM; chưa có thông báo chính thức.
+    # verified: vé tham quan Dinh III 60.000đ/người lớn (Tiền Phong 14/07/2026; mức 30.000đ cũ từ vietnambooking 08/2023, bỏ).
+    # estimated: giờ mở 07:00 theo vietnambooking 08/2023, đóng 17:00 theo tag OSM; bài báo không ghi giờ.
     provenance:
       {
-        url: "https://www.vietnambooking.com/du-lich/blog-du-lich/dinh-3-da-lat.html",
+        url: "https://tienphong.vn/gioi-tre-ru-nhau-di-da-lat-lam-vua-chua-post1858935.tpo",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnambooking.com",
+        license: "facts cited; © tienphong.vn",
       }
   - slug: thien-vien-truc-lam
     osm: way/1356287796

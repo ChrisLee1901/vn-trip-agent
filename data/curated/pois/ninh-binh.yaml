@@ -110,7 +110,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # estimated: giá 250.000đ từ 1/4/2026 (nguồn dưới; Wikivoyage 01/2026 ghi 150.000đ); giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng (Vietnam Airlines).
+    # verified: giá 250.000đ từ 1/4/2026 (Báo Văn Hóa 31/03/2026, đã đọc toàn trang; mức cũ 150.000đ khớp bảng giá Sở Du lịch 2025).
+    # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng (Vietnam Airlines); bài báo không ghi giờ.
     provenance:
       {
         url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
@@ -162,18 +163,19 @@ pois:
     nameEn: Khe Coc Island
     category: sight
     durationMin: 45
-    priceVnd: 20000
+    priceVnd: 100000
     open: "07:00"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # estimated: giá 20.000đ theo Wikivoyage (sửa 2025-04); giờ 07:00–17:00 như Cố đô Hoa Lư cùng vùng (Vietnam Airlines, MoMo).
+    # verified: 100.000đ/người lớn theo bảng giá 2025 của Sở Du lịch Ninh Bình (cập nhật 04/03/2025; Wikivoyage ghi 20.000đ, bỏ).
+    # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư cùng vùng (Vietnam Airlines, MoMo); bảng giá không ghi giờ.
     provenance:
       {
-        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        url: "https://dulichninhbinh.com.vn/en/item/1801",
         checkedAt: "2026-12",
-        license: "CC BY-SA 4.0",
+        license: "facts cited; © dulichninhbinh.com.vn",
       }
   - slug: nha-tho-phat-diem
     wikidata: Q782099
@@ -239,18 +241,19 @@ pois:
     nameEn: Van Long Nature Reserve
     category: nature
     durationMin: 120
-    priceVnd: 30000
+    priceVnd: 100000
     open: "07:00"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # estimated: vé vào 30.000đ/người lớn theo cẩm nang Vietnam Airlines (thuyền tính riêng; trang khác ghi ~20.000đ); giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng.
+    # verified: vé vào 100.000đ/người theo bảng giá 2025 của Sở Du lịch Ninh Bình (cập nhật 04/03/2025; bảng không nói có gồm thuyền; cẩm nang Vietnam Airlines ghi 30.000đ, bỏ).
+    # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng; bảng giá không ghi giờ.
     provenance:
       {
-        url: "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/van-long-wetland-nature-reserve",
+        url: "https://dulichninhbinh.com.vn/en/item/1801",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamairlines.com",
+        license: "facts cited; © dulichninhbinh.com.vn",
       }
   - slug: den-vua-dinh-tien-hoang
     osm: way/772041809

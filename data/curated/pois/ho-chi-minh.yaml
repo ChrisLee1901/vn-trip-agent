@@ -308,7 +308,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # estimated: giá 61.000đ/ổ là giá gian hàng Huỳnh Hoa tại Lễ hội bánh mì (Tuổi Trẻ 04/2026), không phải bảng giá tại tiệm; giờ theo tag OSM (Mo-Su 11:00-21:00).
+    # estimated: giá 61.000đ/ổ là giá gian hàng Huỳnh Hoa tại Lễ hội bánh mì (Tuổi Trẻ 04/2026), không phải bảng giá tại tiệm (đã đọc toàn bài: "đồng giá 61.000 đồng/ổ bánh mì truyền thống"); chưa thấy báo 2025–2026 ghi giá tại tiệm (cẩm nang ghi 35.000–78.000đ tuỳ loại); giờ theo tag OSM (Mo-Su 11:00-21:00).
     provenance:
       {
         url: "https://tuoitre.vn/khach-un-un-do-ve-le-hoi-banh-mi-viet-nam-doanh-nghiep-nao-cung-ban-ra-ca-ngan-o-20260424214604555.htm",

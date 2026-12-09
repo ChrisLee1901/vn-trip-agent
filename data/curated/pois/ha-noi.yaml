@@ -3,7 +3,7 @@
 # - priceVnd: vé 1 người lớn, mức cho khách quốc tế nếu có phân biệt; quán ăn = cận trên 1 suất/món chính.
 # - open/close: khung giờ khách vào được; giờ nghỉ trưa không mô hình hoá (ghi chú ở comment).
 # - durationMin, indoor, closedTet: đánh giá của người tuyển, không lấy từ nguồn.
-# - provenance.url: trang đã đọc để lấy giá + giờ. Dòng `# estimated:` = số liệu ước lượng (lấy từ điểm/quán tương đương hoặc chuẩn theo loại, ghi rõ căn cứ), không phải số chính thức của POI đó; cần chủ dự án kiểm lại.
+# - provenance.url: trang đã đọc để lấy giá + giờ. Dòng `# estimated:` = số liệu ước lượng (lấy từ điểm/quán tương đương hoặc chuẩn theo loại, ghi rõ căn cứ), không phải số chính thức của POI đó; cần chủ dự án kiểm lại. Dòng `# verified: <báo, ngày>` = đã đối chiếu với báo/cổng du lịch tỉnh ghi chính số của POI.
 wikivoyage: Hanoi
 radiusKm: 15
 pois:
@@ -128,12 +128,12 @@ pois:
     closedWeekdays: [1]
     closedTet: true
     indoor: true
-    # estimated: 40.000đ (2026), thứ Ba–CN 08:30–17:30, nghỉ thứ Hai (vietnamtourism.com, khớp nguồn dưới); closedTet theo vietnamtourism.com (nghỉ dịp Tết), báo chí các năm trước ghi có hoạt động mùng 4–5.
+    # verified: Báo Lâm Đồng 05/11/2025 (40.000đ, 08:30–17:30 thứ Ba–CN). closedTet theo vietnamtourism.com (nghỉ dịp Tết).
     provenance:
       {
-        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        url: "https://baolamdong.vn/bao-tang-dan-toc-hoc-chuyen-du-hanh-van-hoa-giua-long-ha-noi-400534.html",
         checkedAt: "2026-12",
-        license: "facts cited; © junglebosstours.com",
+        license: "facts cited; © baolamdong.vn",
       }
   - slug: bao-tang-phu-nu
     osm: way/704147278
@@ -319,16 +319,16 @@ pois:
     nameEn: Pho Gia Truyen (Bat Dan)
     category: food
     durationMin: 30
-    priceVnd: 90000
+    priceVnd: 60000
     open: "06:00"
     close: "10:00"
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # estimated: giá 90.000đ từ một bài báo (Foody cũ ghi 50.000đ, bảng cafef 04/2026 ghi 35.000–40.000đ: mâu thuẫn); giờ ca sáng theo Michelin (06:00–10:00, ca tối 18:00–20:30 không dùng).
+    # verified: VietNamNet 13/08/2024: 50.000–60.000đ/bát (cận trên), mở 06:00–10:00 và 18:00–22:30 (dùng ca sáng, khớp Michelin). Bài 2024, chưa thấy báo 2025–2026 ghi giá; mức 90.000đ cũ không có nguồn (bỏ). Quán nghỉ ~1 tháng hè và dịp Tết (Viet Nam News 01/08/2026).
     provenance:
       {
-        url: "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
+        url: "https://vietnamnet.vn/pho-ha-noi-la-di-san-quoc-gia-quan-nao-dong-nghet-khach-xep-hang-lay-so-2311353.html",
         checkedAt: "2026-12",
-        license: "facts cited; © Michelin Guide",
+        license: "facts cited; © vietnamnet.vn",
       }

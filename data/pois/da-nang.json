@@ -8,7 +8,7 @@
     "lat": 15.99586,
     "lon": 107.98907,
     "durationMin": 360,
-    "priceVnd": 900000,
+    "priceVnd": 1000000,
     "open": "08:00",
     "close": "17:00",
     "closedWeekdays": [],
@@ -16,9 +16,9 @@
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/ba-na-hills-and-the-golden-bridge-tickets-cable-car-and-what-is-actually-included",
+      "url": "https://giaoduc.net.vn/ba-na-lan-dau-tien-tung-uu-dai-khung-danh-rieng-cho-gioi-tre-post261218.gd",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © giaoduc.net.vn"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
   },

@@ -161,9 +161,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "url": "https://baolamdong.vn/bao-tang-dan-toc-hoc-chuyen-du-hanh-van-hoa-giua-long-ha-noi-400534.html",
       "checkedAt": "2026-12",
-      "license": "facts cited; © junglebosstours.com"
+      "license": "facts cited; © baolamdong.vn"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
   },
@@ -414,7 +414,7 @@
     "lat": 21.03364,
     "lon": 105.84638,
     "durationMin": 30,
-    "priceVnd": 90000,
+    "priceVnd": 60000,
     "open": "06:00",
     "close": "10:00",
     "closedWeekdays": [],
@@ -422,9 +422,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
+      "url": "https://vietnamnet.vn/pho-ha-noi-la-di-san-quoc-gia-quan-nao-dong-nghet-khach-xep-hang-lay-so-2311353.html",
       "checkedAt": "2026-12",
-      "license": "facts cited; © Michelin Guide"
+      "license": "facts cited; © vietnamnet.vn"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
   }
