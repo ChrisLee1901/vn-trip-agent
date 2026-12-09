@@ -33,7 +33,7 @@ const call = (path: string, ms: number, body?: unknown) =>
 const chatBase = { model, chat_template_kwargs: { enable_thinking: false } };
 
 // Streams a chat completion; returns text, TTFT (s), chunk rate, and whether it ended with [DONE].
-async function stream(messages: unknown[], ms: number, maxTokens: number) {
+async function stream(messages: unknown[], ms: number, maxTokens: number, stopAfter = 0) {
   const t0 = Date.now();
   const res = await call("/v1/chat/completions", ms, {
     ...chatBase,
@@ -46,6 +46,7 @@ async function stream(messages: unknown[], ms: number, maxTokens: number) {
   let ttft = 0;
   let chunks = 0;
   let done = false;
+  let stopped = false;
   let buf = "";
   const dec = new TextDecoder();
   try {
@@ -66,6 +67,10 @@ async function stream(messages: unknown[], ms: number, maxTokens: number) {
           }
         }
       }
+      if (stopAfter && Date.now() - t0 >= stopAfter * 1000) {
+        stopped = true;
+        break;
+      }
     }
   } catch (e) {
     return {
@@ -73,12 +78,13 @@ async function stream(messages: unknown[], ms: number, maxTokens: number) {
       ttft,
       tps: 0,
       done,
+      stopped,
       error: (e as Error).message,
       secs: (Date.now() - t0) / 1000,
     };
   }
   const secs = (Date.now() - t0) / 1000;
-  return { text, ttft, tps: chunks / Math.max(secs - ttft, 0.001), done, error: "", secs };
+  return { text, ttft, tps: chunks / Math.max(secs - ttft, 0.001), done, stopped, error: "", secs };
 }
 
 if (process.argv.includes("--long")) {
@@ -91,13 +97,14 @@ if (process.argv.includes("--long")) {
     ],
     300_000,
     32768,
+    240,
   ).catch((e: Error) => fail(e.message));
-  const cut = !r.done;
+  // stopped = still streaming at 240 s (healthy); otherwise it ended early or was cut
+  const why = r.error ? `cut (${r.error})` : "ended early";
   console.log(
-    `${r.secs >= 240 && !cut ? "PASS" : "FAIL"} long: ${r.secs.toFixed(0)}s, ${r.text.length} chars, ` +
-      `${cut ? `cut (${r.error || "no [DONE]"})` : "not cut"}`,
+    `${r.stopped ? "PASS" : "FAIL"} long: ${r.secs.toFixed(0)}s, ${r.text.length} chars, ${r.stopped ? "not cut" : why}`,
   );
-  process.exit(r.secs >= 240 && !cut ? 0 : 1);
+  process.exit(r.stopped ? 0 : 1);
 }
 
 const checks: [string, () => Promise<string>][] = [
@@ -113,6 +120,7 @@ const checks: [string, () => Promise<string>][] = [
     "models",
     async () => {
       const r = await call("/v1/models", 30_000);
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
       const j = (await r.json()) as { data?: { id: string }[] };
       if (!j.data?.some((m) => m.id === model)) throw new Error(`model "${model}" not listed`);
       return model;
@@ -154,6 +162,7 @@ const checks: [string, () => Promise<string>][] = [
         tool_choice: "auto",
         max_tokens: 200,
       });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const j = (await res.json()) as {
         choices?: { message?: { tool_calls?: { function?: { name?: string } }[] } }[];
       };
