@@ -92,11 +92,11 @@ if (process.argv.includes("--long")) {
     [
       {
         role: "user",
-        content: "Viết một bài văn dài thật dài về du lịch Việt Nam, không dừng lại.",
+        content: "Đếm từ 1 đến 20000, mỗi số một dòng, không bình luận, không dừng lại.",
       },
     ],
     300_000,
-    32768,
+    60000, // 20000 lines need ~80k tokens, so the 65536 context, not max_tokens, is the cap
     240,
   ).catch((e: Error) => fail(e.message));
   // stopped = still streaming at 240 s (healthy); otherwise it ended early or was cut
