@@ -27,7 +27,7 @@ for exe in glob.glob(f"{DEST}/**/llama-*", recursive=True):
         os.chmod(exe, 0o755)
 BIN_DIR = os.path.dirname(glob.glob(f"{DEST}/**/llama-server", recursive=True)[0])
 os.environ["LD_LIBRARY_PATH"] = f"{BIN_DIR}:" + os.environ.get("LD_LIBRARY_PATH", "")
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "huggingface_hub", "pyngrok"], check=True)
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "huggingface_hub", "pyngrok==7.2.3"], check=True)
 print("bin dir:", BIN_DIR)
 """
 

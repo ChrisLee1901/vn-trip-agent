@@ -47,3 +47,9 @@ def test_tunnel_url_not_printed():
     for line in code.splitlines():
         if "print(" in line:
             assert "domain" not in line
+
+
+def test_pyngrok_pinned():
+    # unpinned pyngrok pulled a newer ngrok agent that rejects connect(domain=...) (error 103)
+    setup = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [1]"))
+    assert '"pyngrok==7.2.3"' in setup
