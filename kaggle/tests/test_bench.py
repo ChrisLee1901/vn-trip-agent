@@ -52,3 +52,13 @@ def test_bench_cases_file():
         assert {t["function"]["name"] for t in c["tools"]} == tools
         props = next(t for t in c["tools"] if t["function"]["name"] == c["expect_tool"])["function"]["parameters"]["properties"]
         assert set(c["required_args"]) <= set(props)
+
+
+def test_submit_cases_have_places_and_weather_in_history():
+    # submit_itinerary is only the right next call once both places and weather are known
+    cases = [json.loads(x) for x in (Path(__file__).parents[1] / "bench_cases.jsonl").read_text(encoding="utf-8").splitlines()]
+    submit = [c for c in cases if c["expect_tool"] == "submit_itinerary"]
+    assert submit
+    for c in submit:
+        called = {t["function"]["name"] for m in c["messages"] for t in m.get("tool_calls", [])}
+        assert {"search_places", "get_weather"} <= called, c["id"]

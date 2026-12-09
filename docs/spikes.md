@@ -22,7 +22,7 @@ ENUM_MODE=full
 - Cả 5 lượt đủ 3 lần gọi tool, 0 bị cắt, 0 lỗi, 0 bất thường trong SSE thô (index, id, name đúng; không có `function.name: null`).
 - TTFT trung bình 732 ms (lượt 1 nguội 1692 ms, các lượt còn lại 481 đến 507 ms). Tổng trung bình 4961 ms (tối đa 6222 ms).
 - Tool call xuất hiện ở khoảng 0,85 / 2,0 / 3,2 giây. Mỗi HTTP step có byte đầu sau 76 đến 250 ms (lượt 1 bước đầu 899 ms).
-- Chế độ `long` (stream văn bản thuần, không tool): 118,9 s, 6821 chunk, có `[DONE]`, không bị cắt, khoảng lặng lớn nhất 904 ms, HTTP 200. Vậy ngrok không cắt stream khoảng 2 phút. Lưu ý: mục tiêu là 2 đến 3 phút, ta chỉ thử khoảng 2 phút.
+- Chế độ `long` (stream văn bản thuần, không tool): 118,9 s, 6821 chunk, có `[DONE]`, không bị cắt, khoảng lặng lớn nhất 904 ms, HTTP 200. Vậy ngrok không cắt stream khoảng 2 phút. Lưu ý: mục tiêu là 2 đến 3 phút, ta chỉ thử khoảng 2 phút. Giới hạn 119 s này còn mở: Phase 1 (Task 1.2 Step 2, `pnpm smoke:llm -- --long`) phải thử lại stream tới 240 s (mốc dừng của agent) trước khi coi ngrok là an toàn cho lượt dài.
 
 => `STREAM_TOOLS=true`.
 

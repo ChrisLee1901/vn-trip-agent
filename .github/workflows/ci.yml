@@ -24,11 +24,20 @@ jobs:
         env:
           CI: "1"
 
+  kaggle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.11"
+      - run: uv run --locked --project kaggle pytest kaggle/tests -q
+
   ci-ok:
-    needs: [web]
+    needs: [web, kaggle]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Require all jobs to succeed
         run: |
-          [ "${{ join(needs.*.result, ' ') }}" = "success" ] || exit 1
+          for r in ${{ join(needs.*.result, ' ') }}; do [ "$r" = success ] || exit 1; done
