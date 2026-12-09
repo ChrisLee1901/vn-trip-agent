@@ -33,13 +33,20 @@ const call = (path: string, ms: number, body?: unknown) =>
 const chatBase = { model, chat_template_kwargs: { enable_thinking: false } };
 
 // Streams a chat completion; returns text, TTFT (s), chunk rate, and whether it ended with [DONE].
-async function stream(messages: unknown[], ms: number, maxTokens: number, stopAfter = 0) {
+async function stream(
+  messages: unknown[],
+  ms: number,
+  maxTokens: number,
+  stopAfter = 0,
+  extra = {},
+) {
   const t0 = Date.now();
   const res = await call("/v1/chat/completions", ms, {
     ...chatBase,
     messages,
     stream: true,
     max_tokens: maxTokens,
+    ...extra,
   });
   if (!res.ok || !res.body) throw new Error(`HTTP ${res.status}`);
   let text = "";
@@ -98,12 +105,14 @@ if (process.argv.includes("--long")) {
     300_000,
     60000, // 20000 lines need ~80k tokens, so the 65536 context, not max_tokens, is the cap
     240,
+    { ignore_eos: true },
   ).catch((e: Error) => fail(e.message));
   // stopped = still streaming at 240 s (healthy); otherwise it ended early or was cut
   const why = r.error ? `cut (${r.error})` : "ended early";
   console.log(
     `${r.stopped ? "PASS" : "FAIL"} long: ${r.secs.toFixed(0)}s, ${r.text.length} chars, ${r.stopped ? "not cut" : why}`,
   );
+  if (!r.stopped) console.log(`model sent: ${JSON.stringify(r.text.slice(0, 200))}`);
   process.exit(r.stopped ? 0 : 1);
 }
 
