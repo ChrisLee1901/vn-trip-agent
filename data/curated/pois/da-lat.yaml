@@ -242,18 +242,18 @@ pois:
     nameEn: Lam Dong Museum
     category: culture
     durationMin: 60
-    priceVnd: 0
+    priceVnd: 10000
     open: "07:30"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: giờ theo tag OSM (07:15-11:30, 13:30-17:00); một trang du lịch ghi miễn phí nhưng chưa rõ, cần kiểm.
+    # 10.000đ/người lớn; 07:30–11:30, 13:30–17:00 mọi ngày (vinwonders.com 07/2025). mia.vn 12/2023 cùng giá, mở 07:15. Trước đây ghi 0đ không có nguồn.
     provenance:
       {
-        url: "https://www.openstreetmap.org/node/1152350875",
+        url: "https://vinwonders.com/vi/wonderpedia/news/bao-tang-lam-dong-da-lat/",
         checkedAt: "2026-12",
-        license: "ODbL 1.0",
+        license: "facts cited; © vinwonders.com",
       }
   - slug: banh-can-nha-chung
     osm: node/6152463985

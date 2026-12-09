@@ -110,9 +110,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+      "url": "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © vietnamairlines.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
   },
@@ -133,9 +133,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+      "url": "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © vietnamairlines.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
   },
@@ -156,9 +156,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+      "url": "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © vietnamairlines.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
   },
@@ -264,16 +264,16 @@
     "lon": 106.70646,
     "durationMin": 120,
     "priceVnd": 60000,
-    "open": "07:00",
+    "open": "07:30",
     "close": "17:30",
     "closedWeekdays": [],
     "closedTet": false,
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://mia.vn/cam-nang-du-lich/thao-cam-vien-sai-gon-12439",
+      "url": "https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/zoo-and-botnical-gardens-hcm",
       "checkedAt": "2026-12",
-      "license": "facts cited; © mia.vn"
+      "license": "facts cited; © vietnamairlines.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
   },

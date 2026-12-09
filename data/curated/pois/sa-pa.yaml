@@ -34,7 +34,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn dưới (10/2026) ghi 150.000đ, Wikivoyage (sửa 2024-08) ghi 70.000đ; giờ do người tuyển đặt.
+    # Người lớn 100.000–150.000đ (sunparadiseland 09/2026; nguồn dưới 10/2026 ghi 150.000đ, lấy cận trên); bản mở từ sáng tới 22:00. unverified: giờ mở 07:00 do người tuyển đặt.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/sapa-things-to-do-treks-markets-and-villages-beyond-fansipan",

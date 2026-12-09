@@ -85,9 +85,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://mia.vn/cam-nang-du-lich/bao-tang-hai-duong-hoc-nha-trang-dai-duong-thu-nho-giua-long-thanh-pho-2559",
+      "url": "https://momo.vn/blog/vien-hai-duong-hoc-nha-trang-c101dt855",
       "checkedAt": "2026-12",
-      "license": "facts cited; © mia.vn"
+      "license": "facts cited; © momo.vn"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang"
   },
@@ -100,17 +100,17 @@
     "lat": 12.21749,
     "lon": 109.24114,
     "durationMin": 420,
-    "priceVnd": 1080000,
-    "open": "08:30",
+    "priceVnd": 1050000,
+    "open": "09:00",
     "close": "20:00",
     "closedWeekdays": [],
     "closedTet": false,
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/vinwonders-nha-trang-tickets-the-cable-car-to-hon-tre",
+      "url": "https://vinwonders.com/en/vinwonders-nha-trang-visitor-regulations-ticket-pricing-official-website/",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © vinwonders.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang"
   },

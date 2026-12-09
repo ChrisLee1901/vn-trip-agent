@@ -284,7 +284,7 @@
     "lat": 11.94058,
     "lon": 108.4599,
     "durationMin": 60,
-    "priceVnd": 0,
+    "priceVnd": 10000,
     "open": "07:30",
     "close": "17:00",
     "closedWeekdays": [],
@@ -292,9 +292,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://www.openstreetmap.org/node/1152350875",
+      "url": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-lam-dong-da-lat/",
       "checkedAt": "2026-12",
-      "license": "ODbL 1.0"
+      "license": "facts cited; © vinwonders.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
   },

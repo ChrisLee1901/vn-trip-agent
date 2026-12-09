@@ -336,7 +336,7 @@
     "lat": 16.07483,
     "lon": 108.22398,
     "durationMin": 60,
-    "priceVnd": 20000,
+    "priceVnd": 50000,
     "open": "08:00",
     "close": "17:00",
     "closedWeekdays": [],
@@ -344,9 +344,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://baovanhoa.vn/van-hoa/da-nang-dieu-chinh-gia-ve-tham-quan-bao-tang-my-thuat-va-bao-tang-da-nang-co-so-2-tu-ngay-106-235311.html",
+      "url": "https://danangfantasticity.com/en/kham-pha/bao-tang-da-nang-42-44-bach-dang-31-tran-phu",
       "checkedAt": "2026-12",
-      "license": "facts cited; © baovanhoa.vn"
+      "license": "facts cited; © danangfantasticity.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
   }

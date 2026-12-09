@@ -34,12 +34,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: Wikivoyage: vé vào 120.000đ/người + thuyền 150.000đ/thuyền (2 khách) → 195.000đ/người (suy ra). Chuyến cuối 16:30 mùa đông; giờ mở do người tuyển đặt.
+    # Vé vào 120.000đ + thuyền 150.000đ/thuyền (tối đa 2 khách nước ngoài) → 195.000đ/người (suy ra; Vietnam Airlines travel guide 2025, khớp Wikivoyage). Bến thuyền 07:00–17:00 (mia.vn); chuyến cuối 16:30 mùa đông (Wikivoyage), dùng 16:30.
     provenance:
       {
-        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        url: "https://www.vietnamairlines.com/dk/vi/plan-book/travel/travel-guide/tam-coc",
         checkedAt: "2026-12",
-        license: "CC BY-SA 4.0",
+        license: "facts cited; © vietnamairlines.com",
       }
   - slug: chua-bich-dong
     osm: node/1540779110
@@ -91,7 +91,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: giá 150.000đ từ 1/4/2026 (nguồn dưới); giờ do người tuyển đặt.
+    # 150.000đ từ 1/4/2026 (Báo Văn Hóa; Vietnam Airlines travel guide ghi 100.000đ, mức cũ). VNA ghi mở 06:00–19:00 hằng ngày; dùng 07:00–17:30 (bảo thủ).
     provenance:
       {
         url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
@@ -143,18 +143,18 @@ pois:
     nameEn: Hoa Lu Ancient Capital
     category: culture
     durationMin: 75
-    priceVnd: 100000
+    priceVnd: 20000
     open: "07:00"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn dưới ghi 100.000đ, Wikivoyage ghi 20.000đ (lấy cận trên); giờ do người tuyển đặt.
+    # 20.000đ, 07:00–17:00 hằng ngày (Vietnam Airlines travel guide; MoMo và Wikivoyage cùng giá). Trang vietnamtourism.com ghi 100.000đ, không nguồn nào khác ủng hộ (bỏ).
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/ninh-binh-travel-costs-a-realistic-day-by-day-budget-for-2026",
+        url: "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/co-do-hoa-lu",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © vietnamairlines.com",
       }
   - slug: dao-khe-coc
     osm: way/1467300662
@@ -182,17 +182,17 @@ pois:
     category: culture
     durationMin: 60
     priceVnd: 0
-    open: "08:00"
+    open: "07:00"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: chưa có nguồn giá/giờ (thường không thu vé, cần kiểm). Cách Ninh Bình ~30 km.
+    # Miễn phí, có hòm công đức (localvietnam.com; đánh giá foody.vn cùng ý). 07:00–17:00 (justfly.vn; foody ghi 07:00–21:30, lấy giao). Không vào trong giờ lễ. Cách Ninh Bình ~30 km.
     provenance:
       {
-        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        url: "https://localvietnam.com/ninh-binh/phat-diem-cathedral/",
         checkedAt: "2026-12",
-        license: "CC BY-SA 4.0",
+        license: "facts cited; © localvietnam.com",
       }
   - slug: nha-hang-thang-long
     osm: node/3889399634
@@ -264,12 +264,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: nằm trong khu Cố đô Hoa Lư (vé đã tính ở co-do-hoa-lu); giờ do người tuyển đặt.
+    # Một vé chung cho khu Cố đô Hoa Lư (đã tính ở co-do-hoa-lu); 07:00–17:00 (Vietnam Airlines travel guide, MoMo).
     provenance:
       {
-        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        url: "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/co-do-hoa-lu",
         checkedAt: "2026-12",
-        license: "CC BY-SA 4.0",
+        license: "facts cited; © vietnamairlines.com",
       }
   - slug: chookies-beer-garden
     osm: node/4829977126

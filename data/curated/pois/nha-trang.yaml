@@ -72,12 +72,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: bài 06/2025 (mia.vn); tag OSM cũng ghi Mo-Su 06:00-18:00. Có thể nghỉ ngày lễ.
+    # 40.000đ người lớn, 06:00–18:00 thứ Hai–CN (MoMo; mia.vn 06/2025 và tag OSM cùng giờ). Có nguồn ghi nghỉ ngày lễ, Tết.
     provenance:
       {
-        url: "https://mia.vn/cam-nang-du-lich/bao-tang-hai-duong-hoc-nha-trang-dai-duong-thu-nho-giua-long-thanh-pho-2559",
+        url: "https://momo.vn/blog/vien-hai-duong-hoc-nha-trang-c101dt855",
         checkedAt: "2026-12",
-        license: "facts cited; © mia.vn",
+        license: "facts cited; © momo.vn",
       }
   - slug: vinwonders
     osm: way/1353575545
@@ -85,18 +85,18 @@ pois:
     nameEn: VinWonders Nha Trang
     category: sight
     durationMin: 420
-    priceVnd: 1080000
-    open: "08:30"
+    priceVnd: 1050000
+    open: "09:00"
     close: "20:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: chỉ có giá đại lý US$40,95 ≈ 1.080.000đ (không chắc là vé người lớn); giờ công viên 08:30–20:00 theo đại lý. Cáp treo khứ hồi 200.000đ tính riêng.
+    # Vé tiêu chuẩn người lớn (từ 140 cm) 1.050.000đ, đã gồm cáp treo khứ hồi và VAT (trang quy định vé chính thức vinwonders.com). 09:00–20:00 theo cẩm nang vinwonders.com 10/2026 (đại lý ghi 08:30–20:00). Trước đây 1.080.000đ quy đổi từ giá đại lý USD.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/vinwonders-nha-trang-tickets-the-cable-car-to-hon-tre",
+        url: "https://vinwonders.com/en/vinwonders-nha-trang-visitor-regulations-ticket-pricing-official-website/",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © vinwonders.com",
       }
   - slug: tam-bun-thap-ba
     osm: way/397966701

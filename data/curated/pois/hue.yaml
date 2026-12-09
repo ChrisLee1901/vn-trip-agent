@@ -54,12 +54,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn giá không ghi giờ; dùng giờ đông của lăng Tự Đức.
+    # 150.000đ người lớn (Vietnam Airlines travel guide, khớp goodmorning-hoian). VNA ghi 07:00–17:30 hằng ngày; dùng 17:00 (bảo thủ).
     provenance:
       {
-        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        url: "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/lang-minh-mang",
         checkedAt: "2026-12",
-        license: "facts cited; © goodmorning-hoian.com",
+        license: "facts cited; © vietnamairlines.com",
       }
   - slug: lang-khai-dinh
     osm: way/175035807
@@ -73,12 +73,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn giá không ghi giờ; dùng giờ đông của lăng Tự Đức.
+    # 150.000đ người lớn, 07:00–17:00 hằng ngày kể cả lễ và cuối tuần (Vietnam Airlines travel guide; goodmorning-hoian cùng giá).
     provenance:
       {
-        url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+        url: "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/lang-khai-dinh",
         checkedAt: "2026-12",
-        license: "facts cited; © goodmorning-hoian.com",
+        license: "facts cited; © vietnamairlines.com",
       }
   - slug: lang-dong-khanh
     osm: relation/17953191

@@ -26,7 +26,7 @@ Giá vé và giờ mở cửa là dữ kiện (fact), được trích từ trang
 
 ## Ngày lễ
 
-`data/curated/holidays.yaml`: Bộ luật Lao động 2019 Điều 112, Nghị quyết 28/2026/QH16 (24/11), luật sửa đổi Bộ luật Lao động hiệu lực 01/3/2027 (27/7), các thông báo lịch nghỉ của Bộ Nội vụ và Văn phòng Chính phủ (đưa tin qua hatinh.gov.vn, moj.gov.vn, vneconomy.vn, vtcnews.vn, vietnamplus.vn). URL nguồn ghi cạnh từng dòng. Năm 2028 tính theo luật và lịch âm, đánh dấu `unverified`.
+`data/curated/holidays.yaml`: Bộ luật Lao động 2019 Điều 112, Nghị quyết 28/2026/QH16 (24/11), luật sửa đổi Bộ luật Lao động hiệu lực 01/3/2027 (27/7), các thông báo lịch nghỉ của Bộ Nội vụ và Văn phòng Chính phủ (đưa tin qua hatinh.gov.vn, moj.gov.vn, vneconomy.vn, vtcnews.vn, vietnamplus.vn, cafef.vn). URL nguồn ghi cạnh từng dòng. Các kỳ nghỉ 2027 chưa có thông báo chính thức (1/1, Giỗ Tổ, 30/4–1/5) ghi tạm theo ngày luật định và nghỉ bù, đánh dấu `provisional`. Chưa có dữ liệu 2028.
 
 ## Ước tính của dự án
 

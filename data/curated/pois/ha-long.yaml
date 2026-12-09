@@ -91,7 +91,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: chưa có nguồn giá/giờ (cạnh Bảo tàng Quảng Ninh); do người tuyển đặt, cần kiểm.
+    # unverified: không tìm được nguồn giá/giờ (báo chí 2019–2026 chỉ nói đây là nơi tổ chức sự kiện, hội chợ, triển lãm); do người tuyển đặt, cần kiểm.
     provenance:
       {
         url: "https://www.openstreetmap.org/way/674066843",

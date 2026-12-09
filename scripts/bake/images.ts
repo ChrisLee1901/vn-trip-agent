@@ -16,8 +16,12 @@ type Image = {
 };
 type Pages<P> = { query?: { pages?: Record<string, P> } };
 
-// "Hue" trên enwiki là trang màu sắc; bài "Hội An" không có ảnh free → dùng bài phố cổ.
-const TITLE: Record<string, string> = { hue: "Huế", "hoi-an": "Hội An Ancient Town" };
+// "Hue" trên enwiki là trang màu sắc; bài "Hội An" không có ảnh free → dùng bài phố cổ; bài "Ha Long" lấy ảnh bảo tàng → dùng bài vịnh.
+const TITLE: Record<string, string> = {
+  hue: "Huế",
+  "hoi-an": "Hội An Ancient Town",
+  "ha-long": "Hạ Long Bay",
+};
 
 /** Ảnh đại diện free của bài enwiki; không có thì P18 của item Wikidata gắn với bài. */
 const pageImage = (title: string) =>

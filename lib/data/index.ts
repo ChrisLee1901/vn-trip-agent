@@ -90,12 +90,12 @@ export function getTravel(from: string, to: string): TravelOption[] {
 
 const holidays = Holiday.array().parse(holidaysJson); // đã sắp theo ngày lúc bake
 
-/** Ngày lễ trong [start, end] (bao gồm hai đầu), YYYY-MM-DD. Dữ liệu 2026–2028. */
+/** Ngày lễ trong [start, end] (bao gồm hai đầu), YYYY-MM-DD. Dữ liệu 2026–2027. */
 export function getHolidays(start: string, end: string): Holiday[] {
   return holidays.filter((h) => h.date >= start && h.date <= end);
 }
 
-/** Ngày thuộc kỳ nghỉ Tết Nguyên đán. shortcut: chỉ 2026–2028, thêm năm vào holidays.yaml khi có lịch mới. */
+/** Ngày thuộc kỳ nghỉ Tết Nguyên đán. shortcut: chỉ 2026–2027, thêm năm vào holidays.yaml khi có lịch mới. */
 export function isTetPeriod(date: string): boolean {
   return holidays.some((h) => h.date === date && h.kind === "tet");
 }

@@ -100,8 +100,9 @@ describe("holidays", () => {
     ]);
   });
   it("range is inclusive and sorted", () => {
-    const hs = getHolidays("2026-01-01", "2028-12-31");
+    const hs = getHolidays("2026-01-01", "2027-12-31");
     expect(hs[0].date).toBe("2026-01-01");
+    expect(hs.at(-1)?.date).toBe("2027-11-24");
     expect(hs.map((h) => h.date)).toEqual(hs.map((h) => h.date).toSorted());
     expect(getHolidays("2027-03-01", "2027-03-31")).toEqual([]);
   });

@@ -128,7 +128,7 @@ pois:
     closedWeekdays: [1]
     closedTet: true
     indoor: true
-    # unverified: closedTet là đánh giá của người tuyển (bảo tàng thường nghỉ mùng 1–3 Tết).
+    # 40.000đ (2026), thứ Ba–CN 08:30–17:30, nghỉ thứ Hai (vietnamtourism.com, khớp nguồn dưới). unverified: closedTet: vietnamtourism.com ghi nghỉ dịp Tết, báo chí các năm trước ghi có hoạt động mùng 4–5 Tết.
     provenance:
       {
         url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
@@ -147,12 +147,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: nguồn ghi "thường mở mọi ngày, có nguồn nói nghỉ thứ Hai".
+    # 40.000đ, 08:00–17:00 thứ Hai–CN kể cả ngày lễ (Vietnam Airlines travel guide); nguồn cũ cùng giá.
     provenance:
       {
-        url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+        url: "https://www.vietnamairlines.com/bh/en/plan-book/travel/travel-guide/bao-tang-phu-nu-viet-nam",
         checkedAt: "2026-12",
-        license: "facts cited; © junglebosstours.com",
+        license: "facts cited; © vietnamairlines.com",
       }
   - slug: bao-tang-my-thuat
     osm: way/1582902098

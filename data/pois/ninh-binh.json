@@ -39,9 +39,9 @@
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+      "url": "https://www.vietnamairlines.com/dk/vi/plan-book/travel/travel-guide/tam-coc",
       "checkedAt": "2026-12",
-      "license": "CC BY-SA 4.0"
+      "license": "facts cited; © vietnamairlines.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
   },
@@ -169,7 +169,7 @@
     "lat": 20.28285,
     "lon": 105.90175,
     "durationMin": 75,
-    "priceVnd": 100000,
+    "priceVnd": 20000,
     "open": "07:00",
     "close": "17:00",
     "closedWeekdays": [],
@@ -177,9 +177,9 @@
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/ninh-binh-travel-costs-a-realistic-day-by-day-budget-for-2026",
+      "url": "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/co-do-hoa-lu",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © vietnamairlines.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
   },
@@ -216,16 +216,16 @@
     "lon": 106.07972,
     "durationMin": 60,
     "priceVnd": 0,
-    "open": "08:00",
+    "open": "07:00",
     "close": "17:00",
     "closedWeekdays": [],
     "closedTet": false,
     "indoor": true,
     "source": "wikidata",
     "provenance": {
-      "url": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+      "url": "https://localvietnam.com/ninh-binh/phat-diem-cathedral/",
       "checkedAt": "2026-12",
-      "license": "CC BY-SA 4.0"
+      "license": "facts cited; © localvietnam.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
   },
@@ -315,9 +315,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+      "url": "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/co-do-hoa-lu",
       "checkedAt": "2026-12",
-      "license": "CC BY-SA 4.0"
+      "license": "facts cited; © vietnamairlines.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
   },

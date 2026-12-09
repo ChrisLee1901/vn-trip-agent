@@ -16,12 +16,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: hoi-quan-phuc-kien
     osm: way/320722329
@@ -35,12 +35,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: hoi-quan-trieu-chau
     osm: way/448044645
@@ -54,12 +54,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: hoi-quan-quang-trieu
     osm: way/565300448
@@ -73,12 +73,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: quan-cong-mieu
     osm: way/631064893
@@ -92,12 +92,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: nha-co-tan-ky
     osm: way/595299310
@@ -111,12 +111,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: nha-co-phung-hung
     osm: node/4279640089
@@ -130,12 +130,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: bao-tang-gom-su-mau-dich
     osm: node/2076856032
@@ -149,12 +149,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: bao-tang-van-hoa-dan-gian
     osm: way/631074714
@@ -168,12 +168,12 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Di tích trong vé phố cổ (120.000đ/5 coupon cho khách quốc tế) → 24.000đ/coupon. unverified: giờ ~08:30–18:00 chỉ từ 1 nguồn.
+    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+        url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © hoianheritage.danang.gov.vn",
       }
   - slug: cho-hoi-an
     osm: way/35952504

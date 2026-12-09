@@ -222,6 +222,18 @@
     "kind": "national"
   },
   {
+    "date": "2027-04-17",
+    "nameVi": "Giỗ Tổ Hùng Vương",
+    "nameEn": "Hung Kings' Commemoration",
+    "kind": "national"
+  },
+  {
+    "date": "2027-04-18",
+    "nameVi": "Giỗ Tổ Hùng Vương",
+    "nameEn": "Hung Kings' Commemoration",
+    "kind": "national"
+  },
+  {
     "date": "2027-04-30",
     "nameVi": "Ngày Chiến thắng",
     "nameEn": "Reunification Day",
@@ -229,6 +241,18 @@
   },
   {
     "date": "2027-05-01",
+    "nameVi": "Quốc tế Lao động",
+    "nameEn": "International Labour Day",
+    "kind": "national"
+  },
+  {
+    "date": "2027-05-02",
+    "nameVi": "Quốc tế Lao động",
+    "nameEn": "International Labour Day",
+    "kind": "national"
+  },
+  {
+    "date": "2027-05-03",
     "nameVi": "Quốc tế Lao động",
     "nameEn": "International Labour Day",
     "kind": "national"
@@ -265,78 +289,6 @@
   },
   {
     "date": "2027-11-24",
-    "nameVi": "Ngày Văn hóa Việt Nam",
-    "nameEn": "Vietnamese Culture Day",
-    "kind": "national"
-  },
-  {
-    "date": "2028-01-01",
-    "nameVi": "Tết Dương lịch",
-    "nameEn": "New Year's Day",
-    "kind": "national"
-  },
-  {
-    "date": "2028-01-24",
-    "nameVi": "Tết Nguyên đán",
-    "nameEn": "Lunar New Year (Tet)",
-    "kind": "tet"
-  },
-  {
-    "date": "2028-01-25",
-    "nameVi": "Tết Nguyên đán",
-    "nameEn": "Lunar New Year (Tet)",
-    "kind": "tet"
-  },
-  {
-    "date": "2028-01-26",
-    "nameVi": "Tết Nguyên đán",
-    "nameEn": "Lunar New Year (Tet)",
-    "kind": "tet"
-  },
-  {
-    "date": "2028-01-27",
-    "nameVi": "Tết Nguyên đán",
-    "nameEn": "Lunar New Year (Tet)",
-    "kind": "tet"
-  },
-  {
-    "date": "2028-01-28",
-    "nameVi": "Tết Nguyên đán",
-    "nameEn": "Lunar New Year (Tet)",
-    "kind": "tet"
-  },
-  {
-    "date": "2028-04-04",
-    "nameVi": "Giỗ Tổ Hùng Vương",
-    "nameEn": "Hung Kings' Commemoration",
-    "kind": "national"
-  },
-  {
-    "date": "2028-04-30",
-    "nameVi": "Ngày Chiến thắng",
-    "nameEn": "Reunification Day",
-    "kind": "national"
-  },
-  {
-    "date": "2028-05-01",
-    "nameVi": "Quốc tế Lao động",
-    "nameEn": "International Labour Day",
-    "kind": "national"
-  },
-  {
-    "date": "2028-07-27",
-    "nameVi": "Ngày Thương binh – Liệt sĩ",
-    "nameEn": "War Invalids and Martyrs' Day",
-    "kind": "national"
-  },
-  {
-    "date": "2028-09-02",
-    "nameVi": "Quốc khánh",
-    "nameEn": "National Day",
-    "kind": "national"
-  },
-  {
-    "date": "2028-11-24",
     "nameVi": "Ngày Văn hóa Việt Nam",
     "nameEn": "Vietnamese Culture Day",
     "kind": "national"
