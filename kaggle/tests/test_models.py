@@ -60,3 +60,15 @@ def test_default_model_is_a_key():
     from models import DEFAULT_MODEL
 
     assert DEFAULT_MODEL in MODELS
+
+
+def test_server_side_sampling_and_alias():
+    cfg = MODELS["qwen35-9b"]
+    c = llama_server_cmd("/bin", "/m/x.gguf", cfg, 8080, "LLM_API_KEY")
+    s = cfg["sampling"]
+    for flag, val in [("--temp", s["temperature"]), ("--top-p", s["top_p"]), ("--top-k", s["top_k"]),
+                      ("--min-p", s["min_p"]), ("--presence-penalty", s["presence_penalty"])]:
+        assert c[c.index(flag) + 1] == str(val)
+    assert c[c.index("--alias") + 1] == "qwen"
+    assert c[c.index("--api-key-file") + 1] == "/kaggle/temp/LLM_API_KEY.key"
+    assert "dry" not in " ".join(c).lower()
