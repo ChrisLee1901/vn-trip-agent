@@ -53,21 +53,12 @@ Không cell nào giữ phiên: server và ngrok chạy nền, một `threading.T
 | Log server | prompt eval 321 tok/s, generation 44 tok/s (prompt ngắn, khác `llama-bench` của ADR 0001) |
 | `pnpm smoke:llm --long` | PASS: stream 240 s, 35271 ký tự, không bị cắt (spike trước chỉ thử 119 s) |
 | Cell "Stop now" | tắt được cả ngrok và server (chính chủ xác nhận) |
-| Sống sót khi tab rảnh quá 3 phút | **chưa đo** (ADR 0003 vẫn đúng; chỉ biết sống tới 2 đến 3 phút) |
-| `llama-server --version` | **chưa đo** |
-
-Để đo `--version`, thêm một cell tạm trên Kaggle (không commit vào notebook) rồi đối chiếu với `b12651` (plan, spec) và `build_commit` `f5e6915` (ADR 0001):
-
-```
-import glob, os, subprocess
-exe = sorted(glob.glob("/kaggle/working/**/llama-server", recursive=True))[0]
-env = {**os.environ, "LD_LIBRARY_PATH": os.path.dirname(exe) + ":" + os.environ.get("LD_LIBRARY_PATH", "")}
-print(subprocess.run([exe, "--version"], capture_output=True, text=True, env=env))
-```
+| Sống sót khi tab rảnh quá 3 phút | **chủ động không đo** (chính chủ quyết định bỏ qua; chỉ biết sống tới 2 đến 3 phút) |
+| Phiên bản llama.cpp | binary trong dataset chứa chuỗi `f5e6915`, khớp `build_commit` của ADR 0001. Không chạy được `--version` vì `libcuda.so.1` chỉ có trên session GPU; chuỗi `b12651` không có trong binary |
 
 Lưu ý `pnpm smoke:llm --long`: đừng chạy ngay trước demo. Nó dùng `ignore_eos` và `max_tokens` 60000 trên một slot duy nhất; nếu server không nhận ra client đã ngắt, nó có thể sinh tiếp vài phút. Kiểm tra `/health` hoặc chờ xong rồi mới demo.
 
-Ghi chú: chưa đo thời gian phiên sống khi tab mở nhưng rảnh quá 3 phút. Nếu sau này đo thấy Kaggle cắt sớm, ghi số đo vào đây rồi sửa ADR 0003; không thêm vòng giữ cell hay keep-alive.
+Ghi chú: thời gian phiên sống khi tab mở nhưng rảnh quá 3 phút chưa đo, do chính chủ chọn bỏ qua. Nếu thực tế Kaggle cắt sớm, ghi số đo vào đây rồi sửa ADR 0003; không thêm vòng giữ cell hay keep-alive.
 
 ## Sau demo
 
