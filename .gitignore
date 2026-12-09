@@ -2,3 +2,22 @@
 .env*
 !.env.example
 node_modules/
+
+.next/
+out/
+test-results/
+playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+coverage/
+
+# kaggle (python)
+.venv/
+__pycache__/
+.pytest_cache/
+kaggle/bench_results.json
+kaggle/bench_results*.json
+kaggle/bench_cases*(1).jsonl
+kaggle/bench_cases_35b.jsonl
+docs/superpowers/
+docs/research/
