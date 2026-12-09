@@ -15,7 +15,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: hồ công cộng mở tự do (Wikivoyage); khung giờ do người tuyển đặt.
+    # estimated: category norm: hồ/quảng trường công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu.
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Lat",
@@ -34,7 +34,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: giá 30.000đ và giờ 07:00–17:30 từ bài 08/2023; tag OSM ghi 07:00-11:00, 13:00-17:00 (dùng 17:00).
+    # estimated: giá 30.000đ + giờ từ bài vietnambooking 08/2023 (trang khác ghi 40.000đ); giờ đóng 17:00 theo tag OSM; chưa có thông báo chính thức.
     provenance:
       {
         url: "https://www.vietnambooking.com/du-lich/blog-du-lich/dinh-3-da-lat.html",
@@ -69,12 +69,12 @@ pois:
     category: nature
     durationMin: 90
     priceVnd: 50000
-    open: "07:00"
+    open: "07:30"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: vé vào 50.000đ (máng trượt tính riêng); nguồn không ghi giờ, khung giờ do người tuyển đặt.
+    # estimated: vé 50.000đ (nguồn dưới; trang khác ghi 30.000đ), giờ 07:30–17:00 theo cẩm nang vietjetair.com và mia.vn, không phải thông báo của khu du lịch.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/da-lat-things-to-do-waterfalls-farms-and-the-crazy-house",
@@ -88,16 +88,16 @@ pois:
     nameEn: Langbiang Mountain
     category: nature
     durationMin: 150
-    priceVnd: 30000
+    priceVnd: 50000
     open: "07:00"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: vé vào 30.000đ, xe jeep 100.000đ tính riêng (nguồn dưới); Wikivoyage: bãi xe đóng 17:00; giờ mở do người tuyển đặt.
+    # Vé 50.000đ/người lớn, khoảng 07:00–17:00 mỗi ngày (nguồn dưới, 11/2026); jeep lên Radar 120.000đ tính riêng.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/da-lat-things-to-do-waterfalls-farms-and-the-crazy-house",
+        url: "https://www.vietnamtourism.com/en/lang-biang-mountain-near-da-lat-the-legend-hike-or-jeep-fees",
         checkedAt: "2026-12",
         license: "facts cited; © vietnamtourism.com",
       }
@@ -133,7 +133,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: Wikivoyage chỉ ghi "mở tới chiều tối"; khung giờ do người tuyển đặt.
+    # estimated: giờ theo chợ trung tâm cùng loại: chợ Bình Tây 06:00–18:00/19:00 (vietnamtourism.com 10/2026), chợ Đông Ba sạp trong nhà ~06:30–18:00 (vietnamtourism.com 10/2026). Wikivoyage: mở tới chiều tối.
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Lat",
@@ -147,17 +147,17 @@ pois:
     category: night
     durationMin: 90
     priceVnd: 0
-    open: "17:00"
+    open: "17:30"
     close: "22:00"
     closedWeekdays: []
     closedTet: true
     indoor: false
-    # unverified: mở "khoảng 17:00" mỗi tối (nguồn dưới); giờ đóng 22:00 do người tuyển đặt.
+    # estimated: cẩm nang Vietnam Airlines: mở ~17:30, đông nhất 19:00–22:00, kéo tới khuya; đóng 22:00 = hết khung cao điểm (người tuyển chọn).
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
+        url: "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cho-dem-da-lat",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © vietnamairlines.com",
       }
   - slug: vuon-hoa-thanh-pho
     osm: way/473547263
@@ -171,7 +171,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: giá 70.000đ theo Wikivoyage (sửa 2022); giờ do người tuyển đặt.
+    # estimated: giá 70.000đ theo Wikivoyage 2022 (cẩm nang khác ghi 40.000–100.000đ); 07:00–17:00 là khung chung các cẩm nang (07:00–17:00/18:00, 06:30–18:00).
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Lat",
@@ -190,7 +190,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: miễn phí (nguồn dưới); giờ do người tuyển đặt.
+    # estimated: miễn phí (nguồn dưới); category norm: chùa mở tự do, miễn phí; 07:00–17:00 như Thiền viện Trúc Lâm (vietnamtourism.com 10/2026) trong bộ dữ liệu.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
@@ -209,7 +209,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: giá 250.000đ và "mở tới 17:00" theo Wikivoyage (sửa 2022); giờ mở do người tuyển đặt.
+    # estimated: giá 250.000đ theo Wikivoyage 2022 (cẩm nang khác 100.000–510.000đ tuỳ gói); 07:00–17:00 theo cẩm nang Vietnam Airlines/vinwonders (một số ghi 07:30).
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Lat",
@@ -229,7 +229,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: hồ mở tự do; kayak 150.000đ/giờ tính riêng (nguồn dưới); khung giờ do người tuyển đặt.
+    # estimated: hồ mở tự do, kayak tính riêng; category norm: khung ban ngày 07:00–17:00 như Thiền viện Trúc Lâm và thác Datanla cùng khu.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
@@ -286,7 +286,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: giá 80.000đ (nguồn dưới); giờ do người tuyển đặt.
+    # estimated: giá 80.000đ (nguồn dưới); giờ 10:00–21:00 (hoặc gần đó) là category norm quán ăn trưa–tối, như Mì Quảng 1A 06:00–21:00 (Michelin) và Bánh mì Huỳnh Hoa 11:00–21:00 (OSM).
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
@@ -305,7 +305,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: quảng trường mở tự do; khung giờ do người tuyển đặt.
+    # estimated: category norm: hồ/quảng trường công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu.
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Lat",

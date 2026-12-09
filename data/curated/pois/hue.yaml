@@ -92,7 +92,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn giá không ghi giờ; dùng giờ đông của lăng Tự Đức.
+    # estimated: giá theo nguồn dưới (vinwonders cũng ghi 100.000đ); giờ 07:00–17:00 như lăng Tự Đức, Khải Định cùng Trung tâm Bảo tồn Di tích Cố đô Huế.
     provenance:
       {
         url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
@@ -111,7 +111,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn giá không ghi giờ; dùng giờ đông của lăng Tự Đức.
+    # estimated: giá theo nguồn dưới (vinwonders cũng ghi 50.000đ); giờ 07:00–17:00 như lăng Tự Đức, Khải Định cùng Trung tâm Bảo tồn Di tích Cố đô Huế.
     provenance:
       {
         url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
@@ -150,7 +150,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: nguồn giá không ghi giờ; 07:00–17:00 do người tuyển đặt.
+    # estimated: giá theo nguồn dưới; giờ 07:00–17:00 như các lăng cùng hệ thống di tích Huế (lăng Khải Định 07:00–17:00).
     provenance:
       {
         url: "https://goodmorning-hoian.com/en/hue-entrance-fees/",
@@ -189,7 +189,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: chưa tìm được nguồn giờ mở cửa; 06:00–18:00 do người tuyển đặt.
+    # estimated: vietnamtourism.com 10/2026: sạp trong nhà ~06:30–18:00, khu tươi sống từ 04:00–05:00; dùng 06:00–18:00.
     provenance:
       {
         url: "https://www.openstreetmap.org/way/161714451",
@@ -208,7 +208,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: cầu mở 24/7; 18:00–22:00 là khung ngắm đèn buổi tối do người tuyển đặt (Wikivoyage: đẹp nhất khi lên đèn).
+    # estimated: cầu mở 24/7; 18:00–22:00 là khung ngắm đèn buổi tối (category norm, Wikivoyage: đẹp nhất khi lên đèn).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: doi-vong-canh
@@ -223,7 +223,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: Wikivoyage không ghi giá/giờ; đồi mở tự do, khung giờ do người tuyển đặt.
+    # estimated: category norm: điểm ngoài trời mở tự do, không thu vé; khung ban ngày dùng chung cho đồi, bán đảo, làng, điểm ngắm cảnh trong bộ dữ liệu.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: quan-hanh
@@ -238,7 +238,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: giá Wikivoyage ghi 01/2018 (bánh khoái 20–25k, nem lụi 80k); không có giờ, 10:00–21:00 do người tuyển đặt.
+    # estimated: giá Wikivoyage 01/2018 (bánh khoái 20–25k, nem lụi 80k); giờ 10:00–21:00 (hoặc gần đó) là category norm quán ăn trưa–tối, như Mì Quảng 1A 06:00–21:00 (Michelin) và Bánh mì Huỳnh Hoa 11:00–21:00 (OSM).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: quan-chay-thanh-lieu
@@ -253,7 +253,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: giá lẩu 50.000đ là ghi chú cũ trên Wikivoyage (06/201x); giờ 09:00–20:00 cùng nguồn (sửa 2023-01).
+    # estimated: giá lẩu 50.000đ là ghi chú cũ trên Wikivoyage; giờ 09:00–20:00 cùng nguồn (sửa 2023-01).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: bao-tang-ho-chi-minh-hue
@@ -263,11 +263,15 @@ pois:
     category: culture
     durationMin: 45
     priceVnd: 0
-    open: "08:00"
-    close: "16:45"
-    closedWeekdays: [0]
+    open: "07:30"
+    close: "17:00"
+    closedWeekdays: [1]
     closedTet: true
     indoor: true
-    # unverified: Wikivoyage ghi "Mon-Sat, Free" (không ngày sửa); tag OSM ghi Mo-Su 08:00-11:00, 14:00-16:45 (mâu thuẫn ngày CN).
+    # estimated: giờ T3–CN 07:30–11:30, 13:00–17:00, nghỉ thứ Hai theo trang chính thức; miễn phí theo Wikivoyage (trang chính thức không ghi giá).
     provenance:
-      { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
+      {
+        url: "https://bthcm.hue.gov.vn/",
+        checkedAt: "2026-12",
+        license: "facts cited; © bthcm.hue.gov.vn",
+      }

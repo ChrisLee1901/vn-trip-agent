@@ -331,18 +331,18 @@
     "lon": 107.58111,
     "durationMin": 45,
     "priceVnd": 0,
-    "open": "08:00",
-    "close": "16:45",
+    "open": "07:30",
+    "close": "17:00",
     "closedWeekdays": [
-      0
+      1
     ],
     "closedTet": true,
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://en.wikivoyage.org/wiki/Hue",
+      "url": "https://bthcm.hue.gov.vn/",
       "checkedAt": "2026-12",
-      "license": "CC BY-SA 4.0"
+      "license": "facts cited; © bthcm.hue.gov.vn"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
   }

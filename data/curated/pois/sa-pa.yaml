@@ -8,18 +8,18 @@ pois:
     nameEn: Fansipan Legend cable car
     category: sight
     durationMin: 300
-    priceVnd: 900000
+    priceVnd: 1000000
     open: "07:30"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn dưới: cáp treo khứ hồi 750.000đ + tàu leo núi 150.000đ = 900.000đ (bảng cùng trang ghi 900.000đ khứ hồi); các trang khác 700.000–875.000đ. Giờ do người tuyển đặt.
+    # estimated: cáp treo khứ hồi 850.000đ (sunparadiseland 09/2026) + tàu leo núi ~150.000đ = 1.000.000đ; các trang khác 700.000–900.000đ. Chuyến xuống cuối ~16:00–17:00; giờ mở 07:30 theo cẩm nang.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/sapa-things-to-do-treks-markets-and-villages-beyond-fansipan",
+        url: "https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/gia-ve-cap-treo-fansipan-2026-moi-nhat-cap-nhat-chi-tiet-cho-du-khach-17572",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © sunparadiseland.com",
       }
   - slug: ban-cat-cat
     osm: node/991996791
@@ -34,7 +34,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # Người lớn 100.000–150.000đ (sunparadiseland 09/2026; nguồn dưới 10/2026 ghi 150.000đ, lấy cận trên); bản mở từ sáng tới 22:00. unverified: giờ mở 07:00 do người tuyển đặt.
+    # estimated: người lớn 100.000–150.000đ (sunparadiseland 09/2026; nguồn dưới 10/2026 ghi 150.000đ, cận trên); bản mở tới 22:00; giờ mở 07:00 = category norm bản du lịch ban ngày.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/sapa-things-to-do-treks-markets-and-villages-beyond-fansipan",
@@ -72,7 +72,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: miễn phí, nhận cúng dường (Wikivoyage); giờ do người tuyển đặt.
+    # estimated: miễn phí, nhận cúng dường (Wikivoyage); 07:00–18:00 = category norm nhà thờ mở cho khách ban ngày (Nhà thờ Chính tòa Đà Nẵng 08:00–16:30).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: bao-tang-sa-pa
@@ -121,7 +121,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: trung tâm thương mại, ga tàu leo núi lên Fansipan; chưa có nguồn giờ, khung giờ do người tuyển đặt.
+    # estimated: category norm: trung tâm thương mại (chuỗi Vincom 09:30–22:00), mở sớm hơn theo giờ tàu leo núi lên Fansipan; 08:00–21:00.
     provenance:
       {
         url: "https://www.openstreetmap.org/way/585132225",
@@ -140,7 +140,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: 20.000đ theo Wikivoyage (sửa 2017); giờ do người tuyển đặt.
+    # estimated: 20.000đ theo Wikivoyage 2017 (vinwonders cùng mức); giờ ban ngày như thác Datanla (07:30–17:00).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: thac-tinh-yeu
@@ -155,7 +155,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: vé VQG Hoàng Liên 70.000đ theo Wikivoyage (sửa 2017); giờ do người tuyển đặt.
+    # estimated: vé VQG Hoàng Liên 70.000đ theo Wikivoyage (2017); giờ ban ngày như thác Datanla (07:30–17:00).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: nui-ham-rong
@@ -170,7 +170,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: 70.000đ theo Wikivoyage (sửa 2012, rất cũ); giờ do người tuyển đặt.
+    # estimated: 70.000đ theo Wikivoyage (2012, rất cũ); giờ ban ngày như thác Bạc, Cát Cát cùng vùng.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: ho-sa-pa
@@ -185,7 +185,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: hồ công cộng (đạp vịt 40.000đ/30 phút tính riêng, Wikivoyage 2017); khung giờ do người tuyển đặt.
+    # estimated: category norm: hồ/quảng trường công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu. Đạp vịt 40.000đ/30 phút tính riêng.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: quang-truong-sa-pa
@@ -200,7 +200,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: quảng trường mở tự do, người dân tụ tập buổi tối (Wikivoyage 2017); khung giờ do người tuyển đặt.
+    # estimated: quảng trường mở tự do, người dân tụ tập buổi tối (Wikivoyage 2017); 18:00–22:00 = category norm khung tối.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: deo-o-quy-ho
@@ -215,7 +215,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: điểm ngắm trên quốc lộ, chưa có nguồn giá/giờ; một số điểm dừng có thể thu phí riêng.
+    # estimated: category norm: điểm ngoài trời mở tự do, không thu vé; khung ban ngày dùng chung cho đồi, bán đảo, làng, điểm ngắm cảnh trong bộ dữ liệu. Một số điểm dừng có thể thu phí riêng.
     provenance:
       {
         url: "https://www.openstreetmap.org/node/14364181201",
@@ -234,7 +234,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: giá = bữa 2 người 400.000–600.000đ có đồ uống (khu Thạch Sơn, nguồn dưới) → ~150.000đ/người cho quán chay (ước lượng của người tuyển); giờ do người tuyển đặt.
+    # estimated: 150.000đ = cận dưới bữa đầy đủ ở Sa Pa 150.000–350.000đ/người (sunparadiseland 2026), quán chay giá thấp; giờ 10:00–21:00 (hoặc gần đó) là category norm quán ăn trưa–tối, như Mì Quảng 1A 06:00–21:00 (Michelin) và Bánh mì Huỳnh Hoa 11:00–21:00 (OSM).
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/sapa-things-to-do-treks-markets-and-villages-beyond-fansipan",
@@ -253,6 +253,6 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: Wikivoyage (2018) "giá thấp", không ghi số; giá ước lượng như Hoa Tâm; giờ theo tag OSM (Mo-Su 08:29-21:30).
+    # estimated: 150.000đ = cận dưới bữa đầy đủ ở Sa Pa 150.000–350.000đ/người (sunparadiseland 2026), Wikivoyage 2018 ghi "giá thấp"; giờ theo tag OSM (Mo-Su 08:29-21:30).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Sa_Pa", checkedAt: "2026-12", license: "CC BY-SA 4.0" }

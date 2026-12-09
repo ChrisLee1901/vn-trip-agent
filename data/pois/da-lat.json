@@ -78,7 +78,7 @@
     "lon": 108.44884,
     "durationMin": 90,
     "priceVnd": 50000,
-    "open": "07:00",
+    "open": "07:30",
     "close": "17:00",
     "closedWeekdays": [],
     "closedTet": false,
@@ -100,7 +100,7 @@
     "lat": 12.04726,
     "lon": 108.44058,
     "durationMin": 150,
-    "priceVnd": 30000,
+    "priceVnd": 50000,
     "open": "07:00",
     "close": "17:00",
     "closedWeekdays": [],
@@ -108,7 +108,7 @@
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/da-lat-things-to-do-waterfalls-farms-and-the-crazy-house",
+      "url": "https://www.vietnamtourism.com/en/lang-biang-mountain-near-da-lat-the-legend-hike-or-jeep-fees",
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
@@ -170,16 +170,16 @@
     "lon": 108.43727,
     "durationMin": 90,
     "priceVnd": 0,
-    "open": "17:00",
+    "open": "17:30",
     "close": "22:00",
     "closedWeekdays": [],
     "closedTet": true,
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
+      "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cho-dem-da-lat",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © vietnamairlines.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
   },

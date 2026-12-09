@@ -8,7 +8,7 @@
     "lat": 22.33708,
     "lon": 103.82432,
     "durationMin": 300,
-    "priceVnd": 900000,
+    "priceVnd": 1000000,
     "open": "07:30",
     "close": "17:00",
     "closedWeekdays": [],
@@ -16,9 +16,9 @@
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/sapa-things-to-do-treks-markets-and-villages-beyond-fansipan",
+      "url": "https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/gia-ve-cap-treo-fansipan-2026-moi-nhat-cap-nhat-chi-tiet-cho-du-khach-17572",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © sunparadiseland.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Sa_Pa"
   },

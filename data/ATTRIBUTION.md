@@ -18,7 +18,7 @@ Overture Maps chưa được dùng (ứng viên POI lấy từ Overpass mirror).
 
 ## Dữ kiện giá vé và giờ mở cửa
 
-Giá vé và giờ mở cửa là dữ kiện (fact), được trích từ trang ghi trong `provenance.url` của từng POI, kiểm tra tháng 2026-12. Văn bản của các trang này thuộc bản quyền nhà xuất bản; repo chỉ lưu con số và URL. POI có số liệu chưa chắc được đánh dấu `# unverified:` trong `data/curated/pois/<destId>.yaml`.
+Giá vé và giờ mở cửa là dữ kiện (fact), được trích từ trang ghi trong `provenance.url` của từng POI, kiểm tra tháng 2026-12. Văn bản của các trang này thuộc bản quyền nhà xuất bản; repo chỉ lưu con số và URL. POI có số liệu ước lượng được đánh dấu `# estimated: <căn cứ>` trong `data/curated/pois/<destId>.yaml`: con số lấy từ điểm/quán tương đương (cùng loại, cùng vùng) hoặc theo chuẩn của loại điểm, không phải số chính thức của chính POI đó. Khi đó `provenance.url` là trang tham khảo tốt nhất đã đọc.
 
 - vietnamtourism.com, junglebosstours.com, goodmorning-hoian.com, mia.vn, sunparadiseland.com, vietnambooking.com, vietnamairlines.com, guide.michelin.com
 - Báo Văn Hóa (baovanhoa.vn)

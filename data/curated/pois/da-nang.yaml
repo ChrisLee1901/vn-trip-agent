@@ -15,7 +15,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn ghi "thường mở 7 hoặc 8 giờ tuỳ mùa, cáp treo dừng buổi tối"; 08:00–17:00 do người tuyển đặt. Cách trung tâm ~25–40 km.
+    # estimated: 900.000đ = vé vào cổng người lớn theo trang bán vé bên thứ ba 2026 (sunparadiseland: 650.000–1.300.000đ tuỳ loại); cáp treo chạy ~08:00–22:00 (mia.vn), dùng 08:00–17:00 cho chuyến ngày.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/ba-na-hills-and-the-golden-bridge-tickets-cable-car-and-what-is-actually-included",
@@ -54,7 +54,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: nguồn ghi hai khung mâu thuẫn (06:00–18:00 và 06:00–21:00), khuyên đến trước 17:00; dùng 17:00.
+    # estimated: nguồn mâu thuẫn (06:00–18:00, 06:00–21:00); category norm: chùa ngoài trời trên núi, dùng 06:00–17:00 (khuyến nghị đến trước 17:00).
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/linh-ung-pagoda-and-the-lady-buddha-da-nang-history",
@@ -74,7 +74,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: giá + giờ theo listing Wikivoyage sửa 2024-08 (nghỉ trưa 11:00–13:30).
+    # estimated: giá + giờ theo listing Wikivoyage 2024-08 (nghỉ trưa 11:00–13:30); cùng mức bảo tàng thành phố (Bảo tàng Đà Nẵng 50.000đ, 08:00–17:00, danangfantasticity 2025).
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Nang",
@@ -133,7 +133,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: bãi biển công cộng không thu vé (nguồn dưới); khung giờ do người tuyển đặt.
+    # estimated: category norm: bãi biển công cộng không thu vé; 05:00–18:00 (hoặc 06:00–18:00) là khung tắm biển ban ngày dùng chung cho các bãi trong bộ dữ liệu.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/da-nang-things-to-do-beaches-bridges-and-the-mountains-behind-the-city",
@@ -171,7 +171,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: chưa có nguồn giờ; giá = cận trên 1 tô mì Quảng 35.000–50.000đ của nguồn dưới.
+    # estimated: giờ theo chợ trung tâm cùng loại: chợ Bình Tây 06:00–18:00/19:00 (vietnamtourism.com 10/2026), chợ Đông Ba sạp trong nhà ~06:30–18:00 (vietnamtourism.com 10/2026). Giá = cận trên tô mì Quảng 35.000–50.000đ của nguồn dưới.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/da-nang-things-to-do-beaches-bridges-and-the-mountains-behind-the-city",
@@ -205,16 +205,16 @@ pois:
     durationMin: 20
     priceVnd: 0
     open: "08:00"
-    close: "16:00"
-    closedWeekdays: []
+    close: "16:30"
+    closedWeekdays: [0]
     closedTet: false
     indoor: false
-    # unverified: chưa có nguồn giờ tham quan; ngắm từ ngoài miễn phí, khung giờ do người tuyển đặt.
+    # Miễn phí; T2–T7 08:00–11:30, 13:30–16:30; Chủ nhật dành cho thánh lễ, không đón khách (nguồn dưới, 10/2026).
     provenance:
       {
-        url: "https://www.openstreetmap.org/way/404714309",
+        url: "https://www.vietnamtourism.com/vi/nha-tho-chinh-toa-a-nang-nha-tho-hong-gio-mo-cua-quy-inh",
         checkedAt: "2026-12",
-        license: "ODbL 1.0",
+        license: "facts cited; © vietnamtourism.com",
       }
   - slug: ban-dao-son-tra
     osm: node/1623183634
@@ -228,7 +228,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: đường lên bán đảo mở tự do; khung giờ do người tuyển đặt (đi buổi tối không an toàn).
+    # estimated: category norm: điểm ngoài trời mở tự do, không thu vé; khung ban ngày dùng chung cho đồi, bán đảo, làng, điểm ngắm cảnh trong bộ dữ liệu. Đi buổi tối không an toàn.
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Nang",
@@ -242,12 +242,12 @@ pois:
     category: food
     durationMin: 30
     priceVnd: 50000
-    open: "06:30"
+    open: "06:00"
     close: "21:00"
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: giờ theo Wikivoyage (06:30–21:00, sửa 2022); giá = cận trên mì Quảng 35.000–50.000đ của trang vietnamtourism Đà Nẵng.
+    # estimated: giờ 06:00–21:00 theo Michelin Guide (giá ký hiệu ₫); giá = cận trên mì Quảng 35.000–50.000đ của trang vietnamtourism Đà Nẵng (mia.vn cũ ghi 25.000–40.000đ).
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Nang",
@@ -266,7 +266,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: false
-    # unverified: Wikivoyage (sửa 2022) không ghi giờ; khung giờ do người tuyển đặt. Không thu vé vào.
+    # estimated: giờ 17:00–22:30 theo cẩm nang vinwonders/nomadotravel (Foody ghi 17:30–22:00); không thu vé vào.
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Da_Nang",

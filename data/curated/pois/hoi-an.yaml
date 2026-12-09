@@ -16,7 +16,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -35,7 +35,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -54,7 +54,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -73,7 +73,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -92,7 +92,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -111,7 +111,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -130,7 +130,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -149,7 +149,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -168,7 +168,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # Vé 120.000đ = cảnh quan + Chùa Cầu hoặc miếu Quan Công + 1 bảo tàng + 3 di tích tự chọn (thông báo chính thức 01/2026) → 24.000đ/điểm (suy ra). unverified: giờ từng di tích chưa có nguồn chính thức (các trang ghi từ 07:00–17:00 tới 08:00–22:00); dùng 08:30–18:00.
+    # estimated: 24.000đ/điểm suy ra từ vé 120.000đ cho 5 điểm (thông báo chính thức 01/2026); giờ 08:30–18:00 lấy từ nhà cổ Tấn Ký (vietnamtourism.com 11/2026: 08:00–17:45 hoặc 08:30–18:00) áp cho các di tích cùng vé.
     provenance:
       {
         url: "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
@@ -187,7 +187,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: chưa có nguồn giờ, khung giờ do người tuyển đặt; giá = mì Quảng kèm nước mía ~45.000đ ở chợ (nguồn dưới).
+    # estimated: giờ theo chợ trung tâm cùng loại: chợ Bình Tây 06:00–18:00/19:00 (vietnamtourism.com 10/2026), chợ Đông Ba sạp trong nhà ~06:30–18:00 (vietnamtourism.com 10/2026). Giá = mì Quảng kèm nước mía ~45.000đ ở chợ (nguồn dưới).
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
@@ -225,7 +225,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: giá 60.000–80.000đ/6 cái (cận trên) theo nguồn dưới; giờ "07:00 tới đầu giờ chiều" theo Wikivoyage, 14:00 do người tuyển đặt.
+    # estimated: giá 60.000–80.000đ/6 cái (nguồn dưới, cận trên); Wikivoyage: mở 07:00 tới đầu giờ chiều, 14:00 = category norm quán sáng–trưa.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
@@ -263,7 +263,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: 150.000đ/chuyến ~20 phút (nguồn dưới; giá theo thuyền, thoả thuận trước); khung giờ tối do người tuyển đặt. Toạ độ: cầu An Hội.
+    # estimated: 150.000đ/chuyến ~20 phút (nguồn dưới; giá theo thuyền, thoả thuận trước); 18:00–22:00 = khung thả đèn tối của phố đi bộ (category norm). Toạ độ: cầu An Hội.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
@@ -282,7 +282,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: "tự do dạo chơi" (nguồn dưới); khung giờ do người tuyển đặt. Lớp nấu ăn 300.000–500.000đ tính riêng.
+    # estimated: "tự do dạo chơi" (nguồn dưới); category norm: điểm ngoài trời mở tự do, không thu vé; khung ban ngày dùng chung cho đồi, bán đảo, làng, điểm ngắm cảnh trong bộ dữ liệu. Lớp nấu ăn 300.000–500.000đ tính riêng.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs",
@@ -301,7 +301,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: bãi biển công cộng, chưa có nguồn giá/giờ riêng; khung giờ do người tuyển đặt.
+    # estimated: category norm: bãi biển công cộng không thu vé; 05:00–18:00 (hoặc 06:00–18:00) là khung tắm biển ban ngày dùng chung cho các bãi trong bộ dữ liệu.
     provenance:
       {
         url: "https://www.openstreetmap.org/node/5403993021",

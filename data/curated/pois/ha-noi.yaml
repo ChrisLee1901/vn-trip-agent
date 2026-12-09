@@ -3,7 +3,7 @@
 # - priceVnd: vé 1 người lớn, mức cho khách quốc tế nếu có phân biệt; quán ăn = cận trên 1 suất/món chính.
 # - open/close: khung giờ khách vào được; giờ nghỉ trưa không mô hình hoá (ghi chú ở comment).
 # - durationMin, indoor, closedTet: đánh giá của người tuyển, không lấy từ nguồn.
-# - provenance.url: trang đã đọc để lấy giá + giờ. Dòng `# unverified:` = số liệu cần chủ dự án kiểm lại.
+# - provenance.url: trang đã đọc để lấy giá + giờ. Dòng `# estimated:` = số liệu ước lượng (lấy từ điểm/quán tương đương hoặc chuẩn theo loại, ghi rõ căn cứ), không phải số chính thức của POI đó; cần chủ dự án kiểm lại.
 wikivoyage: Hanoi
 radiusKm: 15
 pois:
@@ -37,7 +37,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: hồ công cộng mở tự do; 06:00–22:00 là khung tham quan do người tuyển đặt.
+    # estimated: category norm: hồ/quảng trường công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: den-ngoc-son
@@ -52,7 +52,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: giờ đóng 18:00 lấy từ tag OSM opening_hours (Mo-Fr 07:00-18:00); nguồn giá chỉ ghi mở 08:00.
+    # estimated: giờ đóng 18:00 lấy từ tag OSM opening_hours (Mo-Fr 07:00-18:00); nguồn giá chỉ ghi mở 08:00.
     provenance:
       {
         url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
@@ -128,7 +128,7 @@ pois:
     closedWeekdays: [1]
     closedTet: true
     indoor: true
-    # 40.000đ (2026), thứ Ba–CN 08:30–17:30, nghỉ thứ Hai (vietnamtourism.com, khớp nguồn dưới). unverified: closedTet: vietnamtourism.com ghi nghỉ dịp Tết, báo chí các năm trước ghi có hoạt động mùng 4–5 Tết.
+    # estimated: 40.000đ (2026), thứ Ba–CN 08:30–17:30, nghỉ thứ Hai (vietnamtourism.com, khớp nguồn dưới); closedTet theo vietnamtourism.com (nghỉ dịp Tết), báo chí các năm trước ghi có hoạt động mùng 4–5.
     provenance:
       {
         url: "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
@@ -166,7 +166,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: giá 40.000đ theo Wikivoyage (listing sửa 2025-08); giờ khớp tag OSM (Mo-Su 08:30-17:00).
+    # estimated: giá 40.000đ theo Wikivoyage (listing 2025-08); giờ theo tag OSM (Mo-Su 08:30-17:00); có nguồn ghi nghỉ thứ Hai, chưa áp.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: bao-tang-lich-su-quan-su
@@ -215,11 +215,11 @@ pois:
     durationMin: 20
     priceVnd: 0
     open: "07:00"
-    close: "17:00"
+    close: "17:30"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: Wikivoyage ghi miễn phí nhưng không có giờ; 07:00–17:00 do người tuyển đặt.
+    # estimated: miễn phí (Wikivoyage); giờ 07:00–18:00, mùa đông tới ~17:30 theo cẩm nang vinwonders/vietnamtourism 01/2026; dùng 17:30.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: ho-tay
@@ -234,7 +234,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: hồ công cộng mở tự do; khung giờ do người tuyển đặt.
+    # estimated: category norm: hồ/quảng trường công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
   - slug: mua-roi-thang-long
@@ -325,7 +325,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: Michelin ghi 06:00–10:00 và 18:00–20:30 (chỉ dùng ca sáng); giá 90.000đ từ một bài báo, Foody cũ ghi 50.000đ.
+    # estimated: giá 90.000đ từ một bài báo (Foody cũ ghi 50.000đ, bảng cafef 04/2026 ghi 35.000–40.000đ: mâu thuẫn); giờ ca sáng theo Michelin (06:00–10:00, ca tối 18:00–20:30 không dùng).
     provenance:
       {
         url: "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",

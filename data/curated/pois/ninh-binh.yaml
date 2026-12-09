@@ -72,7 +72,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: vé hang 30.000đ, thuyền 50.000đ tính riêng (Wikivoyage, sửa 2024-12); giờ do người tuyển đặt. indoor: trong hang.
+    # estimated: vé hang 30.000đ, thuyền 50.000đ tính riêng (Wikivoyage 2024-12); giờ 08:00–16:30 như điểm thuyền/hang cùng vùng (Tam Cốc chuyến cuối 16:30).
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
@@ -110,7 +110,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: giá 250.000đ từ 1/4/2026 (nguồn dưới; Wikivoyage 01/2026 ghi 150.000đ); giờ do người tuyển đặt.
+    # estimated: giá 250.000đ từ 1/4/2026 (nguồn dưới; Wikivoyage 01/2026 ghi 150.000đ); giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng (Vietnam Airlines).
     provenance:
       {
         url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
@@ -168,7 +168,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: giá 20.000đ theo Wikivoyage (sửa 2025-04); giờ do người tuyển đặt.
+    # estimated: giá 20.000đ theo Wikivoyage (sửa 2025-04); giờ 07:00–17:00 như Cố đô Hoa Lư cùng vùng (Vietnam Airlines, MoMo).
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
@@ -225,7 +225,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: bánh cuốn 25.000–40.000đ ở chợ Ninh Bình (nguồn dưới, cận trên); giờ do người tuyển đặt.
+    # estimated: bánh cuốn 25.000–40.000đ ở chợ Ninh Bình (nguồn dưới, cận trên); 06:00–11:00 = buổi chợ sáng, như quán sáng cùng loại (Bánh căn Nhà Chung 06:00–10:00).
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/ninh-binh-travel-costs-a-realistic-day-by-day-budget-for-2026",
@@ -239,16 +239,16 @@ pois:
     nameEn: Van Long Nature Reserve
     category: nature
     durationMin: 120
-    priceVnd: 20000
+    priceVnd: 30000
     open: "07:00"
     close: "17:00"
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: vé ~20.000đ/người lớn (nguồn dưới), thuyền tính riêng; nguồn không ghi giờ, khung giờ do người tuyển đặt.
+    # estimated: vé vào 30.000đ/người lớn theo cẩm nang Vietnam Airlines (thuyền tính riêng; trang khác ghi ~20.000đ); giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng.
     provenance:
       {
-        url: "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/ninh-binh-co-gi-choi",
+        url: "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/van-long-wetland-nature-reserve",
         checkedAt: "2026-12",
         license: "facts cited; © vietnamairlines.com",
       }
@@ -283,7 +283,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: Wikivoyage (sửa 2026-01) ghi mở từ 09:00; priceVnd=0 vì không thu vé, đồ uống tính riêng; khung tối do người tuyển chọn.
+    # estimated: Wikivoyage (sửa 2026-01) ghi mở từ 09:00; khung tối do người tuyển chọn (category norm: quán/không gian buổi tối 17:00–22:00/23:00); priceVnd=0 vì không thu vé vào, đồ uống tính riêng.
     provenance:
       {
         url: "https://en.wikivoyage.org/wiki/Ninh_Binh",

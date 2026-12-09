@@ -75,7 +75,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: tag OSM ghi Mo-Su 07:00-22:00; dùng 07:00–19:00 cho an toàn. Miễn phí vào cửa.
+    # estimated: tag OSM ghi Mo-Su 07:00-22:00; dùng 07:00–19:00 cho an toàn (category norm tham quan trong nhà). Miễn phí vào cửa.
     provenance:
       {
         url: "https://www.openstreetmap.org/way/39514793",
@@ -152,7 +152,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: miễn phí theo nguồn dưới; giờ do người tuyển đặt.
+    # estimated: miễn phí theo nguồn dưới; category norm: chùa mở tự do, miễn phí; 07:00–17:00 như Thiền viện Trúc Lâm (vietnamtourism.com 10/2026) trong bộ dữ liệu.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/visiting-ho-chi-minh-city-the-complete-travel-guide-to-saigon",
@@ -172,7 +172,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: một trang ghi vé lẻ 110.000đ, đa số trang chỉ ghi giá tour; giờ do người tuyển đặt. Cách trung tâm ~50 km.
+    # estimated: vé Bến Đình 110.000đ theo cẩm nang (Bến Dược 90.000đ; báo khác ghi 35.000/70.000đ); giờ 07:00–17:00 thống nhất ở nhiều cẩm nang (greensm.com, Vietnam Airlines). Cách trung tâm ~50 km.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
@@ -191,7 +191,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: chưa có nguồn giờ mở cửa; khung giờ do người tuyển đặt.
+    # estimated: giờ 06:00–18:00 nằm trong khoảng các nguồn (vietnamtourism.com 10/2026: 06:00–18:00/19:00 tuỳ khu; Foody 06:30–20:00).
     provenance:
       {
         url: "https://www.openstreetmap.org/relation/2552505",
@@ -211,7 +211,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
-    # unverified: các trang khác của cùng site ghi 150.000–240.000đ; dùng 300.000đ (cận trên) theo trang dưới.
+    # estimated: các trang khác của cùng site ghi 150.000–240.000đ, OTA ~9–10 USD; dùng 300.000đ (cận trên) theo trang dưới.
     provenance:
       {
         url: "https://www.vietnamtourism.com/en/visiting-ho-chi-minh-city-the-complete-travel-guide-to-saigon",
@@ -251,7 +251,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
-    # unverified: công viên công cộng mở tự do; khung giờ do người tuyển đặt.
+    # estimated: category norm: công viên công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu.
     provenance:
       {
         url: "https://www.openstreetmap.org/way/500888743",
@@ -302,18 +302,18 @@ pois:
     nameEn: Banh Mi Huynh Hoa
     category: food
     durationMin: 20
-    priceVnd: 40000
+    priceVnd: 61000
     open: "11:00"
     close: "21:00"
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: giờ theo tag OSM (Mo-Su 11:00-21:00); giá dùng cận trên bánh mì chung 25.000–40.000đ của nguồn dưới, Huỳnh Hoa thường đắt hơn.
+    # estimated: giá 61.000đ/ổ là giá gian hàng Huỳnh Hoa tại Lễ hội bánh mì (Tuổi Trẻ 04/2026), không phải bảng giá tại tiệm; giờ theo tag OSM (Mo-Su 11:00-21:00).
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+        url: "https://tuoitre.vn/khach-un-un-do-ve-le-hoi-banh-mi-viet-nam-doanh-nghiep-nao-cung-ban-ra-ca-ngan-o-20260424214604555.htm",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © tuoitre.vn",
       }
   - slug: pho-hoa-pasteur
     osm: node/5015735821
@@ -321,16 +321,16 @@ pois:
     nameEn: Pho Hoa Pasteur
     category: food
     durationMin: 30
-    priceVnd: 70000
+    priceVnd: 85000
     open: "06:00"
-    close: "22:00"
+    close: "22:30"
     closedWeekdays: []
     closedTet: true
     indoor: true
-    # unverified: giá dùng cận trên phở 40.000–70.000đ chung của nguồn dưới; giờ do người tuyển đặt.
+    # estimated: giờ 06:00–22:30 theo Michelin Guide (Bib Gourmand); giá 85.000đ = cận trên tô phở quán nổi tiếng cùng loại 60.000–85.000đ (finhay.com.vn), quán không công bố giá.
     provenance:
       {
-        url: "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+        url: "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-hoa-pasteur",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamtourism.com",
+        license: "facts cited; © guide.michelin.com",
       }

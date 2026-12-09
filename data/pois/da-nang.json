@@ -246,15 +246,17 @@
     "durationMin": 20,
     "priceVnd": 0,
     "open": "08:00",
-    "close": "16:00",
-    "closedWeekdays": [],
+    "close": "16:30",
+    "closedWeekdays": [
+      0
+    ],
     "closedTet": false,
     "indoor": false,
     "source": "osm",
     "provenance": {
-      "url": "https://www.openstreetmap.org/way/404714309",
+      "url": "https://www.vietnamtourism.com/vi/nha-tho-chinh-toa-a-nang-nha-tho-hong-gio-mo-cua-quy-inh",
       "checkedAt": "2026-12",
-      "license": "ODbL 1.0"
+      "license": "facts cited; © vietnamtourism.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
   },
@@ -291,7 +293,7 @@
     "lon": 108.21913,
     "durationMin": 30,
     "priceVnd": 50000,
-    "open": "06:30",
+    "open": "06:00",
     "close": "21:00",
     "closedWeekdays": [],
     "closedTet": true,

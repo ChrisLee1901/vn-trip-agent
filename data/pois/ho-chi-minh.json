@@ -355,7 +355,7 @@
     "lat": 10.77147,
     "lon": 106.69237,
     "durationMin": 20,
-    "priceVnd": 40000,
+    "priceVnd": 61000,
     "open": "11:00",
     "close": "21:00",
     "closedWeekdays": [],
@@ -363,9 +363,9 @@
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+      "url": "https://tuoitre.vn/khach-un-un-do-ve-le-hoi-banh-mi-viet-nam-doanh-nghiep-nao-cung-ban-ra-ca-ngan-o-20260424214604555.htm",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © tuoitre.vn"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
   },
@@ -378,17 +378,17 @@
     "lat": 10.7868,
     "lon": 106.68905,
     "durationMin": 30,
-    "priceVnd": 70000,
+    "priceVnd": 85000,
     "open": "06:00",
-    "close": "22:00",
+    "close": "22:30",
     "closedWeekdays": [],
     "closedTet": true,
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+      "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-hoa-pasteur",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamtourism.com"
+      "license": "facts cited; © guide.michelin.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
   }
