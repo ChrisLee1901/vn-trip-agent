@@ -45,4 +45,4 @@ Chọn **D**. Chính chủ tự mở phiên tương tác và bấm Run All. Cell
 - [ ] Không giả lập input: không JavaScript hay `IPython.display` để giữ trình duyệt, không ping từ ngoài (uptime monitor) vào tunnel để giữ phiên.
 - [ ] Không in và không lưu URL tunnel ra output (`READY` không kèm domain). Domain chỉ nằm trong Kaggle Secrets và Vercel env. Notebook commit không có output.
 - [ ] Markdown đầu notebook ghi: chỉ chính chủ chạy khi demo hoặc eval, chạy phiên tương tác, xong bấm Stop session.
-- [ ] Lần chạy thật đầu tiên ở Phase 1: xác nhận tunnel còn sống sau khi cell kết thúc, rồi ghi vào runbook thời gian phiên sống khi tab mở nhưng rảnh.
+- [x] Lần chạy thật đầu tiên ở Phase 1: tunnel còn sống sau khi cell kết thúc (smoke 4/4 PASS sau 2 đến 3 phút rảnh, stream 240 s không bị cắt). Thời gian sống khi tab rảnh lâu hơn: chính chủ chọn không đo; ghi vào runbook nếu sau này gặp bị cắt sớm.
