@@ -2,39 +2,45 @@ import json
 from pathlib import Path
 
 import build_notebooks
+import pytest
 
 KAGGLE = Path(__file__).resolve().parents[1]
-NB = KAGGLE / "bench.ipynb"
+BUILDERS = {"bench": build_notebooks.build_bench, "serve": build_notebooks.build_serve}
 
 
 def _src(c):
     return c["source"] if isinstance(c["source"], str) else "".join(c["source"])
 
 
-def _nb():
-    return json.loads(NB.read_text(encoding="utf-8"))
+def _nb(name="bench"):
+    return json.loads((KAGGLE / f"{name}.ipynb").read_text(encoding="utf-8"))
 
 
-def test_committed_notebook_is_fresh():
-    assert _nb() == build_notebooks.build()
+@pytest.mark.parametrize("name", BUILDERS)
+def test_committed_notebook_is_fresh(name):
+    assert _nb(name) == BUILDERS[name]()
 
 
-def test_valid_nbformat4_clean():
-    nb = _nb()
+@pytest.mark.parametrize("name", BUILDERS)
+def test_valid_nbformat4_clean(name):
+    nb = _nb(name)
     assert nb["nbformat"] == 4 and "kernelspec" in nb["metadata"]
     for c in nb["cells"]:
         if c["cell_type"] == "code":
             assert c["outputs"] == [] and c["execution_count"] is None
 
 
-def test_embedded_files_match_sources():
-    cells = {_src(c).split("\n", 1)[0]: _src(c).split("\n", 1)[1] for c in _nb()["cells"] if _src(c).startswith("%%writefile")}
-    for p in [KAGGLE / "src" / "models.py", KAGGLE / "src" / "bench.py", KAGGLE / "bench_cases.jsonl"]:
+@pytest.mark.parametrize("name", BUILDERS)
+def test_embedded_files_match_sources(name):
+    cells = {_src(c).split("\n", 1)[0]: _src(c).split("\n", 1)[1] for c in _nb(name)["cells"] if _src(c).startswith("%%writefile")}
+    assert len(cells) == len(build_notebooks.EMBED[name])
+    for p in build_notebooks.EMBED[name]:
         assert cells[f"%%writefile {p.name}"] == p.read_bytes().decode("utf-8").replace("\r\n", "\n")
 
 
-def test_code_cells_compile():
-    for c in _nb()["cells"]:
+@pytest.mark.parametrize("name", BUILDERS)
+def test_code_cells_compile(name):
+    for c in _nb(name)["cells"]:
         if c["cell_type"] == "code":
             body = _src(c).replace("%%writefile", "#%%writefile", 1) if _src(c).startswith("%%writefile") else _src(c)
             compile(body, "cell", "exec")
@@ -83,3 +89,46 @@ def test_llama_bench_tensor_split_uses_slash_and_only_filter():
     assert 'llama_server_cmd(' in run and '"--tensor-split"' not in run
     assert "ONLY = None" in run and "if ONLY and key not in ONLY: continue" in run
     assert "bench_results.json" in run and "os.path.exists" in run
+
+
+def _serve_cells():
+    return [_src(c) for c in _nb("serve")["cells"] if c["cell_type"] == "code" and not _src(c).startswith("%%writefile")]
+
+
+def _cell_n(n):
+    return next(c for c in _serve_cells() if c.startswith(f"# [{n}]"))
+
+
+def test_serve_order_deadline_before_health_tunnel_ready():
+    body = "\n".join(_serve_cells())
+    marks = ["globals().get(\"STOP_TIMER\")", "Popen(", "schedule_stop(", "wait_health(", "ngrok.connect(", 'print("READY")']
+    pos = [body.index(m) for m in marks]
+    assert pos == sorted(pos)
+    assert _cell_n(5).rstrip().endswith('print("READY")')
+
+
+def test_serve_failure_stops_everything():
+    c5 = _cell_n(5)
+    assert "except BaseException:\n    stop_all()\n    raise" in c5
+
+
+def test_serve_key_file_and_server_cmd():
+    assert "/kaggle/temp/LLM_API_KEY.key" in _cell_n(2) and "0o600" in _cell_n(2)
+    assert 'api_key_env="LLM_API_KEY"' in _cell_n(4)
+
+
+def test_serve_adr_0003_checklist():
+    nb = _nb("serve")
+    code = "\n".join(_serve_cells())  # serve.py's own wait_health loop is the one allowed loop
+    for bad in ("while True", "keep_alive", "keepalive", "set_auth_token", "requests", "IPython.display"):
+        assert bad not in code
+    assert "MODEL_KEY = DEFAULT_MODEL" in _cell_n(1)
+    assert "assert 0 < DEMO_MINUTES <= 120" in _cell_n(1)
+    assert "pyngrok==7.2.3" in _cell_n(3)
+    assert "stop_all()" in _cell_n(6) and "STOP_TIMER.cancel()" in _cell_n(6)
+    md = nb["cells"][0]["source"]
+    assert "Stop session" in md and "owner" in md and "interactive" in md
+
+
+def test_serve_deps_stay_empty():
+    assert "dependencies = []" in (KAGGLE / "pyproject.toml").read_text(encoding="utf-8")

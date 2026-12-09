@@ -52,7 +52,11 @@ def llama_server_cmd(bin_dir: str, gguf: str, cfg: ModelCfg, port: int, api_key_
         "-cms", "4096", "--reasoning-budget", "0",
         "--chat-template-kwargs", '{"enable_thinking":false}',
         "--api-key-file", f"/kaggle/temp/{api_key_env}.key",
+        "--alias", "qwen",  # same as the LLM_MODEL default in lib/env.ts
     ]
+    s = cfg["sampling"]  # server-side defaults equal what bench sends per request (ADR 0001)
+    cmd += ["--temp", str(s["temperature"]), "--top-p", str(s["top_p"]), "--top-k", str(s["top_k"]),
+            "--min-p", str(s["min_p"]), "--presence-penalty", str(s["presence_penalty"])]
     if cfg["tensor_split"]:
         cmd += ["--tensor-split", cfg["tensor_split"]]
     return cmd
