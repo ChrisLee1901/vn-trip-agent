@@ -17,7 +17,8 @@
     "e2e": "playwright test",
     "eval:replay": "echo \"not implemented\"",
     "eval:live": "echo \"not implemented\"",
-    "bake": "echo \"not implemented\""
+    "bake": "echo \"not implemented\"",
+    "smoke:llm": "node --env-file-if-exists=.env.local scripts/smoke-llm.ts"
   },
   "dependencies": {
     "next": "^16.4.6",
