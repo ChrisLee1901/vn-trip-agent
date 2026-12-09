@@ -16,7 +16,11 @@ os.makedirs("/kaggle/temp", exist_ok=True)
 os.chdir("/kaggle/working")
 DEST = "/kaggle/working/llama-bin"
 shutil.rmtree(DEST, ignore_errors=True)
-shutil.copytree("/kaggle/input/llamacpp-sm75-bin", DEST, symlinks=True)
+# Kaggle mount paths vary (/kaggle/input/<slug> or /kaggle/input/datasets/<owner>/<slug>); the shortest hit is the outer root, not a nested folder of the same name
+roots = [d for d in glob.glob("/kaggle/input/**/llamacpp-sm75-bin", recursive=True) if os.path.isdir(d)]
+if not roots:
+    raise FileNotFoundError(f"dataset llamacpp-sm75-bin not attached; /kaggle/input has: {os.listdir('/kaggle/input')}")
+shutil.copytree(min(roots, key=len), DEST, symlinks=True)
 for exe in glob.glob(f"{DEST}/**/llama-*", recursive=True):
     if os.path.isfile(exe) and "." not in os.path.basename(exe):
         os.chmod(exe, 0o755)

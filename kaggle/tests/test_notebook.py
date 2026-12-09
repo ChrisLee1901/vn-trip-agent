@@ -61,3 +61,10 @@ def test_downloads_from_hf_not_datasets():
     assert "huggingface_hub" in setup
     md = _nb()["cells"][0]["source"]
     assert "Internet" in md and "llamacpp-sm75-bin" in md
+
+
+def test_dataset_root_is_discovered_not_hardcoded():
+    setup = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [1]"))
+    assert 'copytree("/kaggle/input/llamacpp-sm75-bin"' not in setup
+    assert 'glob.glob("/kaggle/input/**/llamacpp-sm75-bin", recursive=True)' in setup
+    assert "min(" in setup and "os.listdir('/kaggle/input')" in setup
