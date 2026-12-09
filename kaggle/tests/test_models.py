@@ -50,3 +50,7 @@ def test_gpu_pinning():
     assert gpu_env(MODELS["qwen35-9b"]) == {"CUDA_VISIBLE_DEVICES": "0"}
     assert gpu_env(MODELS["qwen36-35b-a3b"]) == {}
     assert gpu_env(MODELS["qwen35-35b-a3b"]) == {}
+
+
+def test_no_dataset_field():
+    assert all("dataset" not in cfg and cfg["hf_repo"] and cfg["gguf_glob"] for cfg in MODELS.values())

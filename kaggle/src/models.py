@@ -4,7 +4,6 @@ from typing import TypedDict
 class ModelCfg(TypedDict):
     hf_repo: str
     gguf_glob: str
-    dataset: str  # Kaggle dataset slug (private) holding the GGUF
     tensor_split: str | None
     ctx: int
     sampling: dict
@@ -16,7 +15,6 @@ MODELS: dict[str, ModelCfg] = {
     "qwen36-35b-a3b": {
         "hf_repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
         "gguf_glob": "*UD-Q4_K_XL*.gguf",
-        "dataset": "vn-trip-gguf-qwen36-35b-a3b",
         "tensor_split": "1,1",
         "ctx": 65536,
         "sampling": SAMPLING,
@@ -24,7 +22,6 @@ MODELS: dict[str, ModelCfg] = {
     "qwen35-35b-a3b": {
         "hf_repo": "unsloth/Qwen3.5-35B-A3B-GGUF",
         "gguf_glob": "*UD-Q4_K_XL*.gguf",
-        "dataset": "vn-trip-gguf-qwen35-35b-a3b",
         "tensor_split": "1,1",
         "ctx": 65536,
         "sampling": SAMPLING,
@@ -32,7 +29,6 @@ MODELS: dict[str, ModelCfg] = {
     "qwen35-9b": {
         "hf_repo": "unsloth/Qwen3.5-9B-GGUF",
         "gguf_glob": "*Q5_K_M*.gguf",
-        "dataset": "vn-trip-gguf-qwen35-9b",
         "tensor_split": None,
         "ctx": 65536,
         "sampling": SAMPLING,

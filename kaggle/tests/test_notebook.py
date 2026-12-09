@@ -51,3 +51,13 @@ def test_bench_command_and_no_keepalive():
 def test_gpu_env_used_for_bench_and_server():
     run = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [2]"))
     assert run.count("ENV | gpu_env(cfg)") == 2
+
+
+def test_downloads_from_hf_not_datasets():
+    run = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [2]"))
+    assert "snapshot_download(" in run and "/kaggle/temp/gguf-" in run and "shutil.rmtree" in run
+    assert "download_s" in run and "dataset" not in run
+    setup = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [1]"))
+    assert "huggingface_hub" in setup
+    md = _nb()["cells"][0]["source"]
+    assert "Internet" in md and "llamacpp-sm75-bin" in md
