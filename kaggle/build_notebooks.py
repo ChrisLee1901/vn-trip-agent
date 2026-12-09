@@ -50,7 +50,8 @@ from huggingface_hub import snapshot_download
 PORT, KEY = 8080, os.environ["BENCH_KEY"]
 CASES = [json.loads(x) for x in open("bench_cases.jsonl", encoding="utf-8")]
 ENV = {k: os.environ[k] for k in ("PATH", "LD_LIBRARY_PATH", "HOME") if k in os.environ}
-results = {}
+ONLY = None  # e.g. ["qwen36-35b-a3b"] to re-run just those; other models keep their earlier results
+results = json.load(open("bench_results.json")) if ONLY and os.path.exists("bench_results.json") else {}
 
 
 def vram_mib():
@@ -59,6 +60,7 @@ def vram_mib():
 
 
 for key, cfg in MODELS.items():
+    if ONLY and key not in ONLY: continue
     gdir = f"/kaggle/temp/gguf-{key}"  # /kaggle/working is too small for the 35B GGUF (~22 GB)
     r = results[key] = {}
     srv = None
@@ -69,7 +71,7 @@ for key, cfg in MODELS.items():
         r["gguf"], r["download_s"] = os.path.basename(gguf), round(time.time() - t0, 1)
         cmd = [f"{BIN_DIR}/llama-bench", "-m", gguf, "-ngl", "99", "-fa", "1", "-p", "512", "-n", "128", "-d", "0,32768,65536", "-o", "json"]
         if cfg["tensor_split"]:
-            cmd += ["-ts", cfg["tensor_split"]]
+            cmd += ["-ts", cfg["tensor_split"].replace(",", "/")]  # llama-bench wants 1/1, llama-server 1,1
         p = subprocess.run(cmd, capture_output=True, text=True, env=ENV | gpu_env(cfg))
         try:
             r["llama_bench"] = json.loads(p.stdout)

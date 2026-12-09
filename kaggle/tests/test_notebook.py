@@ -68,3 +68,11 @@ def test_dataset_root_is_discovered_not_hardcoded():
     assert 'copytree("/kaggle/input/llamacpp-sm75-bin"' not in setup
     assert 'glob.glob("/kaggle/input/**/llamacpp-sm75-bin", recursive=True)' in setup
     assert "min(" in setup and "os.listdir('/kaggle/input')" in setup
+
+
+def test_llama_bench_tensor_split_uses_slash_and_only_filter():
+    run = next(_src(c) for c in _nb()["cells"] if _src(c).startswith("# [2]"))
+    assert '["-ts", cfg["tensor_split"].replace(",", "/")]' in run  # llama-bench wants 1/1
+    assert 'llama_server_cmd(' in run and '"--tensor-split"' not in run
+    assert "ONLY = None" in run and "if ONLY and key not in ONLY: continue" in run
+    assert "bench_results.json" in run and "os.path.exists" in run
