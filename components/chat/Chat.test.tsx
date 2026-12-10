@@ -214,3 +214,42 @@ it("a finished replay does not hijack later live sends", async () => {
   expect(urls[0]).toContain("/api/replay/demo-da-lat");
   expect(urls[1]).toContain("/api/chat");
 });
+
+it("multi-turn: a newer submit never sits under an older turn's status", async () => {
+  const turn1 = {
+    id: "a1",
+    role: "assistant",
+    parts: [submitPart(), planStatus("valid")],
+  };
+  const turn2 = {
+    id: "a2",
+    role: "assistant",
+    parts: [submitPart({ ...validItinerary(), title: "Turn two" })],
+  };
+  chat.current = {
+    ...base(),
+    status: "error",
+    error: new Error("llm_dropped"),
+    messages: [turn1, { id: "u2", role: "user", parts: [{ type: "text", text: "again" }] }, turn2],
+  };
+  mount();
+  await screen.findByText(vi.errors.llm_dropped);
+  expect(screen.queryByText(vi.trip.checked)).toBeNull();
+  expect(screen.queryByTestId("itinerary-card")).toBeNull();
+  expect(screen.getByTestId("mascot")).not.toHaveAttribute("data-state", "success");
+});
+
+it("a model-written title with digits is replaced by the data title", async () => {
+  chat.current = {
+    ...base(),
+    messages: [
+      assistant(
+        submitPart({ ...validItinerary(), title: "Đà Lạt chỉ 2.500.000đ" }),
+        planStatus("valid"),
+      ),
+    ],
+  };
+  mount();
+  const h = await screen.findByRole("heading", { level: 2 });
+  expect(h.textContent).toBe("Đà Lạt · 2 ngày");
+});

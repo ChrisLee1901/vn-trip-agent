@@ -54,7 +54,6 @@ export default function TripMap({
   }
 
   // Fit + draw-in on day change; reduced motion: instant fit, no draw.
-  // biome-ignore lint/correctness/useExhaustiveDependencies: `pts` already encodes day and itinerary
   useEffect(() => {
     const map = ref.current;
     if (!ready || !map || pts.length === 0) return;

@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { render, screen, within } from "@testing-library/react";
 import { NextIntlClientProvider } from "next-intl";
-import { expect, it } from "vitest";
+import { expect, it, vi as vitest } from "vitest";
 import { getPoi } from "@/lib/data";
 import { validItinerary } from "@/lib/trip/fixtures";
 import type { Itinerary } from "@/lib/trip/schema";
@@ -148,12 +148,47 @@ it("lintSummary rejects money, clock times and POIs outside the plan", () => {
   expect(lintSummary("Nhớ ghé Crazy House nhé", it2)).toBe(true);
 });
 
-it("renderSummary builds from data, in both locales, and passes its own lint", () => {
+it("renderSummary builds from data, in both locales, with no prices or times", () => {
   const it2 = validItinerary();
   for (const l of ["vi", "en"] as const) {
     const lines = renderSummary(it2, l);
     expect(lines.length).toBeGreaterThanOrEqual(it2.days.length);
     expect(within(document.body).queryByText("x")).toBeNull();
-    expect(lintSummary(lines.join(" "), it2)).toBe(true);
+    expect(lines.join(" ")).not.toMatch(/₫|\d:\d\d/);
   }
+});
+
+it.each([
+  "Vé 50.000 cho hai người",
+  "Khoảng 200 nghìn một người",
+  "Tầm 2 tr thôi",
+  "Hết 15 USD",
+  "Vé $15",
+  "Hai trăm ngàn đồng",
+  "Đi lúc 9h sáng",
+  "Khởi hành 9 giờ",
+  "Dậy 8 am nhé",
+  "Chỉ cần ba tiếng",
+  "Nhớ ghé ho xuan huong nhé nhưng đừng quên van mieu",
+])("lintSummary rejects %s", (text) => {
+  expect(lintSummary(text, validItinerary())).toBe(false);
+});
+
+it("lintSummary folds diacritics when matching POIs outside the plan", () => {
+  expect(lintSummary("nho ghe van mieu quoc tu giam", validItinerary())).toBe(false);
+  expect(lintSummary("Ngày đầu nhẹ nhàng, nhớ mang áo ấm", validItinerary())).toBe(true);
+});
+
+it("renderTitle is data-only", async () => {
+  const { renderTitle } = await import("./summary");
+  expect(renderTitle(validItinerary(), "vi")).toBe("Đà Lạt · 2 ngày");
+  expect(renderTitle(validItinerary(), "en")).toMatch(/· 2 days$/);
+});
+
+it("duplicate POIs render without duplicate keys", () => {
+  const it2 = hanoi("ha-noi:van-mieu", "ha-noi:van-mieu");
+  const spy = vitest.spyOn(console, "error").mockImplementation(() => {});
+  render(wrap(<Timeline itinerary={it2} />));
+  expect(spy.mock.calls.flat().join(" ")).not.toContain("same key");
+  spy.mockRestore();
 });

@@ -12,7 +12,7 @@ import { mascotStateFrom } from "@/components/mascot/states";
 import { CostCard } from "@/components/trip/CostCard";
 import { DayTabs } from "@/components/trip/DayTabs";
 import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
-import { lintSummary, renderSummary } from "@/components/trip/summary";
+import { lintSummary, renderSummary, renderTitle } from "@/components/trip/summary";
 import { Timeline } from "@/components/trip/Timeline";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -103,7 +103,10 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   const busy = status === "submitted" || status === "streaming";
   const last = messages.at(-1);
   const lastPart = last?.parts.at(-1);
-  const parts = messages.flatMap((m) => m.parts);
+  // The card is built from ONE assistant message: the last one, and only once it has its own
+  // data-plan-status. A newer turn never shows under an older turn's status (false-valid = 0).
+  const planMsg = last?.role === "assistant" && last.parts.some(isStatus) ? last : undefined;
+  const parts = planMsg?.parts ?? [];
   const planStatus = parts.filter(isStatus).at(-1)?.data;
   // The very last submit decides: a failed later submit means no itinerary, same as the server.
   const lastSubmit = parts.filter((p) => p.type === "tool-submit_itinerary").at(-1);
@@ -119,13 +122,10 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
         : [],
     )
     .at(-1);
-  const modelText =
-    last?.role === "assistant"
-      ? last.parts
-          .flatMap((p) => (p.type === "text" ? [p.text] : []))
-          .join("\n")
-          .trim()
-      : "";
+  const modelText = parts
+    .flatMap((p) => (p.type === "text" ? [p.text] : []))
+    .join("\n")
+    .trim();
   const mascot = mascotStateFrom({
     llmOnline: online || replayId !== null || status === "error",
     chatStatus: status,
@@ -172,7 +172,13 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
               data-testid="itinerary-card"
               className="flex flex-col gap-4 rounded-stamp border border-line bg-card p-4"
             >
-              {itinerary && <h2 className="font-display text-xl">{itinerary.title}</h2>}
+              {itinerary && (
+                <h2 className="font-display text-xl">
+                  {lintSummary(itinerary.title, itinerary)
+                    ? itinerary.title
+                    : renderTitle(itinerary, locale)}
+                </h2>
+              )}
               <PlanStatusBanner
                 status={planStatus.status}
                 violations={planStatus.violations}

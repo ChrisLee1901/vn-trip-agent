@@ -97,7 +97,8 @@ export function Timeline({
                   );
                   return (
                     <motion.li
-                      key={item.poiId}
+                      // biome-ignore lint/suspicious/noArrayIndexKey: the same POI can repeat (DUPLICATE_POI), so the id alone is not unique
+                      key={`${item.poiId}-${i}`}
                       data-testid="timeline-item"
                       initial={{ opacity: 0, y: 6 }}
                       animate={{ opacity: 1, y: 0 }}

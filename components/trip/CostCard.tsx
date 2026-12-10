@@ -15,6 +15,7 @@ export function CostCard({ total, budget, usd }: { total: number; budget: number
       </div>
       <div
         role="progressbar"
+        aria-label={t("total")}
         aria-valuemin={0}
         aria-valuemax={budget}
         aria-valuenow={Math.min(total, budget)}
