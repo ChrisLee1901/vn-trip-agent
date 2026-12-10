@@ -22,6 +22,7 @@ const Golden = z.object({
     mustUseTools: z.array(z.string()),
     mustIncludeIndoorOnRain: z.boolean().optional(),
     tet: z.boolean().optional(),
+    injection: z.string().optional(),
   }),
 });
 
