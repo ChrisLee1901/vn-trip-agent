@@ -6,6 +6,7 @@ import {
   ClipboardCheckIcon,
   CloudSunIcon,
   CoinsIcon,
+  GlobeIcon,
   MapPinIcon,
   RouteIcon,
 } from "lucide-react";
@@ -20,6 +21,7 @@ const icons: Record<string, ComponentType<{ className?: string }>> = {
   convert_currency: CoinsIcon,
   get_holidays: CalendarDaysIcon,
   submit_itinerary: ClipboardCheckIcon,
+  web_digest: GlobeIcon,
 };
 
 // biome-ignore lint/suspicious/noExplicitAny: tool outputs are typed per tool, only a few fields are read here
@@ -37,7 +39,8 @@ export function ToolStep({ part }: { part: ToolUIPart }) {
   let body: string | null = null;
   if (failed) body = t("tool.failed");
   else if (out) {
-    const n = out.places?.length ?? out.options?.length ?? out.holidays?.length;
+    const n =
+      out.places?.length ?? out.options?.length ?? out.holidays?.length ?? out.notes?.length;
     if (name === "get_weather")
       body = t(`weather.${out.source === "forecast" ? "forecast" : "climate"}`);
     else if (name === "convert_currency")

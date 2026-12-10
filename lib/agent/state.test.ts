@@ -72,4 +72,20 @@ describe("trip state", () => {
     expect(block).not.toMatch(/\d{1,2}:\d{2}/);
     expect(block).not.toMatch(/vnd|1[ ,.]?234|5[ ,.]?000[ ,.]?000/i);
   });
+
+  it("digestRefs: save/load equal, old state loads as [], render has destId/topic and no quote", async () => {
+    const s: TripState = {
+      ...emptyState("chat-d"),
+      digestRefs: [{ destId: "da-lat", topic: "food" }],
+    };
+    await saveState(s, null);
+    expect((await loadState("chat-d", null)).digestRefs).toEqual(s.digestRefs);
+    const { digestRefs: _drop, ...old } = emptyState("chat-old");
+    await saveState(old as TripState, null);
+    expect((await loadState("chat-old", null)).digestRefs).toEqual([]);
+    const block = renderStateBlock(s);
+    expect(block).toContain("da-lat/food");
+    expect(block).not.toContain("quote");
+    expect(renderStateBlock(emptyState("x"))).not.toContain("web digests");
+  });
 });

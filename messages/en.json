@@ -73,7 +73,8 @@
     "calling": "Calling {name}…",
     "results": "{count} results",
     "failed": "Could not get a result",
-    "unknown": "Tool"
+    "unknown": "Tool",
+    "web_digest": "Read web notes"
   },
   "weather": {
     "forecast": "forecast",
@@ -189,5 +190,9 @@
     "output": "Output",
     "replay": "Replay",
     "back": "Back to list"
+  },
+  "webDigest": {
+    "title": "From the web · unverified · updated {date}",
+    "credit": "Search by Tavily"
   }
 }

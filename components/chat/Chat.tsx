@@ -4,7 +4,7 @@ import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport } from "ai";
 import { nanoid } from "nanoid";
 import { useTranslations } from "next-intl";
-import { type FormEvent, useMemo, useRef, useState } from "react";
+import { type FormEvent, Fragment, useMemo, useRef, useState } from "react";
 import { Conversation, ConversationContent } from "@/components/ai-elements/conversation";
 import { Message, MessageContent } from "@/components/ai-elements/message";
 import { Swallow } from "@/components/mascot/Swallow";
@@ -16,12 +16,14 @@ import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
 import { ShareButton } from "@/components/trip/ShareButton";
 import { lintSummary, renderSummary, renderTitle } from "@/components/trip/summary";
 import { Timeline } from "@/components/trip/Timeline";
+import { WebDigestPanel } from "@/components/trip/WebDigestPanel";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
 import type { TripUIMessage } from "@/lib/agent/agent";
 import { diffItinerary } from "@/lib/trip/diff";
 import type { Itinerary } from "@/lib/trip/schema";
+import { verifyCitations } from "@/lib/web/verify";
 import { LiveUnlock } from "./LiveUnlock";
 import { ReplayPicker } from "./ReplayPicker";
 import { StatusBadge, useHealth } from "./StatusBadge";
@@ -149,6 +151,13 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
     .flatMap((p) => (p.type === "text" ? [p.text] : []))
     .join("\n")
     .trim();
+  // Citations [S#] must exist in a digest this turn; digits are only allowed inside them (lint runs without).
+  const sources = parts.flatMap((p) =>
+    p.type === "tool-web_digest" && p.state === "output-available" && !("error" in p.output)
+      ? p.output.sources
+      : [],
+  );
+  const citedText = verifyCitations(modelText, { sources });
   const mascot = mascotStateFrom({
     llmOnline: online || replayId !== null || status === "error",
     chatStatus: status,
@@ -188,7 +197,12 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                     // biome-ignore lint/suspicious/noArrayIndexKey: parts have no id and never reorder
                     <p key={i}>{p.text}</p>
                   ) : m.role === "assistant" && isTool(p) ? (
-                    <ToolStep key={p.toolCallId} part={p} />
+                    <Fragment key={p.toolCallId}>
+                      <ToolStep part={p} />
+                      {p.type === "tool-web_digest" &&
+                        p.state === "output-available" &&
+                        !("error" in p.output) && <WebDigestPanel digest={p.output} />}
+                    </Fragment>
                   ) : null,
                 )}
               </MessageContent>
@@ -218,8 +232,8 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
               {itinerary && (
                 <>
                   <div data-testid="summary" className="text-sm">
-                    {modelText && lintSummary(modelText, itinerary) ? (
-                      <p>{modelText}</p>
+                    {modelText && lintSummary(citedText.replace(/\[S\d+\]/g, ""), itinerary) ? (
+                      <p>{citedText}</p>
                     ) : (
                       renderSummary(itinerary, locale).map((l) => <p key={l}>{l}</p>)
                     )}

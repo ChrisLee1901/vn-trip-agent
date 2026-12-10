@@ -73,7 +73,8 @@
     "calling": "Đang gọi {name}…",
     "results": "{count} kết quả",
     "failed": "Không lấy được kết quả",
-    "unknown": "Công cụ"
+    "unknown": "Công cụ",
+    "web_digest": "Đọc bài viết web"
   },
   "weather": {
     "forecast": "dự báo",
@@ -189,5 +190,9 @@
     "output": "Đầu ra",
     "replay": "Phát lại",
     "back": "Về danh sách"
+  },
+  "webDigest": {
+    "title": "Từ web · chưa kiểm chứng · cập nhật {date}",
+    "credit": "Search by Tavily"
   }
 }

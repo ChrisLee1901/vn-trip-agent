@@ -1,0 +1,39 @@
+{
+  "destId": "da-lat",
+  "topic": "food",
+  "builtAt": "2026-12-01T03:00:00.000Z",
+  "model": "fixture (hand-written test data, not from the live web)",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/fixture-da-lat-food",
+      "domain": "vnexpress.net",
+      "title": "Fixture: Da Lat food",
+      "fetchedAt": "2026-12-01T03:00:00.000Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vi.wikivoyage.org/wiki/Fixture",
+      "domain": "vi.wikivoyage.org",
+      "title": "Fixture: Wikivoyage",
+      "fetchedAt": "2026-12-01T03:00:00.000Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Bánh tráng nướng là món ăn vặt buổi tối.",
+      "quote": "Bánh tráng nướng bán nhiều ở khu chợ đêm.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Sữa đậu nành nóng hợp với trời lạnh.",
+      "quote": "Sữa đậu nành nóng là thức uống quen thuộc.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Quote with markup must stay text.",
+      "quote": "<script>window.__pwn=1</script> rau rừng",
+      "sourceId": "S1"
+    }
+  ]
+}
