@@ -33,10 +33,11 @@ export function getDestinations(): Destination[] {
   return destinations;
 }
 
-/** Tra theo tên không dấu hoặc tên tỉnh cũ; "Hội An, Quảng Nam" thử từng phần, trái sang phải. */
+/** Tra theo tên không dấu hoặc tên tỉnh cũ; "Hội An, Quảng Nam" thử từng phần, trái sang phải; bỏ tiền tố "thành phố/tỉnh", hậu tố "city". */
 export function resolveDestination(q: string): Destination | null {
   for (const part of [q, ...q.split(",")]) {
-    const hit = index.get(normalize(part));
+    const k = normalize(part);
+    const hit = index.get(k) ?? index.get(k.replace(/^(thanh pho|tp|tinh) | (city|province)$/, ""));
     if (hit) return hit;
   }
   return null;

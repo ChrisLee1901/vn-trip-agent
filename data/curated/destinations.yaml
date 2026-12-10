@@ -71,4 +71,16 @@
   nameEn: Ho Chi Minh City
   province: Hồ Chí Minh
   query: Thành phố Hồ Chí Minh, Việt Nam
-  aliases: [TP.HCM, TP HCM, TPHCM, HCM, Hồ Chí Minh, Sài Gòn, Saigon, Bà Rịa - Vũng Tàu, Bình Dương]
+  aliases:
+    [
+      Thành phố Hồ Chí Minh,
+      TP.HCM,
+      TPHCM,
+      HCM,
+      Hồ Chí Minh,
+      Sài Gòn,
+      Saigon,
+      Bà Rịa - Vũng Tàu,
+      Vũng Tàu,
+      Bình Dương,
+    ]

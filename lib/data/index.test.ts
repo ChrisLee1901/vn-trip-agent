@@ -36,12 +36,31 @@ describe("resolveDestination", () => {
     ["Sài Gòn", "ho-chi-minh"],
     ["TP HCM", "ho-chi-minh"],
     ["Đà Nẵng", "da-nang"],
+    ["Thành phố Hồ Chí Minh", "ho-chi-minh"],
+    ["TP.HCM", "ho-chi-minh"],
+    ["Bà Rịa-Vũng Tàu", "ho-chi-minh"],
+    ["Ba Ria Vung Tau", "ho-chi-minh"],
+    ["Vũng Tàu", "ho-chi-minh"],
+    ["Thừa Thiên-Huế", "hue"],
+    ["Ha-Noi", "ha-noi"],
+    ["Hue city", "hue"],
+    ["Thành phố Đà Lạt", "da-lat"],
+    ["Tỉnh Khánh Hòa", "nha-trang"],
   ])("%s -> %s", (q, id) => {
     expect(resolveDestination(q)?.id).toBe(id);
   });
   it("returns null for unknown", () => {
     expect(resolveDestination("Paris")).toBeNull();
     expect(resolveDestination("")).toBeNull();
+  });
+  it("no normalized name or alias points at two destinations", () => {
+    const owner = new Map<string, string>();
+    for (const d of getDestinations())
+      for (const k of [d.id.replaceAll("-", " "), d.nameVi, d.nameEn, ...d.aliases]) {
+        const n = normalize(k);
+        expect(owner.get(n) ?? d.id, n).toBe(d.id);
+        owner.set(n, d.id);
+      }
   });
   it("has 10 destinations", () => {
     expect(getDestinations()).toHaveLength(10);
@@ -83,6 +102,17 @@ describe("travel", () => {
 describe("climate", () => {
   it("Da Lat rainy season is wetter than January", () => {
     expect(getClimate("da-lat", 7).rainProb).toBeGreaterThan(getClimate("da-lat", 1).rainProb);
+  });
+  it("rainProb stays plausible for every destination and month", () => {
+    // ≥ 1 mm trên ERA5 cho HCM tháng 9 = 98% (thiên lệch mưa phùn); trạm đo chỉ ~75%.
+    for (const d of getDestinations())
+      for (let m = 1; m <= 12; m++) {
+        const { rainProb, tMin, tMax } = getClimate(d.id, m);
+        expect(rainProb, `${d.id} ${m}`).toBeLessThanOrEqual(92);
+        expect(tMin, `${d.id} ${m}`).toBeLessThan(tMax);
+      }
+    expect(getClimate("ho-chi-minh", 2).rainProb).toBeLessThan(20); // mùa khô
+    expect(getClimate("hue", 10).rainProb).toBeGreaterThan(50); // mùa mưa miền Trung
   });
 });
 
