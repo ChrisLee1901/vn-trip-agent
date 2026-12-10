@@ -9,7 +9,7 @@ import {
   MapPinIcon,
   RouteIcon,
 } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import type { ComponentType } from "react";
 import { cn } from "@/lib/utils";
 
@@ -27,9 +27,10 @@ type Out = Record<string, any>;
 
 export function ToolStep({ part }: { part: ToolUIPart }) {
   const t = useTranslations();
+  const locale = useLocale();
   const name = part.type.slice("tool-".length);
   const Icon = icons[name] ?? MapPinIcon;
-  const label = t(`tool.${name}`);
+  const label = t.has(`tool.${name}`) ? t(`tool.${name}`) : t("tool.unknown");
   const out = (part.state === "output-available" ? part.output : undefined) as Out | undefined;
   const failed = part.state === "output-error" || (out && "error" in out);
 
@@ -40,7 +41,7 @@ export function ToolStep({ part }: { part: ToolUIPart }) {
     if (name === "get_weather")
       body = t(`weather.${out.source === "forecast" ? "forecast" : "climate"}`);
     else if (name === "convert_currency")
-      body = `${Number(out.result).toLocaleString()} ${String(part.input && (part.input as Out).to).toUpperCase()}`;
+      body = `${Number(out.result).toLocaleString(locale)} ${String(part.input && (part.input as Out).to).toUpperCase()}`;
     else if (n !== undefined) body = t("tool.results", { count: n });
   }
   const running = part.state === "input-available";

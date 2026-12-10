@@ -9,18 +9,22 @@ export function LiveUnlock({ onUnlocked }: { onUnlocked: () => void }) {
   const t = useTranslations();
   const [err, setErr] = useState<string | null>(null);
   const [passcode, setPasscode] = useState("");
+  const [pending, setPending] = useState(false);
 
   async function submit(e: FormEvent) {
     e.preventDefault();
+    if (pending) return;
+    setPending(true);
     setErr(null);
     const r = await fetch("/api/live/unlock", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ passcode }),
     }).catch(() => null);
+    setPending(false);
     if (r?.ok) return onUnlocked();
     const code = r ? ((await r.json().catch(() => null))?.error as string | undefined) : undefined;
-    setErr(code && t.has(`errors.${code}`) ? t(`errors.${code}`) : t("errors.llm_dropped"));
+    setErr(code && t.has(`errors.${code}`) ? t(`errors.${code}`) : t("errors.network"));
   }
 
   return (
@@ -35,7 +39,9 @@ export function LiveUnlock({ onUnlocked }: { onUnlocked: () => void }) {
           aria-label={t("unlock.passcode")}
           autoComplete="off"
         />
-        <Button type="submit">{t("unlock.submit")}</Button>
+        <Button type="submit" disabled={pending}>
+          {t("unlock.submit")}
+        </Button>
       </div>
       {err && (
         <p key={err} role="alert" className="animate-shake text-danger text-sm">

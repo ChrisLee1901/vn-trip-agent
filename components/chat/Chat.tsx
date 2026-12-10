@@ -9,6 +9,10 @@ import { Conversation, ConversationContent } from "@/components/ai-elements/conv
 import { Message, MessageContent } from "@/components/ai-elements/message";
 import { Swallow } from "@/components/mascot/Swallow";
 import { mascotStateFrom } from "@/components/mascot/states";
+import { CostCard } from "@/components/trip/CostCard";
+import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
+import { lintSummary, renderSummary } from "@/components/trip/summary";
+import { Timeline } from "@/components/trip/Timeline";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
@@ -23,6 +27,8 @@ type SubmitPart = Extract<Part, { type: "tool-submit_itinerary"; state: "output-
 
 const isTool = (p: Part): p is Extract<Part, { type: `tool-${string}` }> =>
   p.type.startsWith("tool-");
+const isStatus = (p: Part): p is Extract<Part, { type: "data-plan-status" }> =>
+  p.type === "data-plan-status";
 const isSubmitDone = (p: Part): p is SubmitPart =>
   p.type === "tool-submit_itinerary" &&
   p.state === "output-available" &&
@@ -53,10 +59,14 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
         prepareSendMessagesRequest: ({ id, messages }) => ({
           body: { id, messages, locale, mode: "plan" },
         }),
-        fetch: (input, init) =>
-          replayRef.current
-            ? fetch(`/api/replay/${replayRef.current}`, { signal: init?.signal, cache: "no-store" })
-            : fetch(input, init),
+        // One-shot: a replay GET is used once, later sends go live again.
+        fetch: (input, init) => {
+          const id = replayRef.current;
+          replayRef.current = null;
+          return id
+            ? fetch(`/api/replay/${id}`, { signal: init?.signal, cache: "no-store" })
+            : fetch(input, init);
+        },
       }),
     [locale],
   );
@@ -69,13 +79,16 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
     replayRef.current = id;
     setReplayId(id);
   };
+  const send = (v: string) => {
+    select(null);
+    void sendMessage({ text: v });
+  };
   const submit = (e: FormEvent) => {
     e.preventDefault();
     const v = text.trim();
     if (!v) return;
-    select(null);
     setText("");
-    void sendMessage({ text: v });
+    send(v);
   };
   const replay = (id: string, label: string) => {
     select(id);
@@ -89,19 +102,42 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   const busy = status === "submitted" || status === "streaming";
   const last = messages.at(-1);
   const lastPart = last?.parts.at(-1);
-  const submitted = messages
-    .flatMap((m) => m.parts)
-    .filter(isSubmitDone)
+  const parts = messages.flatMap((m) => m.parts);
+  const planStatus = parts.filter(isStatus).at(-1)?.data;
+  // The very last submit decides: a failed later submit means no itinerary, same as the server.
+  const lastSubmit = parts.filter((p) => p.type === "tool-submit_itinerary").at(-1);
+  const submitted = lastSubmit && isSubmitDone(lastSubmit) ? lastSubmit : null;
+  const rate = parts
+    .flatMap((p) =>
+      p.type === "tool-convert_currency" &&
+      p.state === "output-available" &&
+      "rate" in p.output &&
+      p.input.from.toUpperCase() === "VND" &&
+      p.input.to.toUpperCase() === "USD"
+        ? [p.output.rate]
+        : [],
+    )
     .at(-1);
+  const modelText =
+    last?.role === "assistant"
+      ? last.parts
+          .flatMap((p) => (p.type === "text" ? [p.text] : []))
+          .join("\n")
+          .trim()
+      : "";
   const mascot = mascotStateFrom({
     llmOnline: online || replayId !== null || status === "error",
     chatStatus: status,
     lastPartType: lastPart?.type,
-    lastSubmitOk: last?.role === "assistant" && last.parts.some(isSubmitDone) && !busy,
+    // Only the server-computed plan status may mean success (false-valid = 0).
+    lastSubmitOk:
+      last?.role === "assistant" &&
+      last.parts.some((p) => isStatus(p) && p.data.status === "valid") &&
+      !busy,
   });
   const code = error ? errorCode(error) : null;
   const errText = code && (t.has(`errors.${code}`) ? t(`errors.${code}`) : t("errors.llm_dropped"));
-  const itinerary = submitted?.output.itinerary;
+  const itinerary = submitted?.output.itinerary ?? null;
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col gap-4 p-4">
@@ -130,15 +166,41 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
               </MessageContent>
             </Message>
           ))}
-          {itinerary && (
+          {planStatus && (
             <section
               data-testid="itinerary-card"
-              className="rounded-stamp border border-line bg-card p-4"
+              className="flex flex-col gap-4 rounded-stamp border border-line bg-card p-4"
             >
-              <h2 className="font-display text-xl">{itinerary.title}</h2>
-              <p className="text-muted-foreground text-sm">
-                {t("chat.days", { count: itinerary.days.length })}
-              </p>
+              {itinerary && <h2 className="font-display text-xl">{itinerary.title}</h2>}
+              <PlanStatusBanner
+                status={planStatus.status}
+                violations={planStatus.violations}
+                itinerary={itinerary}
+                onAsk={send}
+              />
+              {itinerary && (
+                <>
+                  <div data-testid="summary" className="text-sm">
+                    {modelText && lintSummary(modelText, itinerary) ? (
+                      <p>{modelText}</p>
+                    ) : (
+                      renderSummary(itinerary, locale).map((l) => <p key={l}>{l}</p>)
+                    )}
+                  </div>
+                  <Timeline
+                    itinerary={itinerary}
+                    violations={planStatus.violations}
+                    estimatedPoiIds={planStatus.estimatedPoiIds}
+                  />
+                  <CostCard
+                    total={submitted?.output.totalCostVnd ?? 0}
+                    budget={itinerary.budgetVnd}
+                    usd={
+                      rate !== undefined ? (submitted?.output.totalCostVnd ?? 0) * rate : undefined
+                    }
+                  />
+                </>
+              )}
             </section>
           )}
         </ConversationContent>
@@ -153,10 +215,7 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
         </div>
       )}
       {last?.parts.some((p) => p.type === "data-continue") && !busy && (
-        <Button
-          className="self-start"
-          onClick={() => void sendMessage({ text: t("chat.continueMessage") })}
-        >
+        <Button className="self-start" onClick={() => send(t("chat.continueMessage"))}>
           {t("chat.continue")}
         </Button>
       )}
