@@ -3,6 +3,7 @@ import { getDestinations } from "../data";
 import { Itinerary } from "../trip/schema";
 import { validateItinerary } from "../trip/validate";
 
+// Đo (chat-body.test): lịch sử "Tiếp tục" x2 lượt, 14 step, lịch tối đa 10 ngày x 8 POI ≈ 122 KB < 256 KB; Vercel cho 4,5 MB.
 export const MAX_BODY = 256 * 1024;
 const MAX_TITLE = 120;
 
@@ -30,7 +31,7 @@ export type ChatBody = Omit<z.infer<typeof Body>, "itinerary"> & { itinerary?: I
 
 /** Parse body không tin cậy; trả null nếu sai (route trả 400 bad_request). */
 export function parseChatBody(raw: string): ChatBody | null {
-  if (!raw || raw.length > MAX_BODY) return null;
+  if (!raw || Buffer.byteLength(raw) > MAX_BODY) return null;
   try {
     const { itinerary: rawIt, ...rest } = Body.parse(JSON.parse(raw));
     let itinerary: Itinerary | undefined;

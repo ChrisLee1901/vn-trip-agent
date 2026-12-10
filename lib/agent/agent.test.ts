@@ -3,7 +3,7 @@ import { MockLanguageModelV4 } from "ai/test";
 import { describe, expect, it } from "vitest";
 import { draftDaLat2Days } from "../trip/fixtures";
 import { createTripAgent, newTurn, type Turn, tripUIStream } from "./agent";
-import { emptyState, loadState } from "./state";
+import { emptyState, loadState, renderStateBlock } from "./state";
 
 const usage = {
   inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
@@ -214,13 +214,40 @@ describe("tool loop agent", () => {
         { type: "data-continue", data: { chatId: "chat-x" } },
       ]);
       expect(status.status).toBe("best_effort");
+      const types = chunks.map((c) => c.type);
+      expect(types.indexOf("data-continue")).toBeLessThan(types.indexOf("finish"));
 
-      const saved = await loadState("chat-x");
+      const saved = await loadState("chat-x", null);
       expect(saved.seenPoiIds.length).toBeGreaterThan(0);
       const model2 = scripted([textStep("ok")]);
       await run(model2, undefined, newTurn(saved, Date.now()));
       const first = lastText(model2.doStreamCalls[0] as never);
       for (const id of saved.seenPoiIds) expect(first).toContain(id);
+    });
+
+    const bad = { ...draftDaLat2Days, days: [{ destId: "da-lat", poiIds: ["da-lat:khong-co"] }] };
+
+    it("failed submit (invalid id) clears stale lastResult/lastDraft in TripState", async () => {
+      // lượt trước đã có submit ok (state sống 24 h); lượt này submit hỏng
+      const prev = { ...emptyState("chat-f"), lastDraft: draftDaLat2Days };
+      const turn = newTurn(
+        { ...prev, lastResult: { ok: true, violations: [], totalCostVnd: 1 } },
+        Date.now(),
+      );
+      expect(renderStateBlock(turn.state)).toContain("last result: ok");
+      const model = scripted([callStep(0, "submit_itinerary", { draft: bad }), textStep("x")]);
+      await run(model, undefined, turn);
+      expect(turn.state.lastResult).toBeNull();
+      expect(turn.state.lastDraft).toBeNull();
+      expect(renderStateBlock(turn.state)).not.toContain("last result");
+    });
+
+    it("no data-continue when an ok submit happened, even if the clock is over", async () => {
+      const turn = newTurn(emptyState("chat-h"), 0, () => 999_999);
+      const model = scripted([callStep(0, "submit_itinerary", { draft: draftDaLat2Days })]);
+      const { chunks, status } = await run(model, undefined, turn);
+      expect(status.status).toBe("valid");
+      expect(chunks.some((c) => c.type === "data-continue")).toBe(false);
     });
   });
 });

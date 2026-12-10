@@ -138,10 +138,17 @@ export function createTripAgent(opts: {
 type StepLike = {
   toolCalls: { toolCallId: string; toolName: string; input: unknown }[];
   toolResults: { toolCallId: string; toolName: string; output: unknown }[];
+  content: { type: string; toolName?: string }[];
 };
 
 /** Ghi kết quả đầy đủ của step vào TripState (model chỉ thấy bản gọn). */
 function absorb(s: TripState, step: StepLike) {
+  // Submit hỏng (id bịa, timeout tool) không có toolResult mà là tool-error trong content:
+  // bỏ draft/kết quả cũ để khối state không báo "ok" sai (false-valid = 0).
+  if (step.content.some((c) => c.type === "tool-error" && c.toolName === SUBMIT)) {
+    s.lastDraft = null;
+    s.lastResult = null;
+  }
   for (const r of step.toolResults) {
     const input = step.toolCalls.find((c) => c.toolCallId === r.toolCallId)?.input as never as {
       destination?: string;
@@ -158,7 +165,7 @@ function absorb(s: TripState, step: StepLike) {
       const id = resolveDestination(input?.destination ?? "")?.id;
       if (id) s.weather[id] = o.days as never;
     } else if (r.toolName === SUBMIT) {
-      // submit hỏng thì xóa kết quả cũ, giống tripUIStream (false-valid = 0).
+      // output lỗi dạng {error} (không có violations) cũng xóa kết quả cũ.
       const ok = Array.isArray(o.violations);
       s.lastDraft = ok ? (input?.draft ?? null) : null;
       s.lastResult = ok
@@ -195,6 +202,10 @@ export function tripUIStream(
       const sendStatus = () => {
         if (sent) return;
         sent = true;
+        // Dừng vì hết giờ mà chưa có submit ok: client hiện nút "Tiếp tục", lượt sau nạp lại TripState.
+        // Ghi cùng chỗ với plan-status, trước `finish`.
+        if (turn.timedOut && !okSubmit)
+          writer.write({ type: "data-continue", data: { chatId: turn.state.chatId } });
         writer.write({
           type: "data-plan-status",
           data: {
@@ -230,9 +241,6 @@ export function tripUIStream(
           (c.type === "abort" ? { type: "error", errorText: "llm_dropped" } : c) as never,
         );
       }
-      // Dừng vì hết giờ mà chưa có submit ok: client hiện nút "Tiếp tục", lượt sau nạp lại TripState.
-      if (turn.timedOut && !okSubmit)
-        writer.write({ type: "data-continue", data: { chatId: turn.state.chatId } });
       sendStatus();
     },
   });
