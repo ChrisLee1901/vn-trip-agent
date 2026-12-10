@@ -24,6 +24,7 @@
   "mascot": {
     "idle": "Én is waiting",
     "thinking": "Én is thinking",
+    "tool": "Én is looking things up",
     "success": "Én finished the itinerary",
     "error": "Én ran into an error",
     "sleeping": "Én is asleep"

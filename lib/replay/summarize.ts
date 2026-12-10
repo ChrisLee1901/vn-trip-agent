@@ -61,5 +61,6 @@ export function summarizeRecording(rec: Recording): {
       if (typeof err === "string") s.error = err;
     }
   }
+  for (const s of steps) if (!s.output && !s.error) s.error = "no_output";
   return { steps, totals: rec.metrics };
 }

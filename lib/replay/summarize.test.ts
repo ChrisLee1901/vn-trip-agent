@@ -36,3 +36,11 @@ describe("summarizeRecording", () => {
     expect(s.steps[1]?.error).toBeUndefined();
   });
 });
+
+it("flags a tool call with no output as no_output", () => {
+  const r = {
+    chunks: [{ t: 5, chunk: { type: "tool-input-start", toolCallId: "z", toolName: "x" } }],
+    metrics: rec.metrics,
+  } as unknown as Recording;
+  expect(summarizeRecording(r).steps[0]?.error).toBe("no_output");
+});
