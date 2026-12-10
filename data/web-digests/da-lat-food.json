@@ -1,0 +1,93 @@
+{
+  "destId": "da-lat",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:50:19.226Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://muctim.tuoitre.vn/3-mon-an-doc-la-da-lat-101230704230812168.htm",
+      "domain": "muctim.tuoitre.vn",
+      "title": "Ngoài kem bơ, Đà Lạt còn có 3 \"món đặc sản\" độc lạ nào khác?",
+      "fetchedAt": "2026-12-10T14:50:19.226Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/da-lat-lap-ky-luc-trinh-dien-100-mon-ngon-tu-cay-atiso-20230919172701982.htm",
+      "domain": "tuoitre.vn",
+      "title": "Đà Lạt lập kỷ lục trình diễn 100 món ngon từ cây atisô - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:50:19.226Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vnexpress.net/chu-de/dac-san-da-lat-3816",
+      "domain": "vnexpress.net",
+      "title": "Khám phá 100+ Món ngon Đà Lạt - Ẩm thực Đà Lạt trên VnExpress",
+      "fetchedAt": "2026-12-10T14:50:19.226Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vnexpress.net/am-thuc-da-lat-nhung-ngay-mua-3001867.html",
+      "domain": "vnexpress.net",
+      "title": "Ẩm thực Đà Lạt những ngày mưa - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:50:19.226Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Da Lon Cake Ice Cream combines small pieces of steamed cake with coconut ice cream and toppings.",
+      "quote": "Món kem bánh da lợn gồm các thành phần lạ mà quen: bánh da lợn cắt thành miếng nhỏ vừa ăn, viên kem dừa đặt ở giữa. Không những vậy, người bán còn rưới thêm ít nước cốt dừa, rắc thêm vài sợi dừa bào, đậu phộng rang...trông vô cùng hấp dẫn.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Frost Ice Cream features coconut ice cream surrounded by bite-sized coconut jelly pieces.",
+      "quote": "Đó chính là tên gọi khác của rau câu. Tương tự kem da lợn, một dĩa kem đông sương sẽ gồm rau câu vị dừa được cắt miếng vừa ăn, nằm bao bọc quanh viên kem dừa.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Cheese Flan is made by steaming cheese mixed directly with eggs rather than using it as a filling.",
+      "quote": "Phô mai thay vì được cắt nhỏ rồi bỏ vào giữa làm nhân bánh flan thì sẽ được trộn đều với trứng và đem hấp chung. Khi ăn, bạn sẽ cảm nhận được vị béo béo của phô mai hoà quyện với vị trứng thơm lừng.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Artichoke is a local specialty in Da Lat, with dishes made from its flowers, stems, leaves, and roots.",
+      "quote": "Cây atisô là dược liệu được xem là đặc sản của Đà Lạt. Nhiều năm qua, atisô được sử dụng toàn bộ thân, lá, rễ, hoa để làm dược liệu, thực phẩm chức năng và chế biến món ăn đặc trưng của Đà Lạt.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Artichoke soup is a famous dish in Da Lat that is popular with both domestic and international diners.",
+      "quote": "Món canh hầm atisô là món ăn nổi tiếng ở Đà Lạt được nhiều thực khách trong và ngoài nước ưa chuộng.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Da Lat chefs have prepared 100 delicious dishes using artichoke as the main ingredient.",
+      "quote": "Đà Lạt đã công bố và trình diễn 100 món ăn làm từ cây atisô Đà Lạt.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Banh uot Long Ga is a local variation of wet rice paper rolls served with chicken meat and gizzards.",
+      "quote": "món được biến tấu với thịt và lòng gà. Sự kết hợp giữa miếng bánh dẻo mềm với thịt gà thơm ngọt, vị dai dai của lòng gà khiến cho món ăn trở nên lạ miệng.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Da Lat's version of strawberry shake mixes local strawberries with coarse salt and shrimp powder for a unique taste.",
+      "quote": "Dâu tây được hái tại các nhà vườn Đà Lạt, rửa sạch và chẻ đôi hoặc để nguyên trái, kết hợp với muối xí muội hạt to rồi trộn đều cho thấm gia vị.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Banh mi xiu mai is a local specialty featuring hot toasted bread served with spicy, sour soup and herbs.",
+      "quote": "Bánh mì xíu mại. Chắc hẳn bất cứ ai từng đến đây đều không còn quá xa lạ với món bánh mì xíu mại trứ danh này. Bánh mì luôn được hơ nóng bên bếp than nhỏ để giữ độ giòn, ấm, ăn kèm với chén xíu mại cay cay, thêm ít đu đủ chua, rau thơm chính là món tuyệt hảo vào những đêm Đà Lạt ẩm ướt.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Ooc buou nhieu thit features snails stuffed with minced pork and lemongrass, served with a secret dipping sauce.",
+      "quote": "Món ốc bươu nhồi thịt tại đây rất nổi tiếng với người Đà Lạt. Thịt ốc bươu được nhồi chung với nạc heo, băm nhuyễn, thêm vài lát sả để khử mùi khiến cho bạn muốn ăn ngay khi nhìn thấy thố ốc thơm phức này.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Nem nuong is made from pork paste grilled on chopsticks and eaten with rice paper rolls and a special sauce.",
+      "quote": "Nem nướng Đà Lạt tương tự như nem nướng Nha Trang, được làm từ nạt heo xay rồi quết chặt lên một cây đũa, nướng chín, ăn chung với bánh tráng cuốn nhỏ chiên giòn, đồ chua và rau thơm.",
+      "sourceId": "S4"
+    }
+  ]
+}

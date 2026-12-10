@@ -1,0 +1,78 @@
+{
+  "destId": "da-lat",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:51:04.137Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/da-lat-sap-to-chuc-chuoi-le-hoi-dip-cuoi-nam-5135675.html",
+      "domain": "vnexpress.net",
+      "title": "Đà Lạt sắp tổ chức chuỗi lễ hội dịp cuối năm - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:51:04.137Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/nld/diem-hen-van-hoa-du-lich-hap-dan-196260617204730653.htm",
+      "domain": "tuoitre.vn",
+      "title": "Điểm hẹn văn hóa - du lịch hấp dẫn",
+      "fetchedAt": "2026-12-10T14:51:04.137Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/festival-hoa-da-lat-dien-ra-den-cuoi-nam-2022-bat-dau-ngay-11-11-20221110145827121.htm",
+      "domain": "tuoitre.vn",
+      "title": "Festival hoa Đà Lạt diễn ra đến cuối năm 2022, bắt đầu ngày 11-11 - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:51:04.137Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vnexpress.net/nhung-dieu-can-biet-ve-festival-hoa-da-lat-2015-3321305.html",
+      "domain": "vnexpress.net",
+      "title": "Những điều cần biết về Festival Hoa Đà Lạt 2015 - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:51:04.137Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Festival activities include flower parade floats, cycling tours, stamp exhibitions, and tree planting events throughout the city.",
+      "quote": "Tại lễ hội dự kiến sẽ có các hoạt động diễu hành xe hoa, trang trí hoa, triển lãm tem bưu chính, diễu hành xe đạp hoa, các tour du lịch trải nghiệm \"Đà Lạt muôn màu sắc hoa\", trồng mai anh đào...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The XI Dalat Flower Festival is scheduled for December 19-31, 2026, featuring over 11 main programs.",
+      "quote": "Festival Hoa Đà Lạt lần thứ XI dự kiến diễn ra từ ngày 19 đến 31-12-2026 với 11 chương trình chính",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The festival's theme is \"Dalat - A Symphony of Flowers and Music\" combining traditional and contemporary arts.",
+      "quote": "Festival Hoa Đà Lạt XI mang chủ đề \"Đà Lạt - Bản giao hòa của sắc hoa và âm nhạc\"",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Key events include the Vietnamese Folk Culture Festival, Vietnam Jazz Music Festival, and a modern dance carnival.",
+      "quote": "sẽ có Lễ hội Văn hóa thổ cẩm Việt Nam lần thứ III, Lễ hội nhạc Jazz Việt Nam 2026, Carnaval ban nhạc và nhóm nhảy hiện đại",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The festival aims to showcase local culture and tourism experiences, including art programs and fashion shows.",
+      "quote": "Festival hoa Đà Lạt lấy trải nghiệm du lịch của du khách làm trọng tâm. Các hoạt động lễ hội đều hướng tới hình thành các sản phẩm du lịch mới",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Events take place across multiple locations including Da Lat, Lac Duong, Bao Loc, and Duc Trong.",
+      "quote": "thời gian tổ chức có dài hơn để đáp ứng khối chương trình lớn diễn ra không chỉ ở Đà Lạt mà còn Lạc Dương, Bảo Lộc, Đức Trọng",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The Dalat Flower Festival features flower landscapes and competitions around Xuan Huong Lake.",
+      "quote": "Không gian hoa được tổ chức xung quanh hồ Xuân Hương ngày 30/12/2015 - 3/1/2016 với rất nhiều tiểu cảnh về hoa cùng những cuộc thi với giải thưởng cao.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The festival opening ceremony includes art programs and a Dalat Flower Carnaval parade.",
+      "quote": "Lễ khai mạc Festival Hoa Đà Lạt được tổ chức vào lúc 20h, ngày 30/12/2015 tại quảng trường Lâm Viên, gồm: Chương trình khai mạc, các chương trình nghệ thuật đặc sắc và diễu hành Carnaval Hoa Đà Lạt.",
+      "sourceId": "S4"
+    }
+  ]
+}

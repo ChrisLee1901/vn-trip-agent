@@ -1,0 +1,71 @@
+{
+  "destId": "hoi-an",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:49:07.698Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/cam-nang-du-lich-hoi-an-4446174.html",
+      "domain": "vnexpress.net",
+      "title": "Kinh nghiệm Du lịch HỘI AN 2026 từ A-Z: lưu trú, ăn chơi, đặc sản... mới nhất",
+      "fetchedAt": "2026-12-10T14:49:07.698Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.lonelyplanet.com/articles/a-guide-to-hoi-an-vietnam",
+      "domain": "www.lonelyplanet.com",
+      "title": "A guide to Hoi An, Vietnam - Lonely Planet",
+      "fetchedAt": "2026-12-10T14:49:07.698Z"
+    },
+    {
+      "id": "S5",
+      "url": "https://vietnam.travel/vi",
+      "domain": "vietnam.travel",
+      "title": "Visit Vietnam: Trang thông tin Du lịch Chính thức của Việt Nam",
+      "fetchedAt": "2026-12-10T14:49:07.698Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Visit Faifo Café on the third floor of a house on Tran Phu Street for views of Hoi An from above.",
+      "quote": "Người thích ngắm Hội An từ trên cao có thể tới Faifo Café nằm trên tầng 3 một ngôi nhà ở đường Trần Phú.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The first three months of the year are ideal for visiting Hoi An due to mild weather and occasional light rain.",
+      "quote": "Ba tháng đầu năm là thời gian lý tưởng nhất để rong chơi tại Hội An khi nắng không quá gắt, trời mát mẻ, thi thoảng có mưa nhỏ.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "You can have custom silk clothes tailored within a day by ordering from local fast-tailoring shops.",
+      "quote": "bạn có thể đặt tiệm may siêu tốc theo thiết kế riêng của mình và nhận lại chỉ sau một ngày.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Visit My Son Sanctuary, a collection of Cham Hindu temples located about an hour from Hoi An by car.",
+      "quote": "If historical ruins vibe with you, about an hour from Hoi An by car you’ll arrive at My Son Sanctuary, a collection of Shiva Hindu temples from the Cham era and peoples of Vietnam.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "You can make your own lanterns at workshops around town or ask your hotel for recommendations.",
+      "quote": "If you’d like to make your own, many workshops can be found around town. Pho Hoi Lanterns could be a good option, and some of the lantern shops offer workshops as well. You could also ask your hotel for their favorite recommendations.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Check weather forecasts carefully in October and November due to the peak season for rain and typhoons.",
+      "quote": "If you're thinking about October and November, plan your visit by carefully checking weather forecasts for potential incoming storms. This is the peak season for rain and typhoons, which can cause significant flooding and other impediments to travel.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Hội An is highlighted as a standout destination for golf and entertainment, combining world-class courses with relaxing experiences.",
+      "quote": "Điểm nổi bật: Đà Nẵng, Hội An, Hạ Long, Thành phố Hồ Chí Minh",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "Hội An is recommended as a key destination for family and children's travel due to its variety of interesting activities.",
+      "quote": "Điểm nổi bật: Đà Nẵng, Hội An, Phú Quốc, Nha Trang",
+      "sourceId": "S5"
+    }
+  ]
+}

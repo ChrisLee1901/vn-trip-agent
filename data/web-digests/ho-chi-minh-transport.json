@@ -1,0 +1,76 @@
+{
+  "destId": "ho-chi-minh",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:58:27.865Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tuoitre.vn/giao-thong-cong-cong-phuc-vu-14-trieu-dan-tphcm-khach-tang-xe-buyt-cang-ngay-cang-dep-100261014101612991.htm",
+      "domain": "tuoitre.vn",
+      "title": "Giao thông công cộng phục vụ 14 triệu dân TP.HCM: Khách tăng, xe buýt ...",
+      "fetchedAt": "2026-12-10T14:58:27.865Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.lonelyplanet.com/articles/getting-around-vietnam",
+      "domain": "www.lonelyplanet.com",
+      "title": "The Best Vietnam Transportation Options - Lonely Planet",
+      "fetchedAt": "2026-12-10T14:58:27.865Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/trung-tam-quan-ly-giao-thong-cong-cong.html",
+      "domain": "tuoitre.vn",
+      "title": "Trung tâm Quản lý giao thông công cộng",
+      "fetchedAt": "2026-12-10T14:58:27.865Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The MultiGo app helps travelers track bus arrivals and plan routes across buses, metro, and public bikes.",
+      "quote": "TP cũng đã đưa vào sử dụng ứng dụng MultiGo, hỗ trợ tra cứu tuyến, tìm đường, theo dõi giờ xe đến trạm...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "DRT models connect residents in areas with poor bus access to major transit hubs like metro stations.",
+      "quote": "Do đó mô hình DRT - tổ chức phương tiện theo nhu cầu thực tế của hành khách để nối quãng đường từ nhà ra điểm dừng xe buýt, nhà ga metro hoặc đi theo nhu cầu là rất cần thiết",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "HCMC is developing 8 metro lines to reach 255km of network by 2030.",
+      "quote": "TP.HCM đang làm 8 tuyến metro để đến năm 2030 có 255km đưa vào khai thác",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "International buses provide daily access to Ho Chi Minh City from Phnom Penh, Siem Reap, and Sihanoukville in Cambodia.",
+      "quote": "international buses run daily to Ho Chi Minh City (HCMC) from Phnom Penh, Siem Reap and Sihanoukville in Cambodia",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Mai Linh and Vinasun are recommended reputable taxi companies for travel in the city.",
+      "quote": "If you prefer to travel by taxi, the companies Mai Linh and Vinasun are reputable options.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Rideshare services such as Grab, Xanh SM, or Be are available for booking transport.",
+      "quote": "Rideshares (sometimes provided by motorcycle) can be booked via Grab, Xanh SM or Be.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Bus services in Ho Chi Minh City can now pick up passengers directly from alleyways via an application.",
+      "quote": "Xe buýt TP.HCM sẽ vào tận hẻm đón khách từ cơ chế Luật Phát triển đô thị",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The city has implemented free bus rides for 134 routes to encourage public transport usage.",
+      "quote": "Từ hôm nay 1-7, người dân ở TP.HCM được đi miễn phí 134 tuyến xe buýt.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Passengers on buses may participate in lucky draws for supermarket vouchers as an incentive.",
+      "quote": "Người dân TP.HCM khi đi xe buýt sẽ được bốc thăm trúng thưởng là những phiếu mua hàng siêu thị Co.opmart",
+      "sourceId": "S3"
+    }
+  ]
+}

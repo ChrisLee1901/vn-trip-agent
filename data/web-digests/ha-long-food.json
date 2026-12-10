@@ -1,0 +1,54 @@
+{
+  "destId": "ha-long",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:34:13.871Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/chu-de/dac-san-ha-long-3952",
+      "domain": "vnexpress.net",
+      "title": "Khám phá 11+ món ngon Hạ Long mà bạn NHẤT ĐỊNH phải thử",
+      "fetchedAt": "2026-12-10T14:34:13.871Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/tho-dia-ha-long-chia-se-quan-an-ngon-khong-chat-chem-4489474.html",
+      "domain": "vnexpress.net",
+      "title": "Thổ địa Hạ Long chia sẻ quán ăn ngon không 'chặt chém' - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:34:13.871Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Visitors can enjoy a flavorful seafood breakfast featuring dishes like crab noodle soup, squid cake rice rolls, and clam porridge.",
+      "quote": "Du khách có thể trải nghiệm bữa sáng đậm vị biển với bún bề bề, bánh cuốn chả mực, cháo ngán khi đến Hạ Long.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Ha Long squid cakes are a local specialty known for their fresh taste and chewy texture made from hand-pounded squid.",
+      "quote": "Không chỉ nổi tiếng bởi thắng cảnh vịnh Hạ Long, tỉnh Quảng Ninh còn được biết đến với món chả mực tươi ngon, khi ăn có cảm giác sần sật, giòn dai của mực tươi.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The Goc Bang shop has served hot rice rolls with hand-pounded squid cakes for over 40 years in the Hon Gai area.",
+      "quote": "Hàng bánh cuốn chả mực Gốc Bàng hơn 40 năm ở khu Hòn Gai thu hút dân địa phương và du khách nhờ bánh cuốn nóng dẻo, chả mực giã tay.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Bánh cuốn chả mực is a signature dish of Hạ Long, distinct from other regional variations.",
+      "quote": "Bánh cuốn chả mực đặc trưng Hạ Long.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Locals prefer ordering dishes individually rather than eating at seafood buffets due to high prices and better quality control.",
+      "quote": "nên đi ăn theo hình thức gọi món, thay vì buffet.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Hạ Long yogurt is unique because it is served in a soft, traditionally fermented style rather than the firm texture common in Hanoi.",
+      "quote": "người Hạ Long thường ăn sữa chua dạng mềm, được lên men theo kiểu truyền thống kèm chn tru.",
+      "sourceId": "S2"
+    }
+  ]
+}

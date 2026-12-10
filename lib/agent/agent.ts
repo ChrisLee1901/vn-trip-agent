@@ -15,7 +15,9 @@ import { todayVn } from "../trip/time";
 import { finalizePlan, type Violation } from "../trip/validate";
 import { elapsedOver, MASK_OPTS, maskOldToolResults } from "./context";
 import { renderStateBlock, STATE_TAG, saveState, type TripState } from "./state";
-import { tools } from "./tools";
+import { makeWebDigest, tools } from "./tools";
+
+const DIGEST_CALLS = 2;
 
 type Timeout = Parameters<typeof ToolLoopAgent.prototype.stream>[0]["timeout"];
 
@@ -69,7 +71,7 @@ export function createTripAgent(opts: {
   const { turn } = opts;
   const replan = opts.mode === "replan" && opts.itinerary;
   const itin = opts.itinerary;
-  const instructions = prompt(replan ? "replan_v1" : "plan_v1")
+  const instructions = prompt(replan ? "replan_v2" : "plan_v2")
     .replace("{{TODAY}}", todayVn())
     .replace("{{LANGUAGE}}", opts.locale === "vi" ? "Vietnamese" : "English")
     .replace(
@@ -93,10 +95,12 @@ export function createTripAgent(opts: {
           })
         : "",
     );
+  // Một agent mỗi request: bộ đếm web_digest theo lượt nằm trong closure, schema tool không đổi.
+  let digestCalls = 0;
   return new ToolLoopAgent({
     model: opts.model ?? getModel(),
     instructions,
-    tools,
+    tools: { ...tools, web_digest: makeWebDigest(() => ++digestCalls <= DIGEST_CALLS) },
     stopWhen: [
       // đứng đầu để luôn được gọi: cờ này quyết định có ghi data-continue không.
       (o) => {
@@ -164,6 +168,13 @@ function absorb(s: TripState, step: StepLike) {
     } else if (r.toolName === "get_weather" && Array.isArray(o.days)) {
       const id = resolveDestination(input?.destination ?? "")?.id;
       if (id) s.weather[id] = o.days as never;
+    } else if (r.toolName === "web_digest" && Array.isArray(o.notes)) {
+      const ref = {
+        destId: o.destId as string,
+        topic: o.topic as TripState["digestRefs"][number]["topic"],
+      };
+      if (!s.digestRefs.some((x) => x.destId === ref.destId && x.topic === ref.topic))
+        s.digestRefs.push(ref);
     } else if (r.toolName === SUBMIT) {
       // output lỗi dạng {error} (không có violations) cũng xóa kết quả cũ.
       const ok = Array.isArray(o.violations);

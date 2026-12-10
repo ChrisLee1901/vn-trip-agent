@@ -4,20 +4,26 @@ import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport } from "ai";
 import { nanoid } from "nanoid";
 import { useTranslations } from "next-intl";
-import { type FormEvent, useMemo, useRef, useState } from "react";
+import { type FormEvent, Fragment, useMemo, useRef, useState } from "react";
 import { Conversation, ConversationContent } from "@/components/ai-elements/conversation";
 import { Message, MessageContent } from "@/components/ai-elements/message";
 import { Swallow } from "@/components/mascot/Swallow";
 import { mascotStateFrom } from "@/components/mascot/states";
 import { CostCard } from "@/components/trip/CostCard";
 import { DayTabs } from "@/components/trip/DayTabs";
+import { DiffView } from "@/components/trip/DiffView";
 import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
+import { ShareButton } from "@/components/trip/ShareButton";
 import { lintSummary, renderSummary, renderTitle } from "@/components/trip/summary";
 import { Timeline } from "@/components/trip/Timeline";
+import { WebDigestPanel } from "@/components/trip/WebDigestPanel";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
 import type { TripUIMessage } from "@/lib/agent/agent";
+import { diffItinerary } from "@/lib/trip/diff";
+import type { Itinerary } from "@/lib/trip/schema";
+import { verifyCitations } from "@/lib/web/verify";
 import { LiveUnlock } from "./LiveUnlock";
 import { ReplayPicker } from "./ReplayPicker";
 import { StatusBadge, useHealth } from "./StatusBadge";
@@ -51,6 +57,10 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   const [replayId, setReplayId] = useState<string | null>(null);
   const replayRef = useRef<string | null>(null);
   const [text, setText] = useState("");
+  // Replan: the itinerary being replaced rides in the next request; `choice` decides which one shows.
+  const replanRef = useRef<Itinerary | null>(null);
+  const [base, setBase] = useState<Itinerary | null>(null);
+  const [choice, setChoice] = useState<"pending" | "keep" | "revert">("pending");
 
   // One transport: live POST by default, GET replay stream while a replay is selected.
   const transport = useMemo(
@@ -58,12 +68,20 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
       new DefaultChatTransport<TripUIMessage>({
         api: "/api/chat",
         prepareSendMessagesRequest: ({ id, messages }) => ({
-          body: { id, messages, locale, mode: "plan" },
+          body: {
+            id,
+            messages,
+            locale,
+            ...(replanRef.current
+              ? { mode: "replan", itinerary: replanRef.current }
+              : { mode: "plan" }),
+          },
         }),
         // One-shot: a replay GET is used once, later sends go live again.
         fetch: (input, init) => {
           const id = replayRef.current;
           replayRef.current = null;
+          replanRef.current = null;
           return id
             ? fetch(`/api/replay/${id}`, { signal: init?.signal, cache: "no-store" })
             : fetch(input, init);
@@ -82,7 +100,14 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   };
   const send = (v: string) => {
     select(null);
+    setBase(null);
     void sendMessage({ text: v });
+  };
+  const replan = (it: Itinerary) => {
+    replanRef.current = it;
+    send(t("chat.replanMessage"));
+    setBase(it);
+    setChoice("pending");
   };
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -126,6 +151,13 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
     .flatMap((p) => (p.type === "text" ? [p.text] : []))
     .join("\n")
     .trim();
+  // Citations [S#] must exist in a digest this turn; digits are only allowed inside them (lint runs without).
+  const sources = parts.flatMap((p) =>
+    p.type === "tool-web_digest" && p.state === "output-available" && !("error" in p.output)
+      ? p.output.sources
+      : [],
+  );
+  const citedText = verifyCitations(modelText, { sources });
   const mascot = mascotStateFrom({
     llmOnline: online || replayId !== null || status === "error",
     chatStatus: status,
@@ -138,7 +170,11 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   });
   const code = error ? errorCode(error) : null;
   const errText = code && (t.has(`errors.${code}`) ? t(`errors.${code}`) : t("errors.llm_dropped"));
-  const itinerary = submitted?.output.itinerary ?? null;
+  const latest = submitted?.output.itinerary ?? null;
+  // A new replan result differs from `base`; before any replan (or after the answer) `base` is not shown.
+  const comparing = !!base && !!latest && latest !== base && choice === "pending" && !busy;
+  const reverted = choice === "revert" && !!base;
+  const itinerary = reverted && base ? base : latest;
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col gap-4 p-4">
@@ -161,7 +197,12 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                     // biome-ignore lint/suspicious/noArrayIndexKey: parts have no id and never reorder
                     <p key={i}>{p.text}</p>
                   ) : m.role === "assistant" && isTool(p) ? (
-                    <ToolStep key={p.toolCallId} part={p} />
+                    <Fragment key={p.toolCallId}>
+                      <ToolStep part={p} />
+                      {p.type === "tool-web_digest" &&
+                        p.state === "output-available" &&
+                        !("error" in p.output) && <WebDigestPanel digest={p.output} />}
+                    </Fragment>
                   ) : null,
                 )}
               </MessageContent>
@@ -179,17 +220,20 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                     : renderTitle(itinerary, locale)}
                 </h2>
               )}
-              <PlanStatusBanner
-                status={planStatus.status}
-                violations={planStatus.violations}
-                itinerary={itinerary}
-                onAsk={send}
-              />
+              {/* After a revert, status/violations/cost belong to the new plan: hide them (status only from finalizePlan). */}
+              {!reverted && (
+                <PlanStatusBanner
+                  status={planStatus.status}
+                  violations={planStatus.violations}
+                  itinerary={itinerary}
+                  onAsk={send}
+                />
+              )}
               {itinerary && (
                 <>
                   <div data-testid="summary" className="text-sm">
-                    {modelText && lintSummary(modelText, itinerary) ? (
-                      <p>{modelText}</p>
+                    {modelText && lintSummary(citedText.replace(/\[S\d+\]/g, ""), itinerary) ? (
+                      <p>{citedText}</p>
                     ) : (
                       renderSummary(itinerary, locale).map((l) => <p key={l}>{l}</p>)
                     )}
@@ -197,16 +241,42 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                   <DayTabs itinerary={itinerary} />
                   <Timeline
                     itinerary={itinerary}
-                    violations={planStatus.violations}
-                    estimatedPoiIds={planStatus.estimatedPoiIds}
+                    violations={reverted ? [] : planStatus.violations}
+                    estimatedPoiIds={reverted ? [] : planStatus.estimatedPoiIds}
+                    highlight={comparing && base ? diffItinerary(base, itinerary) : undefined}
                   />
-                  <CostCard
-                    total={submitted?.output.totalCostVnd ?? 0}
-                    budget={itinerary.budgetVnd}
-                    usd={
-                      rate !== undefined ? (submitted?.output.totalCostVnd ?? 0) * rate : undefined
-                    }
-                  />
+                  {comparing && base && (
+                    <DiffView
+                      before={base}
+                      after={itinerary}
+                      onKeep={() => setChoice("keep")}
+                      onRevert={() => setChoice("revert")}
+                    />
+                  )}
+                  {!busy && (
+                    <Button
+                      variant="outline"
+                      className="self-start"
+                      onClick={() => replan(itinerary)}
+                    >
+                      {t("chat.replan")}
+                    </Button>
+                  )}
+                  {/* Shared page has no status banner, so only a valid plan is shareable. */}
+                  {!busy && !reverted && planStatus.status === "valid" && (
+                    <ShareButton itinerary={itinerary} />
+                  )}
+                  {!reverted && (
+                    <CostCard
+                      total={submitted?.output.totalCostVnd ?? 0}
+                      budget={itinerary.budgetVnd}
+                      usd={
+                        rate !== undefined
+                          ? (submitted?.output.totalCostVnd ?? 0) * rate
+                          : undefined
+                      }
+                    />
+                  )}
                 </>
               )}
             </section>

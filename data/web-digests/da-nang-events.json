@@ -1,0 +1,66 @@
+{
+  "destId": "da-nang",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:45:17.381Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vietnam.travel/vi/things-to-do/da-nang-%E2%80%93-land-festivals-and-events",
+      "domain": "vietnam.travel",
+      "title": "Đà Nẵng – Miền đất của các lễ hội và sự kiện Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:45:17.381Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vietnam.travel/vi/things-to-do/festival-event/enjoy-danang-festival-2025",
+      "domain": "vietnam.travel",
+      "title": "Lễ hội Tận hưởng Đà Nẵng 2025",
+      "fetchedAt": "2026-12-10T14:45:17.381Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://tuoitre.vn/le-hoi-phao-hoa-quoc-te.html",
+      "domain": "tuoitre.vn",
+      "title": "Lễ hội pháo hoa quốc tế",
+      "fetchedAt": "2026-12-10T14:45:17.381Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The Da Nang International Fireworks Festival is the city's most famous event, featuring spectacular displays by international teams.",
+      "quote": "Lễ hội pháo hoa quốc tế Đà Nẵng có lẽ là lễ hội nổi tiếng nhất của Đà Nẵng. Mỗi năm, bầu trời trên thành phố Đà Nẵng lại bừng sáng bởi màn trình diễn rực rỡ của âm thanh và màu sắc như những bông hoa lửa khổng lồ nở rộ trong đêm. Thường được tổ chức vào tháng 6",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The Dragon Boat Racing Festival is a traditional event held on the Han River at the start of the lunar new year.",
+      "quote": "Vào đầu mỗi năm mới âm lịch, sông Hàn tổ chức lễ hội đua thuyền, một truyền thống lâu đời trong đó hơn hai mươi đội đến từ khu vực tranh tài đua Thuyền Rồng đầy màu sắc, dưới sự cổ vũ nhiệt tình của khán giả theo dõi.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The Hot Air Balloon Festival transforms the sky into a colorful painting and offers unique aerial views for visitors.",
+      "quote": "Lễ hội Khinh khí cầu, sự kiện biến bầu trời Đà Nẵng thành một bức tranh rực rỡ sắc màu của những chiếc khinh khí cầu. Đối với những người yêu thích nhiếp ảnh, hoặc bất kỳ ai muốn ngắm nhìn thế giới từ trên cao, lễ hội khinh khí cầu là một trải nghiệm không thể bỏ lỡ",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Visitors can enjoy a summer culinary space highlighting local flavors.",
+      "quote": "Không gian ẩm thực “Hương vị mùa hè Đà Nẵng”",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The 2026 Da Nang International Fireworks Festival (DIFF) takes place along the Han River.",
+      "quote": "Tối 30-5, Lễ hội pháo hoa quốc tế (DIFF) Đà Nẵng 2026 chính thức khai mạc bên bờ sông Hàn",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The festival attracts thousands of locals and tourists who gather along the riverbanks to watch the shows.",
+      "quote": "hàng ngàn người dân và du khách đã đổ về bên sông Hàn để chờ thưởng thức những màn trình diễn pháo hoa",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Portugal won the 2026 DIFF championship, defeating the defending champion China.",
+      "quote": "Macedos Pirotecnia (Bồ Đào Nha) vượt qua đương kim vô địch Jiangxi Yangfeng Art Display Co., Ltd (Trung Quốc) giành chức vô địch Lễ hội pháo hoa quốc tế Đà Nẵng (DIFF) 2026.",
+      "sourceId": "S4"
+    }
+  ]
+}

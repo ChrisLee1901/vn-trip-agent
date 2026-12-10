@@ -1,0 +1,73 @@
+{
+  "destId": "hue",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:41:56.806Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/chu-de/dac-san-hue-3973",
+      "domain": "vnexpress.net",
+      "title": "Gợi ý 20+ món ngon bạn NHẤT ĐỊNH phải thử khi đến Huế",
+      "fetchedAt": "2026-12-10T14:41:56.806Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vnexpress.net/am-thuc-hue-vao-top-ngon-nhat-the-gioi-2025-4992563.html",
+      "domain": "vnexpress.net",
+      "title": "Ẩm thực Huế vào top ngon nhất thế giới 2025",
+      "fetchedAt": "2026-12-10T14:41:56.806Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://tuoitre.vn/dulichtphcm/theo-chan-nang-tho-kham-pha-food-tour-xu-hue-10741465.htm",
+      "domain": "tuoitre.vn",
+      "title": "Theo chân nàng thơ khám phá food tour xứ Huế",
+      "fetchedAt": "2026-12-10T14:41:56.806Z"
+    },
+    {
+      "id": "S5",
+      "url": "https://vietnam.travel/vi/things-to-do/vietnam-foodie-guide-region",
+      "domain": "vietnam.travel",
+      "title": "Việt Nam: Cẩm nang ẩm thực theo vùng miền",
+      "fetchedAt": "2026-12-10T14:41:56.806Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Bánh khoái Tài Phú is a famous spot for crispy bánh khoái, nem lụi, and its unique broth.",
+      "quote": "Quán bánh khoái Tài Phú trên đường Điện Biên Phủ mở từ 26 năm trước, hút khách với bánh khoái giòn, nem lụi và nước lèo pha riêng.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "A unique local delicacy is coffee mixed with mắm ruốc (fermented shrimp paste).",
+      "quote": "Món cà phê kết hợp mắm ruốc Huế được bán trên đường Nguyễn Thị Minh Khai, thu hút thực khách nhờ cách kết hợp lạ giữa vị đắng, béo và mặn.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Famous local dishes highlighted include bún bò, bánh khoái, nem lụi, and bánh bèo.",
+      "quote": "Những món nổi bật gồm bún bò, bánh khoái, nem lụi và bánh bèo",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Recommended long-standing eateries include Bún bò Bà Xuân, nem lụi Tài Phú, and bánh ướt Huyền Anh.",
+      "quote": "Taste Atlas cũng gợi ý loạt địa chỉ lâu đời, đông khách như bún bò Bà Xuân, nem lụi Tài Phú, bánh khoái Hồng Mai và bánh ướt Huyền Anh",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Cafe Muoi is a distinctive Hue drink where salt enhances the coffee flavor, available only in this region.",
+      "quote": "Cafe Muối là món cafe đặc biệt chỉ Huế mới có. Nay có thêm món Dâu tây lắc sữa kem Muối cũng ngon đặc biệt không kém cũng chỉ Huế mới có được làm",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Bún bò Huế is a signature dish featuring a deep red, spicy broth that travelers should try while sitting on the sidewalk.",
+      "quote": "Không chuyến đi nào đến Huế được coi là trọn vẹn nếu bạn chưa ngồi bên vỉa hè, húp trọn từng giọt nước dùng đỏ đậm đà, cay nồng của tô bún bò Huế.",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "Huế is known for steamed cakes with unique textures topped with fresh or salted shrimp and served with special dipping sauces.",
+      "quote": "Huế nổi tiếng với nhiều loại bánh hấp có kết cấu thú vị, được phủ tôm tươi hoặc tôm chấy. Tất nhiên, mỗi loại đều đi kèm với nước chấm riêng.",
+      "sourceId": "S5"
+    }
+  ]
+}

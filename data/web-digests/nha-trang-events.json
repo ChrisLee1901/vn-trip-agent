@@ -1,0 +1,66 @@
+{
+  "destId": "nha-trang",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:54:06.300Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/loat-hoat-dong-vui-choi-giai-tri-he-tai-nha-trang-4626599.html",
+      "domain": "vnexpress.net",
+      "title": "Loạt hoạt động vui chơi, giải trí hè tại Nha Trang - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:54:06.300Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/print/he-2026-nha-trang-tung-loat-dac-san-le-hoi-de-hut-khach-20260505111326288.htm",
+      "domain": "tuoitre.vn",
+      "title": "Hè 2026, Nha Trang tung loạt ‘đặc sản’ lễ hội để hút khách - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:54:06.300Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vnexpress.net/hon-1-000-khach-du-le-ra-mat-dao-le-hoi-festival-island-nha-trang-5085449.html",
+      "domain": "vnexpress.net",
+      "title": "Hơn 1.000 khách dự lễ ra mắt đảo lễ hội Festival Island Nha Trang - Báo VnExpress",
+      "fetchedAt": "2026-12-10T14:54:06.300Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "WonderFest is a major annual event in Nha Trang featuring diverse activities for all ages.",
+      "quote": "Tổ chức WonderFest thường niên, bắt đầu từ năm nay. WonderFest liên kết theo concept chung, đáp ứng mọi nhu cầu và lứa tuổi khác nhau.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The 8Wonder festival is the hottest summer event in Nha Trang on July 22.",
+      "quote": "8Wonder diễn ra ngày 22/7 cũng là sự kiện hot nhất hè này tại Nha Trang.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "International singer Charlie Puth will perform alongside seven Vietnamese artists at the festival.",
+      "quote": "Ngoài Charlie Puth còn có sự góp mặt của 7 sao Việt gồm Hồ Ngọc Hà, Hà Anh Tuấn, Mono, Hieuthuhai, Tlinh, Amee và DJ Mie.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The Nha Trang- Khanh Hoa Sea Festival 2026 features an opening ceremony with AR technology and fireworks along Tran Phu beach.",
+      "quote": "Lễ khai mạc Festival Biển Nha Trang - Khánh Hòa 2026 sẽ được dàn dựng bằng công nghệ trình diễn thực tế tăng cường (AR), kết hợp bắn pháo hoa tầm cao bên bờ biển Nha Trang",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The Castrol Superbike Fest 2026, an Asia-Pacific motorcycle festival, is held in Nha Trang from May 29 to 31.",
+      "quote": "Castrol Superbike Fest 2026 diễn ra từ ngày 29 đến 31-5 là lễ hội mô tô phân khối lớn quy mô châu Á - Thái Bình Dương được tổ chức tại Việt Nam, với địa điểm đăng cai là Nha Trang",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Festival Island is a 24/7 entertainment complex in Nha Trang featuring night festivals and diverse experiences.",
+      "quote": "Phối cảnh Festival Island định vị tổ hợp giải trí 24/7 với đa dạng trải nghiệm trình diễn và lễ hội hàng đêm.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The destination will host large-scale 3D mapping shows, water sports jetski performances, and nightly fireworks.",
+      "quote": "Festival Island tương lai sẽ có các show trình diễn 3D mapping quy mô, nghệ thuật thể thao nước Jetski, pháo hoa rực rỡ hàng đêm",
+      "sourceId": "S4"
+    }
+  ]
+}

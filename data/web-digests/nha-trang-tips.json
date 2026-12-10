@@ -1,0 +1,73 @@
+{
+  "destId": "nha-trang",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:54:55.978Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/co-hai-ngay-o-nha-trang-nen-di-noi-nao-dep-nhat-3640106.html",
+      "domain": "vnexpress.net",
+      "title": "Có hai ngày ở Nha Trang, nên đi nơi nào đẹp nhất? - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:54:55.978Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/danh-thuc-kinh-te-dem-du-lich-dem-o-nha-trang-cach-nao-20250612172709233.htm",
+      "domain": "tuoitre.vn",
+      "title": "Đánh thức kinh tế đêm, du lịch đêm ở Nha Trang, cách nào? - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:54:55.978Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/kinh-nghiem-chon-quan-an-ngon-re-khi-du-lich-nha-trang-1022581.htm",
+      "domain": "tuoitre.vn",
+      "title": "​Kinh nghiệm chọn quán ăn ngon rẻ khi du lịch Nha Trang - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:54:55.978Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vnexpress.net/ba-ngay-o-nha-trang-voi-3-trieu-dong-4489713.html",
+      "domain": "vnexpress.net",
+      "title": "Ba ngày ở Nha Trang với 3 triệu đồng - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:54:55.978Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Try mineral mud bathing, a unique experience in Nha Trang available at various price points and facilities.",
+      "quote": "Trải nghiệm tắm bùn khoáng, một “đặc sản” thú vị của Nha Trang. Giá từ 100.000 đến 600.000 đồng, tùy loại dịch vụ, bể tập thể hay bể đôi.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Explore cultural experiences at the Do Theater, which may offer modern 3D and AR shows.",
+      "quote": "nhà hát Đó có thể tổ chức thêm các hoạt động nghệ thuật sử dụng các công nghệ hiện đại như 3D, AR... để du khách có những trải nghiệm mới mẻ về văn hóa Nha Trang.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Nightlife currently centers around night markets at Tran Phu Bridge park.",
+      "quote": "hiện tại du lịch đêm ở Nha Trang vẫn tập trung vào mô hình chợ đêm tại khu vực công viên cầu Trần Phú.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Khánh Nguyên seafood restaurant is centrally located, making it easy to reach by foot or cyclo.",
+      "quote": "Vị trí nhà hàng nằm ngay trung tâm, nên bạn có thể thả bộ hoặc đi xích lô mà không phải lo nghĩ về khoảng cách.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The restaurant offers authentic Nha Trang specialties in a clean and spacious environment with attentive service.",
+      "quote": "không gian phải thoáng mát sạch sẽ, phong cách phục vụ phải nhiệt tình, chu đáo, phải có các món ăn đặc trưng của Nha Trang.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Book SUP rentals the night before to avoid sold-out situations during peak summer season.",
+      "quote": "Để trải nghiệm trọn vẹn, du khách nên đặt SUP từ đêm hôm trước để tránh tình trạng \"cháy hàng\".",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Walk along Tran Phu beach for beautiful photos without spending much money.",
+      "quote": "Đi dọc đường bờ biển Trần Phú cũng dễ dàng có ảnh đẹp",
+      "sourceId": "S4"
+    }
+  ]
+}

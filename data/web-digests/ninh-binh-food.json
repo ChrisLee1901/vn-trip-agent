@@ -1,0 +1,76 @@
+{
+  "destId": "ninh-binh",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:36:39.561Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/chu-de/mon-ngon-am-thuc-ninh-binh-7793",
+      "domain": "vnexpress.net",
+      "title": "Tin tức Món ngon - Ẩm thực Ninh Bình mới nhất hôm nay trên VnExpress",
+      "fetchedAt": "2026-12-10T14:36:39.561Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/dac-san-ninh-binh-vao-top-mon-an-tu-de-ngon-nhat-the-gioi-20250417103234211.htm",
+      "domain": "tuoitre.vn",
+      "title": "Đặc sản Ninh Bình vào top món ăn từ dê ngon nhất thế giới - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:36:39.561Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vnexpress.net/recago-goi-y-nam-dia-diem-du-lich-am-thuc-2024-4708141.html",
+      "domain": "vnexpress.net",
+      "title": "Recago gợi ý năm địa điểm du lịch ẩm thực 2024 - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:36:39.561Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Miến lươn is a famous local specialty served in the city center of Ninh Bình.",
+      "quote": "đến với mảnh đất cửa ngõ cực Nam của miền Bắc, bạn còn được thưởng thức món miến lươn đặc sản ở ngay trung tâm thành phố",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Ninh Bình offers a diverse menu of goat dishes from the mountains.",
+      "quote": "làm say lòng những tâm hồn yêu ẩm thực với thực đơn đa dạng các món dê núi trứ danh",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Key dishes to try in Ninh Bình include tái dê, cơm cháy, cá kho gáo, and ốc núi.",
+      "quote": "Tái dê, cơm cháy, cá kho gáo, ốc núi… là những từ khóa về ẩm thực bạn cần nắm khi đến vùng đất du lịch nổi tiếng Ninh Bình",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Goat tai chanh is a specialty of Ninh Bình made with thin goat meat, lemon broth, and herbs.",
+      "quote": "Thịt dê thái mỏng, làm chín sơ bằng nước cốt chanh, kết hợp cùng ớt, tỏi, lá chanh, hạt tiêu và vừng là cách chế biến món đặc sản dê tai chanh Ninh Bình.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The goat meat in Ninh Bình is firm and fragrant because the goats graze naturally on mountain grass.",
+      "quote": "Theo người dân địa phương, dê ở Ninh Bình được chăn thả tự nhiên trên núi đá, ăn cỏ dài nên thịt dê có độ săn chắc, thơm ngon tự nhiên.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Ninh Bình goat dishes can be prepared in nearly 20 ways including hotpot, grilled, and steamed.",
+      "quote": "Bên cạnh dê tai chanh, dê núi Ninh Bình còn có thể chế biến thành gần 20 món như nhúng mẻ, nướng, hấp, hầm, lẩu, xào sả ớt, áp chảo…",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Ninh Bình is famous for its crispy, aromatic scorched rice (cơm cháy).",
+      "quote": "Nổi bật trong đó là món cơm cháy thơm phức, giòn tan trứ danh, được biết đến rộng rãi.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Travelers should try goat meat dishes like grilled goat or goat with ginger sauce.",
+      "quote": "Bên cạnh đó là các món ngon được chế biến từ dê núi như dê nướng, dê tái chanh, nem dê, dê tương gừng...",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Other local specialties include mountain snails, catfish salad, and Yen Mac nem chua.",
+      "quote": "Ngoài ra, du khách cũng có thể thử các món đặc sản khác như ốc núi, gỏi cá nhệch, nem chua Yên Mạc...",
+      "sourceId": "S3"
+    }
+  ]
+}

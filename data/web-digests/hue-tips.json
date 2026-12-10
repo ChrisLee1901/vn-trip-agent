@@ -1,0 +1,98 @@
+{
+  "destId": "hue",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:43:49.763Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tuoitre.vn/5-dieu-nen-lam-va-5-dieu-khong-nen-lam-khi-den-hue-choi-2018010410234388.htm",
+      "domain": "tuoitre.vn",
+      "title": "5 điều 'nên làm' và 5 điều 'không nên làm' khi đến Huế chơi - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:43:49.763Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/goi-y-trai-nghiem-du-lich-hue-4186026.html",
+      "domain": "vnexpress.net",
+      "title": "Gợi ý trải nghiệm du lịch Huế - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:43:49.763Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/dulichtphcm/du-khao/tiec-nuoi-ra-ve-trong-lan-dau-den-co-do-co-nang-quyet-dinh-o-hue-40-ngay-c14a55797.html",
+      "domain": "tuoitre.vn",
+      "title": "Tiếc nuối ra về trong lần đầu đến cố đô, cô nàng quyết định ở Huế 40 ngày",
+      "fetchedAt": "2026-12-10T14:43:49.763Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vnexpress.net/10-diem-den-viet-nam-do-lonely-planet-goi-y-theo-tung-trai-nghiem-5133109.html",
+      "domain": "vnexpress.net",
+      "title": "10 điểm đến tại Việt Nam do Lonely Planet gợi ý theo từng trải nghiệm - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:43:49.763Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Visitors should respect local cultural traditions and customs when traveling in Thừa Thiên-Huế.",
+      "quote": "Nên tôn trọng truyền thống văn hóa, phong tục tập quán của địa phương",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Tourists are advised to be polite in public spaces and avoid shouting or laughing loudly.",
+      "quote": "Văn minh, lịch sự nơi công cộng; Không la hét, nói cười quá lớn nơi công cộng",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Travelers should minimize honking their vehicles while driving on the roads in Huế.",
+      "quote": "hạn chế tối đa bấm còi xe khi lưu thông trên đường",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Bring rain gear for the long, drizzly rains from November to December.",
+      "quote": "Tháng 11, 12 là những ngày mưa đặc trưng cố đô - nhỏ và rả rích kéo dài từ ngày này sang ngày khác.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Try local street foods like banh beo, bun bo, and che at low prices.",
+      "quote": "Với 5.000 đồng, bạn có thể thưởng thức hàng chục món khoái khẩu như bánh bao chiên, xôi gấc, cháo gạo, bánh ép...",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Rent traditional ao dai clothing to take photos at the Imperial City.",
+      "quote": "Nhiều du khách thuê áo dài khăn đóng, ngũ thân chụp ảnh trước Hoàng thành.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Homestays are recommended for convenience as they often include utilities and services.",
+      "quote": "nên thuê homestay, vì bạn chỉ cần đến ở, không cần lo nghĩ gì về chi phí sinh hoạt như điện, nước, mạng Internet, vệ sinh…, và dịch vụ cũng rất tốt",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Travelers can enjoy specific scenic experiences like watching the sunset at Thien Mu Pagoda.",
+      "quote": "Đó là ngắm hoàng hôn trên chùa Thiên Mụ, chiêm ngưỡng bình minh trên cầu Phú Xun",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Visitors should try local breakfast dishes that are unique to Hue.",
+      "quote": "ăn sáng những món bánh chỉ Huế mới có",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Rent a motorbike to explore the royal tombs and avoid crowds.",
+      "quote": "Để tránh đám đông khi tham quan lăng tẩm, du khách thuê xe máy để chủ động khám phá.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Try traditional Hue dishes like bun bo Hue or banh khoai.",
+      "quote": "Hãy thử một tô bún bò Huế hoặc chiếc bánh khoái.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Visit Thien Mu Pagoda during your trip to Hue.",
+      "quote": "Và cũng đừng quên ghé thăm chùa Thiên Mụ.",
+      "sourceId": "S4"
+    }
+  ]
+}

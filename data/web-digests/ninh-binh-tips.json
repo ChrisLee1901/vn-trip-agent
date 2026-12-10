@@ -1,0 +1,98 @@
+{
+  "destId": "ninh-binh",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:37:34.347Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vietnam.travel/vi/things-to-do/guide-boat-tours-ninh-binh",
+      "domain": "vietnam.travel",
+      "title": "Cẩm nang du ngoạn bằng thuyền ở Ninh Bình Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:37:34.347Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vietnam.travel/things-to-do/things-do-north-vietnam",
+      "domain": "vietnam.travel",
+      "title": "Things to do in North Vietnam Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:37:34.347Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vnexpress.net/cam-nang-du-lich-ninh-binh-4127327.html",
+      "domain": "vnexpress.net",
+      "title": "Cẩm nang du lịch Ninh Bình 2025 từ A-Z: Top 11 địa điểm phải đến",
+      "fetchedAt": "2026-12-10T14:37:34.347Z"
+    },
+    {
+      "id": "S5",
+      "url": "https://www.lonelyplanet.com/destinations/vietnam/ninh-binh-province",
+      "domain": "www.lonelyplanet.com",
+      "title": "Ninh Binh Province Travel 2026 - Lonely Planet Vietnam, Asia",
+      "fetchedAt": "2026-12-10T14:37:34.347Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "To avoid crowds on boat tours, steer clear of peak times such as the Lunar New Year.",
+      "quote": "If you don’t like crowds, avoid peak times of the year (such as Tet, the Lunar New Year)",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The scenery in Tam Coc is particularly stunning during the golden rice harvest season.",
+      "quote": "The scenery is stunning during rice harvest season, especially, when the rice has turned golden.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "You can view the Tam Coc route from a high vantage point by climbing to the lookout at Mua Cave.",
+      "quote": "To see some of the route from a high vantage point, climb to the lookout point at Mua Cave.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Ninh Binh features dramatic limestone karsts, rice fields, and waterways within the Trang An Scenic Complex.",
+      "quote": "With the spectacular limestone karsts that create such dramatic scenery. In between these are rice fields, water-lily ponds and meandering waterways that create pretty scenes",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Stay in Tam Coc to experience the UNESCO World Heritage Site known for its stunning natural beauty.",
+      "quote": "Stay in Tam Coc (meaning ‘three caves’), which forms part of the Trang An Scenic Complex UNESCO World Heritage Site.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The landscape changes color seasonally, with rice fields reflecting green shades during growth and turning yellow near harvest.",
+      "quote": "Perhaps nothing is more synonymous with Vietnam than its beautiful rice fields, which reflect gorgeous shades of green when the rice is growing and turn a stunning yellow hue nearer harvest.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Rent a motorbike to travel around the city as tourist spots are quite far apart.",
+      "quote": "Di chuyển trong thành phố, du khách nên thuê xe máy với giá từ 100.000 - 150.000 đồng/ ngày để chủ động vì các điểm tham quan ở Ninh Bình cách nhau khá xa.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Visit Tam Coc to see limestone mountains, caves, and golden rice fields via boat on the Ngo Dong river.",
+      "quote": "Sau đó, du khách có thể ngồi thuyền xuôi dòng Ngô Đồng để khám phá Tam Cốc. Tam Cốc nghĩa là ba hang: hang Cả, hang Hai và hang Ba.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "When visiting the pineapple hills in Tam Diep, do not pick pineapples and ask permission before taking photos.",
+      "quote": "Du khách lưu ý không nên bẻ dứa của người dn, không phải trả phí khi tham quan và nên xin phép trước khi vào chụp ảnh.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Take a boat trip to explore the stunning karst landscapes at Tam Coc.",
+      "quote": "Highlights include boat trips amid karst landscapes at Tam Coc",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "Visit the Trang An Grottoes, which are listed as a Unesco World Heritage site.",
+      "quote": "and the Unesco World Heritage-listed Trang An Grottoes",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "Ninh Binh province is located south of Hanoi and features Cuc Phuong National Park.",
+      "quote": "South of Hanoi, Ninh Binh province is blessed with natural beauty, cultural sights and the Cuc Phuong National Park",
+      "sourceId": "S5"
+    }
+  ]
+}

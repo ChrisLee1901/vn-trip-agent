@@ -1,0 +1,98 @@
+{
+  "destId": "da-nang",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:46:54.005Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://en.wikivoyage.org/wiki/Da_Nang",
+      "domain": "en.wikivoyage.org",
+      "title": "Da Nang – Travel guide at Wikivoyage",
+      "fetchedAt": "2026-12-10T14:46:54.005Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vietnam.travel/vi/place-to-go/south-central-coast-central-highlands/da-nang",
+      "domain": "vietnam.travel",
+      "title": "Đà Nẵng Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:46:54.005Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.lonelyplanet.com/articles/guide-to-danang",
+      "domain": "www.lonelyplanet.com",
+      "title": "Guide to Danang, Vietnam - Lonely Planet",
+      "fetchedAt": "2026-12-10T14:46:54.005Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vietnam.travel/vi/faqs",
+      "domain": "vietnam.travel",
+      "title": "Các câu hỏi thường gặp Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:46:54.005Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Reliable taxi companies like Mai Linh and Song Han usually use meters.",
+      "quote": "reliable companies like Mai Linh, Taxi Xanh and Song Han usually sticking to be meter",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Ride-hailing services require using a well-marked dedicated pickup point.",
+      "quote": "If using Grab, head across the taxi lines to the well-marked dedicated pickup point.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Visitors usually rent a car with a driver due to chaotic traffic conditions.",
+      "quote": "foreign visitors and locals usually rent a car with a driver.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Travelers can fly directly to Da Nang via its international airport, which is connected by national highway and the North-South railway.",
+      "quote": "Sân bay Quốc tế Đà Nẵng Trung tâm quốc tế lớn với các chuyến bay thẳng toàn cầu, cộng với tuyến đường sắt Bắc-Nam và quốc lộ.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Da Nang is strategically located between three UNESCO World Heritage Sites: Hue, Hoi An, and My Son.",
+      "quote": "Đà Nẵng nằm ở vị trí lý tưởng giữa ba di sản thế giới được UNESCO công nhận: Kinh thành Huế, Phố cổ Hội An và Thánh địa Mỹ Sơn.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Visitors can explore the Son Tra Peninsula by motorbike to view rare langurs and enjoy coastal scenery.",
+      "quote": "Đi xe máy vòng quanh Bán đảo Sơn Trà: Lái xe dạo quanh những con đường uốn lượn ven biển để ngắm voọc chà vá chân nâu quý hiếm và tận hưởng khung cảnh đại dương.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Da Nang is easily accessible via an international airport located just a few kilometers from the city center.",
+      "quote": "Danang is extremely easy to reach, with its international airport – which has connections to multiple Asian cities – just a few kilometers from the city center.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Travelers can easily navigate the city using abundant and affordable taxis or Grab rideshares.",
+      "quote": "Taxis and rideshares from Grab (Vietnam’s version of Uber) are plentiful and affordable.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Renting a motorbike requires a valid motorcycle license from your home country and an International Driving Permit.",
+      "quote": "Note that you’ll need a valid motorcycle license from your home country, as well as an International Driving Permit.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The North-South railway stops at Da Nang, offering a scenic journey between Hanoi and Ho Chi Minh City.",
+      "quote": "Tuyến đường sắt Bắc - Nam (Tàu Thống Nhất) mất khoảng 32 đến 36 tiếng cho toàn bộ hành trình giữa Hà Nội và Thành phố Hồ Chí Minh. Dù dài, đây là một cách di chuyển có phong cảnh đẹp và đáng nhớ, dừng chân tại các điểm đến chính như Huế, Đà Nẵng, Nha Trang và Ninh Bình dọc đường đi.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "To avoid taxi scams in Da Nang, use official metered taxis or ride-hailing apps like Grab.",
+      "quote": "Để tránh các chiêu trò lừa đảo khi đi taxi, hãy luôn sử dụng taxi đồng hồ chính hãng hoặc đặt xe qua các ứng dụng di động. Các hãng taxi truyền thống uy tín bao gồm Mai Linh (trên toàn quốc, taxi màu xanh lá)",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Central Vietnam, including Da Nang, is prone to storms and floods from September to November.",
+      "quote": "Miền Trung Việt Nam (Huế, Đà Nẵng, Hội An) thường có bão và lũ lụt vào cuối mùa mưa (tháng 9 đến tháng 11).",
+      "sourceId": "S4"
+    }
+  ]
+}

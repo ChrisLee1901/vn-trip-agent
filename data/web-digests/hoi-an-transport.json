@@ -1,0 +1,39 @@
+{
+  "destId": "hoi-an",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:49:41.755Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/cam-nang-du-lich-hoi-an-4446174.html",
+      "domain": "vnexpress.net",
+      "title": "Kinh nghiệm Du lịch HỘI AN 2026 từ A-Z: lưu trú, ăn chơi, đặc sản... mới nhất",
+      "fetchedAt": "2026-12-10T14:49:41.755Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/nhieu-tuyen-duong-cam-bien-bao-toc-do-toi-da-30km-h-o-hoi-an-20250708135941434.htm",
+      "domain": "tuoitre.vn",
+      "title": "Nhiều tuyến đường cắm biển báo tốc độ tối đa 30km/h ở Hội An - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:49:41.755Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "A 30km/h speed limit is enforced on many roads in Hoi An to ensure safety for electric tourist vehicles.",
+      "quote": "nghị định số 165/2024 của Chính phủ quy định từ ngày 15-2-2025 xe điện chỉ được chạy trên các đường đặt biển báo tốc độ khai thác tối đa 30km/h (tốc độ này áp dụng cho tất cả các phương tiện).",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Traffic congestion is significant during peak hours, with vehicles moving very slowly near the ancient town.",
+      "quote": "\"Đường phố Hội An nhỏ, lượng xe di chuyển từ bên ngoài vào khu trung tâm rất lớn, những giờ cao điểm hầu như xe nhích từng mét để vào gần phố cổ\" - một tài xế taxi ở Hội An nói.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Key roads leading to the center, such as Ly Thuong Kiet and Nguyen Tat Thanh, have posted 30km/h limits.",
+      "quote": "Tương tự, đường Lý Thường Kiệt, đường Nguyễn Tất Thành vừa được đặt các biển báo cho phép chạy tốc độ tối đa 30km/h theo khung giờ.",
+      "sourceId": "S3"
+    }
+  ]
+}

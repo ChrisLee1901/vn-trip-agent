@@ -12,11 +12,14 @@
     "offline": "Bộ não của Én chạy trên máy chủ riêng nên có lúc ngủ. Khi đó bạn vẫn xem được chuyến mẫu."
   },
   "errors": {
+    "share_unavailable": "Chưa tạo được link chia sẻ lúc này.",
     "llm_dropped": "Kết nối tới mô hình bị ngắt giữa chừng. Bạn xem chuyến mẫu hoặc thử lại sau nhé.",
     "llm_offline": "Mô hình đang tắt. Bạn xem chuyến mẫu nhé.",
     "live_locked": "Chat trực tiếp đang khóa. Nhập mã truy cập để mở.",
     "live_wrong_passcode": "Mã truy cập không đúng.",
     "rate_limited": "Bạn gửi hơi nhanh, thử lại sau ít phút.",
+    "payload_too_large": "Nội dung quá lớn để chia sẻ.",
+    "not_shareable": "Chỉ chia sẻ được lịch hợp lệ.",
     "bad_request": "Yêu cầu không hợp lệ.",
     "network": "Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại."
   },
@@ -28,10 +31,25 @@
     "error": "Én gặp lỗi",
     "sleeping": "Én đang ngủ"
   },
+  "diff": {
+    "title": "Thay đổi so với bản cũ",
+    "added": "Thêm",
+    "removed": "Bỏ",
+    "moved": "Đổi giờ {from} → {to}",
+    "same": "Không thay đổi",
+    "keep": "Giữ bản mới",
+    "revert": "Quay lại"
+  },
+  "share": {
+    "button": "Chia sẻ",
+    "linkLabel": "Liên kết chia sẻ"
+  },
   "chat": {
     "placeholder": "Bạn muốn đi đâu, mấy ngày, ngân sách bao nhiêu?",
     "locked": "Ô chat đang khóa. Bạn xem chuyến mẫu bên dưới nhé.",
     "viewSample": "Xem chuyến mẫu",
+    "replan": "Kiểm tra thời tiết & xếp lại",
+    "replanMessage": "Kiểm tra thời tiết và xếp lại lịch trình nếu có mưa",
     "continue": "Tiếp tục",
     "continueMessage": "Tiếp tục lên lịch trình",
     "send": "Gửi",
@@ -57,7 +75,8 @@
     "calling": "Đang gọi {name}…",
     "results": "{count} kết quả",
     "failed": "Không lấy được kết quả",
-    "unknown": "Công cụ"
+    "unknown": "Công cụ",
+    "web_digest": "Đọc bài viết web"
   },
   "weather": {
     "forecast": "dự báo",
@@ -137,6 +156,8 @@
     "evalMeta": "Kết quả mới nhất",
     "evalMetric": "Chỉ số",
     "evalValue": "Giá trị",
+    "mcpTitle": "Dùng công cụ qua MCP",
+    "mcpBody": "Bộ công cụ của Én (tìm địa điểm, thời tiết, di chuyển, tỷ giá, ngày lễ, kiểm tra lịch trình) cũng là một máy chủ MCP tại /api/mcp/mcp, không cần LLM. Thêm vào Claude Desktop hoặc Cursor bằng npx mcp-remote.",
     "back": "Về trang chủ",
     "metrics": {
       "passAt1": "Đạt ngay lần đầu",
@@ -157,5 +178,23 @@
     "note": "Giá và giờ mở cửa chỉ để tham khảo, hãy kiểm tra lại trước khi đi.",
     "about": "Về Én",
     "language": "Ngôn ngữ"
+  },
+  "runs": {
+    "title": "Lịch sử chạy",
+    "recordings": "Bản ghi",
+    "toolCalls": "lần gọi công cụ",
+    "evalTitle": "Kết quả đánh giá mới nhất",
+    "evalPending": "Chưa có kết quả đánh giá. Bảng chỉ hiện sau khi chạy eval thật.",
+    "steps": "bước",
+    "tokens": "token vào / ra",
+    "duration": "Thời gian",
+    "input": "Đầu vào",
+    "output": "Đầu ra",
+    "replay": "Phát lại",
+    "back": "Về danh sách"
+  },
+  "webDigest": {
+    "title": "Từ web · chưa kiểm chứng · cập nhật {date}",
+    "credit": "Search by Tavily"
   }
 }

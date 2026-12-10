@@ -1,0 +1,41 @@
+{
+  "destId": "ho-chi-minh",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:57:16.145Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tuoitre.vn/dulichtphcm/tp-hcm-tang-toc-chuoi-su-kien-2026-day-lich-le-hoi-va-hoat-dong-van-hoa-107111633.htm",
+      "domain": "tuoitre.vn",
+      "title": "TP.HCM tăng tốc chuỗi sự kiện 2026, dày lịch lễ hội và hoạt động văn hóa",
+      "fetchedAt": "2026-12-10T14:57:16.145Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/tp-hcm-don-chao-nam-moi-tet-co-truyen-voi-19-su-kien-van-hoa-giai-tri-20221130131716068.htm",
+      "domain": "tuoitre.vn",
+      "title": "TP.HCM đón chào năm mới, Tết cổ truyền với 19 sự kiện văn hóa, giải trí - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:57:16.145Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://2025.vietnam.travel/tp-ho-chi-minh-le-hoi-trai-cay-nam-bo-se-dien-ra-nhieu-hoat-dong-dac-sac",
+      "domain": "2025.vietnam.travel",
+      "title": "TP Hồ Chí Minh: Lễ hội Trái cây Nam Bộ sẽ diễn ra nhiều hoạt động đặc sắc - Chuyên trang Kích cầu du lịch năm 2025",
+      "fetchedAt": "2026-12-10T14:57:16.145Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The Nguyen Hue Flower Street runs from Jan 19 to Jan 26, 2023, featuring art decorations along the pedestrian street.",
+      "quote": "đường hoa Nguyễn Huệ Tết Quý Mão năm 2023 sẽ diễn ra trong 8 ngày, từ 19h ngày 19-1 đến 21h ngày 26-1 (từ 28 tháng chạp đến mùng 5 Tết) tại công viên tượng đài Chủ tịch Hồ Chí Minh và đường đi bộ Nguyễn Huệ (quận 1, TP.HCM).",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The 21st Southern Fruit Festival runs from June 1 to August 31 at Suoi Tien Cultural Tourism Area in Thu Duc City.",
+      "quote": "Lễ hội Trái cây Nam Bộ lần thứ 21 sẽ diễn ra từ ngày 01/6 đến 31/8 với chủ đề “Làm nông giữ gốc – Dân tộc giữ hồn – Hội nhập thời đại”. Lễ hội là sự kiện văn hóa, du lịch được tổ chức tại Khu du lịch văn hóa Suối Tiên (TP Thủ Đức)",
+      "sourceId": "S3"
+    }
+  ]
+}

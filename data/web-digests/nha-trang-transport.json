@@ -1,0 +1,66 @@
+{
+  "destId": "nha-trang",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:55:42.465Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/luu-y-di-lai-dip-vm-nha-trang-4499929.html",
+      "domain": "vnexpress.net",
+      "title": "Lưu ý đi lại dịp VM Nha Trang - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:55:42.465Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/phunuonline/du-khach-nha-trang-co-the-di-chuyen-tu-san-bay-ra-vinpearl-bang-buyt-dien-a1537748.html",
+      "domain": "tuoitre.vn",
+      "title": "Du khách Nha Trang có thể di chuyển từ sân bay ra Vinpearl bằng buýt điện",
+      "fetchedAt": "2026-12-10T14:55:42.465Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://ngoisao.vnexpress.net/tu-van-di-choi-o-nha-trang-2568507.html",
+      "domain": "ngoisao.vnexpress.net",
+      "title": "Tư vấn đi chơi ở Nha Trang - Ngôi sao",
+      "fetchedAt": "2026-12-10T14:55:42.465Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Nha Trang has many bus routes connecting the city center, Cam Ranh airport, and popular tourist spots.",
+      "quote": "Ngoài ra, Nha Trang có nhiều tuyến xe bus vòng quanh thành phố, đi sân bay Cam Ranh và kết nối các điểm du lịch nổi tiếng.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Travelers can rent motorbikes from local accommodations or families to explore the city independently.",
+      "quote": "Xe máy ở Nha Trang có thể thuê ở cơ sở lưu trú hoặc các hộ gia đình để du khách tự do đi lại, khám phá thành phố biển.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Visitors should be cautious of 'tourist guides' who may direct them to specific restaurants for commissions.",
+      "quote": "Tại Nha Trang, thời gian qua có một số du khách phàn nàn về tình trạng 'cò' du lịch, những tài xế, xích lô thường đưa du khách đến sai các điểm quán ăn, nhà hàng để nhận tiền hoa hồng.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The electric buses are equipped with Wi-Fi and priority seating for disabled passengers.",
+      "quote": "trang bị hệ thống Wi-Fi, ghế ngồi rộng rãi, có ghế dành riêng cho khách khuyết tật",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Travelers can reach Nha Trang by air from Hanoi or Ho Chi Minh City via Vietnam Airlines and Jetstar Pacific.",
+      "quote": "Từ Hà Nội tới Nha Trang: Cả Vietnam Airlines và Jetstar Pacific đều có đường bay. - Từ TP HCM tới Nha Trang: Có đường bay của Vietnam Airlines.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Non-swimmers can view coral reefs using glass-bottom basket boats during island tours.",
+      "quote": "Người không biết bơi có thể nhìn san hô qua thuyền thúng đáy kính(30.000 đồng một khách).",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Visitors can explore natural rock formations at Hon Chong, also known as the Husband Stone Beach.",
+      "quote": "Thăm Hòn Chồng, một bãi đá được xếp chồng lên nhau một cách tự nhiên.",
+      "sourceId": "S3"
+    }
+  ]
+}

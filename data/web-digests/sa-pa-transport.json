@@ -1,0 +1,39 @@
+{
+  "destId": "sa-pa",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:41:35.012Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vietnam.travel/vi/things-to-do/sapa-itinerary-sustainable-travellers",
+      "domain": "vietnam.travel",
+      "title": "Sa Pa dành cho du khách du lịch bền vững Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:41:35.012Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://ngoisao.vnexpress.net/neu-chi-co-24-gio-o-sa-pa-4761674.html",
+      "domain": "ngoisao.vnexpress.net",
+      "title": "Nếu chỉ có 24 giờ ở Sa Pa - Ngôi sao",
+      "fetchedAt": "2026-12-10T14:41:35.012Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Limousine buses depart from central Hanoi to Sa Pa town in about five to six hours.",
+      "quote": "Xe limousine thoải mái (từ 450.000 VND) khởi hành từ trung tâm Hà Nội mất khoảng năm đến sáu tiếng, và sẽ đưa bạn đến thị trấn Sa Pa",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Travelers can take an overnight train from Hanoi to Lao Cai and then transfer by road to Sa Pa.",
+      "quote": "Nhiều du khách chọn chuyến tàu đêm kéo dài tám tiếng (từ 900.000 VND) từ Hà Nội đến Lào Cai, sau đó cần thêm một tiếng di chuyển bằng xe nữa để đến thị trấn Sa Pa",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The Fansipan cable car is a convenient way for all ages to reach the mountain peak.",
+      "quote": "Lần đầu đi Sa Pa thì bạn có thể thử lên Fansipan bằng cáp treo rất dễ đi và phù hợp cho cả người già lẫn trẻ em.",
+      "sourceId": "S2"
+    }
+  ]
+}

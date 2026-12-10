@@ -2,6 +2,7 @@ import { getPoi } from "../data";
 import { getRedis } from "../redis";
 import type { DayWeather, ItineraryDraft } from "../trip/schema";
 import type { Violation } from "../trip/validate";
+import type { Topic } from "../web/types";
 
 export type TripState = {
   chatId: string;
@@ -9,6 +10,7 @@ export type TripState = {
   seenPoiIds: string[];
   weather: Record<string, DayWeather[]>;
   lastDraft: ItineraryDraft | null;
+  digestRefs: { destId: string; topic: Topic }[];
   lastResult: { ok: boolean; violations: Violation[]; totalCostVnd: number } | null;
   updatedAt: string;
 };
@@ -28,6 +30,7 @@ export const emptyState = (chatId: string): TripState => ({
   seenPoiIds: [],
   weather: {},
   lastDraft: null,
+  digestRefs: [],
   lastResult: null,
   updatedAt: new Date(0).toISOString(),
 });
@@ -70,6 +73,8 @@ export function renderStateBlock(s: TripState): string {
     const rain = Math.max(...days.map((d) => d.rainProb));
     lines.push(`weather ${dest}: ${days.length} days, max rain ${rain}%, ${days[0]?.source}`);
   }
+  if (s.digestRefs.length)
+    lines.push(`web digests read: ${s.digestRefs.map((r) => `${r.destId}/${r.topic}`).join(", ")}`);
   if (s.lastDraft)
     lines.push(
       `last submitted: ${s.lastDraft.days.map((d, i) => `day${i + 1} ${d.destId}: ${d.poiIds.join(",")}`).join(" | ")}`,

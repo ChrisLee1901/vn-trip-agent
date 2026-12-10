@@ -253,3 +253,23 @@ it("a model-written title with digits is replaced by the data title", async () =
   const h = await screen.findByRole("heading", { level: 2 });
   expect(h.textContent).toBe("Đà Lạt · 2 ngày");
 });
+
+it("revert after replan hides the new plan's status banner and cost", async () => {
+  const a = validItinerary();
+  const b = { ...validItinerary(), title: "other" };
+  chat.current = { ...base(), messages: [assistant(submitPart(a), planStatus("valid"))] };
+  const { rerender } = mount();
+  fireEvent.click(await screen.findByRole("button", { name: vi.chat.replan }));
+  chat.current = { ...base(), messages: [assistant(submitPart(b), planStatus("valid"))] };
+  rerender(
+    <NextIntlClientProvider locale="vi" messages={vi}>
+      <Chat locale="vi" />
+    </NextIntlClientProvider>,
+  );
+  await screen.findByTestId("diff-view");
+  expect(screen.getByText(vi.trip.checked)).toBeTruthy();
+  fireEvent.click(screen.getByRole("button", { name: vi.diff.revert }));
+  expect(screen.queryByText(vi.trip.checked)).toBeNull();
+  expect(screen.queryByTestId("diff-view")).toBeNull();
+  expect(screen.getAllByTestId("timeline-item").length).toBeGreaterThan(0);
+});

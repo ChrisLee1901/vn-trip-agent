@@ -1,0 +1,56 @@
+{
+  "destId": "sa-pa",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:40:53.429Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/cam-nang-du-lich-sa-pa-4108517.html",
+      "domain": "vnexpress.net",
+      "title": "Kinh nghiệm du lịch Sa Pa 2026 từ A-Z: di chuyển, ăn chơi, lưu trú...",
+      "fetchedAt": "2026-12-10T14:40:53.429Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/10-dieu-nen-thu-khi-di-du-lich-sa-pa-3075268.html",
+      "domain": "vnexpress.net",
+      "title": "10 điều nên thử khi đi du lịch Sa Pa - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:40:53.429Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/dulichtphcm/nhung-trai-nghiem-ban-khong-nen-bo-qua-khi-den-sa-pa-10743413.htm",
+      "domain": "tuoitre.vn",
+      "title": "Những trải nghiệm bạn không nên bỏ qua khi đến Sa Pa",
+      "fetchedAt": "2026-12-10T14:40:53.429Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Bring warm clothes and rain gear because the weather on Fansipan summit changes suddenly and can be very cold.",
+      "quote": "Lưu ý: nên đi giày đế thấp, mang theo áo khoác, áo mưa, hoặc ô để phòng tiết trời trên đỉnh núi lạnh đột ngột và nhiều sương mây.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "For the best photos on O Quy Ho pass, visit around sunset when the winding road is covered in a dreamy golden hue.",
+      "quote": "Gợi ý cho những bạn muốn chụp ảnh đẹp trên đường đèo này là đến vào thời điểm hoàng hôn, khoảng 17 - 17h30. Khi mặt trời dần nấp sau dãy núi, toàn bộ cung đèo được phủ một sắc vàng đẹp mơ màng.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Avoid traveling during the stormy rainy season from June to early August due to risks of landslides and floods.",
+      "quote": "Bạn chỉ cần tránh mùa mưa bão từ tháng 6 đến đầu tháng 8, bởi thời tiết cực đoan có thể gây lũ ống, lũ quét, sạt lở...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Hike through rice fields and villages to experience the slow life and local culture.",
+      "quote": "Đi bộ từ sáng tới chiều, đi qua thị trấn, những bản làng, qua cánh đồng lúa, con suối nhỏ, cây cầu… đi bộ để sống chậm lại, quan sát và tìm hiểu kỹ hơn về cuộc sống, văn hóa của người dân bản địa nơi đây.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Try Sapa's famous salmon hot pot, as the fish are locally raised in the cold high-altitude waters near Thac Bac waterfall.",
+      "quote": "Sapa còn nổi tiếng với món lẩu cá hồi trứ danh. Điểm đặc biệt là những con cá được sử dụng để làm nên món ăn này không đến từ những vùng biển xa xôi như Bắc Âu hay châu Mỹ mà được nuôi ở chính vùng núi cao này, chủ yếu là khu vực Thác Bạc.",
+      "sourceId": "S3"
+    }
+  ]
+}

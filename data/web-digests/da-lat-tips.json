@@ -1,0 +1,61 @@
+{
+  "destId": "da-lat",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:51:48.060Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/cam-nang-du-lich-da-lat-4455699.html",
+      "domain": "vnexpress.net",
+      "title": "Kinh nghiệm du lịch ĐÀ LẠT 2026 từ A-Z: Top 20+ địa điểm phải đến mới nhất",
+      "fetchedAt": "2026-12-10T14:51:48.060Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vietnam.travel/vi/things-to-do/8-things-to-do-in-dalat",
+      "domain": "vietnam.travel",
+      "title": "8 cách để cảm nhận vẻ đẹp Đà Lạt Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:51:48.060Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.vietnam.travel/places-to-go/central-vietnam/dalat",
+      "domain": "www.vietnam.travel",
+      "title": "Da Lat Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:51:48.060Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Bánh ướt lòng gà is a local specialty with a sour flavor from chicken salad accompaniment.",
+      "quote": "Bánh ướt lòng gà là món ăn có vị chua do ăn kèm với gỏi gà, không giống với bánh ướt ăn với chả thường thấy.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Glamping is a popular new trend for travelers wanting to be close to nature with basic amenities.",
+      "quote": "Cắm trại sang chảnh (glamping) cũng là một xu hướng lưu trú mới của du khách hiện nay khi đến Đà Lạt.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Stay in local hostels like Leuleu Hostels to connect with residents and discover hidden city corners.",
+      "quote": "Các nhà tập thể ấm cúng do người địa phương điều hành như Leuleu Hostels là cách tuyệt vời để tìm hiểu lối sống Đà Lạt, khám phá các con phố và những góc ẩn mình thú vị trong thành phố.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Enjoy afternoon tea at Dalat Palace Hotel to experience its historic colonial architecture and grand views.",
+      "quote": "Một lựa chọn khác là ghé qua để thưởng thức trà chiều tại Dalat Palace Hotel. Khai trương vào năm 1922, tầm nhìn bao quát và nội thất hoành tráng của khách sạn vẫn gợi nhắc về những ngày đây là điểm hẹn ưa thích của các quan chức thực dân và gia đình họ.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Visit Dalat Palace Golf Club to experience one of Vietnam's oldest courses set among hilly terrains and pine forests.",
+      "quote": "At 5,000 feet above sea level, Da Lat’s golf clubs feature hilly terrains and pine forests. Da Lat is home to one of the country’s oldest courses, the Dalat Palace Golf Club.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Take a scenic train ride to Trai Mat to see the mosaic-covered Linh Phuoc Pagoda.",
+      "quote": "Though Da Lat's tracks no longer link up with Vietnam's north-south railway line, you can hop on a train out to Trai Mat for a visit to the spectacular, mosaic-covered Linh Phuoc Pagoda, taking in the scenery en route.",
+      "sourceId": "S3"
+    }
+  ]
+}

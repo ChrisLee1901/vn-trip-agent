@@ -1,0 +1,10 @@
+data: {"id": "chatcmpl-fake", "object": "chat.completion.chunk", "created": 0, "model": "fake", "choices": [{"index": 0, "delta": {"role": "assistant", "content": null, "tool_calls": [{"index": 0, "id": "call_3", "type": "function", "function": {"name": "submit_itinerary", "arguments": ""}}]}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fake", "object": "chat.completion.chunk", "created": 0, "model": "fake", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 0, "function": {"arguments": "{\"draft\": {\"title\": \"Đà Lạt 2 ngày\", \"startDate\": \"2027-11-10\", \"travelers\": 2, \"budgetVnd\": 3000000, \"days\": [{\"destId\": \"da-lat\", \"poiIds\": [\"da-lat:crazy-house\", \"da-lat:dinh-bao-dai\", \"da-lat:thac-datanla\"]}, {\"destId\": \"da-lat\", \"poiIds\": [\"da-lat:ho-xuan-huong\", \"da-lat:bao-tang-lam-dong\", \"da-lat:cho-dem-da-lat\"]}]}}"}}]}, "finish_reason": null}]}
+
+data: {"id": "chatcmpl-fake", "object": "chat.completion.chunk", "created": 0, "model": "fake", "choices": [{"index": 0, "delta": {}, "finish_reason": "tool_calls"}]}
+
+data: {"id": "chatcmpl-fake", "object": "chat.completion.chunk", "created": 0, "model": "fake", "choices": [], "usage": {"prompt_tokens": 10, "completion_tokens": 5, "total_tokens": 15}}
+
+data: [DONE]
+

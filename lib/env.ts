@@ -8,6 +8,7 @@ const schema = z
     LLM_BASE_URL: z.string().optional(),
     LLM_API_KEY: z.string().optional(),
     LLM_MODEL: z.string().default("qwen"),
+    TAVILY_API_KEY: z.string().optional(), // chỉ scripts/digest dùng
     LIVE_PASSCODE: z.string().optional(),
     UPSTASH_REDIS_REST_URL: z.string().optional(),
     UPSTASH_REDIS_REST_TOKEN: z.string().optional(),

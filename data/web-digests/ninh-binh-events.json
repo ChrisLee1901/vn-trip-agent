@@ -1,0 +1,44 @@
+{
+  "destId": "ninh-binh",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:37:09.494Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tuoitre.vn/print/lua-chin-goi-moi-ninh-binh-khai-hoi-sac-vang-tam-coc-trang-an-20250523205336594.htm",
+      "domain": "tuoitre.vn",
+      "title": "Lúa chín gọi mời, Ninh Bình khai hội ‘Sắc vàng Tam Cốc - Tràng An’ - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:37:09.494Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/print/dien-luc-ninh-binh-dam-bao-cap-dien-phuc-vu-festival-ninh-binh-20231129105647183.htm",
+      "domain": "tuoitre.vn",
+      "title": "Điện lực Ninh Bình đảm bảo cấp điện phục vụ Festival Ninh Bình - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:37:09.494Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The Forestival music and creativity festival will be held on the evening of May 31 at Khê Cốc Island in the Tràng An tourist area.",
+      "quote": "Đặc biệt trong ngày cuối cùng của tuần du lịch, Lễ hội âm nhạc và sáng tạo Tràng An - Forestival sẽ tổ chức vào tối 31-5 tại khu vực đảo Khê Cốc, khu du lịch Tràng An.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Visitors can experience rice cultivation and view artistic rice fields depicting the carp leaping over the dragon gate.",
+      "quote": "Du khách sẽ được tham quan, trải nghiệm nhiều hoạt động thú vị như ngắm cánh đồng lúa nghệ thuật tái hiện bức tranh \"cá chép vượt vũ môn\", trải nghiệm canh tác lúa nước…",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The festival opening ceremony is held at the Trang An scenic area in Hoa Lu district.",
+      "quote": "Chương trình khai mạc tại Khu danh thắng Tràng An (huyện Hoa Lư)",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The event includes a Xam singing festival and an international badminton tournament as part of its activities.",
+      "quote": "Liên hoan hát Xẩm - Ninh Bình năm 2023; giải Cầu lông quốc tế \"FELET Vietnam International Series 2023\"",
+      "sourceId": "S2"
+    }
+  ]
+}

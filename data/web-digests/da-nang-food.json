@@ -1,0 +1,49 @@
+{
+  "destId": "da-nang",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:44:43.556Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/da-nang-la-diem-den-am-thuc-the-gioi-2025-4843555.html",
+      "domain": "vnexpress.net",
+      "title": "Đà Nẵng là điểm đến ẩm thực thế giới 2025 - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:44:43.556Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vietnam.travel/vi/things-to-do/street-food-bible-michelin-stars-sidewalk-stools",
+      "domain": "vietnam.travel",
+      "title": "Cẩm nang ẩm thực đường phố: Từ sao Michelin đến ghế nhựa vỉa hè Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:44:43.556Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Da Nang was ranked among the world's top 10 culinary destinations in the 2025 Michelin Guide.",
+      "quote": "Cẩm nang Michelin xếp Đà Nẵng vào danh sách 10 điểm đến ẩm thực thú vị nhất thế giới để khám phá trong năm nay.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Travelers should try Mi Quang, a Central Vietnamese dish with flat rice noodles and rich broth.",
+      "quote": "Michelin gợi ý mì Quảng và bún chả cá. Mì Quảng là đặc trưng của miền Trung, với sợi mì là sự kết hợp giữa bún gạo dẹt và mì trứng vàng.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Bun cha ca is a local specialty featuring fish cakes in a sour and sweet broth made from fish bones.",
+      "quote": "Còn bún chả cá có nước dùng ninh từ xương cá, vị chua ngọt. Thực khách có thể chọn chả cá truyền thống hoặc thêm cá thu, cá ngừ để thay đổi.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Da Nang offers bold, vibrant street food featuring yellow turmeric noodles and rich seafood broths.",
+      "quote": "Di chuyển xuống miền Trung, Đà Nẵng đón nhận những bữa ăn đậm đà, mạnh mẽ và đầy sức sống. Đặc trưng với mì sợi trộn nghệ, nước dùng cô đặc đậm đà, hải sản biển tươi ngon...",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Authentic Vietnamese street food experiences often involve sitting on plastic chairs at busy street corners.",
+      "quote": "Kéo một chiếc ghế nhựa ngồi ở góc phố Việt Nam là để trải nghiệm ẩm thực rũ bỏ mọi sự phô trương, nơi một bữa ăn nhanh bên góc đường tấp nập mang theo nửa thế kỷ di sản...",
+      "sourceId": "S3"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "destId": "sa-pa",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:39:05.021Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/48h-lac-loi-o-sa-pa-3087606.html",
+      "domain": "vnexpress.net",
+      "title": "48h lạc lối ở Sa Pa - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:39:05.021Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/meo-bo-tui-cho-nguoi-san-lua-chin-tay-bac-3821572.html",
+      "domain": "vnexpress.net",
+      "title": "Mẹo bỏ túi cho người 'săn' lúa chín Tây Bắc",
+      "fetchedAt": "2026-12-10T14:39:05.021Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vietnam.travel/vi/things-to-do/sapa-itinerary-sustainable-travellers",
+      "domain": "vietnam.travel",
+      "title": "Sa Pa dành cho du khách du lịch bền vững Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:39:05.021Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Sa Pa is famous for its salmon, which has firm pink flesh and a sweet taste, prepared as sashimi, fried, or in hot pot.",
+      "quote": "Cá hồi Sa Pa thịt chắc, màu hồng tươi, vị ngọt đậm đà được chế biến thành nhiều món khác nhau như sashimi, chiên xù, lẩu hay gỏi cá...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Grilled foods in Sa Pa are diverse, featuring items like rolled beef with kale, salmon cakes, mushrooms, chicken, and corn.",
+      "quote": "Các quán nướng ở đy có thực đơn đa dạng như bò cuộn cải mèo, chả cá hồi, nấm, thịt gà, chim, ngô, khoai...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Sa Pa is known for locally farmed trout and salmon, as well as vegetables like su su and cabbage.",
+      "quote": "Ẩm thực Sa Pa có nhiều món ăn ngon. Điển hình là món cá hồi, cá tầm, rau su su, cải mèo... Cá hồi, cá tầm do người dân nuôi trong các bể tràn trên núi",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "You can find street food stalls selling grilled dishes and sticky rice near the Stone Church.",
+      "quote": "Bên cạnh đó là những quán cóc tập trung ở quanh khu vực nhà thờ đá, bán cả ngày, phục vụ các món nướng, cơm lam và đồ ăn vặt.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Local ethnic minority families primarily eat with herbal vegetables, river fish, and smoked buffalo meat.",
+      "quote": "Các gia đình dân tộc thiểu số chủ yếu dùng bữa với rau thảo mộc, cá sông và thịt trâu gác bếp.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Visitors should try the region's fresh handmade tofu and stir-fried su su shoots with garlic.",
+      "quote": "ngay cả những thực khách khó tính nhất cũng sẽ yêu thích món đậu hũ thủ công tươi ngon của vùng này và ngọn su su (rau su su) xào tỏi.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Hill Station Restaurant offers cooking classes for authentic H'mong Black traditional dishes including local market trips.",
+      "quote": "Nhà hàng Hill Station Restaurant nằm trên phố Fansipan cung cấp các lớp học nấu ăn các món ăn truyền thống chính gốc của người H’mong Đen, bao gồm cả chuyến đi chợ địa phương.",
+      "sourceId": "S3"
+    }
+  ]
+}

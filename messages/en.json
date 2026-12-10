@@ -12,11 +12,14 @@
     "offline": "Én's brain runs on a private server, so it sometimes sleeps. You can still open a sample trip then."
   },
   "errors": {
+    "share_unavailable": "Sharing is unavailable right now.",
     "llm_dropped": "The connection to the model dropped mid-way. Try a sample trip or retry later.",
     "llm_offline": "The model is offline. Try a sample trip.",
     "live_locked": "Live chat is locked. Enter the access code to unlock.",
     "live_wrong_passcode": "Wrong access code.",
     "rate_limited": "You are sending too fast, try again in a few minutes.",
+    "payload_too_large": "The trip is too large to share.",
+    "not_shareable": "Only a valid plan can be shared.",
     "bad_request": "Invalid request.",
     "network": "Could not reach the server. Check your connection and try again."
   },
@@ -28,10 +31,25 @@
     "error": "Én ran into an error",
     "sleeping": "Én is asleep"
   },
+  "diff": {
+    "title": "Changes from the previous version",
+    "added": "Added",
+    "removed": "Removed",
+    "moved": "Moved {from} → {to}",
+    "same": "No changes",
+    "keep": "Keep new version",
+    "revert": "Revert"
+  },
+  "share": {
+    "button": "Share",
+    "linkLabel": "Share link"
+  },
   "chat": {
     "placeholder": "Where to, for how many days, and what budget?",
     "locked": "Chat is locked. Watch a sample trip below.",
     "viewSample": "View sample trip",
+    "replan": "Check weather & replan",
+    "replanMessage": "Check the weather and replan the itinerary if it rains",
     "continue": "Continue",
     "continueMessage": "Continue planning the itinerary",
     "send": "Send",
@@ -57,7 +75,8 @@
     "calling": "Calling {name}…",
     "results": "{count} results",
     "failed": "Could not get a result",
-    "unknown": "Tool"
+    "unknown": "Tool",
+    "web_digest": "Read web notes"
   },
   "weather": {
     "forecast": "forecast",
@@ -137,6 +156,8 @@
     "evalMeta": "Latest results",
     "evalMetric": "Metric",
     "evalValue": "Value",
+    "mcpTitle": "Use the tools via MCP",
+    "mcpBody": "Én's tools (places, weather, travel, exchange rates, holidays, itinerary check) are also an MCP server at /api/mcp/mcp, no LLM needed. Add it to Claude Desktop or Cursor with npx mcp-remote.",
     "back": "Back to home",
     "metrics": {
       "passAt1": "Pass on first try",
@@ -157,5 +178,23 @@
     "note": "Prices and opening hours are for reference. Check again before you go.",
     "about": "About Én",
     "language": "Language"
+  },
+  "runs": {
+    "title": "Runs",
+    "recordings": "Recordings",
+    "toolCalls": "tool calls",
+    "evalTitle": "Latest evaluation",
+    "evalPending": "No evaluation results yet. The table appears after a real eval run.",
+    "steps": "steps",
+    "tokens": "tokens in / out",
+    "duration": "Duration",
+    "input": "Input",
+    "output": "Output",
+    "replay": "Replay",
+    "back": "Back to list"
+  },
+  "webDigest": {
+    "title": "From the web · unverified · updated {date}",
+    "credit": "Search by Tavily"
   }
 }
