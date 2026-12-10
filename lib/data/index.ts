@@ -132,3 +132,6 @@ export function getImage(id: string): z.infer<typeof Image> | undefined {
 export function intraCityMinutes(a: Poi, b: Poi): number {
   return Math.ceil(((haversineKm(a, b) * 1.3) / 25) * 60) + 10;
 }
+
+/** Mọi id POI, cho z.enum của submit_itinerary (ENUM_MODE=full, docs/spikes.md). */
+export const POI_IDS = pois.map((p) => p.id) as [string, ...string[]];
