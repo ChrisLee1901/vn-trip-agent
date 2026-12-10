@@ -1,0 +1,210 @@
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { parseArgs } from "node:util";
+import { type LanguageModel, simulateReadableStream, wrapLanguageModel } from "ai";
+import { MockLanguageModelV4 } from "ai/test";
+import { lintSummary } from "../components/trip/summary";
+import { createTripAgent, newTurn, tripUIStream } from "../lib/agent/agent";
+import { emptyState } from "../lib/agent/state";
+import { getPoi } from "../lib/data";
+import { env } from "../lib/env";
+import { getModel } from "../lib/llm/provider";
+import { trackSubmit } from "../lib/replay/track";
+import type { PlanStatus } from "../lib/trip/schema";
+import { todayVn } from "../lib/trip/time";
+import { type ViolationCode, validateItinerary } from "../lib/trip/validate";
+import { assertThresholds, computeMetrics, type Metrics, type TaskResult } from "./metrics";
+
+// biome-ignore lint/suspicious/noExplicitAny: raw model stream parts
+type Part = any;
+type Task = {
+  id: string;
+  split: "dev" | "test";
+  prompt: string;
+  lang: "vi" | "en";
+  expect: {
+    destIds: string[];
+    days: number;
+    startDate: string;
+    travelers: number;
+    maxBudgetVnd?: number;
+    expectInfeasible?: boolean;
+    mustUseTools: string[];
+  };
+};
+/** Fixture = các stream part của mỗi lần gọi model (một lần mỗi step). */
+type Fixture = { steps: Part[][] };
+
+const { values: a } = parseArgs({
+  options: {
+    mode: { type: "string" },
+    k: { type: "string", default: "3" },
+    split: { type: "string" },
+    "save-fixtures": { type: "boolean", default: false },
+  },
+  args: process.argv.slice(2).filter((x) => x !== "--"),
+});
+if (a.mode !== "replay" && a.mode !== "live") throw new Error("usage: --mode replay|live");
+const live = a.mode === "live";
+
+const readJson = async <T>(p: string): Promise<T | null> =>
+  readFile(p, "utf8").then(
+    (s) => JSON.parse(s) as T,
+    () => null,
+  );
+
+const tasks = (await readFile("eval/golden/tasks.jsonl", "utf8").catch(() => ""))
+  .split("\n")
+  .filter(Boolean)
+  .map((l) => JSON.parse(l) as Task)
+  .filter((t) => !a.split || t.split === a.split);
+
+/** Bọc model để thu stream part và usage từng step. */
+function tap(model: LanguageModel, steps: Part[][]) {
+  return wrapLanguageModel({
+    model: model as never,
+    middleware: {
+      specificationVersion: "v4",
+      wrapStream: async ({
+        doStream,
+      }: {
+        doStream: () => Promise<{ stream: ReadableStream<Part> }>;
+      }) => {
+        const r = await doStream();
+        const parts: Part[] = [];
+        steps.push(parts);
+        const stream = r.stream.pipeThrough(
+          new TransformStream<Part, Part>({
+            transform(p, c) {
+              parts.push(p);
+              c.enqueue(p);
+            },
+          }),
+        );
+        return { ...r, stream };
+      },
+    } as never,
+  });
+}
+
+const mockFrom = (fx: Fixture) => {
+  const m: MockLanguageModelV4 = new MockLanguageModelV4({
+    doStream: async (): Promise<{ stream: ReadableStream<Part> }> => ({
+      stream: simulateReadableStream({
+        chunks: fx.steps[m.doStreamCalls.length - 1] ?? [],
+        chunkDelayInMs: null,
+      }),
+    }),
+  });
+  return m;
+};
+
+async function trial(t: Task, n: number, base: LanguageModel): Promise<[TaskResult, Fixture]> {
+  const parts: Part[][] = [];
+  const turn = newTurn(emptyState(`eval-${t.id}-${n}`), Date.now());
+  const agent = createTripAgent({ mode: "plan", locale: t.lang, model: tap(base, parts), turn });
+  const track = trackSubmit();
+  const toolCalls: string[] = [];
+  let status: PlanStatus = "best_effort";
+  let steps = 0;
+  let text = "";
+  let error: string | undefined;
+  const t0 = Date.now();
+  try {
+    const ui = [{ id: "u1", role: "user", parts: [{ type: "text", text: t.prompt }] }];
+    for await (const c of tripUIStream(agent, ui, undefined, turn) as AsyncIterable<Part>) {
+      track.push(c);
+      if (c.type === "start-step") steps++;
+      if (c.type === "tool-input-available") toolCalls.push(c.toolName);
+      if (c.type === "text-delta") text += c.delta;
+      if (c.type === "data-plan-status") status = c.data.status;
+      if (c.type === "error") error = c.errorText;
+    }
+  } catch (e) {
+    error = String(e);
+  }
+  const it = track.itinerary;
+  // validate chạy lại độc lập trên lịch cuối: false-valid = status "valid" mà ở đây vẫn còn error.
+  const violations: ViolationCode[] = it
+    ? validateItinerary(it, {})
+        .violations.filter((v) => v.severity === "error")
+        .map((v) => v.code)
+    : [];
+  const e = t.expect;
+  const uniqueDests = it
+    ? it.days.map((d) => d.destId).filter((d, i, xs) => xs.indexOf(d) === i)
+    : [];
+  // shortcut: mustIncludeIndoorOnRain và task replan chưa được chấm riêng, nâng cấp khi golden có đủ.
+  const expectOk = e.expectInfeasible
+    ? status === "infeasible"
+    : !!it &&
+      it.days.length === e.days &&
+      it.startDate === e.startDate &&
+      it.travelers === e.travelers &&
+      JSON.stringify(uniqueDests) === JSON.stringify(e.destIds) &&
+      (e.maxBudgetVnd === undefined || validateItinerary(it, {}).totalCostVnd <= e.maxBudgetVnd) &&
+      e.mustUseTools.every((x) => toolCalls.includes(x));
+  const usage = (p: Part[]) => p.find((x) => x.type === "finish")?.usage;
+  const sum = (f: (u: Part) => number) => parts.reduce((s, p) => s + (f(usage(p)) || 0), 0);
+  return [
+    {
+      id: t.id,
+      trial: n,
+      status,
+      expectInfeasible: !!e.expectInfeasible,
+      finalOk: e.expectInfeasible ? status === "infeasible" : status === "valid",
+      expectOk,
+      violations,
+      unknownPoiIds: it
+        ? it.days.flatMap((d) => d.items).filter((i) => !getPoi(i.poiId)).length
+        : 0,
+      toolCalls,
+      steps,
+      latencyMs: Date.now() - t0,
+      inputTokens: sum((u) => u?.inputTokens?.total),
+      outputTokens: sum((u) => u?.outputTokens?.total),
+      stepInputTokens: parts.map((p) => usage(p)?.inputTokens?.total ?? 0),
+      summaryLintFailed: !!it && text.trim() !== "" && !lintSummary(text, it),
+      error,
+    },
+    { steps: parts },
+  ];
+}
+
+const results: TaskResult[] = [];
+let skipped = 0;
+const k = live ? Number(a.k) : 1;
+for (const t of tasks) {
+  if (live && t.expect.startDate < todayVn())
+    console.warn(
+      `warning: ${t.id} startDate ${t.expect.startDate} is in the past (result unchanged)`,
+    );
+  const fx = live ? null : await readJson<Fixture>(`eval/fixtures/${t.id}.json`);
+  if (!live && !fx) {
+    skipped++;
+    continue;
+  }
+  for (let n = 0; n < k; n++) {
+    const [r, rec] = await trial(t, n, fx ? mockFrom(fx) : getModel());
+    results.push(r);
+    console.log(
+      `${t.id}#${n} ${r.status} ${r.finalOk && r.expectOk ? "PASS" : "FAIL"}${r.error ? ` (${r.error})` : ""}`,
+    );
+    if (live && a["save-fixtures"] && r.finalOk && r.expectOk) {
+      await mkdir("eval/fixtures", { recursive: true });
+      await writeFile(`eval/fixtures/${t.id}.json`, `${JSON.stringify(rec)}\n`);
+    }
+  }
+}
+
+const metrics = computeMetrics(results);
+console.log(JSON.stringify(metrics, null, 2));
+if (live) {
+  await mkdir("eval/results", { recursive: true });
+  const body = `${JSON.stringify({ model: env.LLM_MODEL, k, split: a.split ?? "all", metrics, results }, null, 2)}\n`;
+  await writeFile(`eval/results/${todayVn()}-${env.LLM_MODEL.replace(/[^\w.-]/g, "_")}.json`, body);
+  await writeFile("eval/results/latest.json", body);
+} else {
+  console.log(`replay: ${results.length} trials, ${skipped} tasks skipped (no fixture)`);
+  const th = await readJson<Partial<Metrics>>("eval/thresholds.json");
+  assertThresholds(metrics, th ?? {});
+}
