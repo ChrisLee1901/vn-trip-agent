@@ -111,6 +111,17 @@ describe("holidays", () => {
     expect(isTetPeriod("2027-03-06")).toBe(false);
     expect(isTetPeriod("2027-09-02")).toBe(false); // Quốc khánh, không phải Tết
   });
+  it("rainProb stays plausible for every destination and month", () => {
+    // ≥ 1 mm trên ERA5 cho HCM tháng 9 = 98% (thiên lệch mưa phùn); trạm đo chỉ ~75%.
+    for (const d of getDestinations())
+      for (let m = 1; m <= 12; m++) {
+        const { rainProb, tMin, tMax } = getClimate(d.id, m);
+        expect(rainProb, `${d.id} ${m}`).toBeLessThanOrEqual(92);
+        expect(tMin, `${d.id} ${m}`).toBeLessThan(tMax);
+      }
+    expect(getClimate("ho-chi-minh", 2).rainProb).toBeLessThan(20); // mùa khô
+    expect(getClimate("hue", 10).rainProb).toBeGreaterThan(50); // mùa mưa miền Trung
+  });
 });
 
 describe("fxFallback", () => {

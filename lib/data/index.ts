@@ -75,7 +75,7 @@ export function getPoi(id: string): Poi | undefined {
   return poiById.get(id);
 }
 
-/** Trung bình theo tháng 2016–2025; rainProb = % ngày mưa ≥ 1 mm. Throw nếu destId lạ. */
+/** Trung bình theo tháng 2016–2025; rainProb = % ngày mưa ≥ 3 mm (ERA5, xem scripts/bake/climate.ts). Throw nếu destId lạ. */
 export function getClimate(destId: string, month: number): z.infer<typeof Climate> {
   const m = climate[destId]?.[month - 1];
   if (!m) throw new Error(`no climate for ${destId} month ${month}`);

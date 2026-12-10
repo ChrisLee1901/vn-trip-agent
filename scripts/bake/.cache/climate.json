@@ -1,622 +1,622 @@
 {
-  "ha-noi@21.0283,105.854": [
+  "ha-noi@21.0283,105.854@3mm": [
     {
-      "rainProb": 36,
+      "rainProb": 18,
       "tMin": 14.1,
       "tMax": 21.1
     },
     {
-      "rainProb": 35,
+      "rainProb": 16,
       "tMin": 15.1,
       "tMax": 22.1
     },
     {
-      "rainProb": 40,
+      "rainProb": 18,
       "tMin": 18.6,
       "tMax": 25.6
     },
     {
-      "rainProb": 42,
+      "rainProb": 25,
       "tMin": 21.5,
       "tMax": 29
     },
     {
-      "rainProb": 59,
+      "rainProb": 47,
       "tMin": 24.5,
       "tMax": 31.3
     },
     {
-      "rainProb": 63,
+      "rainProb": 50,
       "tMin": 26.4,
       "tMax": 33.2
     },
     {
-      "rainProb": 69,
+      "rainProb": 57,
       "tMin": 26.2,
       "tMax": 32.8
     },
     {
-      "rainProb": 80,
+      "rainProb": 69,
       "tMin": 25.7,
       "tMax": 31.8
     },
     {
-      "rainProb": 70,
+      "rainProb": 59,
       "tMin": 24.7,
       "tMax": 30.8
     },
     {
-      "rainProb": 44,
+      "rainProb": 34,
       "tMin": 21.9,
       "tMax": 28.3
     },
     {
-      "rainProb": 27,
+      "rainProb": 15,
       "tMin": 18.7,
       "tMax": 25.9
     },
     {
-      "rainProb": 22,
+      "rainProb": 11,
       "tMin": 14.6,
       "tMax": 21.8
     }
   ],
-  "ha-long@20.9454,107.1073": [
+  "ha-long@20.9454,107.1073@3mm": [
     {
-      "rainProb": 29,
+      "rainProb": 13,
       "tMin": 14.4,
       "tMax": 20.5
     },
     {
-      "rainProb": 28,
+      "rainProb": 12,
       "tMin": 15.2,
       "tMax": 21
     },
     {
-      "rainProb": 36,
+      "rainProb": 13,
       "tMin": 18.5,
       "tMax": 24.1
     },
     {
-      "rainProb": 44,
+      "rainProb": 20,
       "tMin": 21.6,
       "tMax": 27.3
     },
     {
-      "rainProb": 65,
+      "rainProb": 45,
       "tMin": 24.7,
       "tMax": 29.7
     },
     {
-      "rainProb": 75,
+      "rainProb": 60,
       "tMin": 26.9,
       "tMax": 31.5
     },
     {
-      "rainProb": 80,
+      "rainProb": 62,
       "tMin": 26.7,
       "tMax": 31.3
     },
     {
-      "rainProb": 87,
+      "rainProb": 69,
       "tMin": 26.2,
       "tMax": 30.9
     },
     {
-      "rainProb": 73,
+      "rainProb": 59,
       "tMin": 25.2,
       "tMax": 30.4
     },
     {
-      "rainProb": 38,
+      "rainProb": 25,
       "tMin": 22.3,
       "tMax": 28.4
     },
     {
-      "rainProb": 27,
+      "rainProb": 13,
       "tMin": 19.2,
       "tMax": 26
     },
     {
-      "rainProb": 14,
+      "rainProb": 5,
       "tMin": 15.2,
       "tMax": 21.9
     }
   ],
-  "ninh-binh@20.2572,105.9719": [
+  "ninh-binh@20.2572,105.9719@3mm": [
     {
-      "rainProb": 35,
+      "rainProb": 14,
       "tMin": 14.6,
       "tMax": 21.4
     },
     {
-      "rainProb": 30,
+      "rainProb": 15,
       "tMin": 15.5,
       "tMax": 22.4
     },
     {
-      "rainProb": 31,
+      "rainProb": 16,
       "tMin": 18.8,
       "tMax": 25.5
     },
     {
-      "rainProb": 30,
+      "rainProb": 18,
       "tMin": 21.9,
       "tMax": 28.7
     },
     {
-      "rainProb": 55,
+      "rainProb": 41,
       "tMin": 24.9,
       "tMax": 31.3
     },
     {
-      "rainProb": 55,
+      "rainProb": 41,
       "tMin": 26.9,
       "tMax": 33.8
     },
     {
-      "rainProb": 62,
+      "rainProb": 52,
       "tMin": 26.6,
       "tMax": 33.1
     },
     {
-      "rainProb": 76,
+      "rainProb": 64,
       "tMin": 25.9,
       "tMax": 31.8
     },
     {
-      "rainProb": 77,
+      "rainProb": 63,
       "tMin": 24.7,
       "tMax": 30.6
     },
     {
-      "rainProb": 52,
+      "rainProb": 38,
       "tMin": 22,
       "tMax": 28
     },
     {
-      "rainProb": 33,
+      "rainProb": 19,
       "tMin": 19.1,
       "tMax": 25.8
     },
     {
-      "rainProb": 23,
+      "rainProb": 10,
       "tMin": 15.1,
       "tMax": 22
     }
   ],
-  "sa-pa@22.3154,103.84": [
+  "sa-pa@22.3154,103.84@3mm": [
     {
-      "rainProb": 59,
+      "rainProb": 37,
       "tMin": 8.2,
       "tMax": 14.2
     },
     {
-      "rainProb": 64,
+      "rainProb": 41,
       "tMin": 9.4,
       "tMax": 15.7
     },
     {
-      "rainProb": 60,
+      "rainProb": 39,
       "tMin": 12.8,
       "tMax": 20.2
     },
     {
-      "rainProb": 57,
+      "rainProb": 38,
       "tMin": 15.7,
       "tMax": 23.3
     },
     {
-      "rainProb": 66,
+      "rainProb": 52,
       "tMin": 18.1,
       "tMax": 24.8
     },
     {
-      "rainProb": 68,
+      "rainProb": 48,
       "tMin": 19.7,
       "tMax": 25.7
     },
     {
-      "rainProb": 77,
+      "rainProb": 61,
       "tMin": 19.7,
       "tMax": 25.4
     },
     {
-      "rainProb": 82,
+      "rainProb": 65,
       "tMin": 19.4,
       "tMax": 25.1
     },
     {
-      "rainProb": 78,
+      "rainProb": 62,
       "tMin": 18.5,
       "tMax": 23.7
     },
     {
-      "rainProb": 70,
+      "rainProb": 49,
       "tMin": 16,
       "tMax": 20.8
     },
     {
-      "rainProb": 52,
+      "rainProb": 31,
       "tMin": 13,
       "tMax": 18.5
     },
     {
-      "rainProb": 49,
+      "rainProb": 28,
       "tMin": 9,
       "tMax": 14.6
     }
   ],
-  "da-nang@16.0685,108.224": [
+  "hue@16.4637,107.5909@3mm": [
     {
-      "rainProb": 65,
-      "tMin": 20,
-      "tMax": 23.9
-    },
-    {
-      "rainProb": 49,
-      "tMin": 20.1,
-      "tMax": 24.4
-    },
-    {
-      "rainProb": 33,
-      "tMin": 22.3,
-      "tMax": 26.9
-    },
-    {
-      "rainProb": 25,
-      "tMin": 24.4,
-      "tMax": 29.7
-    },
-    {
-      "rainProb": 43,
-      "tMin": 26.1,
-      "tMax": 31.7
-    },
-    {
-      "rainProb": 37,
-      "tMin": 27.1,
-      "tMax": 33.7
-    },
-    {
-      "rainProb": 52,
-      "tMin": 26.7,
-      "tMax": 32.9
-    },
-    {
-      "rainProb": 52,
-      "tMin": 26.7,
-      "tMax": 33.1
-    },
-    {
-      "rainProb": 74,
-      "tMin": 25.6,
-      "tMax": 30.6
-    },
-    {
-      "rainProb": 86,
-      "tMin": 24.3,
-      "tMax": 28.2
-    },
-    {
-      "rainProb": 81,
-      "tMin": 23.1,
-      "tMax": 26.6
-    },
-    {
-      "rainProb": 84,
-      "tMin": 21.2,
-      "tMax": 24.3
-    }
-  ],
-  "hoi-an@15.888,108.3368": [
-    {
-      "rainProb": 65,
-      "tMin": 20,
-      "tMax": 24.2
-    },
-    {
-      "rainProb": 49,
-      "tMin": 20,
-      "tMax": 24.8
-    },
-    {
-      "rainProb": 30,
-      "tMin": 22,
-      "tMax": 27.5
-    },
-    {
-      "rainProb": 25,
-      "tMin": 24.1,
-      "tMax": 30.3
-    },
-    {
-      "rainProb": 44,
-      "tMin": 25.7,
-      "tMax": 32.4
-    },
-    {
-      "rainProb": 44,
-      "tMin": 26.9,
-      "tMax": 34.3
-    },
-    {
-      "rainProb": 53,
-      "tMin": 26.6,
-      "tMax": 33.4
-    },
-    {
-      "rainProb": 57,
-      "tMin": 26.6,
-      "tMax": 33.7
-    },
-    {
-      "rainProb": 77,
-      "tMin": 25.3,
-      "tMax": 30.9
-    },
-    {
-      "rainProb": 84,
-      "tMin": 24.1,
-      "tMax": 28.3
-    },
-    {
-      "rainProb": 81,
-      "tMin": 23,
-      "tMax": 26.8
-    },
-    {
-      "rainProb": 85,
-      "tMin": 21.1,
-      "tMax": 24.5
-    }
-  ],
-  "ho-chi-minh@10.7737,106.7166": [
-    {
-      "rainProb": 13,
-      "tMin": 23.1,
-      "tMax": 31.9
-    },
-    {
-      "rainProb": 11,
-      "tMin": 23.4,
-      "tMax": 33.3
-    },
-    {
-      "rainProb": 14,
-      "tMin": 24.6,
-      "tMax": 34.6
-    },
-    {
-      "rainProb": 41,
-      "tMin": 25.8,
-      "tMax": 34.3
-    },
-    {
-      "rainProb": 82,
-      "tMin": 26.1,
-      "tMax": 32.9
-    },
-    {
-      "rainProb": 89,
-      "tMin": 25.3,
-      "tMax": 31.5
-    },
-    {
-      "rainProb": 94,
-      "tMin": 25,
-      "tMax": 30.8
-    },
-    {
-      "rainProb": 95,
-      "tMin": 24.9,
-      "tMax": 31
-    },
-    {
-      "rainProb": 98,
-      "tMin": 24.6,
-      "tMax": 30.6
-    },
-    {
-      "rainProb": 87,
-      "tMin": 24.3,
-      "tMax": 30.4
-    },
-    {
-      "rainProb": 62,
-      "tMin": 24,
-      "tMax": 30.7
-    },
-    {
-      "rainProb": 32,
-      "tMin": 23.1,
-      "tMax": 30.8
-    }
-  ],
-  "hue@16.4637,107.5909": [
-    {
-      "rainProb": 53,
+      "rainProb": 38,
       "tMin": 18.4,
       "tMax": 23.8
     },
     {
-      "rainProb": 45,
+      "rainProb": 32,
       "tMin": 18.7,
       "tMax": 24.8
     },
     {
-      "rainProb": 32,
+      "rainProb": 17,
       "tMin": 21.1,
       "tMax": 28
     },
     {
-      "rainProb": 26,
+      "rainProb": 14,
       "tMin": 23.5,
       "tMax": 31.1
     },
     {
-      "rainProb": 56,
+      "rainProb": 37,
       "tMin": 25.3,
       "tMax": 32.8
     },
     {
-      "rainProb": 52,
+      "rainProb": 33,
       "tMin": 26.2,
       "tMax": 34.6
     },
     {
-      "rainProb": 57,
+      "rainProb": 42,
       "tMin": 25.9,
       "tMax": 33.5
     },
     {
-      "rainProb": 59,
+      "rainProb": 40,
       "tMin": 25.9,
       "tMax": 33.7
     },
     {
-      "rainProb": 79,
+      "rainProb": 59,
       "tMin": 24.7,
       "tMax": 31
     },
     {
-      "rainProb": 82,
+      "rainProb": 69,
       "tMin": 23.3,
       "tMax": 28.1
     },
     {
-      "rainProb": 78,
+      "rainProb": 62,
       "tMin": 21.8,
       "tMax": 26.5
     },
     {
-      "rainProb": 75,
+      "rainProb": 60,
       "tMin": 19.7,
       "tMax": 24
     }
   ],
-  "da-lat@11.9416,108.4383": [
+  "da-nang@16.0685,108.224@3mm": [
     {
-      "rainProb": 24,
+      "rainProb": 44,
+      "tMin": 20,
+      "tMax": 23.9
+    },
+    {
+      "rainProb": 30,
+      "tMin": 20.1,
+      "tMax": 24.4
+    },
+    {
+      "rainProb": 16,
+      "tMin": 22.3,
+      "tMax": 26.9
+    },
+    {
+      "rainProb": 11,
+      "tMin": 24.4,
+      "tMax": 29.7
+    },
+    {
+      "rainProb": 20,
+      "tMin": 26.1,
+      "tMax": 31.7
+    },
+    {
+      "rainProb": 21,
+      "tMin": 27.1,
+      "tMax": 33.7
+    },
+    {
+      "rainProb": 30,
+      "tMin": 26.7,
+      "tMax": 32.9
+    },
+    {
+      "rainProb": 28,
+      "tMin": 26.7,
+      "tMax": 33.1
+    },
+    {
+      "rainProb": 48,
+      "tMin": 25.6,
+      "tMax": 30.6
+    },
+    {
+      "rainProb": 65,
+      "tMin": 24.3,
+      "tMax": 28.2
+    },
+    {
+      "rainProb": 62,
+      "tMin": 23.1,
+      "tMax": 26.6
+    },
+    {
+      "rainProb": 66,
+      "tMin": 21.2,
+      "tMax": 24.3
+    }
+  ],
+  "hoi-an@15.888,108.3368@3mm": [
+    {
+      "rainProb": 45,
+      "tMin": 20,
+      "tMax": 24.2
+    },
+    {
+      "rainProb": 30,
+      "tMin": 20,
+      "tMax": 24.8
+    },
+    {
+      "rainProb": 14,
+      "tMin": 22,
+      "tMax": 27.5
+    },
+    {
+      "rainProb": 11,
+      "tMin": 24.1,
+      "tMax": 30.3
+    },
+    {
+      "rainProb": 26,
+      "tMin": 25.7,
+      "tMax": 32.4
+    },
+    {
+      "rainProb": 26,
+      "tMin": 26.9,
+      "tMax": 34.3
+    },
+    {
+      "rainProb": 36,
+      "tMin": 26.6,
+      "tMax": 33.4
+    },
+    {
+      "rainProb": 36,
+      "tMin": 26.6,
+      "tMax": 33.7
+    },
+    {
+      "rainProb": 57,
+      "tMin": 25.3,
+      "tMax": 30.9
+    },
+    {
+      "rainProb": 66,
+      "tMin": 24.1,
+      "tMax": 28.3
+    },
+    {
+      "rainProb": 65,
+      "tMin": 23,
+      "tMax": 26.8
+    },
+    {
+      "rainProb": 70,
+      "tMin": 21.1,
+      "tMax": 24.5
+    }
+  ],
+  "da-lat@11.9416,108.4383@3mm": [
+    {
+      "rainProb": 8,
       "tMin": 13.4,
       "tMax": 22.1
     },
     {
-      "rainProb": 23,
+      "rainProb": 10,
       "tMin": 13.4,
       "tMax": 23.4
     },
     {
-      "rainProb": 31,
+      "rainProb": 12,
       "tMin": 14.5,
       "tMax": 25.7
     },
     {
-      "rainProb": 52,
+      "rainProb": 27,
       "tMin": 15.5,
       "tMax": 25.8
     },
     {
-      "rainProb": 86,
+      "rainProb": 59,
       "tMin": 16.4,
       "tMax": 24.6
     },
     {
-      "rainProb": 88,
+      "rainProb": 61,
       "tMin": 16.5,
       "tMax": 23
     },
     {
-      "rainProb": 96,
+      "rainProb": 75,
       "tMin": 16.5,
       "tMax": 22.3
     },
     {
-      "rainProb": 91,
+      "rainProb": 64,
       "tMin": 16.5,
       "tMax": 22.6
     },
     {
-      "rainProb": 92,
+      "rainProb": 74,
       "tMin": 16.1,
       "tMax": 22.5
     },
     {
-      "rainProb": 83,
+      "rainProb": 60,
       "tMin": 15.7,
       "tMax": 22.3
     },
     {
-      "rainProb": 50,
+      "rainProb": 30,
       "tMin": 15.3,
       "tMax": 22
     },
     {
-      "rainProb": 28,
+      "rainProb": 17,
       "tMin": 14.1,
       "tMax": 21
     }
   ],
-  "nha-trang@12.2388,109.1967": [
+  "nha-trang@12.2388,109.1967@3mm": [
     {
-      "rainProb": 42,
+      "rainProb": 21,
       "tMin": 21.7,
       "tMax": 26.4
     },
     {
-      "rainProb": 34,
+      "rainProb": 14,
       "tMin": 21.6,
       "tMax": 27
     },
     {
-      "rainProb": 29,
+      "rainProb": 11,
       "tMin": 22.9,
       "tMax": 28.9
     },
     {
-      "rainProb": 29,
+      "rainProb": 15,
       "tMin": 24.5,
       "tMax": 30.7
     },
     {
-      "rainProb": 48,
+      "rainProb": 22,
       "tMin": 26,
       "tMax": 31.9
     },
     {
-      "rainProb": 37,
+      "rainProb": 19,
       "tMin": 26.4,
       "tMax": 32.9
     },
     {
-      "rainProb": 50,
+      "rainProb": 29,
       "tMin": 26.1,
       "tMax": 32.5
     },
     {
-      "rainProb": 47,
+      "rainProb": 27,
       "tMin": 26,
       "tMax": 32.7
     },
     {
-      "rainProb": 69,
+      "rainProb": 48,
       "tMin": 25.3,
       "tMax": 31.1
     },
     {
-      "rainProb": 83,
+      "rainProb": 60,
       "tMin": 24.3,
       "tMax": 29.2
     },
     {
-      "rainProb": 76,
+      "rainProb": 55,
       "tMin": 23.5,
       "tMax": 27.8
     },
     {
-      "rainProb": 61,
+      "rainProb": 42,
       "tMin": 22.5,
       "tMax": 26.6
+    }
+  ],
+  "ho-chi-minh@10.7737,106.7166@3mm": [
+    {
+      "rainProb": 8,
+      "tMin": 23.1,
+      "tMax": 31.9
+    },
+    {
+      "rainProb": 6,
+      "tMin": 23.4,
+      "tMax": 33.3
+    },
+    {
+      "rainProb": 4,
+      "tMin": 24.6,
+      "tMax": 34.6
+    },
+    {
+      "rainProb": 23,
+      "tMin": 25.8,
+      "tMax": 34.3
+    },
+    {
+      "rainProb": 65,
+      "tMin": 26.1,
+      "tMax": 32.9
+    },
+    {
+      "rainProb": 75,
+      "tMin": 25.3,
+      "tMax": 31.5
+    },
+    {
+      "rainProb": 86,
+      "tMin": 25,
+      "tMax": 30.8
+    },
+    {
+      "rainProb": 82,
+      "tMin": 24.9,
+      "tMax": 31
+    },
+    {
+      "rainProb": 91,
+      "tMin": 24.6,
+      "tMax": 30.6
+    },
+    {
+      "rainProb": 75,
+      "tMin": 24.3,
+      "tMax": 30.4
+    },
+    {
+      "rainProb": 41,
+      "tMin": 24,
+      "tMax": 30.7
+    },
+    {
+      "rainProb": 20,
+      "tMin": 23.1,
+      "tMax": 30.8
     }
   ]
 }
