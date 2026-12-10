@@ -1,1 +1,13 @@
-{ "home": { "title": "Én: trợ lý lịch trình du lịch Việt Nam" } }
+{
+  "home": {
+    "title": "Én: trợ lý lịch trình du lịch Việt Nam"
+  },
+  "errors": {
+    "llm_dropped": "Kết nối tới mô hình bị ngắt giữa chừng. Bạn xem chuyến mẫu hoặc thử lại sau nhé.",
+    "llm_offline": "Mô hình đang tắt. Bạn xem chuyến mẫu nhé.",
+    "live_locked": "Chat trực tiếp đang khóa. Nhập mã truy cập để mở.",
+    "live_wrong_passcode": "Mã truy cập không đúng.",
+    "rate_limited": "Bạn gửi hơi nhanh, thử lại sau ít phút.",
+    "bad_request": "Yêu cầu không hợp lệ."
+  }
+}
