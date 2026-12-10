@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { validItinerary } from "./fixtures";
 import { minTripCostVnd, scheduleItinerary } from "./schedule";
 import { Itinerary, type ItineraryDraft } from "./schema";
 
@@ -108,6 +109,47 @@ describe("scheduleItinerary", () => {
     expect(r.droppedPoiIds).toEqual([
       { dayIndex: 0, poiId: "ha-noi:ho-tay", code: "DAY_OVERFLOW" },
     ]);
+  });
+
+  it("overflow latches: a later POI that would fit is dropped too", () => {
+    const fits = run(
+      draft(
+        [{ destId: "ha-noi", poiIds: ["ha-noi:cho-dem-pho-co", "ha-noi:ho-hoan-kiem"] }],
+        "2027-03-13",
+      ),
+    );
+    expect(starts(fits)).toEqual(["19:00", "20:45"]);
+    const r = run(
+      draft(
+        [
+          {
+            destId: "ha-noi",
+            poiIds: ["ha-noi:cho-dem-pho-co", "ha-noi:ho-tay", "ha-noi:ho-hoan-kiem"],
+          },
+        ],
+        "2027-03-13",
+      ),
+    );
+    expect(starts(r)).toEqual(["19:00"]);
+    expect(r.droppedPoiIds).toEqual([
+      { dayIndex: 0, poiId: "ha-noi:ho-tay", code: "DAY_OVERFLOW" },
+      { dayIndex: 0, poiId: "ha-noi:ho-hoan-kiem", code: "DAY_OVERFLOW" },
+    ]);
+  });
+
+  it("fixture times match the hand computation", () => {
+    const days = validItinerary().days;
+    expect(days.map((d) => d.items.map((i) => i.start))).toEqual([
+      ["08:30", "09:45", "11:15"],
+      ["08:00", "09:30", "17:30"],
+    ]);
+  });
+
+  it("wrong-city POI is still scheduled (validator reports WRONG_CITY)", () => {
+    const r = run(draft([{ destId: "da-lat", poiIds: ["ha-noi:ho-hoan-kiem"] }]));
+    expect(r.itinerary.days[0].destId).toBe("da-lat");
+    expect(r.itinerary.days[0].items.map((i) => i.poiId)).toEqual(["ha-noi:ho-hoan-kiem"]);
+    expect(r.droppedPoiIds).toEqual([]);
   });
 
   it("unknown POI is dropped without shifting times", () => {
