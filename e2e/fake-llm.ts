@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
 type Msg = { role: string; content?: unknown };
 const text = (c: unknown) => (typeof c === "string" ? c : JSON.stringify(c ?? ""));
@@ -34,4 +35,10 @@ export async function startFakeLlm(port: number, fixtureDir: string): Promise<()
       server.closeAllConnections();
       server.close(() => ok());
     });
+}
+
+// CLI: `node --import tsx e2e/fake-llm.ts` bật fake LLM ở :8089 (dùng cho `pnpm record` thử).
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  await startFakeLlm(8089, join(import.meta.dirname, "fixtures", "llm"));
+  console.log("fake llm :8089");
 }

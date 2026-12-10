@@ -18,6 +18,7 @@
     "eval:replay": "echo \"not implemented\"",
     "eval:live": "echo \"not implemented\"",
     "bake": "node scripts/bake/destinations.ts && node scripts/bake/pois.ts && node scripts/bake/climate.ts && node scripts/bake/travel.ts && node scripts/bake/holidays.ts && node scripts/bake/images.ts",
+    "record": "node --import tsx --env-file-if-exists=.env.local scripts/record.ts",
     "smoke:llm": "node --env-file-if-exists=.env.local scripts/smoke-llm.ts"
   },
   "dependencies": {
@@ -37,6 +38,7 @@
     "@types/node": "^22.20.7",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2",
     "yaml": "^2.9.1"
