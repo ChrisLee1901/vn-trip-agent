@@ -9,5 +9,13 @@
     "live_wrong_passcode": "Wrong access code.",
     "rate_limited": "You are sending too fast, try again in a few minutes.",
     "bad_request": "Invalid request."
+  },
+  "mascot": {
+    "idle": "Én is waiting",
+    "thinking": "Én is thinking",
+    "tool": "Én is looking things up",
+    "success": "Én finished the itinerary",
+    "error": "Én ran into an error",
+    "sleeping": "Én is asleep"
   }
 }

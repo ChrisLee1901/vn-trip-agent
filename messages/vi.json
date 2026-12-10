@@ -9,5 +9,13 @@
     "live_wrong_passcode": "Mã truy cập không đúng.",
     "rate_limited": "Bạn gửi hơi nhanh, thử lại sau ít phút.",
     "bad_request": "Yêu cầu không hợp lệ."
+  },
+  "mascot": {
+    "idle": "Én đang chờ",
+    "thinking": "Én đang suy nghĩ",
+    "tool": "Én đang tra cứu",
+    "success": "Én đã lên xong lịch trình",
+    "error": "Én gặp lỗi",
+    "sleeping": "Én đang ngủ"
   }
 }
