@@ -3,8 +3,8 @@ import { parseArgs } from "node:util";
 import { createTripAgent, newTurn, tripUIStream } from "../lib/agent/agent";
 import { emptyState } from "../lib/agent/state";
 import { env } from "../lib/env";
+import { trackSubmit } from "../lib/replay/track";
 import { RecordingSchema } from "../lib/replay/types";
-import type { Itinerary } from "../lib/trip/schema";
 
 const { values: a } = parseArgs({
   options: {
@@ -36,19 +36,19 @@ const t0 = Date.now();
 const chunks: { t: number; chunk: never }[] = [];
 let steps = 0;
 let toolCalls = 0;
-let itinerary: Itinerary | null = null;
-const submitIds = new Set<string>();
+const track = trackSubmit();
 for await (const c of stream) {
   chunks.push({ t: Date.now() - t0, chunk: c as never });
   if (c.type === "start-step") steps++;
-  if (c.type === "tool-input-available") {
-    toolCalls++;
-    if (c.toolName === "submit_itinerary") submitIds.add(c.toolCallId);
-  }
-  if (c.type === "tool-output-available" && submitIds.has(c.toolCallId)) {
-    const o = c.output as { itinerary?: Itinerary };
-    if (o.itinerary) itinerary = o.itinerary;
-  }
+  if (c.type === "tool-input-available") toolCalls++;
+  track.push(c as never);
+}
+const { itinerary } = track;
+if (track.error || !track.sawSubmit || !itinerary) {
+  console.error(
+    `record ${a.id} failed (error chunk=${track.error}, submit seen=${track.sawSubmit}, itinerary=${!!itinerary}); not writing replay`,
+  );
+  process.exit(1);
 }
 const rec = RecordingSchema.parse({
   id: a.id,

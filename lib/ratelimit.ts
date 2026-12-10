@@ -20,8 +20,13 @@ const cache = new Map<Key, Ratelimit>();
 
 export async function limit(key: Key, ip: string): Promise<{ success: boolean; reset: number }> {
   const redis = getRedis();
-  // shortcut: không có Upstash thì không rate limit, chấp nhận vì /api/chat đã sau live gate.
-  if (!redis) return { success: true, reset: 0 };
+  // shortcut: không có Upstash thì không rate limit chat/share (chat đã sau live gate); riêng unlock
+  // fail closed trên Vercel để không brute-force được passcode. Nâng cấp: bắt buộc Upstash khi lên prod.
+  if (!redis) {
+    if (key === "unlock" && process.env.VERCEL)
+      return { success: false, reset: Date.now() + 600_000 };
+    return { success: true, reset: 0 };
+  }
   let rl = cache.get(key);
   if (!rl) {
     rl = new Ratelimit({
