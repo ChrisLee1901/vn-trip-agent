@@ -1,6 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
-import { createTripAgent, tripUIStream } from "../lib/agent/agent";
+import { createTripAgent, newTurn, tripUIStream } from "../lib/agent/agent";
+import { emptyState } from "../lib/agent/state";
 import { env } from "../lib/env";
 import { RecordingSchema } from "../lib/replay/types";
 import type { Itinerary } from "../lib/trip/schema";
@@ -23,10 +24,14 @@ if (!a.id || !a.prompt)
 const locale = a.locale === "en" ? "en" : "vi";
 
 // Ghi từ chính stream mà route chat gửi cho UI (tripUIStream), nên có cả data-plan-status.
-const agent = createTripAgent({ mode: "plan", locale });
-const stream = tripUIStream(agent, [
-  { id: "u1", role: "user", parts: [{ type: "text", text: a.prompt }] },
-]);
+const turn = newTurn(emptyState(`record-${a.id}`), Date.now());
+const agent = createTripAgent({ mode: "plan", locale, turn });
+const stream = tripUIStream(
+  agent,
+  [{ id: "u1", role: "user", parts: [{ type: "text", text: a.prompt }] }],
+  undefined,
+  turn,
+);
 const t0 = Date.now();
 const chunks: { t: number; chunk: never }[] = [];
 let steps = 0;

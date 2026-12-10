@@ -2,7 +2,8 @@ import { simulateReadableStream } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
 import { describe, expect, it } from "vitest";
 import { draftDaLat2Days } from "../trip/fixtures";
-import { createTripAgent, tripUIStream } from "./agent";
+import { createTripAgent, newTurn, type Turn, tripUIStream } from "./agent";
+import { emptyState, loadState } from "./state";
 
 const usage = {
   inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
@@ -10,15 +11,15 @@ const usage = {
 };
 // biome-ignore lint/suspicious/noExplicitAny: mock stream parts
 type Part = any;
-const finish = (reason: "tool-calls" | "stop"): Part => ({
+const finish = (reason: "tool-calls" | "stop", u = usage): Part => ({
   type: "finish",
   finishReason: { unified: reason, raw: reason },
-  usage,
+  usage: u,
 });
-const callStep = (n: number, toolName: string, input: unknown): Part[] => [
+const callStep = (n: number, toolName: string, input: unknown, u = usage): Part[] => [
   { type: "stream-start", warnings: [] },
   { type: "tool-call", toolCallId: `c${n}`, toolName, input: JSON.stringify(input) },
-  finish("tool-calls"),
+  finish("tool-calls", u),
 ];
 const textStep = (text: string): Part[] => [
   { type: "stream-start", warnings: [] },
@@ -43,13 +44,15 @@ const user = [
   { id: "u1", role: "user", parts: [{ type: "text", text: "Đà Lạt 2 ngày" }] },
 ] as never[];
 
+let seq = 0;
 async function run(
   model: MockLanguageModelV4,
   timeout?: Parameters<typeof createTripAgent>[0]["timeout"],
+  turn: Turn = newTurn(emptyState(`t${seq++}`), Date.now()),
 ) {
-  const agent = createTripAgent({ mode: "plan", locale: "vi", model, timeout });
+  const agent = createTripAgent({ mode: "plan", locale: "vi", model, timeout, turn });
   const chunks: Part[] = [];
-  const reader = tripUIStream(agent, user).getReader();
+  const reader = tripUIStream(agent, user, undefined, turn).getReader();
   for (let r = await reader.read(); !r.done; r = await reader.read()) chunks.push(r.value);
   const status = chunks.find((c) => c.type === "data-plan-status")?.data;
   return { chunks, status };
@@ -163,5 +166,61 @@ describe("tool loop agent", () => {
       "llm_dropped",
     ]);
     expect(chunks.filter((c) => c.type === "data-plan-status")).toHaveLength(1);
+  });
+
+  describe("context management", () => {
+    const bigUsage = {
+      inputTokens: { total: 30_000, noCache: 30_000, cacheRead: 0, cacheWrite: 0 },
+      outputTokens: { total: 1, text: 1, reasoning: 0 },
+    };
+    const promptText = (call: { prompt: unknown }) => JSON.stringify(call.prompt);
+    const lastText = (call: { prompt: unknown[] }) =>
+      JSON.stringify(call.prompt[call.prompt.length - 1]);
+
+    it("masks old tool results and puts TripState last; system prompt is byte-identical", async () => {
+      const model = scripted((n) =>
+        n < 12
+          ? callStep(n, "search_places", { destination: "Đà Lạt", limit: 3 }, bigUsage)
+          : callStep(n, "submit_itinerary", { draft: draftDaLat2Days }),
+      );
+      await run(model);
+      const calls = model.doStreamCalls;
+      expect(calls.length).toBeGreaterThanOrEqual(13);
+      const last = calls[12];
+      expect(promptText(last)).toContain('"masked":true');
+      expect(lastText(last)).toContain("<trip_state>");
+      expect(lastText(last)).toContain("da-lat:");
+      // đúng một khối state, không tích lũy qua các step
+      expect(promptText(last).split("<trip_state>").length - 1).toBe(1);
+      const sys = (c: { prompt: { role: string }[] }) =>
+        c.prompt.filter((m) => m.role === "system");
+      for (const c of calls) expect(JSON.stringify(sys(c))).toBe(JSON.stringify(sys(calls[0])));
+    });
+
+    it("stops on elapsed time with data-continue; next turn lists seen poiIds first", async () => {
+      let t = 0;
+      const turn = newTurn(emptyState("chat-x"), 0, () => t);
+      const model = scripted((n) =>
+        callStep(n, "search_places", { destination: "Đà Lạt", limit: 3 }),
+      );
+      const origin = model.doStream;
+      model.doStream = async (o) => {
+        if (model.doStreamCalls.length >= 3) t = 240_001;
+        return origin.call(model, o);
+      };
+      const { chunks, status } = await run(model, undefined, turn);
+      expect(model.doStreamCalls.length).toBeLessThan(14);
+      expect(chunks.filter((c) => c.type === "data-continue")).toEqual([
+        { type: "data-continue", data: { chatId: "chat-x" } },
+      ]);
+      expect(status.status).toBe("best_effort");
+
+      const saved = await loadState("chat-x");
+      expect(saved.seenPoiIds.length).toBeGreaterThan(0);
+      const model2 = scripted([textStep("ok")]);
+      await run(model2, undefined, newTurn(saved, Date.now()));
+      const first = lastText(model2.doStreamCalls[0] as never);
+      for (const id of saved.seenPoiIds) expect(first).toContain(id);
+    });
   });
 });

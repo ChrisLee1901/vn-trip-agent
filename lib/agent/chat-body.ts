@@ -10,7 +10,8 @@ const MAX_TITLE = 120;
 const Message = z.object({
   id: z.string().max(128).optional(),
   role: z.enum(["user", "assistant"]),
-  parts: z.array(z.looseObject({ type: z.string() })).max(64),
+  // 256: tin nhắn assistant gửi lại khi "Tiếp tục" có step-start + tool-* + data-* của tới 14 step.
+  parts: z.array(z.looseObject({ type: z.string() })).max(256),
 });
 
 const Body = z.object({
