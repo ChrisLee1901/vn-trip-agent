@@ -262,24 +262,27 @@ pois:
         checkedAt: "2026-12",
         license: "facts cited; © dulichninhbinh.com.vn",
       }
-  - slug: den-vua-dinh-tien-hoang
-    osm: way/772041809
-    nameVi: Đền vua Đinh Tiên Hoàng
-    nameEn: King Dinh Tien Hoang Temple
+  # den-vua-dinh-tien-hoang đã bỏ (audit I-7): nằm trong khu co-do-hoa-lu, cách 380 m, chung vé và nguồn → trùng.
+  - slug: bao-tang-ninh-binh
+    osm: way/1275484622
+    nameVi: Bảo tàng tỉnh Ninh Bình
+    nameEn: Ninh Binh Provincial Museum
     category: culture
-    durationMin: 45
+    durationMin: 60
     priceVnd: 0
-    open: "07:00"
+    open: "08:00"
     close: "17:00"
-    closedWeekdays: []
-    closedTet: false
+    closedWeekdays: [0, 6]
+    closedTet: true
     indoor: true
-    # Một vé chung cho khu Cố đô Hoa Lư (đã tính ở co-do-hoa-lu); 07:00–17:00 (Vietnam Airlines travel guide, MoMo).
+    estimatedHours: true
+    estimatedPrice: true
+    # estimated: giờ T2–T6 08:00–11:30, 13:30–17:00, nghỉ T7–CN theo trang wanderlog (dữ liệu bản đồ, không phải thông báo của bảo tàng); miễn phí theo đánh giá khách 2023 trên cùng trang. Chưa tìm thấy trang chính thức ghi giờ/giá.
     provenance:
       {
-        url: "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/co-do-hoa-lu",
+        url: "https://wanderlog.com/place/details/10047849/b%E1%BA%A3o-t%C3%A0ng-ninh-b%C3%ACnh",
         checkedAt: "2026-12",
-        license: "facts cited; © vietnamairlines.com",
+        license: "facts cited; © wanderlog.com",
       }
   - slug: chookies-beer-garden
     osm: node/4829977126

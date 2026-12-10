@@ -351,30 +351,33 @@
     }
   },
   {
-    "id": "ninh-binh:den-vua-dinh-tien-hoang",
+    "id": "ninh-binh:bao-tang-ninh-binh",
     "destId": "ninh-binh",
-    "nameVi": "Đền vua Đinh Tiên Hoàng",
-    "nameEn": "King Dinh Tien Hoang Temple",
+    "nameVi": "Bảo tàng tỉnh Ninh Bình",
+    "nameEn": "Ninh Binh Provincial Museum",
     "category": "culture",
-    "lat": 20.28461,
-    "lon": 105.90514,
-    "durationMin": 45,
+    "lat": 20.25879,
+    "lon": 105.98071,
+    "durationMin": 60,
     "priceVnd": 0,
-    "open": "07:00",
+    "open": "08:00",
     "close": "17:00",
-    "closedWeekdays": [],
-    "closedTet": false,
+    "closedWeekdays": [
+      0,
+      6
+    ],
+    "closedTet": true,
     "indoor": true,
     "source": "osm",
     "provenance": {
-      "url": "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/co-do-hoa-lu",
+      "url": "https://wanderlog.com/place/details/10047849/b%E1%BA%A3o-t%C3%A0ng-ninh-b%C3%ACnh",
       "checkedAt": "2026-12",
-      "license": "facts cited; © vietnamairlines.com"
+      "license": "facts cited; © wanderlog.com"
     },
     "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
     "estimated": {
-      "hours": false,
-      "price": false
+      "hours": true,
+      "price": true
     }
   },
   {
