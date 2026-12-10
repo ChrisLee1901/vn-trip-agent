@@ -17,5 +17,43 @@
     "success": "Én finished the itinerary",
     "error": "Én ran into an error",
     "sleeping": "Én is asleep"
+  },
+  "chat": {
+    "placeholder": "Where to, for how many days, and what budget?",
+    "locked": "Chat is locked. Watch a sample trip below.",
+    "viewSample": "View sample trip",
+    "continue": "Continue",
+    "continueMessage": "Continue planning the itinerary",
+    "send": "Send",
+    "days": "{count} days"
+  },
+  "status": {
+    "awake": "Brain awake · {model}",
+    "asleep": "Brain asleep",
+    "locked": "Live unlock needed"
+  },
+  "unlock": {
+    "title": "Unlock live chat",
+    "passcode": "Passcode",
+    "submit": "Unlock"
+  },
+  "tool": {
+    "search_places": "Search places",
+    "get_weather": "Check weather",
+    "get_travel": "Look up travel",
+    "convert_currency": "Convert currency",
+    "get_holidays": "Check holidays",
+    "submit_itinerary": "Submit itinerary",
+    "calling": "Calling {name}…",
+    "results": "{count} results",
+    "failed": "Could not get a result"
+  },
+  "weather": {
+    "forecast": "forecast",
+    "climate": "climate average"
+  },
+  "replay": {
+    "title": "Sample trips",
+    "demo-da-lat": "Da Lat, 2 days"
   }
 }

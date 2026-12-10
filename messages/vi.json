@@ -17,5 +17,43 @@
     "success": "Én đã lên xong lịch trình",
     "error": "Én gặp lỗi",
     "sleeping": "Én đang ngủ"
+  },
+  "chat": {
+    "placeholder": "Bạn muốn đi đâu, mấy ngày, ngân sách bao nhiêu?",
+    "locked": "Ô chat đang khóa. Bạn xem chuyến mẫu bên dưới nhé.",
+    "viewSample": "Xem chuyến mẫu",
+    "continue": "Tiếp tục",
+    "continueMessage": "Tiếp tục lên lịch trình",
+    "send": "Gửi",
+    "days": "{count} ngày"
+  },
+  "status": {
+    "awake": "Bộ não đang thức · {model}",
+    "asleep": "Bộ não đang ngủ",
+    "locked": "Cần mở khóa live"
+  },
+  "unlock": {
+    "title": "Mở khóa chat trực tiếp",
+    "passcode": "Mã truy cập",
+    "submit": "Mở khóa"
+  },
+  "tool": {
+    "search_places": "Tìm địa điểm",
+    "get_weather": "Xem thời tiết",
+    "get_travel": "Tra đường đi",
+    "convert_currency": "Đổi tiền",
+    "get_holidays": "Tra ngày lễ",
+    "submit_itinerary": "Nộp lịch trình",
+    "calling": "Đang gọi {name}…",
+    "results": "{count} kết quả",
+    "failed": "Không lấy được kết quả"
+  },
+  "weather": {
+    "forecast": "dự báo",
+    "climate": "khí hậu trung bình"
+  },
+  "replay": {
+    "title": "Chuyến mẫu",
+    "demo-da-lat": "Đà Lạt 2 ngày"
   }
 }

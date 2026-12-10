@@ -19,7 +19,7 @@ test.describe("reduced motion", () => {
   test.use({ reducedMotion: "reduce" });
   for (const state of ["tool", "thinking", "sleeping"]) {
     test(`${state}: no running animation, static transform`, async ({ page }) => {
-      await page.goto(`/vi?state=${state}`);
+      await page.goto(`/vi/dev/mascot?state=${state}`);
       const m = page.getByTestId("mascot");
       await expect(m).toHaveAttribute("data-state", state);
       await page.waitForTimeout(500);
@@ -37,7 +37,7 @@ test.describe("reduced motion", () => {
 test.describe("no preference", () => {
   test.use({ reducedMotion: "no-preference" });
   test("tool: transform changes over time (positive control)", async ({ page }) => {
-    await page.goto("/vi?state=tool");
+    await page.goto("/vi/dev/mascot?state=tool");
     await expect(page.getByTestId("mascot")).toHaveAttribute("data-state", "tool");
     expect((await sample(page)).size).toBeGreaterThan(1);
   });
