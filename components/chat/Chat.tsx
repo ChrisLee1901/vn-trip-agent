@@ -1,0 +1,264 @@
+"use client";
+
+import { useChat } from "@ai-sdk/react";
+import { DefaultChatTransport } from "ai";
+import { nanoid } from "nanoid";
+import { useTranslations } from "next-intl";
+import { type FormEvent, useMemo, useRef, useState } from "react";
+import { Conversation, ConversationContent } from "@/components/ai-elements/conversation";
+import { Message, MessageContent } from "@/components/ai-elements/message";
+import { Swallow } from "@/components/mascot/Swallow";
+import { mascotStateFrom } from "@/components/mascot/states";
+import { CostCard } from "@/components/trip/CostCard";
+import { DayTabs } from "@/components/trip/DayTabs";
+import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
+import { lintSummary, renderSummary, renderTitle } from "@/components/trip/summary";
+import { Timeline } from "@/components/trip/Timeline";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Spinner } from "@/components/ui/spinner";
+import type { TripUIMessage } from "@/lib/agent/agent";
+import { LiveUnlock } from "./LiveUnlock";
+import { ReplayPicker } from "./ReplayPicker";
+import { StatusBadge, useHealth } from "./StatusBadge";
+import { ToolStep } from "./ToolStep";
+
+type Part = TripUIMessage["parts"][number];
+type SubmitPart = Extract<Part, { type: "tool-submit_itinerary"; state: "output-available" }>;
+
+const isTool = (p: Part): p is Extract<Part, { type: `tool-${string}` }> =>
+  p.type.startsWith("tool-");
+const isStatus = (p: Part): p is Extract<Part, { type: "data-plan-status" }> =>
+  p.type === "data-plan-status";
+const isSubmitDone = (p: Part): p is SubmitPart =>
+  p.type === "tool-submit_itinerary" &&
+  p.state === "output-available" &&
+  !("error" in (p.output as object));
+
+/** Server error body `{error: code}` or a mid-stream error text: both reduce to a code. */
+const errorCode = (e: Error) => {
+  try {
+    const j = JSON.parse(e.message);
+    if (typeof j?.error === "string") return j.error as string;
+  } catch {}
+  return e.message;
+};
+
+export function Chat({ locale }: { locale: "vi" | "en" }) {
+  const t = useTranslations();
+  const [chatId] = useState(() => nanoid());
+  const [health, refreshHealth] = useHealth();
+  const [replayId, setReplayId] = useState<string | null>(null);
+  const replayRef = useRef<string | null>(null);
+  const [text, setText] = useState("");
+
+  // One transport: live POST by default, GET replay stream while a replay is selected.
+  const transport = useMemo(
+    () =>
+      new DefaultChatTransport<TripUIMessage>({
+        api: "/api/chat",
+        prepareSendMessagesRequest: ({ id, messages }) => ({
+          body: { id, messages, locale, mode: "plan" },
+        }),
+        // One-shot: a replay GET is used once, later sends go live again.
+        fetch: (input, init) => {
+          const id = replayRef.current;
+          replayRef.current = null;
+          return id
+            ? fetch(`/api/replay/${id}`, { signal: init?.signal, cache: "no-store" })
+            : fetch(input, init);
+        },
+      }),
+    [locale],
+  );
+  const { messages, status, error, sendMessage, setMessages, clearError } = useChat<TripUIMessage>({
+    id: chatId,
+    transport,
+  });
+
+  const select = (id: string | null) => {
+    replayRef.current = id;
+    setReplayId(id);
+  };
+  const send = (v: string) => {
+    select(null);
+    void sendMessage({ text: v });
+  };
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    const v = text.trim();
+    if (!v) return;
+    setText("");
+    send(v);
+  };
+  const replay = (id: string, label: string) => {
+    select(id);
+    clearError?.();
+    setMessages([]);
+    void sendMessage({ text: label });
+  };
+
+  const online = health?.llm.online ?? false;
+  const canChat = online && !!health?.live;
+  const busy = status === "submitted" || status === "streaming";
+  const last = messages.at(-1);
+  const lastPart = last?.parts.at(-1);
+  // The card is built from ONE assistant message: the last one, and only once it has its own
+  // data-plan-status. A newer turn never shows under an older turn's status (false-valid = 0).
+  const planMsg = last?.role === "assistant" && last.parts.some(isStatus) ? last : undefined;
+  const parts = planMsg?.parts ?? [];
+  const planStatus = parts.filter(isStatus).at(-1)?.data;
+  // The very last submit decides: a failed later submit means no itinerary, same as the server.
+  const lastSubmit = parts.filter((p) => p.type === "tool-submit_itinerary").at(-1);
+  const submitted = lastSubmit && isSubmitDone(lastSubmit) ? lastSubmit : null;
+  const rate = parts
+    .flatMap((p) =>
+      p.type === "tool-convert_currency" &&
+      p.state === "output-available" &&
+      "rate" in p.output &&
+      p.input.from.toUpperCase() === "VND" &&
+      p.input.to.toUpperCase() === "USD"
+        ? [p.output.rate]
+        : [],
+    )
+    .at(-1);
+  const modelText = parts
+    .flatMap((p) => (p.type === "text" ? [p.text] : []))
+    .join("\n")
+    .trim();
+  const mascot = mascotStateFrom({
+    llmOnline: online || replayId !== null || status === "error",
+    chatStatus: status,
+    lastPartType: lastPart?.type,
+    // Only the server-computed plan status may mean success (false-valid = 0).
+    lastSubmitOk:
+      last?.role === "assistant" &&
+      last.parts.some((p) => isStatus(p) && p.data.status === "valid") &&
+      !busy,
+  });
+  const code = error ? errorCode(error) : null;
+  const errText = code && (t.has(`errors.${code}`) ? t(`errors.${code}`) : t("errors.llm_dropped"));
+  const itinerary = submitted?.output.itinerary ?? null;
+
+  return (
+    <main className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col gap-4 p-4">
+      <header className="flex items-center justify-between gap-3">
+        <h1 className="font-display text-2xl">{t("home.title")}</h1>
+        <StatusBadge health={health} />
+      </header>
+      <div className="flex items-center gap-3">
+        <Swallow state={mascot} size={72} />
+        {busy && <Spinner aria-label={t("mascot.thinking")} />}
+      </div>
+
+      <Conversation className="min-h-64 flex-1">
+        <ConversationContent>
+          {messages.map((m) => (
+            <Message key={m.id} from={m.role}>
+              <MessageContent>
+                {m.parts.map((p, i) =>
+                  m.role === "user" && p.type === "text" ? (
+                    // biome-ignore lint/suspicious/noArrayIndexKey: parts have no id and never reorder
+                    <p key={i}>{p.text}</p>
+                  ) : m.role === "assistant" && isTool(p) ? (
+                    <ToolStep key={p.toolCallId} part={p} />
+                  ) : null,
+                )}
+              </MessageContent>
+            </Message>
+          ))}
+          {planStatus && (
+            <section
+              data-testid="itinerary-card"
+              className="flex flex-col gap-4 rounded-stamp border border-line bg-card p-4"
+            >
+              {itinerary && (
+                <h2 className="font-display text-xl">
+                  {lintSummary(itinerary.title, itinerary)
+                    ? itinerary.title
+                    : renderTitle(itinerary, locale)}
+                </h2>
+              )}
+              <PlanStatusBanner
+                status={planStatus.status}
+                violations={planStatus.violations}
+                itinerary={itinerary}
+                onAsk={send}
+              />
+              {itinerary && (
+                <>
+                  <div data-testid="summary" className="text-sm">
+                    {modelText && lintSummary(modelText, itinerary) ? (
+                      <p>{modelText}</p>
+                    ) : (
+                      renderSummary(itinerary, locale).map((l) => <p key={l}>{l}</p>)
+                    )}
+                  </div>
+                  <DayTabs itinerary={itinerary} />
+                  <Timeline
+                    itinerary={itinerary}
+                    violations={planStatus.violations}
+                    estimatedPoiIds={planStatus.estimatedPoiIds}
+                  />
+                  <CostCard
+                    total={submitted?.output.totalCostVnd ?? 0}
+                    budget={itinerary.budgetVnd}
+                    usd={
+                      rate !== undefined ? (submitted?.output.totalCostVnd ?? 0) * rate : undefined
+                    }
+                  />
+                </>
+              )}
+            </section>
+          )}
+        </ConversationContent>
+      </Conversation>
+
+      {errText && (
+        <div role="alert" className="flex flex-col items-start gap-2 text-danger">
+          <p>{errText}</p>
+          <Button variant="outline" onClick={() => replay("demo-da-lat", t("replay.demo-da-lat"))}>
+            {t("chat.viewSample")}
+          </Button>
+        </div>
+      )}
+      {last?.parts.some((p) => p.type === "data-continue") && !busy && (
+        <Button className="self-start" onClick={() => send(t("chat.continueMessage"))}>
+          {t("chat.continue")}
+        </Button>
+      )}
+      {health && !online && <p className="text-muted-foreground text-sm">{t("chat.locked")}</p>}
+      {online && !health?.live && <LiveUnlock onUnlocked={refreshHealth} />}
+      {messages.length === 0 && !busy && (
+        <div className="flex flex-col items-start gap-2">
+          <p className="text-muted-foreground text-sm">{t("home.suggestionsLabel")}</p>
+          {(["s1", "s2", "s3"] as const).map((k) => (
+            <Button
+              key={k}
+              variant="outline"
+              className="h-auto whitespace-normal text-left"
+              disabled={!canChat}
+              onClick={() => send(t(`home.${k}`))}
+            >
+              {t(`home.${k}`)}
+            </Button>
+          ))}
+        </div>
+      )}
+      {(messages.length === 0 || !canChat) && !busy && <ReplayPicker onPick={replay} />}
+
+      <form onSubmit={submit} className="flex gap-2">
+        <Input
+          value={text}
+          onChange={(e) => setText(e.target.value)}
+          disabled={!canChat || busy}
+          placeholder={t("chat.placeholder")}
+          aria-label={t("chat.placeholder")}
+        />
+        <Button type="submit" disabled={!canChat || busy}>
+          {t("chat.send")}
+        </Button>
+      </form>
+    </main>
+  );
+}

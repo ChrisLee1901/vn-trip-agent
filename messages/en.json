@@ -1,6 +1,15 @@
 {
   "home": {
-    "title": "Én: your Vietnam trip planner"
+    "title": "Én: your Vietnam trip planner",
+    "suggestionsLabel": "Ask Én",
+    "s1": "2 days in Da Lat, 3 million VND budget, coffee and pine hills",
+    "s2": "Hanoi to Sa Pa, 4 days, overnight train",
+    "s3": "Tet in Ho Chi Minh City, 3 days, with my parents",
+    "howTitle": "How Én works",
+    "howTool": "Én looks things up in existing data: places, weather, routes, exchange rates. Each lookup shows in the chat so you can follow along.",
+    "howValidator": "Én only picks places. A program works out the times and costs, then a checker reviews opening hours, travel time and budget.",
+    "howFix": "If the plan has errors, Én fixes it and submits again. If it still fails after the last attempt, the plan is labeled invalid instead of passing as a normal one.",
+    "offline": "Én's brain runs on a private server, so it sometimes sleeps. You can still open a sample trip then."
   },
   "errors": {
     "llm_dropped": "The connection to the model dropped mid-way. Try a sample trip or retry later.",
@@ -8,6 +17,145 @@
     "live_locked": "Live chat is locked. Enter the access code to unlock.",
     "live_wrong_passcode": "Wrong access code.",
     "rate_limited": "You are sending too fast, try again in a few minutes.",
-    "bad_request": "Invalid request."
+    "bad_request": "Invalid request.",
+    "network": "Could not reach the server. Check your connection and try again."
+  },
+  "mascot": {
+    "idle": "Én is waiting",
+    "thinking": "Én is thinking",
+    "tool": "Én is looking things up",
+    "success": "Én finished the itinerary",
+    "error": "Én ran into an error",
+    "sleeping": "Én is asleep"
+  },
+  "chat": {
+    "placeholder": "Where to, for how many days, and what budget?",
+    "locked": "Chat is locked. Watch a sample trip below.",
+    "viewSample": "View sample trip",
+    "continue": "Continue",
+    "continueMessage": "Continue planning the itinerary",
+    "send": "Send",
+    "days": "{count} days"
+  },
+  "status": {
+    "awake": "Brain awake · {model}",
+    "asleep": "Brain asleep",
+    "locked": "Live unlock needed"
+  },
+  "unlock": {
+    "title": "Unlock live chat",
+    "passcode": "Passcode",
+    "submit": "Unlock"
+  },
+  "tool": {
+    "search_places": "Search places",
+    "get_weather": "Check weather",
+    "get_travel": "Look up travel",
+    "convert_currency": "Convert currency",
+    "get_holidays": "Check holidays",
+    "submit_itinerary": "Submit itinerary",
+    "calling": "Calling {name}…",
+    "results": "{count} results",
+    "failed": "Could not get a result",
+    "unknown": "Tool"
+  },
+  "weather": {
+    "forecast": "forecast",
+    "climate": "climate average"
+  },
+  "replay": {
+    "title": "Sample trips",
+    "demo-da-lat": "Da Lat, 2 days"
+  },
+  "trip": {
+    "day": "Day {n} · {date}",
+    "dayTab": "Day {n}",
+    "mapUnavailable": "Base map could not load; points are still shown.",
+    "indoor": "Indoor",
+    "rainWarn": "Rain likely, this stop is outdoors",
+    "priceNote": "Reference price · updated {date}",
+    "estimatedHours": "estimated hours",
+    "estimatedPrice": "estimated price",
+    "estimatedNote": "Estimated hours/price, check before you go",
+    "emptyDay": "Nothing could be scheduled this day",
+    "emptyDayDropped": "Could not schedule: {names}",
+    "legTicket": "{mode} ticket",
+    "realPrice": "See real price",
+    "total": "Total",
+    "budget": "Budget {amount}",
+    "costNote": "Reference prices, excl. food & lodging",
+    "usd": "≈ {amount} USD",
+    "noItinerary": "Én has not submitted an itinerary yet.",
+    "retry": "Ask Én to retry",
+    "retryMessage": "Please try planning the itinerary again",
+    "fix": "Ask Én to fix it",
+    "fixMessage": "Please fix the problems in the itinerary",
+    "checked": "Checked",
+    "invalid": "Not valid yet",
+    "infeasibleTitle": "The budget is too low for this trip",
+    "infeasibleMin": "Minimum cost {min} against a budget of {budget} (excl. food & lodging)",
+    "infeasibleHints": "Raise the budget, drop a day or pick other places."
+  },
+  "mode": {
+    "bus": "bus",
+    "sleeper_bus": "sleeper bus",
+    "train": "train",
+    "flight": "flight",
+    "car": "car"
+  },
+  "violations": {
+    "UNKNOWN_POI": "Day {day}: place {poi} is not in the data",
+    "WRONG_CITY": "Day {day}: {poi} is not in this day's destination",
+    "OVER_BUDGET": "Total cost is over budget",
+    "CLOSED": "Day {day}: {poi} is closed at the scheduled time",
+    "CLOSED_weekday": "Day {day}: {poi} is closed on {weekday}",
+    "OVERLAP": "Day {day}: not enough travel time to reach {poi}",
+    "DAY_OVERFLOW": "Day {day}: {poi} does not fit between 07:00 and 22:00",
+    "MISSING_LEG": "Day {day}: missing travel leg between the two destinations",
+    "TET_CLOSED": "Day {day}: {poi} is closed during Tet",
+    "OUTDOOR_RAIN": "Day {day}: {poi} is outdoors and rain is likely",
+    "DUPLICATE_POI": "Day {day}: {poi} is scheduled twice",
+    "INFEASIBLE_BUDGET": "The budget is below the trip's minimum cost",
+    "NO_HOLIDAY_DATA": "No holiday/Tet data for this year, the schedule is only a suggestion"
+  },
+  "weekday": {
+    "0": "Sunday",
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday"
+  },
+  "about": {
+    "title": "About Én",
+    "intro": "Én is a portfolio project: an agent that plans trips in Vietnam. The language model is self-hosted, place data is checked ahead of time, and every plan goes through a checker before you see it.",
+    "archTitle": "Architecture",
+    "archPlaceholder": "The architecture diagram will be added in a later version.",
+    "evalTitle": "Evaluation results",
+    "evalPending": "No evaluation results yet. Numbers appear only after a real eval run.",
+    "evalMeta": "Latest results",
+    "evalMetric": "Metric",
+    "evalValue": "Value",
+    "back": "Back to home",
+    "metrics": {
+      "passAt1": "Pass on first try",
+      "passPow3": "Pass all 3 trials",
+      "constraintPass": "Constraints met",
+      "toolSelection": "Right tool chosen",
+      "hallucinatedPoiRate": "Invented place rate",
+      "falseValidRate": "False-valid rate",
+      "honestInfeasibleRate": "Honest when infeasible",
+      "summaryLintFailRate": "Summary rejected rate",
+      "p50": "Latency p50 (ms)",
+      "p95": "Latency p95 (ms)",
+      "avgSteps": "Average steps"
+    }
+  },
+  "footer": {
+    "data": "Data sources",
+    "note": "Prices and opening hours are for reference. Check again before you go.",
+    "about": "About Én",
+    "language": "Language"
   }
 }

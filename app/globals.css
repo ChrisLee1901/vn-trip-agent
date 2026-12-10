@@ -1,0 +1,267 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Én design tokens. Sổ tay hành trình: giấy, mực, tem bưu chính.
+ * Giá trị contrast đã kiểm bằng script: xem docs/design-system.md. */
+
+:root {
+  --paper: #f6efe2;
+  --card: #fffaf0;
+  --surface: #ebe2d1; /* nền phụ: muted/accent của shadcn */
+  --ink: #1e2a32;
+  --ink-muted: #58626a;
+  --stamp: #a8321e; /* mực đóng dấu */
+  --stamp-fg: #fffaf0;
+  --sea: #1b6a72; /* mực bản đồ */
+  --line: #8a8378;
+  --success: #2f6b3a;
+  --danger: #b3261e;
+  color-scheme: light;
+}
+
+.dark,
+[data-theme="dark"] {
+  --paper: #15181b;
+  --card: #1e2327;
+  --surface: #252b30;
+  --ink: #efe8d8;
+  --ink-muted: #a9b0b4;
+  --stamp: #ee8a72;
+  --stamp-fg: #15181b;
+  --sea: #6fc1c8;
+  --line: #7c858b;
+  --success: #7cc48a;
+  --danger: #f2877f;
+  color-scheme: dark;
+}
+
+:root,
+.dark,
+[data-theme="dark"] {
+  /* Cầu nối shadcn: tên shadcn trỏ về token Én. */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card-foreground: var(--ink);
+  --popover: var(--card);
+  --popover-foreground: var(--ink);
+  --primary: var(--stamp);
+  --primary-foreground: var(--stamp-fg);
+  --secondary: var(--surface);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface);
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--surface);
+  --accent-foreground: var(--ink);
+  --destructive: var(--danger);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--sea);
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-stamp: var(--stamp);
+  --color-stamp-fg: var(--stamp-fg);
+  --color-sea: var(--sea);
+  --color-line: var(--line);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+
+  --font-sans: var(--nf-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--nf-display), Georgia, serif;
+  --font-heading: var(--font-display);
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
+  --text-5xl: 4rem;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-stamp: 2px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* Animation tokens. Chỉ transform/opacity (trừ ink-draw dùng stroke-dashoffset). */
+@theme inline {
+  --animate-blink: blink 1.1s steps(2, jump-none) infinite;
+  --animate-fade-in: fade-in var(--dur-base) var(--ease-out) both;
+  --animate-fade-out: fade-out var(--dur-base) var(--ease-in) both;
+  --animate-shimmer: shimmer 1.6s var(--ease-in-out) infinite;
+  --animate-pulse-soft: pulse-soft 1.8s var(--ease-in-out) infinite;
+  --animate-float: float 3.2s var(--ease-in-out) infinite;
+  --animate-stamp-in: stamp-in var(--dur-slow) var(--ease-out) both;
+  --animate-ink-draw: ink-draw var(--dur-slow) var(--ease-out) both;
+  --animate-shake: shake var(--dur-base) var(--ease-in-out) both;
+
+  @keyframes blink {
+    50% {
+      opacity: 0.25;
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes fade-out {
+    to {
+      opacity: 0;
+    }
+  }
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+  @keyframes pulse-soft {
+    50% {
+      opacity: 0.55;
+      transform: scale(0.97);
+    }
+  }
+  @keyframes float {
+    50% {
+      transform: translateY(-4px);
+    }
+  }
+  @keyframes stamp-in {
+    0% {
+      opacity: 0;
+      transform: scale(1.35) rotate(-6deg);
+    }
+    60% {
+      opacity: 1;
+      transform: scale(0.96) rotate(-2deg);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) rotate(-2deg);
+    }
+  }
+  @keyframes ink-draw {
+    from {
+      stroke-dashoffset: var(--path-length, 1000);
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes shake {
+    20%,
+    60% {
+      transform: translateX(-4px);
+    }
+    40%,
+    80% {
+      transform: translateX(4px);
+    }
+  }
+}
+
+:root {
+  /* Spacing: thang 4px. Dùng `--spacing` của Tailwind (0.25rem) cho p-1..p-N. */
+  --spacing: 0.25rem;
+  --dur-fast: 120ms;
+  --dur-base: 220ms;
+  --dur-slow: 400ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+    --dur-slow: 1ms;
+  }
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: 2px;
+}
+
+/* Reduced motion: mọi animate-* thành tĩnh. Shimmer/ink-draw giữ trạng thái cuối. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-blink,
+  .animate-shimmer,
+  .animate-pulse-soft,
+  .animate-float,
+  .animate-shake {
+    /* biome-ignore lint/complexity/noImportantStyles: reduced motion must win */
+    animation: none !important;
+  }
+  .animate-ink-draw {
+    /* biome-ignore lint/complexity/noImportantStyles: reduced motion must win */
+    stroke-dashoffset: 0 !important;
+  }
+  *,
+  *::before,
+  *::after {
+    /* biome-ignore lint/complexity/noImportantStyles: reduced motion must win */
+    animation-duration: 1ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: reduced motion must win */
+    animation-iteration-count: 1 !important;
+    /* biome-ignore lint/complexity/noImportantStyles: reduced motion must win */
+    scroll-behavior: auto !important;
+    /* biome-ignore lint/complexity/noImportantStyles: reduced motion must win */
+    transition-duration: 1ms !important;
+  }
+}

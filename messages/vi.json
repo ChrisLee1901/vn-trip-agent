@@ -1,6 +1,15 @@
 {
   "home": {
-    "title": "Én: trợ lý lịch trình du lịch Việt Nam"
+    "title": "Én: trợ lý lịch trình du lịch Việt Nam",
+    "suggestionsLabel": "Thử hỏi Én",
+    "s1": "Đà Lạt 2 ngày, ngân sách 3 triệu, thích cà phê và đồi thông",
+    "s2": "Hà Nội đi Sa Pa 4 ngày, đi tàu đêm",
+    "s3": "Tết ở TP.HCM, 3 ngày, đi cùng bố mẹ",
+    "howTitle": "Cách Én làm việc",
+    "howTool": "Én tra dữ liệu có sẵn: địa điểm, thời tiết, đường đi, tỷ giá. Mỗi lần tra hiện ngay trong khung chat để bạn theo dõi.",
+    "howValidator": "Én chỉ chọn địa điểm. Giờ giấc và chi phí do chương trình tính, rồi một bộ kiểm tra rà lại giờ mở cửa, thời gian di chuyển và ngân sách.",
+    "howFix": "Lịch có lỗi thì Én sửa rồi nộp lại. Hết lượt mà vẫn lỗi, lịch được gắn nhãn chưa hợp lệ chứ không giả làm lịch chuẩn.",
+    "offline": "Bộ não của Én chạy trên máy chủ riêng nên có lúc ngủ. Khi đó bạn vẫn xem được chuyến mẫu."
   },
   "errors": {
     "llm_dropped": "Kết nối tới mô hình bị ngắt giữa chừng. Bạn xem chuyến mẫu hoặc thử lại sau nhé.",
@@ -8,6 +17,145 @@
     "live_locked": "Chat trực tiếp đang khóa. Nhập mã truy cập để mở.",
     "live_wrong_passcode": "Mã truy cập không đúng.",
     "rate_limited": "Bạn gửi hơi nhanh, thử lại sau ít phút.",
-    "bad_request": "Yêu cầu không hợp lệ."
+    "bad_request": "Yêu cầu không hợp lệ.",
+    "network": "Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại."
+  },
+  "mascot": {
+    "idle": "Én đang chờ",
+    "thinking": "Én đang suy nghĩ",
+    "tool": "Én đang tra cứu",
+    "success": "Én đã lên xong lịch trình",
+    "error": "Én gặp lỗi",
+    "sleeping": "Én đang ngủ"
+  },
+  "chat": {
+    "placeholder": "Bạn muốn đi đâu, mấy ngày, ngân sách bao nhiêu?",
+    "locked": "Ô chat đang khóa. Bạn xem chuyến mẫu bên dưới nhé.",
+    "viewSample": "Xem chuyến mẫu",
+    "continue": "Tiếp tục",
+    "continueMessage": "Tiếp tục lên lịch trình",
+    "send": "Gửi",
+    "days": "{count} ngày"
+  },
+  "status": {
+    "awake": "Bộ não đang thức · {model}",
+    "asleep": "Bộ não đang ngủ",
+    "locked": "Cần mở khóa live"
+  },
+  "unlock": {
+    "title": "Mở khóa chat trực tiếp",
+    "passcode": "Mã truy cập",
+    "submit": "Mở khóa"
+  },
+  "tool": {
+    "search_places": "Tìm địa điểm",
+    "get_weather": "Xem thời tiết",
+    "get_travel": "Tra đường đi",
+    "convert_currency": "Đổi tiền",
+    "get_holidays": "Tra ngày lễ",
+    "submit_itinerary": "Nộp lịch trình",
+    "calling": "Đang gọi {name}…",
+    "results": "{count} kết quả",
+    "failed": "Không lấy được kết quả",
+    "unknown": "Công cụ"
+  },
+  "weather": {
+    "forecast": "dự báo",
+    "climate": "khí hậu trung bình"
+  },
+  "replay": {
+    "title": "Chuyến mẫu",
+    "demo-da-lat": "Đà Lạt 2 ngày"
+  },
+  "trip": {
+    "day": "Ngày {n} · {date}",
+    "dayTab": "Ngày {n}",
+    "mapUnavailable": "Bản đồ nền chưa tải được, các điểm vẫn hiển thị.",
+    "indoor": "Trong nhà",
+    "rainWarn": "Có thể mưa, điểm này ngoài trời",
+    "priceNote": "Giá tham khảo · cập nhật {date}",
+    "estimatedHours": "giờ ước tính",
+    "estimatedPrice": "giá ước tính",
+    "estimatedNote": "Giờ/giá ước tính, kiểm tra trước khi đi",
+    "emptyDay": "Ngày này chưa xếp được điểm nào",
+    "emptyDayDropped": "Không xếp được: {names}",
+    "legTicket": "Vé {mode}",
+    "realPrice": "Xem giá thật",
+    "total": "Tổng",
+    "budget": "Ngân sách {amount}",
+    "costNote": "Giá tham khảo, chưa gồm ăn ở",
+    "usd": "≈ {amount} USD",
+    "noItinerary": "Én chưa nộp được lịch trình nào.",
+    "retry": "Nhờ Én thử lại",
+    "retryMessage": "Hãy thử lên lịch trình lại",
+    "fix": "Nhờ Én sửa",
+    "fixMessage": "Hãy sửa các lỗi trong lịch trình",
+    "checked": "Đã kiểm tra",
+    "invalid": "Chưa hợp lệ",
+    "infeasibleTitle": "Ngân sách không đủ cho chuyến này",
+    "infeasibleMin": "Chi phí tối thiểu {min} so với ngân sách {budget} (chưa gồm ăn ở)",
+    "infeasibleHints": "Hãy tăng ngân sách, bớt ngày hoặc đổi điểm đến."
+  },
+  "mode": {
+    "bus": "xe khách",
+    "sleeper_bus": "xe giường nằm",
+    "train": "tàu",
+    "flight": "máy bay",
+    "car": "ô tô"
+  },
+  "violations": {
+    "UNKNOWN_POI": "Ngày {day}: địa điểm {poi} không có trong dữ liệu",
+    "WRONG_CITY": "Ngày {day}: {poi} không thuộc điểm đến của ngày này",
+    "OVER_BUDGET": "Tổng chi phí vượt ngân sách",
+    "CLOSED": "Ngày {day}: {poi} chưa mở cửa hoặc đã đóng cửa vào giờ đã xếp",
+    "CLOSED_weekday": "Ngày {day}: {poi} nghỉ vào {weekday}",
+    "OVERLAP": "Ngày {day}: {poi} không kịp thời gian di chuyển từ điểm trước",
+    "DAY_OVERFLOW": "Ngày {day}: {poi} không xếp vừa trong khung 07:00 đến 22:00",
+    "MISSING_LEG": "Ngày {day}: thiếu chặng di chuyển giữa hai điểm đến",
+    "TET_CLOSED": "Ngày {day}: {poi} đóng cửa dịp Tết",
+    "OUTDOOR_RAIN": "Ngày {day}: {poi} ở ngoài trời, dự báo mưa nhiều",
+    "DUPLICATE_POI": "Ngày {day}: {poi} bị xếp lặp",
+    "INFEASIBLE_BUDGET": "Ngân sách thấp hơn chi phí tối thiểu của chuyến",
+    "NO_HOLIDAY_DATA": "Chưa có dữ liệu lễ/Tết cho năm này, lịch chỉ là gợi ý"
+  },
+  "weekday": {
+    "0": "Chủ nhật",
+    "1": "thứ Hai",
+    "2": "thứ Ba",
+    "3": "thứ Tư",
+    "4": "thứ Năm",
+    "5": "thứ Sáu",
+    "6": "thứ Bảy"
+  },
+  "about": {
+    "title": "Về Én",
+    "intro": "Én là dự án portfolio: một agent lên lịch trình du lịch Việt Nam. Mô hình ngôn ngữ tự host, dữ liệu địa điểm được kiểm tra trước, và mọi lịch đều qua bộ kiểm tra trước khi hiện ra.",
+    "archTitle": "Kiến trúc",
+    "archPlaceholder": "Sơ đồ kiến trúc sẽ được thêm ở bản sau.",
+    "evalTitle": "Kết quả đánh giá",
+    "evalPending": "Chưa có kết quả đánh giá. Số liệu chỉ hiện sau khi chạy eval thật.",
+    "evalMeta": "Kết quả mới nhất",
+    "evalMetric": "Chỉ số",
+    "evalValue": "Giá trị",
+    "back": "Về trang chủ",
+    "metrics": {
+      "passAt1": "Đạt ngay lần đầu",
+      "passPow3": "Đạt cả 3 lần",
+      "constraintPass": "Đạt ràng buộc",
+      "toolSelection": "Chọn đúng công cụ",
+      "hallucinatedPoiRate": "Tỉ lệ bịa địa điểm",
+      "falseValidRate": "Tỉ lệ báo hợp lệ sai",
+      "honestInfeasibleRate": "Báo đúng khi bất khả thi",
+      "summaryLintFailRate": "Tỉ lệ tóm tắt bị loại",
+      "p50": "Độ trễ p50 (ms)",
+      "p95": "Độ trễ p95 (ms)",
+      "avgSteps": "Số bước trung bình"
+    }
+  },
+  "footer": {
+    "data": "Nguồn dữ liệu",
+    "note": "Giá và giờ mở cửa chỉ để tham khảo, hãy kiểm tra lại trước khi đi.",
+    "about": "Về Én",
+    "language": "Ngôn ngữ"
   }
 }
