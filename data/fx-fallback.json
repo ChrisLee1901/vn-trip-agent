@@ -1,0 +1,17 @@
+{
+  "base": "USD",
+  "asOf": "2026-12-08",
+  "source": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
+  "rates": {
+    "USD": 1,
+    "VND": 26038.80141079,
+    "EUR": 0.92113579,
+    "JPY": 160.55167885,
+    "KRW": 1320.90961616,
+    "CNY": 6.6722829,
+    "GBP": 0.76888923,
+    "AUD": 1.52021265,
+    "SGD": 1.29311192,
+    "THB": 33.8596619
+  }
+}

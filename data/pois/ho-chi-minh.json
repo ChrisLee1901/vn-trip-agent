@@ -1,0 +1,463 @@
+[
+  {
+    "id": "ho-chi-minh:dinh-doc-lap",
+    "destId": "ho-chi-minh",
+    "nameVi": "Dinh Độc Lập",
+    "nameEn": "Independence Palace",
+    "category": "culture",
+    "lat": 10.77702,
+    "lon": 106.6954,
+    "durationMin": 90,
+    "priceVnd": 80000,
+    "open": "07:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://dinhdoclap.gov.vn/en/?p=9367",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © dinhdoclap.gov.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:bao-tang-chung-tich-chien-tranh",
+    "destId": "ho-chi-minh",
+    "nameVi": "Bảo tàng Chứng tích Chiến tranh",
+    "nameEn": "War Remnants Museum",
+    "category": "culture",
+    "lat": 10.77938,
+    "lon": 106.69219,
+    "durationMin": 120,
+    "priceVnd": 40000,
+    "open": "07:30",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/war-remnants-museum-ho-chi-minh-city-a-visitor-s-guide",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:cho-ben-thanh",
+    "destId": "ho-chi-minh",
+    "nameVi": "Chợ Bến Thành",
+    "nameEn": "Ben Thanh Market",
+    "category": "shopping",
+    "lat": 10.77257,
+    "lon": 106.69802,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/39514795",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:buu-dien-trung-tam",
+    "destId": "ho-chi-minh",
+    "nameVi": "Bưu điện Trung tâm Sài Gòn",
+    "nameEn": "Saigon Central Post Office",
+    "category": "sight",
+    "lat": 10.77998,
+    "lon": 106.70002,
+    "durationMin": 30,
+    "priceVnd": 0,
+    "open": "07:00",
+    "close": "19:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/39514793",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:bao-tang-lich-su",
+    "destId": "ho-chi-minh",
+    "nameVi": "Bảo tàng Lịch sử TP. Hồ Chí Minh",
+    "nameEn": "Museum of Vietnamese History (HCMC)",
+    "category": "culture",
+    "lat": 10.78796,
+    "lon": 106.70492,
+    "durationMin": 75,
+    "priceVnd": 30000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [
+      1
+    ],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamairlines.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:bao-tang-my-thuat",
+    "destId": "ho-chi-minh",
+    "nameVi": "Bảo tàng Mỹ thuật TP. Hồ Chí Minh",
+    "nameEn": "Ho Chi Minh City Museum of Fine Arts",
+    "category": "culture",
+    "lat": 10.76965,
+    "lon": 106.69925,
+    "durationMin": 75,
+    "priceVnd": 30000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamairlines.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:bao-tang-thanh-pho",
+    "destId": "ho-chi-minh",
+    "nameVi": "Bảo tàng TP. Hồ Chí Minh (Dinh Gia Long)",
+    "nameEn": "Ho Chi Minh City Museum",
+    "category": "culture",
+    "lat": 10.77592,
+    "lon": 106.69967,
+    "durationMin": 60,
+    "priceVnd": 30000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamairlines.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:chua-ngoc-hoang",
+    "destId": "ho-chi-minh",
+    "nameVi": "Chùa Ngọc Hoàng (Phước Hải Tự)",
+    "nameEn": "Jade Emperor Pagoda",
+    "category": "culture",
+    "lat": 10.79153,
+    "lon": 106.69769,
+    "durationMin": 45,
+    "priceVnd": 0,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/visiting-ho-chi-minh-city-the-complete-travel-guide-to-saigon",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:dia-dao-cu-chi",
+    "destId": "ho-chi-minh",
+    "nameVi": "Địa đạo Củ Chi (Bến Đình)",
+    "nameEn": "Cu Chi Tunnels (Ben Dinh)",
+    "category": "culture",
+    "lat": 11.06304,
+    "lon": 106.52912,
+    "durationMin": 180,
+    "priceVnd": 110000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "ho-chi-minh:cho-binh-tay",
+    "destId": "ho-chi-minh",
+    "nameVi": "Chợ Bình Tây (Chợ Lớn)",
+    "nameEn": "Binh Tay Market",
+    "category": "shopping",
+    "lat": 10.74933,
+    "lon": 106.65107,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/relation/2552505",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:saigon-skydeck",
+    "destId": "ho-chi-minh",
+    "nameVi": "Saigon Skydeck (Bitexco)",
+    "nameEn": "Saigon Skydeck (Bitexco Financial Tower)",
+    "category": "sight",
+    "lat": 10.77186,
+    "lon": 106.70446,
+    "durationMin": 60,
+    "priceVnd": 300000,
+    "open": "09:30",
+    "close": "21:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/visiting-ho-chi-minh-city-the-complete-travel-guide-to-saigon",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": true
+    }
+  },
+  {
+    "id": "ho-chi-minh:thao-cam-vien",
+    "destId": "ho-chi-minh",
+    "nameVi": "Thảo Cầm Viên Sài Gòn",
+    "nameEn": "Saigon Zoo and Botanical Gardens",
+    "category": "nature",
+    "lat": 10.78781,
+    "lon": 106.70646,
+    "durationMin": 120,
+    "priceVnd": 60000,
+    "open": "07:30",
+    "close": "17:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/zoo-and-botnical-gardens-hcm",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamairlines.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:cong-vien-tao-dan",
+    "destId": "ho-chi-minh",
+    "nameVi": "Công viên Tao Đàn",
+    "nameEn": "Tao Dan Park",
+    "category": "nature",
+    "lat": 10.77451,
+    "lon": 106.69265,
+    "durationMin": 45,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "21:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/500888743",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:pho-di-bo-nguyen-hue",
+    "destId": "ho-chi-minh",
+    "nameVi": "Phố đi bộ Nguyễn Huệ",
+    "nameEn": "Nguyen Hue Walking Street",
+    "category": "night",
+    "lat": 10.77411,
+    "lon": 106.70362,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "18:00",
+    "close": "23:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "wikidata",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/nguyen-hue-walking-street-the-complete-guide-to-saigon-s-pedestrian-boulevard",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:pho-bui-vien",
+    "destId": "ho-chi-minh",
+    "nameVi": "Phố Tây Bùi Viện",
+    "nameEn": "Bui Vien Street",
+    "category": "night",
+    "lat": 10.76707,
+    "lon": 106.69323,
+    "durationMin": 90,
+    "priceVnd": 0,
+    "open": "19:00",
+    "close": "23:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "wikidata",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/visiting-ho-chi-minh-city-the-complete-travel-guide-to-saigon",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ho-chi-minh:banh-mi-huynh-hoa",
+    "destId": "ho-chi-minh",
+    "nameVi": "Bánh mì Huỳnh Hoa",
+    "nameEn": "Banh Mi Huynh Hoa",
+    "category": "food",
+    "lat": 10.77147,
+    "lon": 106.69237,
+    "durationMin": 20,
+    "priceVnd": 61000,
+    "open": "11:00",
+    "close": "21:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://tuoitre.vn/khach-un-un-do-ve-le-hoi-banh-mi-viet-nam-doanh-nghiep-nao-cung-ban-ra-ca-ngan-o-20260424214604555.htm",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © tuoitre.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "ho-chi-minh:pho-hoa-pasteur",
+    "destId": "ho-chi-minh",
+    "nameVi": "Phở Hòa Pasteur",
+    "nameEn": "Pho Hoa Pasteur",
+    "category": "food",
+    "lat": 10.7868,
+    "lon": 106.68905,
+    "durationMin": 30,
+    "priceVnd": 85000,
+    "open": "06:00",
+    "close": "22:30",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-hoa-pasteur",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © guide.michelin.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": true
+    }
+  }
+]

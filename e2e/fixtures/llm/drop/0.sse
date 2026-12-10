@@ -1,0 +1,4 @@
+data: {"id":"chatcmpl-fake","object":"chat.completion.chunk","created":0,"model":"fake","choices":[{"index":0,"delta":{"role":"assistant","content":"Để mình "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-fake","object":"chat.completion.chunk","created":0,"model":"fake","choices":[{"index":0,"delta":{"content":"tìm chỗ"},"finish_reason":null}]}
+

@@ -1,0 +1,503 @@
+[
+  {
+    "id": "ha-noi:van-mieu",
+    "destId": "ha-noi",
+    "nameVi": "Văn Miếu – Quốc Tử Giám",
+    "nameEn": "Temple of Literature",
+    "category": "culture",
+    "lat": 21.02861,
+    "lon": 105.83556,
+    "durationMin": 90,
+    "priceVnd": 70000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "wikidata",
+    "provenance": {
+      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © junglebosstours.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:ho-hoan-kiem",
+    "destId": "ha-noi",
+    "nameVi": "Hồ Hoàn Kiếm",
+    "nameEn": "Hoan Kiem Lake",
+    "category": "sight",
+    "lat": 21.0288,
+    "lon": 105.85237,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "22:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Hanoi",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:den-ngoc-son",
+    "destId": "ha-noi",
+    "nameVi": "Đền Ngọc Sơn",
+    "nameEn": "Ngoc Son Temple",
+    "category": "culture",
+    "lat": 21.03073,
+    "lon": 105.85238,
+    "durationMin": 45,
+    "priceVnd": 50000,
+    "open": "08:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © junglebosstours.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:lang-bac",
+    "destId": "ha-noi",
+    "nameVi": "Lăng Chủ tịch Hồ Chí Minh",
+    "nameEn": "Ho Chi Minh Mausoleum",
+    "category": "culture",
+    "lat": 21.03676,
+    "lon": 105.83469,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "08:00",
+    "close": "11:00",
+    "closedWeekdays": [
+      1,
+      5
+    ],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © junglebosstours.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:hoang-thanh-thang-long",
+    "destId": "ha-noi",
+    "nameVi": "Hoàng thành Thăng Long",
+    "nameEn": "Imperial Citadel of Thang Long",
+    "category": "culture",
+    "lat": 21.03628,
+    "lon": 105.84045,
+    "durationMin": 90,
+    "priceVnd": 100000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [
+      1
+    ],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © junglebosstours.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:nha-tu-hoa-lo",
+    "destId": "ha-noi",
+    "nameVi": "Di tích Nhà tù Hỏa Lò",
+    "nameEn": "Hoa Lo Prison Relic",
+    "category": "culture",
+    "lat": 21.02538,
+    "lon": 105.84643,
+    "durationMin": 75,
+    "priceVnd": 50000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © junglebosstours.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:bao-tang-dan-toc-hoc",
+    "destId": "ha-noi",
+    "nameVi": "Bảo tàng Dân tộc học Việt Nam",
+    "nameEn": "Vietnam Museum of Ethnology",
+    "category": "culture",
+    "lat": 21.04039,
+    "lon": 105.79884,
+    "durationMin": 120,
+    "priceVnd": 40000,
+    "open": "08:30",
+    "close": "17:30",
+    "closedWeekdays": [
+      1
+    ],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://baolamdong.vn/bao-tang-dan-toc-hoc-chuyen-du-hanh-van-hoa-giua-long-ha-noi-400534.html",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © baolamdong.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:bao-tang-phu-nu",
+    "destId": "ha-noi",
+    "nameVi": "Bảo tàng Phụ nữ Việt Nam",
+    "nameEn": "Vietnamese Women's Museum",
+    "category": "culture",
+    "lat": 21.0234,
+    "lon": 105.8516,
+    "durationMin": 75,
+    "priceVnd": 40000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamairlines.com/bh/en/plan-book/travel/travel-guide/bao-tang-phu-nu-viet-nam",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamairlines.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:bao-tang-my-thuat",
+    "destId": "ha-noi",
+    "nameVi": "Bảo tàng Mỹ thuật Việt Nam",
+    "nameEn": "Vietnam National Fine Arts Museum",
+    "category": "culture",
+    "lat": 21.03067,
+    "lon": 105.83703,
+    "durationMin": 90,
+    "priceVnd": 40000,
+    "open": "08:30",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Hanoi",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "ha-noi:bao-tang-lich-su-quan-su",
+    "destId": "ha-noi",
+    "nameVi": "Bảo tàng Lịch sử Quân sự Việt Nam",
+    "nameEn": "Vietnam Military History Museum",
+    "category": "culture",
+    "lat": 21.01158,
+    "lon": 105.75467,
+    "durationMin": 120,
+    "priceVnd": 40000,
+    "open": "08:00",
+    "close": "16:30",
+    "closedWeekdays": [
+      1,
+      5
+    ],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © junglebosstours.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:chua-tran-quoc",
+    "destId": "ha-noi",
+    "nameVi": "Chùa Trấn Quốc",
+    "nameEn": "Tran Quoc Pagoda",
+    "category": "culture",
+    "lat": 21.0479,
+    "lon": 105.83675,
+    "durationMin": 45,
+    "priceVnd": 0,
+    "open": "07:30",
+    "close": "17:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/220302249",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:chua-mot-cot",
+    "destId": "ha-noi",
+    "nameVi": "Chùa Một Cột",
+    "nameEn": "One Pillar Pagoda",
+    "category": "sight",
+    "lat": 21.03586,
+    "lon": 105.83361,
+    "durationMin": 20,
+    "priceVnd": 0,
+    "open": "07:00",
+    "close": "17:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Hanoi",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:ho-tay",
+    "destId": "ha-noi",
+    "nameVi": "Hồ Tây",
+    "nameEn": "West Lake",
+    "category": "nature",
+    "lat": 21.05805,
+    "lon": 105.82383,
+    "durationMin": 90,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "22:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Hanoi",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:mua-roi-thang-long",
+    "destId": "ha-noi",
+    "nameVi": "Nhà hát Múa rối nước Thăng Long",
+    "nameEn": "Thang Long Water Puppet Theatre",
+    "category": "night",
+    "lat": 21.0317,
+    "lon": 105.85345,
+    "durationMin": 60,
+    "priceVnd": 200000,
+    "open": "16:00",
+    "close": "21:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © junglebosstours.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:cho-dong-xuan",
+    "destId": "ha-noi",
+    "nameVi": "Chợ Đồng Xuân",
+    "nameEn": "Dong Xuan Market",
+    "category": "shopping",
+    "lat": 21.03824,
+    "lon": 105.84967,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "19:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/1212230635",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:cho-dem-pho-co",
+    "destId": "ha-noi",
+    "nameVi": "Chợ đêm phố cổ (Hàng Đào – Đồng Xuân)",
+    "nameEn": "Old Quarter Weekend Night Market",
+    "category": "night",
+    "lat": 21.03322,
+    "lon": 105.85238,
+    "durationMin": 90,
+    "priceVnd": 0,
+    "open": "19:00",
+    "close": "22:00",
+    "closedWeekdays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "closedTet": true,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://junglebosstours.com/explorer/tourism-blog/things-to-do-in-hanoi",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © junglebosstours.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:bun-cha-huong-lien",
+    "destId": "ha-noi",
+    "nameVi": "Bún chả Hương Liên",
+    "nameEn": "Bun Cha Huong Lien",
+    "category": "food",
+    "lat": 21.01805,
+    "lon": 105.85388,
+    "durationMin": 45,
+    "priceVnd": 70000,
+    "open": "08:00",
+    "close": "20:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/vi/bun-cha-huong-lien-o-ha-noi-quan-bun-cha-obama-thuc-don-gia",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ha-noi:pho-bat-dan",
+    "destId": "ha-noi",
+    "nameVi": "Phở Gia Truyền Bát Đàn",
+    "nameEn": "Pho Gia Truyen (Bat Dan)",
+    "category": "food",
+    "lat": 21.03364,
+    "lon": 105.84638,
+    "durationMin": 30,
+    "priceVnd": 60000,
+    "open": "06:00",
+    "close": "10:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://vietnamnet.vn/pho-ha-noi-la-di-san-quoc-gia-quan-nao-dong-nghet-khach-xep-hang-lay-so-2311353.html",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamnet.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  }
+]

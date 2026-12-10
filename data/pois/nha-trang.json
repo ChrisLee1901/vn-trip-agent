@@ -1,0 +1,409 @@
+[
+  {
+    "id": "nha-trang:thap-ba-ponagar",
+    "destId": "nha-trang",
+    "nameVi": "Tháp Bà Ponagar",
+    "nameEn": "Po Nagar Cham Towers",
+    "category": "culture",
+    "lat": 12.26529,
+    "lon": 109.19514,
+    "durationMin": 60,
+    "priceVnd": 30000,
+    "open": "06:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/nha-trang-things-to-do-beyond-the-beach",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:chua-long-son",
+    "destId": "nha-trang",
+    "nameVi": "Chùa Long Sơn",
+    "nameEn": "Long Son Pagoda",
+    "category": "culture",
+    "lat": 12.25131,
+    "lon": 109.18064,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/nha-trang-things-to-do-beyond-the-beach",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:hon-chong",
+    "destId": "nha-trang",
+    "nameVi": "Hòn Chồng",
+    "nameEn": "Hon Chong Promontory",
+    "category": "nature",
+    "lat": 12.27284,
+    "lon": 109.20656,
+    "durationMin": 45,
+    "priceVnd": 22000,
+    "open": "06:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/nha-trang-things-to-do-beyond-the-beach",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:bao-tang-hai-duong-hoc",
+    "destId": "nha-trang",
+    "nameVi": "Bảo tàng Hải dương học (Viện Hải dương học)",
+    "nameEn": "National Oceanographic Museum",
+    "category": "culture",
+    "lat": 12.20826,
+    "lon": 109.21471,
+    "durationMin": 90,
+    "priceVnd": 40000,
+    "open": "06:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://momo.vn/blog/vien-hai-duong-hoc-nha-trang-c101dt855",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © momo.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:vinwonders",
+    "destId": "nha-trang",
+    "nameVi": "VinWonders Nha Trang",
+    "nameEn": "VinWonders Nha Trang",
+    "category": "sight",
+    "lat": 12.21749,
+    "lon": 109.24114,
+    "durationMin": 420,
+    "priceVnd": 1050000,
+    "open": "09:00",
+    "close": "20:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://vinwonders.com/en/vinwonders-nha-trang-visitor-regulations-ticket-pricing-official-website/",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vinwonders.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:tam-bun-thap-ba",
+    "destId": "nha-trang",
+    "nameVi": "Tắm bùn khoáng Tháp Bà",
+    "nameEn": "Thap Ba Hot Springs mud bath",
+    "category": "nature",
+    "lat": 12.27045,
+    "lon": 109.17697,
+    "durationMin": 120,
+    "priceVnd": 500000,
+    "open": "07:00",
+    "close": "19:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/nha-trang-things-to-do-beyond-the-beach",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:cho-dam",
+    "destId": "nha-trang",
+    "nameVi": "Chợ Đầm",
+    "nameEn": "Dam Market",
+    "category": "shopping",
+    "lat": 12.25526,
+    "lon": 109.19165,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/relation/21159862",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:nha-tho-nui",
+    "destId": "nha-trang",
+    "nameVi": "Nhà thờ Núi (Chính tòa Nha Trang)",
+    "nameEn": "Nha Trang Cathedral (Christ the King)",
+    "category": "sight",
+    "lat": 12.24679,
+    "lon": 109.18813,
+    "durationMin": 30,
+    "priceVnd": 0,
+    "open": "08:00",
+    "close": "16:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/162818208",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "nha-trang:bai-bien-tran-phu",
+    "destId": "nha-trang",
+    "nameVi": "Bãi biển Trần Phú (Tháp Trầm Hương)",
+    "nameEn": "Nha Trang Beach (Tram Huong Tower)",
+    "category": "nature",
+    "lat": 12.24056,
+    "lon": 109.19694,
+    "durationMin": 120,
+    "priceVnd": 0,
+    "open": "05:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Nha_Trang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:bao-tang-yersin",
+    "destId": "nha-trang",
+    "nameVi": "Bảo tàng Alexandre Yersin",
+    "nameEn": "Alexandre Yersin Museum",
+    "category": "culture",
+    "lat": 12.25094,
+    "lon": 109.19613,
+    "durationMin": 45,
+    "priceVnd": 26000,
+    "open": "07:30",
+    "close": "17:00",
+    "closedWeekdays": [
+      0
+    ],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Nha_Trang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "nha-trang:nha-trang-center",
+    "destId": "nha-trang",
+    "nameVi": "Trung tâm thương mại Nha Trang Center",
+    "nameEn": "Nha Trang Center mall",
+    "category": "shopping",
+    "lat": 12.2481,
+    "lon": 109.19583,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "09:00",
+    "close": "22:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/650959852",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:banh-can-37",
+    "destId": "nha-trang",
+    "nameVi": "Bánh căn Huyền Hương 37",
+    "nameEn": "Huyen Huong Banh Can 37",
+    "category": "food",
+    "lat": 12.23861,
+    "lon": 109.18884,
+    "durationMin": 30,
+    "priceVnd": 40000,
+    "open": "06:00",
+    "close": "10:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Nha_Trang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "nha-trang:lac-canh",
+    "destId": "nha-trang",
+    "nameVi": "Bò nướng Lạc Cảnh",
+    "nameEn": "Lac Canh grilled beef",
+    "category": "food",
+    "lat": 12.25697,
+    "lon": 109.19453,
+    "durationMin": 75,
+    "priceVnd": 250000,
+    "open": "11:00",
+    "close": "21:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Nha_Trang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "nha-trang:cong-vien-phu-dong",
+    "destId": "nha-trang",
+    "nameVi": "Công viên Phù Đổng",
+    "nameEn": "Phu Dong Park (beachfront)",
+    "category": "nature",
+    "lat": 12.22898,
+    "lon": 109.19961,
+    "durationMin": 45,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "22:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/406136497",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "nha-trang:louisiane-brewhouse",
+    "destId": "nha-trang",
+    "nameVi": "Louisiane Brewhouse",
+    "nameEn": "Louisiane Brewhouse",
+    "category": "night",
+    "lat": 12.23125,
+    "lon": 109.19866,
+    "durationMin": 90,
+    "priceVnd": 0,
+    "open": "17:00",
+    "close": "23:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Nha_Trang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Nha_Trang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  }
+]

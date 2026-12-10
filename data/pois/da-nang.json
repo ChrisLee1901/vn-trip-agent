@@ -1,0 +1,415 @@
+[
+  {
+    "id": "da-nang:ba-na-hills",
+    "destId": "da-nang",
+    "nameVi": "Sun World Bà Nà Hills (Cầu Vàng)",
+    "nameEn": "Sun World Ba Na Hills (Golden Bridge)",
+    "category": "sight",
+    "lat": 15.99586,
+    "lon": 107.98907,
+    "durationMin": 360,
+    "priceVnd": 1000000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://giaoduc.net.vn/ba-na-lan-dau-tien-tung-uu-dai-khung-danh-rieng-cho-gioi-tre-post261218.gd",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © giaoduc.net.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:ngu-hanh-son",
+    "destId": "da-nang",
+    "nameVi": "Ngũ Hành Sơn (núi Thủy Sơn)",
+    "nameEn": "Marble Mountains (Thuy Son)",
+    "category": "nature",
+    "lat": 16.00171,
+    "lon": 108.25961,
+    "durationMin": 120,
+    "priceVnd": 40000,
+    "open": "07:00",
+    "close": "17:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/marble-mountains-in-da-nang-caves-pagodas-the-lift-and-the-monkeys",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:chua-linh-ung-son-tra",
+    "destId": "da-nang",
+    "nameVi": "Chùa Linh Ứng (Sơn Trà)",
+    "nameEn": "Linh Ung Pagoda (Son Tra)",
+    "category": "culture",
+    "lat": 16.10016,
+    "lon": 108.27841,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/linh-ung-pagoda-and-the-lady-buddha-da-nang-history",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:bao-tang-dieu-khac-cham",
+    "destId": "da-nang",
+    "nameVi": "Bảo tàng Điêu khắc Chăm Đà Nẵng",
+    "nameEn": "Museum of Cham Sculpture",
+    "category": "culture",
+    "lat": 16.0602,
+    "lon": 108.22317,
+    "durationMin": 75,
+    "priceVnd": 60000,
+    "open": "07:30",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Nang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "da-nang:bao-tang-my-thuat",
+    "destId": "da-nang",
+    "nameVi": "Bảo tàng Mỹ thuật Đà Nẵng",
+    "nameEn": "Da Nang Museum of Fine Arts",
+    "category": "culture",
+    "lat": 16.07127,
+    "lon": 108.21774,
+    "durationMin": 60,
+    "priceVnd": 40000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://baovanhoa.vn/van-hoa/da-nang-dieu-chinh-gia-ve-tham-quan-bao-tang-my-thuat-va-bao-tang-da-nang-co-so-2-tu-ngay-106-235311.html",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © baovanhoa.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:cau-rong",
+    "destId": "da-nang",
+    "nameVi": "Cầu Rồng (phun lửa, phun nước)",
+    "nameEn": "Dragon Bridge fire and water show",
+    "category": "night",
+    "lat": 16.06117,
+    "lon": 108.2279,
+    "durationMin": 30,
+    "priceVnd": 0,
+    "open": "20:30",
+    "close": "21:30",
+    "closedWeekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-nang-things-to-do-beaches-bridges-and-the-mountains-behind-the-city",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:bien-my-khe",
+    "destId": "da-nang",
+    "nameVi": "Bãi biển Mỹ Khê",
+    "nameEn": "My Khe Beach",
+    "category": "nature",
+    "lat": 16.07561,
+    "lon": 108.25474,
+    "durationMin": 120,
+    "priceVnd": 0,
+    "open": "05:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-nang-things-to-do-beaches-bridges-and-the-mountains-behind-the-city",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:cho-han",
+    "destId": "da-nang",
+    "nameVi": "Chợ Hàn",
+    "nameEn": "Han Market",
+    "category": "shopping",
+    "lat": 16.06835,
+    "lon": 108.22428,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "19:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/204885903",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:cho-con",
+    "destId": "da-nang",
+    "nameVi": "Chợ Cồn (ăn vặt)",
+    "nameEn": "Con Market food stalls",
+    "category": "food",
+    "lat": 16.06817,
+    "lon": 108.21453,
+    "durationMin": 60,
+    "priceVnd": 50000,
+    "open": "07:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-nang-things-to-do-beaches-bridges-and-the-mountains-behind-the-city",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "da-nang:cho-dem-son-tra",
+    "destId": "da-nang",
+    "nameVi": "Chợ đêm Sơn Trà",
+    "nameEn": "Son Tra Night Market",
+    "category": "night",
+    "lat": 16.06072,
+    "lon": 108.23152,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "18:00",
+    "close": "23:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.openstreetmap.org/way/1556362196",
+      "checkedAt": "2026-12",
+      "license": "ODbL 1.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:nha-tho-chinh-toa",
+    "destId": "da-nang",
+    "nameVi": "Nhà thờ Chính tòa Đà Nẵng (Nhà thờ Con Gà)",
+    "nameEn": "Da Nang Cathedral",
+    "category": "sight",
+    "lat": 16.06668,
+    "lon": 108.22306,
+    "durationMin": 20,
+    "priceVnd": 0,
+    "open": "08:00",
+    "close": "16:30",
+    "closedWeekdays": [
+      0
+    ],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/vi/nha-tho-chinh-toa-a-nang-nha-tho-hong-gio-mo-cua-quy-inh",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:ban-dao-son-tra",
+    "destId": "da-nang",
+    "nameVi": "Bán đảo Sơn Trà",
+    "nameEn": "Son Tra Peninsula",
+    "category": "nature",
+    "lat": 16.12049,
+    "lon": 108.26471,
+    "durationMin": 150,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Nang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:mi-quang-1a",
+    "destId": "da-nang",
+    "nameVi": "Mì Quảng 1A",
+    "nameEn": "Mi Quang 1A",
+    "category": "food",
+    "lat": 16.07238,
+    "lon": 108.21913,
+    "durationMin": 30,
+    "priceVnd": 50000,
+    "open": "06:00",
+    "close": "21:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Nang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": true
+    }
+  },
+  {
+    "id": "da-nang:cho-dem-helio",
+    "destId": "da-nang",
+    "nameVi": "Chợ đêm Helio",
+    "nameEn": "Helio Night Market",
+    "category": "night",
+    "lat": 16.03709,
+    "lon": 108.22482,
+    "durationMin": 90,
+    "priceVnd": 0,
+    "open": "17:00",
+    "close": "22:30",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Nang",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-nang:bao-tang-da-nang",
+    "destId": "da-nang",
+    "nameVi": "Bảo tàng Đà Nẵng",
+    "nameEn": "Da Nang Museum",
+    "category": "culture",
+    "lat": 16.07483,
+    "lon": 108.22398,
+    "durationMin": 60,
+    "priceVnd": 50000,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://danangfantasticity.com/en/kham-pha/bao-tang-da-nang-42-44-bach-dang-31-tran-phu",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © danangfantasticity.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  }
+]

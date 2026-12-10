@@ -1,0 +1,589 @@
+[
+ {
+  "ref": "node/10220706862",
+  "name": "Lotus Lake Board Walk",
+  "lat": 20.23159,
+  "lon": 105.9359,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11411521069",
+  "name": "BAT CHINCH DAO",
+  "lat": 20.27979,
+  "lon": 105.86792,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/11607645669",
+  "name": "Bãi Bồi Ninh Xuân",
+  "lat": 20.24968,
+  "lon": 105.92848,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/11913629654",
+  "name": "Lying Dragon Mountain",
+  "lat": 20.22954,
+  "lon": 105.93388,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12309522701",
+  "name": "Hành Lang La Hán",
+  "nameEn": "Arhat Corridor",
+  "lat": 20.28022,
+  "lon": 105.86722,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12478401301",
+  "name": "Chùa Cảnh Linh",
+  "lat": 20.29408,
+  "lon": 106.0122,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12727540402",
+  "name": "Rock pile",
+  "lat": 20.26001,
+  "lon": 105.98161,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/12728010901",
+  "name": "3 soldiers (30.05.1951)",
+  "lat": 20.26091,
+  "lon": 105.98224,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/12728018501",
+  "name": "Luong van tuy",
+  "lat": 20.26189,
+  "lon": 105.98239,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/13392912624",
+  "name": "Duck Petting",
+  "lat": 20.22562,
+  "lon": 105.91871,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13399339701",
+  "name": "Tam Cốc",
+  "lat": 20.21601,
+  "lon": 105.93262,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 09:00-17:00"
+  }
+ },
+ {
+  "ref": "node/13426370367",
+  "name": "Địa Tạng Vương Bồ Tát",
+  "lat": 20.27941,
+  "lon": 105.86571,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13852417301",
+  "name": "Mũi đá Lớn",
+  "nameEn": "Man with big Nose",
+  "lat": 20.26304,
+  "lon": 105.92093,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14082400001",
+  "name": "Đền thờ vua Đinh",
+  "nameEn": "shrine of Dinh emperor",
+  "lat": 20.28107,
+  "lon": 106.06076,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q10841730"
+  }
+ },
+ {
+  "ref": "node/14238590701",
+  "name": "Rock shelter",
+  "lat": 20.24403,
+  "lon": 105.9242,
+  "tags": {
+   "historic": "archaeological_site"
+  }
+ },
+ {
+  "ref": "node/3189559919",
+  "name": "Hai Grotto",
+  "nameEn": "Hai Grotto Cave",
+  "lat": 20.23184,
+  "lon": 105.91963,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/3189559920",
+  "name": "Ba Grotto",
+  "nameEn": "Ba Grotto Cave",
+  "lat": 20.23387,
+  "lon": 105.91867,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/3393595444",
+  "name": "Ca Grotto",
+  "nameEn": "Ca Grotto Cave",
+  "lat": 20.22808,
+  "lon": 105.93091,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/4414778348",
+  "name": "Exit of Mermaid Cave",
+  "lat": 20.21864,
+  "lon": 105.88983,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/4424766405",
+  "name": "Chùa Nhất Trụ",
+  "nameEn": "One Pillar Temple",
+  "lat": 20.28785,
+  "lon": 105.90743,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "node/4567308091",
+  "name": "Tam Cốc -Bích Động",
+  "nameEn": "Tam Coc Boat Ride",
+  "lat": 20.21634,
+  "lon": 105.93746,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5026361121",
+  "name": "Nice view point",
+  "lat": 20.22231,
+  "lon": 105.92207,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/5303305522",
+  "name": "The Moving Banyan Tree",
+  "nameEn": "The Moving Banyan Tree",
+  "lat": 20.22068,
+  "lon": 105.89138,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5325374423",
+  "name": "Cau Lim",
+  "nameEn": "Lim Bridge",
+  "lat": 20.25041,
+  "lon": 105.9751,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5350977622",
+  "name": "Cho Dong Van",
+  "lat": 20.21388,
+  "lon": 105.93461,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "marketplace",
+   "opening_hours": "Mo-Su 16:00-21:00"
+  }
+ },
+ {
+  "ref": "node/5354274233",
+  "name": "Tượng Phật Di Lặc",
+  "nameEn": "Maitreya Buddha Statue",
+  "lat": 20.27436,
+  "lon": 105.86361,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5354281321",
+  "name": "Tam Quan Nội",
+  "nameEn": "The Internal Three Gates",
+  "lat": 20.28059,
+  "lon": 105.86835,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5358515323",
+  "name": "Chua Dau Long",
+  "nameEn": "Dau Long Temple",
+  "lat": 20.25985,
+  "lon": 105.96644,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5358515622",
+  "name": "Bruecke",
+  "lat": 20.26477,
+  "lon": 105.96761,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5358516721",
+  "name": "To Quoc Ghi Cong",
+  "nameEn": "Monument",
+  "lat": 20.26096,
+  "lon": 105.98104,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/5392629123",
+  "name": "Dông Vài Gioi",
+  "nameEn": "Vai Gioi Cave",
+  "lat": 20.21599,
+  "lon": 105.90087,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5490603821",
+  "name": "Tháp cố Hòa thượng Thích Thanh Tứ",
+  "nameEn": "Tomb Pagoda",
+  "lat": 20.27918,
+  "lon": 105.8656,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5544886521",
+  "name": "Chùa Bái Đính cổ",
+  "nameEn": "Bai Dinh cave",
+  "lat": 20.27066,
+  "lon": 105.86701,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6305170385",
+  "name": "Đền vua Đinh",
+  "lat": 20.28811,
+  "lon": 105.91243,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/6366200005",
+  "name": "Entry of Mermaid Cave",
+  "lat": 20.21741,
+  "lon": 105.89036,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/7056289885",
+  "name": "Bai Dinh Pagoda Viewpoint",
+  "lat": 20.28905,
+  "lon": 105.87926,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/7222461185",
+  "name": "Dong am tiem.",
+  "lat": 20.27914,
+  "lon": 105.91033,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/936706040",
+  "name": "Thien Huống Dong",
+  "lat": 20.22365,
+  "lon": 105.93148,
+  "tags": {
+   "historic": "monument",
+   "amenity": "place_of_worship",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/9942272682",
+  "name": "Muá Caves",
+  "nameEn": "Pearl Spring",
+  "lat": 20.22867,
+  "lon": 105.93516,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/9959156019",
+  "name": "Làng nghề gỗ La Xuyên",
+  "lat": 20.30821,
+  "lon": 106.04839,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/9959187018",
+  "name": "Làng nghề đúc đồng Lâm",
+  "lat": 20.32408,
+  "lon": 106.01868,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/9959189619",
+  "name": "Làng nghề sơn mài Cát Đằng",
+  "lat": 20.29749,
+  "lon": 106.0294,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/9959249817",
+  "name": "Làng mộc Phúc Lộc",
+  "lat": 20.23346,
+  "lon": 105.98136,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "relation/13552106",
+  "name": "Khu bảo tồn thiên nhiên đất ngập nước Vân Long",
+  "nameEn": "Van Long Wetland Nature Reserve",
+  "lat": 20.38582,
+  "lon": 105.85645,
+  "tags": {
+   "leisure": "nature_reserve",
+   "wikidata": "Q105723502"
+  }
+ },
+ {
+  "ref": "way/1019050240",
+  "name": "Bảo tàng Binh đoàn Quyết Thắng",
+  "lat": 20.14669,
+  "lon": 105.9271,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/1167351211",
+  "name": "Tam Coc Museum",
+  "lat": 20.21601,
+  "lon": 105.93262,
+  "tags": {
+   "tourism": "museum",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "way/1362964199",
+  "name": "Đàn Kính Thiên Tràng An",
+  "nameEn": "Trang An Mirror Altar",
+  "lat": 20.25961,
+  "lon": 105.88071,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/1362974362",
+  "name": "Cố đô Hoa Lư",
+  "nameEn": "Hoa Lu ancient capital",
+  "lat": 20.28285,
+  "lon": 105.90175,
+  "tags": {
+   "tourism": "attraction",
+   "historic": "city",
+   "wikidata": "Q2421186"
+  }
+ },
+ {
+  "ref": "way/1467300662",
+  "name": "Đảo Khê Cốc",
+  "lat": 20.25048,
+  "lon": 105.92334,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "way/449263543",
+  "name": "Điện Giáo Chủ",
+  "nameEn": "The Buddha Sakyamuni Hall - Buddha Dharma Lord Temple",
+  "lat": 20.27592,
+  "lon": 105.86579,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/449263544",
+  "name": "Gác Chuông",
+  "nameEn": "Bell Tower",
+  "lat": 20.27899,
+  "lon": 105.86742,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/449263545",
+  "name": "Cổng Tam Quan",
+  "nameEn": "The Three Gates",
+  "lat": 20.28201,
+  "lon": 105.86906,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/449263547",
+  "name": "Điện Tam Thế",
+  "nameEn": "The Three Periods Hall and Temple",
+  "lat": 20.27385,
+  "lon": 105.86469,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/449263549",
+  "name": "Chùa Bái Đính",
+  "nameEn": "Bai Dinh Temple",
+  "lat": 20.27366,
+  "lon": 105.86439,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/449266754",
+  "name": "Điện Quán Âm",
+  "nameEn": "The Kuan-Yin Hall",
+  "lat": 20.27782,
+  "lon": 105.86681,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/474584441",
+  "name": "Tháp Báo Thiên",
+  "nameEn": "Bao Thien Stupa",
+  "lat": 20.27612,
+  "lon": 105.86397,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/474685617",
+  "name": "Khu Du lịch sinh Thái Tràng An",
+  "nameEn": "Trang An Boat Tour Start - Route 1, 2 and 3",
+  "lat": 20.25273,
+  "lon": 105.91808,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/772041801",
+  "name": "Đền vua Lê Đại Hành",
+  "nameEn": "King Le Temple",
+  "lat": 20.28617,
+  "lon": 105.90572,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/772041809",
+  "name": "Đền vua Đinh Tiên Hoàng",
+  "nameEn": "King Dinh temple",
+  "lat": 20.28461,
+  "lon": 105.90514,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ }
+]

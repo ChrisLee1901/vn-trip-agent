@@ -1,0 +1,410 @@
+[
+  {
+    "id": "ninh-binh:trang-an",
+    "destId": "ninh-binh",
+    "nameVi": "Khu du lịch sinh thái Tràng An (đi thuyền)",
+    "nameEn": "Trang An boat tour",
+    "category": "nature",
+    "lat": 20.25273,
+    "lon": 105.91808,
+    "durationMin": 210,
+    "priceVnd": 300000,
+    "open": "07:00",
+    "close": "16:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © baovanhoa.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:tam-coc",
+    "destId": "ninh-binh",
+    "nameVi": "Tam Cốc (đi thuyền)",
+    "nameEn": "Tam Coc boat ride",
+    "category": "nature",
+    "lat": 20.21634,
+    "lon": 105.93746,
+    "durationMin": 120,
+    "priceVnd": 195000,
+    "open": "07:00",
+    "close": "16:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamairlines.com/dk/vi/plan-book/travel/travel-guide/tam-coc",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamairlines.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:chua-bich-dong",
+    "destId": "ninh-binh",
+    "nameVi": "Chùa Bích Động",
+    "nameEn": "Bich Dong Pagoda",
+    "category": "culture",
+    "lat": 20.21746,
+    "lon": 105.91571,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "07:30",
+    "close": "16:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:dong-thien-cung",
+    "destId": "ninh-binh",
+    "nameVi": "Động Thiên Cung (Hidden Valley)",
+    "nameEn": "Hidden Valley (Thien Cung Cave)",
+    "category": "nature",
+    "lat": 20.21595,
+    "lon": 105.91419,
+    "durationMin": 60,
+    "priceVnd": 30000,
+    "open": "08:00",
+    "close": "16:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "ninh-binh:hang-mua",
+    "destId": "ninh-binh",
+    "nameVi": "Hang Múa",
+    "nameEn": "Mua Cave viewpoint",
+    "category": "nature",
+    "lat": 20.22867,
+    "lon": 105.93516,
+    "durationMin": 90,
+    "priceVnd": 150000,
+    "open": "07:00",
+    "close": "17:30",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © baovanhoa.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:thung-nham",
+    "destId": "ninh-binh",
+    "nameVi": "Vườn chim Thung Nham",
+    "nameEn": "Thung Nham Bird Park",
+    "category": "nature",
+    "lat": 20.22113,
+    "lon": 105.88879,
+    "durationMin": 150,
+    "priceVnd": 250000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © baovanhoa.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:chua-bai-dinh",
+    "destId": "ninh-binh",
+    "nameVi": "Chùa Bái Đính",
+    "nameEn": "Bai Dinh Pagoda",
+    "category": "culture",
+    "lat": 20.27366,
+    "lon": 105.86439,
+    "durationMin": 150,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/bai-dinh-pagoda-a-complete-guide-to-vietnam-s-largest-temple-complex",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:co-do-hoa-lu",
+    "destId": "ninh-binh",
+    "nameVi": "Cố đô Hoa Lư (đền vua Đinh, vua Lê)",
+    "nameEn": "Hoa Lu Ancient Capital",
+    "category": "culture",
+    "lat": 20.28285,
+    "lon": 105.90175,
+    "durationMin": 75,
+    "priceVnd": 20000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/co-do-hoa-lu",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamairlines.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:dao-khe-coc",
+    "destId": "ninh-binh",
+    "nameVi": "Đảo Khê Cốc",
+    "nameEn": "Khe Coc Island",
+    "category": "sight",
+    "lat": 20.25048,
+    "lon": 105.92334,
+    "durationMin": 45,
+    "priceVnd": 100000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://dulichninhbinh.com.vn/en/item/1801",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © dulichninhbinh.com.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:nha-tho-phat-diem",
+    "destId": "ninh-binh",
+    "nameVi": "Nhà thờ đá Phát Diệm",
+    "nameEn": "Phat Diem Cathedral",
+    "category": "culture",
+    "lat": 20.09278,
+    "lon": 106.07972,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "wikidata",
+    "provenance": {
+      "url": "https://localvietnam.com/ninh-binh/phat-diem-cathedral/",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © localvietnam.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:nha-hang-thang-long",
+    "destId": "ninh-binh",
+    "nameVi": "Nhà hàng Thăng Long (dê núi, cơm cháy)",
+    "nameEn": "Thang Long Restaurant (goat, crispy rice)",
+    "category": "food",
+    "lat": 20.2896,
+    "lon": 105.88912,
+    "durationMin": 90,
+    "priceVnd": 400000,
+    "open": "07:00",
+    "close": "22:30",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:cho-rong",
+    "destId": "ninh-binh",
+    "nameVi": "Chợ Rồng Ninh Bình (bánh cuốn sáng)",
+    "nameEn": "Rong Market (breakfast banh cuon)",
+    "category": "food",
+    "lat": 20.25617,
+    "lon": 105.97762,
+    "durationMin": 45,
+    "priceVnd": 40000,
+    "open": "06:00",
+    "close": "11:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/ninh-binh-travel-costs-a-realistic-day-by-day-budget-for-2026",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "ninh-binh:van-long",
+    "destId": "ninh-binh",
+    "nameVi": "Khu bảo tồn đất ngập nước Vân Long",
+    "nameEn": "Van Long Nature Reserve",
+    "category": "nature",
+    "lat": 20.38582,
+    "lon": 105.85645,
+    "durationMin": 120,
+    "priceVnd": 100000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://dulichninhbinh.com.vn/en/item/1801",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © dulichninhbinh.com.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "ninh-binh:bao-tang-ninh-binh",
+    "destId": "ninh-binh",
+    "nameVi": "Bảo tàng tỉnh Ninh Bình",
+    "nameEn": "Ninh Binh Provincial Museum",
+    "category": "culture",
+    "lat": 20.25879,
+    "lon": 105.98071,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "08:00",
+    "close": "17:00",
+    "closedWeekdays": [
+      0,
+      6
+    ],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://wanderlog.com/place/details/10047849/b%E1%BA%A3o-t%C3%A0ng-ninh-b%C3%ACnh",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © wanderlog.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "ninh-binh:chookies-beer-garden",
+    "destId": "ninh-binh",
+    "nameVi": "Chookie's Beer Garden (Tam Cốc)",
+    "nameEn": "Chookie's Beer Garden",
+    "category": "night",
+    "lat": 20.21603,
+    "lon": 105.93208,
+    "durationMin": 90,
+    "priceVnd": 0,
+    "open": "17:00",
+    "close": "22:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "ha-noi",
+    "nameVi": "Hà Nội",
+    "nameEn": "Hanoi",
+    "province": "Hà Nội",
+    "lat": 21.0283,
+    "lon": 105.854,
+    "aliases": [
+      "Hanoi"
+    ]
+  },
+  {
+    "id": "ha-long",
+    "nameVi": "Hạ Long",
+    "nameEn": "Ha Long",
+    "province": "Quảng Ninh",
+    "lat": 20.9454,
+    "lon": 107.1073,
+    "aliases": [
+      "Halong",
+      "Ha Long Bay",
+      "Quảng Ninh"
+    ]
+  },
+  {
+    "id": "ninh-binh",
+    "nameVi": "Ninh Bình",
+    "nameEn": "Ninh Binh",
+    "province": "Ninh Bình",
+    "lat": 20.2572,
+    "lon": 105.9719,
+    "aliases": [
+      "Hà Nam",
+      "Nam Định",
+      "Tràng An"
+    ]
+  },
+  {
+    "id": "sa-pa",
+    "nameVi": "Sa Pa",
+    "nameEn": "Sa Pa",
+    "province": "Lào Cai",
+    "lat": 22.3154,
+    "lon": 103.84,
+    "aliases": [
+      "Sapa",
+      "Lào Cai",
+      "Yên Bái"
+    ]
+  },
+  {
+    "id": "hue",
+    "nameVi": "Huế",
+    "nameEn": "Hue",
+    "province": "Huế",
+    "lat": 16.4637,
+    "lon": 107.5909,
+    "aliases": [
+      "Thừa Thiên Huế"
+    ]
+  },
+  {
+    "id": "da-nang",
+    "nameVi": "Đà Nẵng",
+    "nameEn": "Da Nang",
+    "province": "Đà Nẵng",
+    "lat": 16.0685,
+    "lon": 108.224,
+    "aliases": [
+      "Danang"
+    ]
+  },
+  {
+    "id": "hoi-an",
+    "nameVi": "Hội An",
+    "nameEn": "Hoi An",
+    "province": "Đà Nẵng",
+    "lat": 15.888,
+    "lon": 108.3368,
+    "aliases": [
+      "Quảng Nam"
+    ]
+  },
+  {
+    "id": "da-lat",
+    "nameVi": "Đà Lạt",
+    "nameEn": "Da Lat",
+    "province": "Lâm Đồng",
+    "lat": 11.9416,
+    "lon": 108.4383,
+    "aliases": [
+      "Dalat",
+      "Lâm Đồng",
+      "Đắk Nông",
+      "Bình Thuận"
+    ]
+  },
+  {
+    "id": "nha-trang",
+    "nameVi": "Nha Trang",
+    "nameEn": "Nha Trang",
+    "province": "Khánh Hòa",
+    "lat": 12.2388,
+    "lon": 109.1967,
+    "aliases": [
+      "Khánh Hòa",
+      "Ninh Thuận"
+    ]
+  },
+  {
+    "id": "ho-chi-minh",
+    "nameVi": "TP. Hồ Chí Minh",
+    "nameEn": "Ho Chi Minh City",
+    "province": "Hồ Chí Minh",
+    "lat": 10.7737,
+    "lon": 106.7166,
+    "aliases": [
+      "Thành phố Hồ Chí Minh",
+      "TP.HCM",
+      "TPHCM",
+      "HCM",
+      "Hồ Chí Minh",
+      "Sài Gòn",
+      "Saigon",
+      "Bà Rịa - Vũng Tàu",
+      "Vũng Tàu",
+      "Bình Dương"
+    ]
+  }
+]

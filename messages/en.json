@@ -1,1 +1,13 @@
-{ "home": { "title": "Én: your Vietnam trip planner" } }
+{
+  "home": {
+    "title": "Én: your Vietnam trip planner"
+  },
+  "errors": {
+    "llm_dropped": "The connection to the model dropped mid-way. Try a sample trip or retry later.",
+    "llm_offline": "The model is offline. Try a sample trip.",
+    "live_locked": "Live chat is locked. Enter the access code to unlock.",
+    "live_wrong_passcode": "Wrong access code.",
+    "rate_limited": "You are sending too fast, try again in a few minutes.",
+    "bad_request": "Invalid request."
+  }
+}

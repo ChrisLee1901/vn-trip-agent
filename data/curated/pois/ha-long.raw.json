@@ -1,0 +1,272 @@
+[
+ {
+  "ref": "node/10635540903",
+  "name": "G. X. Ti Tốp",
+  "lat": 20.85902,
+  "lon": 107.08091,
+  "tags": {
+   "tourism": "artwork",
+   "historic": "memorial",
+   "wikidata": "Q107028423"
+  }
+ },
+ {
+  "ref": "node/10821152105",
+  "name": "Hòn Đỉnh Hương",
+  "nameEn": "Dinh Huong Islet",
+  "lat": 20.90049,
+  "lon": 107.01596,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13516003942",
+  "name": "Núi Sư Tử",
+  "nameEn": "Su Tu Mountain",
+  "lat": 20.98257,
+  "lon": 107.24428,
+  "tags": {
+   "tourism": "viewpoint",
+   "natural": "peak"
+  }
+ },
+ {
+  "ref": "node/2707025319",
+  "name": "Vịnh Hạ Long",
+  "nameEn": "Hạ Long Bay",
+  "lat": 20.90844,
+  "lon": 107.06828,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "bay",
+   "wikidata": "Q190128"
+  }
+ },
+ {
+  "ref": "node/3560283504",
+  "name": "Hang Luồn Cave Entrance",
+  "lat": 20.85309,
+  "lon": 107.09487,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/5147203123",
+  "name": "Hang Tiên Ông",
+  "nameEn": "Tien Ong Cave",
+  "lat": 20.81589,
+  "lon": 107.12264,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "cave_entrance"
+  }
+ },
+ {
+  "ref": "node/5316382623",
+  "name": "hòn gà chọi",
+  "lat": 20.89749,
+  "lon": 107.0318,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/5395107122",
+  "name": "Bảo tàng Quảng Ninh",
+  "nameEn": "Quảng Ninh Museum",
+  "lat": 20.94868,
+  "lon": 107.09756,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/6313934207",
+  "name": "Cầu Koi",
+  "lat": 20.95588,
+  "lon": 107.07275,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/6314162950",
+  "name": "Đài tưởng niệm Liệt sĩ Hạ Long",
+  "nameEn": "Ha Long Martyrs Memorial",
+  "lat": 20.95301,
+  "lon": 107.09156,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/6314163138",
+  "name": "Tượng đài đồng chí Vũ Văn Hiếu",
+  "lat": 20.95226,
+  "lon": 107.09059,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "relation/15979700",
+  "name": "Vườn quốc gia Cát Bà",
+  "nameEn": "Cat Ba National Park",
+  "lat": 20.80668,
+  "lon": 107.03306,
+  "tags": {
+   "leisure": "nature_reserve",
+   "wikidata": "Q1537215"
+  }
+ },
+ {
+  "ref": "relation/18623673",
+  "name": "Sunworld",
+  "lat": 20.95214,
+  "lon": 107.04831,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "relation/19057207",
+  "name": "ICON 40",
+  "lat": 20.95916,
+  "lon": 107.00161,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "relation/9443832",
+  "name": "北部湾 Vịnh Bắc Bộ",
+  "nameEn": "Gulf of Tonkin",
+  "lat": 19.50011,
+  "lon": 107.8132,
+  "tags": {
+   "natural": "bay",
+   "wikidata": "Q212428"
+  }
+ },
+ {
+  "ref": "way/1252774078",
+  "name": "Phi Long Thần Tốc",
+  "nameEn": "Dragon's Run",
+  "lat": 20.95406,
+  "lon": 107.0479,
+  "tags": {
+   "tourism": "attraction",
+   "wikidata": "Q28563538"
+  }
+ },
+ {
+  "ref": "way/1578197571",
+  "name": "Hilton Quang Hanh Onsen Resort",
+  "lat": 20.98258,
+  "lon": 107.20606,
+  "tags": {
+   "leisure": "resort",
+   "wikidata": "Q140276289"
+  }
+ },
+ {
+  "ref": "way/342805164",
+  "name": "Đảo Ti Tốp",
+  "nameEn": "Ti Top Island",
+  "lat": 20.8592,
+  "lon": 107.08027,
+  "tags": {
+   "natural": "coastline",
+   "wikidata": "Q16481033"
+  }
+ },
+ {
+  "ref": "way/480056722",
+  "name": "Hòn Gà chọi",
+  "nameEn": "Fighting Cock Islet",
+  "lat": 20.89049,
+  "lon": 107.02623,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "coastline"
+  }
+ },
+ {
+  "ref": "way/534551455",
+  "name": "Commercial_VincomPlazaHaLong Stories 4",
+  "lat": 20.95017,
+  "lon": 107.08383,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/673096964",
+  "name": "Chợ Hà Lầm",
+  "lat": 20.96671,
+  "lon": 107.10833,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/673558390",
+  "name": "Chợ Hạ Long II",
+  "lat": 20.95826,
+  "lon": 107.08499,
+  "tags": {
+   "shop": "mall"
+  }
+ },
+ {
+  "ref": "way/674066843",
+  "name": "Cung Quy hoạch, Hội chợ và Triển lãm tỉnh Quảng Ninh",
+  "nameEn": "Quang Ninh Exhibition Center",
+  "lat": 20.94613,
+  "lon": 107.10133,
+  "tags": {
+   "historic": "yes"
+  }
+ },
+ {
+  "ref": "way/674228542",
+  "name": "Tháp Đồng Hồ",
+  "lat": 20.95161,
+  "lon": 107.0852,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "clock"
+  }
+ },
+ {
+  "ref": "way/677038212",
+  "name": "Nhạc nước",
+  "lat": 20.95003,
+  "lon": 107.0432,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "fountain"
+  }
+ },
+ {
+  "ref": "way/743192131",
+  "name": "Dolphinarium (closed?)",
+  "lat": 20.92731,
+  "lon": 106.98671,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/743192138",
+  "name": "Tuan Chau Park",
+  "lat": 20.92702,
+  "lon": 106.98798,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ }
+]

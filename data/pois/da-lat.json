@@ -1,0 +1,434 @@
+[
+  {
+    "id": "da-lat:ho-xuan-huong",
+    "destId": "da-lat",
+    "nameVi": "Hồ Xuân Hương",
+    "nameEn": "Xuan Huong Lake",
+    "category": "nature",
+    "lat": 11.94501,
+    "lon": 108.44536,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "22:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Lat",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:dinh-bao-dai",
+    "destId": "da-lat",
+    "nameVi": "Dinh III Bảo Đại",
+    "nameEn": "Bao Dai Summer Palace (Palace III)",
+    "category": "culture",
+    "lat": 11.93005,
+    "lon": 108.42967,
+    "durationMin": 60,
+    "priceVnd": 60000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://tienphong.vn/gioi-tre-ru-nhau-di-da-lat-lam-vua-chua-post1858935.tpo",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © tienphong.vn"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:thien-vien-truc-lam",
+    "destId": "da-lat",
+    "nameVi": "Thiền viện Trúc Lâm",
+    "nameEn": "Truc Lam Zen Monastery",
+    "category": "culture",
+    "lat": 11.90416,
+    "lon": 108.43479,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/truc-lam-zen-monastery-in-da-lat-history-what-to-see-and-how",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:thac-datanla",
+    "destId": "da-lat",
+    "nameVi": "Thác Datanla",
+    "nameEn": "Datanla Waterfall",
+    "category": "nature",
+    "lat": 11.90118,
+    "lon": 108.44884,
+    "durationMin": 90,
+    "priceVnd": 50000,
+    "open": "07:30",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-lat-things-to-do-waterfalls-farms-and-the-crazy-house",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "da-lat:langbiang",
+    "destId": "da-lat",
+    "nameVi": "Núi Langbiang",
+    "nameEn": "Langbiang Mountain",
+    "category": "nature",
+    "lat": 12.04726,
+    "lon": 108.44058,
+    "durationMin": 150,
+    "priceVnd": 50000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/lang-biang-mountain-near-da-lat-the-legend-hike-or-jeep-fees",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:crazy-house",
+    "destId": "da-lat",
+    "nameVi": "Biệt thự Hằng Nga (Crazy House)",
+    "nameEn": "Crazy House (Hang Nga Villa)",
+    "category": "sight",
+    "lat": 11.93456,
+    "lon": 108.43068,
+    "durationMin": 60,
+    "priceVnd": 60000,
+    "open": "08:30",
+    "close": "19:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-lat-things-to-do-waterfalls-farms-and-the-crazy-house",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:cho-da-lat",
+    "destId": "da-lat",
+    "nameVi": "Chợ Đà Lạt",
+    "nameEn": "Da Lat Central Market",
+    "category": "shopping",
+    "lat": 11.94344,
+    "lon": 108.43718,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "18:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Lat",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:cho-dem-da-lat",
+    "destId": "da-lat",
+    "nameVi": "Chợ đêm Đà Lạt",
+    "nameEn": "Da Lat Night Market",
+    "category": "night",
+    "lat": 11.9415,
+    "lon": 108.43727,
+    "durationMin": 90,
+    "priceVnd": 0,
+    "open": "17:30",
+    "close": "22:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cho-dem-da-lat",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamairlines.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:vuon-hoa-thanh-pho",
+    "destId": "da-lat",
+    "nameVi": "Vườn hoa thành phố Đà Lạt",
+    "nameEn": "Da Lat Flower Garden",
+    "category": "nature",
+    "lat": 11.95182,
+    "lon": 108.44944,
+    "durationMin": 60,
+    "priceVnd": 70000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Lat",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "da-lat:chua-linh-phuoc",
+    "destId": "da-lat",
+    "nameVi": "Chùa Linh Phước (Chùa Ve Chai)",
+    "nameEn": "Linh Phuoc Pagoda",
+    "category": "culture",
+    "lat": 11.94428,
+    "lon": 108.4994,
+    "durationMin": 60,
+    "priceVnd": 0,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:thung-lung-tinh-yeu",
+    "destId": "da-lat",
+    "nameVi": "Thung lũng Tình Yêu",
+    "nameEn": "Valley of Love",
+    "category": "nature",
+    "lat": 11.97819,
+    "lon": 108.44992,
+    "durationMin": 90,
+    "priceVnd": 250000,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Lat",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
+  },
+  {
+    "id": "da-lat:ho-tuyen-lam",
+    "destId": "da-lat",
+    "nameVi": "Hồ Tuyền Lâm",
+    "nameEn": "Tuyen Lam Lake",
+    "category": "nature",
+    "lat": 11.89078,
+    "lon": 108.42451,
+    "durationMin": 90,
+    "priceVnd": 0,
+    "open": "07:00",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:bao-tang-lam-dong",
+    "destId": "da-lat",
+    "nameVi": "Bảo tàng Lâm Đồng",
+    "nameEn": "Lam Dong Museum",
+    "category": "culture",
+    "lat": 11.94058,
+    "lon": 108.4599,
+    "durationMin": 60,
+    "priceVnd": 10000,
+    "open": "07:30",
+    "close": "17:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-lam-dong-da-lat/",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vinwonders.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:banh-can-nha-chung",
+    "destId": "da-lat",
+    "nameVi": "Bánh căn Nhà Chung",
+    "nameEn": "Banh Can Nha Chung",
+    "category": "food",
+    "lat": 11.93645,
+    "lon": 108.43846,
+    "durationMin": 30,
+    "priceVnd": 90000,
+    "open": "06:00",
+    "close": "10:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:nem-nuong-ba-hung",
+    "destId": "da-lat",
+    "nameVi": "Nem nướng Bà Hùng",
+    "nameEn": "Nem Nuong Ba Hung",
+    "category": "food",
+    "lat": 11.93703,
+    "lon": 108.43991,
+    "durationMin": 45,
+    "priceVnd": 80000,
+    "open": "10:00",
+    "close": "20:00",
+    "closedWeekdays": [],
+    "closedTet": true,
+    "indoor": true,
+    "source": "osm",
+    "provenance": {
+      "url": "https://www.vietnamtourism.com/en/da-lat-vietnam-s-cool-weather-highland-escape-honest-2026-guide",
+      "checkedAt": "2026-12",
+      "license": "facts cited; © vietnamtourism.com"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  },
+  {
+    "id": "da-lat:quang-truong-lam-vien",
+    "destId": "da-lat",
+    "nameVi": "Quảng trường Lâm Viên",
+    "nameEn": "Lam Vien Square",
+    "category": "sight",
+    "lat": 11.93884,
+    "lon": 108.44501,
+    "durationMin": 30,
+    "priceVnd": 0,
+    "open": "06:00",
+    "close": "22:00",
+    "closedWeekdays": [],
+    "closedTet": false,
+    "indoor": false,
+    "source": "osm",
+    "provenance": {
+      "url": "https://en.wikivoyage.org/wiki/Da_Lat",
+      "checkedAt": "2026-12",
+      "license": "CC BY-SA 4.0"
+    },
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
+  }
+]

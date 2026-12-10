@@ -2,10 +2,18 @@ import { defineConfig } from "@playwright/test";
 
 export default defineConfig({
   testDir: "e2e",
+  globalSetup: "./e2e/global-setup.ts",
   webServer: {
     command: "pnpm start",
     url: "http://localhost:3000",
-    reuseExistingServer: !process.env.CI,
+    // Server cũ không có env của fake LLM.
+    reuseExistingServer: false,
+    env: {
+      LLM_BASE_URL: "http://127.0.0.1:8089",
+      LLM_API_KEY: "test",
+      ALLOW_LOCAL_LLM: "1",
+      LIVE_PASSCODE: "test-passcode-e2e",
+    },
   },
   use: { baseURL: "http://localhost:3000" },
 });

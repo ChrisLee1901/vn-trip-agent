@@ -1,0 +1,307 @@
+# POI Ninh Bình, tuyển tay từ ninh-binh.raw.json + Nominatim (OSM) + Wikidata. Kiểm tra 2026-12. Quy ước: xem ha-noi.yaml.
+# Giá 2026 của báo Văn Hóa (31/3/2026) được ưu tiên hơn trang du lịch khi mâu thuẫn.
+wikivoyage: Ninh Binh
+radiusKm: 25
+pois:
+  - slug: trang-an
+    osm: way/474685617
+    nameVi: Khu du lịch sinh thái Tràng An (đi thuyền)
+    nameEn: Trang An boat tour
+    category: nature
+    durationMin: 210
+    priceVnd: 300000
+    open: "07:00"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Giá 300.000đ/khách từ 1/1/2026 (nguồn dưới; trang du lịch cũ ghi 250.000đ). Giờ: thuyền xuất bến 07:00–16:30 (Wikivoyage).
+    provenance:
+      {
+        url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+        checkedAt: "2026-12",
+        license: "facts cited; © baovanhoa.vn",
+      }
+  - slug: tam-coc
+    osm: node/4567308091
+    nameVi: Tam Cốc (đi thuyền)
+    nameEn: Tam Coc boat ride
+    category: nature
+    durationMin: 120
+    priceVnd: 195000
+    open: "07:00"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Vé vào 120.000đ + thuyền 150.000đ/thuyền (tối đa 2 khách nước ngoài) → 195.000đ/người (suy ra; Vietnam Airlines travel guide 2025, khớp Wikivoyage). Bến thuyền 07:00–17:00 (mia.vn); chuyến cuối 16:30 mùa đông (Wikivoyage), dùng 16:30.
+    provenance:
+      {
+        url: "https://www.vietnamairlines.com/dk/vi/plan-book/travel/travel-guide/tam-coc",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamairlines.com",
+      }
+  - slug: chua-bich-dong
+    osm: node/1540779110
+    nameVi: Chùa Bích Động
+    nameEn: Bich Dong Pagoda
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "07:30"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Miễn phí (Wikivoyage); giờ theo tag OSM (Mo-Su 07:30-16:30).
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: dong-thien-cung
+    osm: node/3189749226
+    nameVi: Động Thiên Cung (Hidden Valley)
+    nameEn: Hidden Valley (Thien Cung Cave)
+    category: nature
+    durationMin: 60
+    priceVnd: 30000
+    open: "08:00"
+    close: "16:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    estimatedHours: true
+    estimatedPrice: true
+    # estimated: vé hang 30.000đ, thuyền 50.000đ tính riêng (Wikivoyage 2024-12); giờ 08:00–16:30 như điểm thuyền/hang cùng vùng (Tam Cốc chuyến cuối 16:30).
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: hang-mua
+    osm: node/9942272682
+    nameVi: Hang Múa
+    nameEn: Mua Cave viewpoint
+    category: nature
+    durationMin: 90
+    priceVnd: 150000
+    open: "07:00"
+    close: "17:30"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # 150.000đ từ 1/4/2026 (Báo Văn Hóa; Vietnam Airlines travel guide ghi 100.000đ, mức cũ). VNA ghi mở 06:00–19:00 hằng ngày; dùng 07:00–17:30 (bảo thủ).
+    provenance:
+      {
+        url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+        checkedAt: "2026-12",
+        license: "facts cited; © baovanhoa.vn",
+      }
+  - slug: thung-nham
+    osm: way/1362964177
+    nameVi: Vườn chim Thung Nham
+    nameEn: Thung Nham Bird Park
+    category: nature
+    durationMin: 150
+    priceVnd: 250000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # verified: giá 250.000đ từ 1/4/2026 (Báo Văn Hóa 31/03/2026, đã đọc toàn trang; mức cũ 150.000đ khớp bảng giá Sở Du lịch 2025).
+    estimatedHours: true
+    # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng (Vietnam Airlines); bài báo không ghi giờ.
+    provenance:
+      {
+        url: "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215804.html",
+        checkedAt: "2026-12",
+        license: "facts cited; © baovanhoa.vn",
+      }
+  - slug: chua-bai-dinh
+    osm: way/449263549
+    nameVi: Chùa Bái Đính
+    nameEn: Bai Dinh Pagoda
+    category: culture
+    durationMin: 150
+    priceVnd: 0
+    open: "06:00"
+    close: "18:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # Vào cổng miễn phí, xe điện 30.000đ/chiều tính riêng; mở 06:00–18:00 (10/2026). Wikivoyage ghi 07:00–20:00.
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/bai-dinh-pagoda-a-complete-guide-to-vietnam-s-largest-temple-complex",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: co-do-hoa-lu
+    osm: way/1362974362
+    wikidata: Q2421186
+    nameVi: Cố đô Hoa Lư (đền vua Đinh, vua Lê)
+    nameEn: Hoa Lu Ancient Capital
+    category: culture
+    durationMin: 75
+    priceVnd: 20000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # 20.000đ, 07:00–17:00 hằng ngày (Vietnam Airlines travel guide; MoMo và Wikivoyage cùng giá). Trang vietnamtourism.com ghi 100.000đ, không nguồn nào khác ủng hộ (bỏ).
+    provenance:
+      {
+        url: "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/co-do-hoa-lu",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamairlines.com",
+      }
+  - slug: dao-khe-coc
+    osm: way/1467300662
+    nameVi: Đảo Khê Cốc
+    nameEn: Khe Coc Island
+    category: sight
+    durationMin: 45
+    priceVnd: 100000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # verified: 100.000đ/người lớn theo bảng giá 2025 của Sở Du lịch Ninh Bình (cập nhật 04/03/2025; Wikivoyage ghi 20.000đ, bỏ).
+    estimatedHours: true
+    # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư cùng vùng (Vietnam Airlines, MoMo); bảng giá không ghi giờ.
+    provenance:
+      {
+        url: "https://dulichninhbinh.com.vn/en/item/1801",
+        checkedAt: "2026-12",
+        license: "facts cited; © dulichninhbinh.com.vn",
+      }
+  - slug: nha-tho-phat-diem
+    wikidata: Q782099
+    nameVi: Nhà thờ đá Phát Diệm
+    nameEn: Phat Diem Cathedral
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: true
+    # Miễn phí, có hòm công đức (localvietnam.com; đánh giá foody.vn cùng ý). 07:00–17:00 (justfly.vn; foody ghi 07:00–21:30, lấy giao). Không vào trong giờ lễ. Cách Ninh Bình ~30 km.
+    provenance:
+      {
+        url: "https://localvietnam.com/ninh-binh/phat-diem-cathedral/",
+        checkedAt: "2026-12",
+        license: "facts cited; © localvietnam.com",
+      }
+  - slug: nha-hang-thang-long
+    osm: node/3889399634
+    nameVi: Nhà hàng Thăng Long (dê núi, cơm cháy)
+    nameEn: Thang Long Restaurant (goat, crispy rice)
+    category: food
+    durationMin: 90
+    priceVnd: 400000
+    open: "07:00"
+    close: "22:30"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    # Giá 150.000–400.000đ/người (cận trên), giờ 07:00–22:30 theo Wikivoyage (sửa 2026-09).
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }
+  - slug: cho-rong
+    osm: way/237358188
+    nameVi: Chợ Rồng Ninh Bình (bánh cuốn sáng)
+    nameEn: Rong Market (breakfast banh cuon)
+    category: food
+    durationMin: 45
+    priceVnd: 40000
+    open: "06:00"
+    close: "11:00"
+    closedWeekdays: []
+    closedTet: true
+    indoor: true
+    estimatedHours: true
+    estimatedPrice: true
+    # estimated: bánh cuốn 25.000–40.000đ ở chợ Ninh Bình (nguồn dưới, cận trên); 06:00–11:00 = buổi chợ sáng, như quán sáng cùng loại (Bánh căn Nhà Chung 06:00–10:00).
+    provenance:
+      {
+        url: "https://www.vietnamtourism.com/en/ninh-binh-travel-costs-a-realistic-day-by-day-budget-for-2026",
+        checkedAt: "2026-12",
+        license: "facts cited; © vietnamtourism.com",
+      }
+  - slug: van-long
+    osm: relation/13552106
+    wikidata: Q105723502
+    nameVi: Khu bảo tồn đất ngập nước Vân Long
+    nameEn: Van Long Nature Reserve
+    category: nature
+    durationMin: 120
+    priceVnd: 100000
+    open: "07:00"
+    close: "17:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    # verified: vé vào 100.000đ/người theo bảng giá 2025 của Sở Du lịch Ninh Bình (cập nhật 04/03/2025; bảng không nói có gồm thuyền; cẩm nang Vietnam Airlines ghi 30.000đ, bỏ).
+    estimatedHours: true
+    # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng; bảng giá không ghi giờ.
+    provenance:
+      {
+        url: "https://dulichninhbinh.com.vn/en/item/1801",
+        checkedAt: "2026-12",
+        license: "facts cited; © dulichninhbinh.com.vn",
+      }
+  # den-vua-dinh-tien-hoang đã bỏ (audit I-7): nằm trong khu co-do-hoa-lu, cách 380 m, chung vé và nguồn → trùng.
+  - slug: bao-tang-ninh-binh
+    osm: way/1275484622
+    nameVi: Bảo tàng tỉnh Ninh Bình
+    nameEn: Ninh Binh Provincial Museum
+    category: culture
+    durationMin: 60
+    priceVnd: 0
+    open: "08:00"
+    close: "17:00"
+    closedWeekdays: [0, 6]
+    closedTet: true
+    indoor: true
+    estimatedHours: true
+    estimatedPrice: true
+    # estimated: giờ T2–T6 08:00–11:30, 13:30–17:00, nghỉ T7–CN theo trang wanderlog (dữ liệu bản đồ, không phải thông báo của bảo tàng); miễn phí theo đánh giá khách 2023 trên cùng trang. Chưa tìm thấy trang chính thức ghi giờ/giá.
+    provenance:
+      {
+        url: "https://wanderlog.com/place/details/10047849/b%E1%BA%A3o-t%C3%A0ng-ninh-b%C3%ACnh",
+        checkedAt: "2026-12",
+        license: "facts cited; © wanderlog.com",
+      }
+  - slug: chookies-beer-garden
+    osm: node/4829977126
+    nameVi: Chookie's Beer Garden (Tam Cốc)
+    nameEn: Chookie's Beer Garden
+    category: night
+    durationMin: 90
+    priceVnd: 0
+    open: "17:00"
+    close: "22:00"
+    closedWeekdays: []
+    closedTet: false
+    indoor: false
+    estimatedHours: true
+    estimatedPrice: true
+    # estimated: Wikivoyage (sửa 2026-01) ghi mở từ 09:00; khung tối do người tuyển chọn (category norm: quán/không gian buổi tối 17:00–22:00/23:00); priceVnd=0 vì không thu vé vào, đồ uống tính riêng.
+    provenance:
+      {
+        url: "https://en.wikivoyage.org/wiki/Ninh_Binh",
+        checkedAt: "2026-12",
+        license: "CC BY-SA 4.0",
+      }

@@ -1,0 +1,677 @@
+[
+ {
+  "ref": "node/10720005324",
+  "name": "Selfy Point",
+  "lat": 12.03203,
+  "lon": 108.41332,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/11048391402",
+  "name": "Đồi Cù",
+  "lat": 11.94677,
+  "lon": 108.44462,
+  "tags": {
+   "natural": "peak",
+   "wikidata": "Q10841893"
+  }
+ },
+ {
+  "ref": "node/11365555079",
+  "name": "Mongo Land Dalat",
+  "lat": 11.91564,
+  "lon": 108.33923,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11505397854",
+  "name": "Yersin",
+  "lat": 11.9393,
+  "lon": 108.44688,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/1152345096",
+  "name": "Dinh Bao Dai 1",
+  "nameEn": "Bao Dai Palace 1",
+  "lat": 11.94445,
+  "lon": 108.46987,
+  "tags": {
+   "historic": "castle",
+   "opening_hours": "Mo-Su 08:00-18:00"
+  }
+ },
+ {
+  "ref": "node/1152350875",
+  "name": "Bảo Tàng Lâm Đồng",
+  "nameEn": "Lam Dong Museum",
+  "lat": 11.94058,
+  "lon": 108.4599,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 07:15-11:30, 13:30-17:00"
+  }
+ },
+ {
+  "ref": "node/1152350935",
+  "name": "Thiên Vương Cổ Sát (Chùa Tàu)",
+  "nameEn": "Thien Vuong Co Sat",
+  "lat": 11.92594,
+  "lon": 108.45959,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q10825152"
+  }
+ },
+ {
+  "ref": "node/11598941137",
+  "name": "Hồ Tuyền Lâm",
+  "nameEn": "Tuyen Lam Lake",
+  "lat": 11.89955,
+  "lon": 108.4373,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/1160978742",
+  "name": "Thung Lũng Tình Yêu",
+  "nameEn": "Valley of Love",
+  "lat": 11.97819,
+  "lon": 108.44992,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/1164597191",
+  "name": "Thác Datanla",
+  "nameEn": "Datanla Fall",
+  "lat": 11.90124,
+  "lon": 108.44898,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/12646957834",
+  "name": "Infinity lake",
+  "lat": 11.88362,
+  "lon": 108.40997,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13057481001",
+  "name": "Modern castle's ruin",
+  "lat": 11.88655,
+  "lon": 108.41311,
+  "tags": {
+   "historic": "castle"
+  }
+ },
+ {
+  "ref": "node/13057481101",
+  "name": "Reo Có Gì",
+  "lat": 11.88835,
+  "lon": 108.41299,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "Mo-Su 05:30-17:00"
+  }
+ },
+ {
+  "ref": "node/13059586149",
+  "name": "KDL Sinh Thái Cao Nguyên Hoa Đà Lạt",
+  "nameEn": "Dalat Flower Plateau Eco-Tourism Area",
+  "lat": 11.92656,
+  "lon": 108.37153,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "node/13072770501",
+  "name": "Làng Cổ Tích",
+  "lat": 11.94853,
+  "lon": 108.40298,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "Mo-Su 07:30-17:00"
+  }
+ },
+ {
+  "ref": "node/13114679227",
+  "name": "Làng Đồng trụ LangBiang",
+  "nameEn": "Lang Biang Land",
+  "lat": 12.01955,
+  "lon": 108.43471,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "node/13595197401",
+  "name": "Ave Maria",
+  "lat": 11.93492,
+  "lon": 108.41875,
+  "tags": {
+   "historic": "wayside_shrine"
+  }
+ },
+ {
+  "ref": "node/13624635101",
+  "name": "Viewpoint on the rocks",
+  "lat": 11.99086,
+  "lon": 108.36762,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/13805820449",
+  "name": "Thác Ankroet",
+  "lat": 11.99086,
+  "lon": 108.36723,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/13844412324",
+  "name": "Waterfall",
+  "lat": 11.92419,
+  "lon": 108.37101,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/13953793101",
+  "name": "Memories +84 Gallery",
+  "lat": 11.95506,
+  "lon": 108.44244,
+  "tags": {
+   "tourism": "gallery",
+   "opening_hours": "Mo-Su 07:30-22:00"
+  }
+ },
+ {
+  "ref": "node/14305625207",
+  "name": "NovaWorld Đà Lạt",
+  "nameEn": "NovaWorld Da Lat",
+  "lat": 11.87932,
+  "lon": 108.5618,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14409148035",
+  "name": "Sunset Viewpoint",
+  "lat": 11.92793,
+  "lon": 108.44161,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/14411212200",
+  "name": "Flower Fields",
+  "lat": 11.94936,
+  "lon": 108.50473,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14411213134",
+  "name": "Tower Viewpoint",
+  "lat": 11.94886,
+  "lon": 108.50492,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/14426740012",
+  "name": "Old Jeep",
+  "lat": 12.03212,
+  "lon": 108.41296,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/14427775296",
+  "name": "Đường Hầm Hỏa Xa Đà Lạt",
+  "lat": 11.90046,
+  "lon": 108.53162,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/3377406129",
+  "name": "Trại Mát",
+  "nameEn": "Trại Mát Railway Station",
+  "lat": 11.94608,
+  "lon": 108.50203,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/3377407366",
+  "name": "Le Bosquet Rail Station",
+  "lat": 11.92996,
+  "lon": 108.53239,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "node/4096525696",
+  "name": "Thác Prenn",
+  "nameEn": "Prenn Falls",
+  "lat": 11.87652,
+  "lon": 108.4701,
+  "tags": {
+   "tourism": "attraction",
+   "wikidata": "Q10825669"
+  }
+ },
+ {
+  "ref": "node/4135863789",
+  "name": "XQ Da Lat Historical Village",
+  "lat": 11.97726,
+  "lon": 108.44743,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 08:00-17:30"
+  }
+ },
+ {
+  "ref": "node/4144220200",
+  "name": "View point",
+  "lat": 11.92798,
+  "lon": 108.3718,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/4299365893",
+  "name": "Coffee weasels plantation",
+  "lat": 11.93484,
+  "lon": 108.46727,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "Mo-Su 07:30-22:00"
+  }
+ },
+ {
+  "ref": "node/4368051989",
+  "name": "Đường hầm điêu khắc",
+  "nameEn": "Clay Tunnels - Dalat Star",
+  "lat": 11.88287,
+  "lon": 108.41122,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4380328291",
+  "name": "hầm số 5, gần ga Đa Thọ",
+  "nameEn": "Railway Tunnel no.5",
+  "lat": 11.9129,
+  "lon": 108.52986,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/4380328692",
+  "name": "hầm số 4, hầm Suối Dục gần ga Cầu Đất",
+  "nameEn": "Railway Tunnel no. 4",
+  "lat": 11.90076,
+  "lon": 108.53064,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/4589456390",
+  "name": "100 Roofs Café",
+  "nameEn": "Maze Bar",
+  "lat": 11.94461,
+  "lon": 108.43756,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "bar",
+   "opening_hours": "Mo-Su 20:00-24:00"
+  }
+ },
+ {
+  "ref": "node/4912364521",
+  "name": "Kho minority village",
+  "lat": 11.92216,
+  "lon": 108.34509,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4956621222",
+  "name": "Ngộ quán",
+  "lat": 11.94083,
+  "lon": 108.4308,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/4961718922",
+  "name": "Nhà Pháp gần tu viện bỏ hoang",
+  "lat": 11.94106,
+  "lon": 108.46356,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/5274759821",
+  "name": "Dinh III Bảo Đại",
+  "lat": 11.93005,
+  "lon": 108.42967,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "Mo-Su 07:00-11:00, 13:00-17:00"
+  }
+ },
+ {
+  "ref": "node/5276928222",
+  "name": "cay thong co don",
+  "lat": 12.02142,
+  "lon": 108.38307,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5661470624",
+  "name": "Ga Đà Lạt",
+  "nameEn": "Old Train & Carriages",
+  "lat": 11.94156,
+  "lon": 108.45424,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5666385422",
+  "name": "Vườn Hoa Tam Giác Mạch, Hoa Cải",
+  "lat": 11.89976,
+  "lon": 108.34761,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5666385423",
+  "name": "Vườn Hoa Cẩm Tú Cầu",
+  "lat": 11.94615,
+  "lon": 108.51307,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/5666387521",
+  "name": "cây thông Cô Đơn",
+  "lat": 12.02029,
+  "lon": 108.38412,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/6259080085",
+  "name": "Miniature Landmarks",
+  "lat": 11.99324,
+  "lon": 108.4474,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6322222686",
+  "name": "Garnet Cellar Farden",
+  "lat": 11.91081,
+  "lon": 108.42629,
+  "tags": {
+   "tourism": "attraction",
+   "opening_hours": "Mo-Su 08:00-22:00"
+  }
+ },
+ {
+  "ref": "node/6398597585",
+  "name": "Đỉnh núi",
+  "nameEn": "Mountain Peak",
+  "lat": 11.86259,
+  "lon": 108.44038,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7004037185",
+  "name": "nhà thờ Camly",
+  "lat": 11.94416,
+  "lon": 108.42246,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/7156369085",
+  "name": "Viewpoint (20k vnd entry)",
+  "lat": 11.94323,
+  "lon": 108.48802,
+  "tags": {
+   "tourism": "viewpoint"
+  }
+ },
+ {
+  "ref": "node/9633116697",
+  "name": "Ar Ti So",
+  "lat": 11.93853,
+  "lon": 108.44414,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/9644488565",
+  "name": "3D World",
+  "lat": 11.94298,
+  "lon": 108.43801,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "relation/17877171",
+  "name": "Ga Đà Lạt",
+  "nameEn": "Da Lat Railway Station",
+  "lat": 11.94161,
+  "lon": 108.45448,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "relation/20657435",
+  "name": "Crazy House",
+  "nameEn": "Hang Nga Crazy House",
+  "lat": 11.93456,
+  "lon": 108.43068,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q1171693",
+   "opening_hours": "Mo-Su 08:30-19:00",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "relation/2390139",
+  "name": "Hồ Xuân Hương",
+  "nameEn": "Xuân Hương Lake",
+  "lat": 11.94501,
+  "lon": 108.44536,
+  "tags": {
+   "natural": "water",
+   "wikidata": "Q10772055"
+  }
+ },
+ {
+  "ref": "relation/7143312",
+  "name": "Vườn quốc gia Bidoup - Núi Bà",
+  "nameEn": "Bidoup - Nui Ba National Park",
+  "lat": 12.15159,
+  "lon": 108.53391,
+  "tags": {
+   "leisure": "nature_reserve",
+   "wikidata": "Q3895701"
+  }
+ },
+ {
+  "ref": "relation/7758125",
+  "name": "Nhà lao thiếu nhi Đà Lạt",
+  "nameEn": "Đà Lạt Youth Prison Museum",
+  "lat": 11.95213,
+  "lon": 108.47065,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/125165263",
+  "name": "Hồ Tuyền Lâm",
+  "nameEn": "Tuyen Lam Lake",
+  "lat": 11.89078,
+  "lon": 108.42451,
+  "tags": {
+   "natural": "water",
+   "wikidata": "Q10772031"
+  }
+ },
+ {
+  "ref": "way/1275206355",
+  "name": "Go",
+  "lat": 11.93857,
+  "lon": 108.4448,
+  "tags": {
+   "shop": "mall",
+   "opening_hours": "07:30-22:00"
+  }
+ },
+ {
+  "ref": "way/1515399859",
+  "name": "Vườn dâu Công nghệ cao Bình Yên",
+  "nameEn": "Binh Yen High-Tech Strawberry Garden",
+  "lat": 11.9488,
+  "lon": 108.42714,
+  "tags": {
+   "tourism": "attraction",
+   "leisure": "garden"
+  }
+ },
+ {
+  "ref": "way/1575789503",
+  "name": "Khu Du Lịch Rừng Thông Núi Voi",
+  "nameEn": "Elephant Mountain Pine Forest Travel Area",
+  "lat": 11.8288,
+  "lon": 108.43387,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "way/361692317",
+  "name": "Museum Madam De Dalat",
+  "lat": 11.94631,
+  "lon": 108.42625,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/361851927",
+  "name": "Chùa Linh Sơn",
+  "nameEn": "Linh Son Pagoda",
+  "lat": 11.95026,
+  "lon": 108.43702,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q6554125"
+  }
+ },
+ {
+  "ref": "way/407607923",
+  "name": "Prenn",
+  "nameEn": "Prenn Tourist Attraction",
+  "lat": 11.87467,
+  "lon": 108.47213,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/473088090",
+  "name": "Viện Khoa học sự sống (cơ sở 2)",
+  "lat": 11.97126,
+  "lon": 108.4218,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/473771564",
+  "name": "Khu du lịch Thung Lũng Tình Yêu",
+  "lat": 11.98538,
+  "lon": 108.4506,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q10825388",
+   "opening_hours": "07:30-17:15"
+  }
+ },
+ {
+  "ref": "way/521598336",
+  "name": "French Quarter",
+  "lat": 11.93639,
+  "lon": 108.44974,
+  "tags": {
+   "tourism": "attraction",
+   "leisure": "park"
+  }
+ },
+ {
+  "ref": "way/777438901",
+  "name": "Dinh Toàn Quyền",
+  "nameEn": "Governor Palace",
+  "lat": 11.93562,
+  "lon": 108.44796,
+  "tags": {
+   "historic": "castle"
+  }
+ }
+]

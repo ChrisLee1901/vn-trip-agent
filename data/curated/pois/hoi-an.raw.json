@@ -1,0 +1,792 @@
+[
+ {
+  "ref": "node/10709724107",
+  "name": "Làng đá mỹ nghệ Non Nước",
+  "lat": 16.00095,
+  "lon": 108.26664,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/10709724108",
+  "name": "Làng đúc đồng Phước Kiều",
+  "lat": 15.87009,
+  "lon": 108.26136,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/10709724420",
+  "name": "Làng mắm Cửa Khe",
+  "lat": 15.80881,
+  "lon": 108.40966,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/10709738006",
+  "name": "Làng mộc Kim Bồng",
+  "lat": 15.86452,
+  "lon": 108.3253,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/10709738405",
+  "name": "Làng mộc Thanh Hà",
+  "lat": 15.87771,
+  "lon": 108.30091,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/10723988763",
+  "name": "Đài tưởng niệm thảm sát Hà My",
+  "lat": 15.92524,
+  "lon": 108.30655,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/11259291337",
+  "name": "Hội Quán Phước Kiến",
+  "nameEn": "Entry to Assembly Hall of the Fujian Chinese Congregation",
+  "lat": 15.87741,
+  "lon": 108.3306,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11374783349",
+  "name": "Basket Boat Station",
+  "lat": 15.85763,
+  "lon": 108.35116,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "ferry_terminal"
+  }
+ },
+ {
+  "ref": "node/11374805869",
+  "name": "Broken Bamboo Bridge and Palmoil Forest",
+  "lat": 15.85813,
+  "lon": 108.35088,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/11425562478",
+  "name": "Crowd watching",
+  "lat": 15.87649,
+  "lon": 108.32685,
+  "tags": {
+   "tourism": "viewpoint",
+   "opening_hours": "Mo-Su 19:00-22:00"
+  }
+ },
+ {
+  "ref": "node/11581238672",
+  "name": "CÂY ĐA",
+  "lat": 15.88012,
+  "lon": 108.32789,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "tree"
+  }
+ },
+ {
+  "ref": "node/11581700332",
+  "name": "Military blockhouse ruins",
+  "lat": 15.87949,
+  "lon": 108.33359,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "node/11586091345",
+  "name": "DI TÍCH LỊCH SỬ CÁCH MẠNG",
+  "lat": 15.88573,
+  "lon": 108.3361,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/11618566160",
+  "name": "Military blockhouse ruins",
+  "lat": 15.87941,
+  "lon": 108.33422,
+  "tags": {
+   "historic": "ruins"
+  }
+ },
+ {
+  "ref": "node/11896339273",
+  "name": "CSO Gallery",
+  "lat": 15.8856,
+  "lon": 108.35057,
+  "tags": {
+   "tourism": "gallery",
+   "opening_hours": "Tu-Su 08:00-17:00"
+  }
+ },
+ {
+  "ref": "node/12344125229",
+  "name": "Precious Heritage Art Gallery Museum",
+  "nameEn": "Precious Heritage Art Gallery Museum",
+  "lat": 15.87718,
+  "lon": 108.33424,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q30744118",
+   "opening_hours": "Mo-Su 08:00-20:00",
+   "fee": "no"
+  }
+ },
+ {
+  "ref": "node/12622064034",
+  "name": "Marble Mountains Museum",
+  "lat": 16.00391,
+  "lon": 108.26603,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/13149084101",
+  "name": "Mini-Golf Hoi An",
+  "lat": 15.91295,
+  "lon": 108.33869,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "node/13293830517",
+  "name": "Bảo Tàng Thó Sản",
+  "nameEn": "Museum of Local Products",
+  "lat": 15.87719,
+  "lon": 108.32979,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/13797708575",
+  "name": "Hoi An Basket Boat",
+  "lat": 15.87648,
+  "lon": 108.37363,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14078442086",
+  "name": "Hoi An Hideout Fishing Barbecue Tour",
+  "lat": 15.86962,
+  "lon": 108.36701,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/14130293535",
+  "name": "Tượng đài Dũng sĩ Điện Ngọc",
+  "lat": 15.95557,
+  "lon": 108.25558,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/14389889520",
+  "name": "Thanh That Hoi An",
+  "lat": 15.88636,
+  "lon": 108.33055,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "node/2076855866",
+  "name": "Nhà cổ Đức An",
+  "nameEn": "Duc An Ancient House",
+  "lat": 15.87705,
+  "lon": 108.32736,
+  "tags": {
+   "tourism": "museum",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "node/2076855954",
+  "name": "Nhà cổ Quân Thắng",
+  "nameEn": "Quan Thang House",
+  "lat": 15.8771,
+  "lon": 108.32929,
+  "tags": {
+   "tourism": "museum",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "node/2076856032",
+  "name": "Boa tang gom su mau dich",
+  "nameEn": "Ceramic Tiles Museum",
+  "lat": 15.87727,
+  "lon": 108.32955,
+  "tags": {
+   "tourism": "museum",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "node/2092582385",
+  "name": "Hội quán Hải Nam",
+  "nameEn": "Assembly Hall of the Hainan Chinese Congregation",
+  "lat": 15.87787,
+  "lon": 108.332,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "community_centre"
+  }
+ },
+ {
+  "ref": "node/2617007574",
+  "name": "Kazimierz Kwiatkowski",
+  "lat": 15.87728,
+  "lon": 108.32779,
+  "tags": {
+   "historic": "monument",
+   "wikidata": "Q11738068"
+  }
+ },
+ {
+  "ref": "node/3189923484",
+  "name": "Sa Huynh",
+  "lat": 15.87703,
+  "lon": 108.32642,
+  "tags": {
+   "tourism": "museum",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "node/4171925609",
+  "name": "Thuan Tinh Island",
+  "lat": 15.86442,
+  "lon": 108.36438,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4171964292",
+  "name": "Cua Dai",
+  "nameEn": "Cua Dai Beach",
+  "lat": 15.89806,
+  "lon": 108.36623,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "beach"
+  }
+ },
+ {
+  "ref": "node/4171964390",
+  "name": "Thanh Ha Pottery Village",
+  "lat": 15.87713,
+  "lon": 108.29899,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4171971289",
+  "name": "Kim Bong Carpentry Village",
+  "lat": 15.86559,
+  "lon": 108.32562,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4171971589",
+  "name": "Thanh Ha Pottery Village",
+  "lat": 15.88326,
+  "lon": 108.33147,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4279640089",
+  "name": "Nhà cổ Phùng Hưng",
+  "nameEn": "Phung Hung Old House",
+  "lat": 15.87722,
+  "lon": 108.32579,
+  "tags": {
+   "tourism": "museum",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "node/4452884989",
+  "name": "cầu tre",
+  "nameEn": "Bamboo bridge",
+  "lat": 15.81647,
+  "lon": 108.35695,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4517387589",
+  "name": "Triem Tay Village",
+  "nameEn": "Triem Tay Village",
+  "lat": 15.87213,
+  "lon": 108.30559,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/4955662821",
+  "name": "Đài Kỷ Niệm Danh Nhân Chí Sĩ Quảng Nam",
+  "nameEn": "Quang Nam Heroes Memorial",
+  "lat": 15.87917,
+  "lon": 108.32379,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/5153761923",
+  "name": "Phùng Hung",
+  "nameEn": "Phung Hung Anciente House",
+  "lat": 15.87704,
+  "lon": 108.32632,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5276546923",
+  "name": "Nguyen Duy Hieu",
+  "lat": 15.88515,
+  "lon": 108.32562,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/5403993021",
+  "name": "Cua Dai Beach",
+  "nameEn": "Cua Dai Beach",
+  "lat": 15.90318,
+  "lon": 108.35723,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/5444978923",
+  "name": "Nghĩa trang Liệt Sĩ",
+  "lat": 15.88981,
+  "lon": 108.31793,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/5513474821",
+  "name": "Terracotta Park",
+  "lat": 15.8779,
+  "lon": 108.30014,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 08:30-17:30",
+   "fee": "yes",
+   "charge": "30000 VND"
+  }
+ },
+ {
+  "ref": "node/5674096859",
+  "name": "Diep Dong Nguyen",
+  "nameEn": "Diep Dong Nguyen House",
+  "lat": 15.87663,
+  "lon": 108.32856,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/6091196615",
+  "name": "Phan Kim Chi Art Gallery",
+  "lat": 15.87748,
+  "lon": 108.32855,
+  "tags": {
+   "tourism": "gallery"
+  }
+ },
+ {
+  "ref": "node/6099308589",
+  "name": "Chợ Đêm",
+  "nameEn": "Night Market",
+  "lat": 15.87578,
+  "lon": 108.32593,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "marketplace",
+   "opening_hours": "Mo-Su 18:00-22:00"
+  }
+ },
+ {
+  "ref": "node/6372734486",
+  "name": "Duy vinh",
+  "lat": 15.84161,
+  "lon": 108.34957,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6627739386",
+  "name": "Casa Tan my",
+  "lat": 15.87648,
+  "lon": 108.32708,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/6873083990",
+  "name": "Lantern street",
+  "lat": 15.8761,
+  "lon": 108.3284,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7127442985",
+  "name": "Hoi An Traditional Art Performance House",
+  "lat": 15.87607,
+  "lon": 108.32965,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "theatre"
+  }
+ },
+ {
+  "ref": "node/7127464285",
+  "name": "Hoi An Museum of Traditional Medicine",
+  "lat": 15.87665,
+  "lon": 108.32984,
+  "tags": {
+   "tourism": "museum",
+   "opening_hours": "Mo-Su 07:00-11:00"
+  }
+ },
+ {
+  "ref": "node/7259793385",
+  "name": "Sauce Nuoc Mam",
+  "lat": 15.86516,
+  "lon": 108.38896,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "node/7298327487",
+  "name": "ĐứcMẹTràKiệu",
+  "lat": 15.82431,
+  "lon": 108.23342,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/7520818185",
+  "name": "Tháp Bằng An",
+  "nameEn": "Bang An Tower",
+  "lat": 15.88452,
+  "lon": 108.23269,
+  "tags": {
+   "historic": "ruins",
+   "wikidata": "Q10825831"
+  }
+ },
+ {
+  "ref": "node/7689987500",
+  "name": "Cẩm Kim",
+  "lat": 15.86379,
+  "lon": 108.32478,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "node/7836461885",
+  "name": "Đức Mẹ Trà kiệu",
+  "lat": 15.82429,
+  "lon": 108.23356,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "node/8616526723",
+  "name": "Cầu Gò Nổi mới",
+  "lat": 15.85125,
+  "lon": 108.26264,
+  "tags": {
+   "historic": "castle"
+  }
+ },
+ {
+  "ref": "node/8616536620",
+  "name": "Nhà Thờ Bình An",
+  "lat": 15.85373,
+  "lon": 108.27243,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "node/8883385553",
+  "name": "TASY STUDIO",
+  "lat": 15.92569,
+  "lon": 108.2939,
+  "tags": {
+   "tourism": "gallery",
+   "opening_hours": "24/7"
+  }
+ },
+ {
+  "ref": "relation/8552348",
+  "name": "Ngũ Hành Sơn",
+  "nameEn": "Marble Mountains",
+  "lat": 16.00171,
+  "lon": 108.25961,
+  "tags": {
+   "tourism": "attraction",
+   "natural": "wood",
+   "wikidata": "Q6755207"
+  }
+ },
+ {
+  "ref": "way/1077108382",
+  "name": "Công viên Hội An",
+  "nameEn": "Hoi An Park",
+  "lat": 15.88026,
+  "lon": 108.33405,
+  "tags": {
+   "leisure": "park",
+   "wikidata": "Q113003348"
+  }
+ },
+ {
+  "ref": "way/1152993502",
+  "name": "Khu tưởng niệm Hà My",
+  "lat": 15.92518,
+  "lon": 108.30649,
+  "tags": {
+   "historic": "monument"
+  }
+ },
+ {
+  "ref": "way/1246229021",
+  "name": "nghĩa trang liệt sĩ tổ quốc ghi công",
+  "nameEn": "National martyr cemetery",
+  "lat": 15.88467,
+  "lon": 108.34071,
+  "tags": {
+   "historic": "memorial"
+  }
+ },
+ {
+  "ref": "way/1281365649",
+  "name": "Cầu An Hội",
+  "nameEn": "An Hoi Bridge",
+  "lat": 15.87637,
+  "lon": 108.32645,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/1281365650",
+  "name": "Cầu An Hội",
+  "nameEn": "An Hoi Bridge",
+  "lat": 15.87623,
+  "lon": 108.32643,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/14131302",
+  "name": "Hoi An Memories Land",
+  "lat": 15.87506,
+  "lon": 108.33982,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ },
+ {
+  "ref": "way/210933183",
+  "name": "Di tích Đình Thanh Tẩy",
+  "nameEn": "The Thanh Tay communal house",
+  "lat": 15.89135,
+  "lon": 108.35225,
+  "tags": {
+   "historic": "building"
+  }
+ },
+ {
+  "ref": "way/35952574",
+  "name": "Cầu An Hội",
+  "nameEn": "An Hoi Bridge",
+  "lat": 15.87649,
+  "lon": 108.32646,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/35952591",
+  "name": "Chợ vải Hội An",
+  "nameEn": "Hoi An Textile Market",
+  "lat": 15.87708,
+  "lon": 108.33252,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "marketplace",
+   "opening_hours": "Mo-Su 06:00-19:00"
+  }
+ },
+ {
+  "ref": "way/39268284",
+  "name": "Chùa Cầu",
+  "nameEn": "Japanese Bridge",
+  "lat": 15.87712,
+  "lon": 108.32602,
+  "tags": {
+   "tourism": "attraction",
+   "wikidata": "Q1091054"
+  }
+ },
+ {
+  "ref": "way/448044645",
+  "name": "Hội quán Triều Châu",
+  "nameEn": "Trieu Chau (Chaozhou) Assembly Hall",
+  "lat": 15.87791,
+  "lon": 108.33303,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/565300448",
+  "name": "Hội Quán Quảng Triệu",
+  "nameEn": "Quang Trieu (Cantonese) Assembly Hall",
+  "lat": 15.87736,
+  "lon": 108.32657,
+  "tags": {
+   "tourism": "attraction"
+  }
+ },
+ {
+  "ref": "way/565592419",
+  "name": "Bảo tàng Hội An",
+  "nameEn": "Hoi An Museum",
+  "lat": 15.88031,
+  "lon": 108.32947,
+  "tags": {
+   "tourism": "museum",
+   "wikidata": "Q114397271",
+   "opening_hours": "Mo-Su 07:30-11:30,13:30-17:30"
+  }
+ },
+ {
+  "ref": "way/584941415",
+  "name": "Bảo tàng Điện Bàn",
+  "lat": 15.88743,
+  "lon": 108.25512,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/595299310",
+  "name": "Tan Ky",
+  "nameEn": "National Heritage House of Tan Ky",
+  "lat": 15.87646,
+  "lon": 108.32783,
+  "tags": {
+   "tourism": "museum",
+   "fee": "yes"
+  }
+ },
+ {
+  "ref": "way/626704914",
+  "name": "Hùng Đông về và bạn tránh",
+  "lat": 15.87745,
+  "lon": 108.33037,
+  "tags": {
+   "tourism": "gallery",
+   "fee": "no"
+  }
+ },
+ {
+  "ref": "way/631064893",
+  "name": "Quan Công Miếu",
+  "nameEn": "Quan Cong Temple",
+  "lat": 15.87754,
+  "lon": 108.33139,
+  "tags": {
+   "tourism": "attraction",
+   "amenity": "place_of_worship"
+  }
+ },
+ {
+  "ref": "way/631074714",
+  "name": "Bảo tàng Văn hóa dân",
+  "nameEn": "Museum of Folklore",
+  "lat": 15.87637,
+  "lon": 108.3299,
+  "tags": {
+   "tourism": "museum"
+  }
+ },
+ {
+  "ref": "way/636068988",
+  "name": "Văn chỉ Minh Hương",
+  "nameEn": "Minh Hương Temple of Literature",
+  "lat": 15.87874,
+  "lon": 108.33046,
+  "tags": {
+   "amenity": "place_of_worship",
+   "wikidata": "Q132483343"
+  }
+ },
+ {
+  "ref": "way/782381624",
+  "name": "VinWonders Nam Hội An",
+  "lat": 15.78885,
+  "lon": 108.41088,
+  "tags": {
+   "tourism": "theme_park"
+  }
+ }
+]
