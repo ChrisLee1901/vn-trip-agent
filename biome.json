@@ -6,6 +6,8 @@
       "!.next",
       "!.superpowers",
       "!docs",
+      "!components/ui",
+      "!components/ai-elements",
       "!kaggle",
       "!node_modules",
       "!test-results",
@@ -17,6 +19,7 @@
       "!scripts/bake/price-range.json"
     ]
   },
+  "css": { "parser": { "tailwindDirectives": true } },
   "formatter": { "indentStyle": "space", "lineWidth": 100 },
   "linter": { "enabled": true, "rules": { "preset": "recommended" } }
 }
