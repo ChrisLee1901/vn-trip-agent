@@ -48,18 +48,18 @@
   "ha-noi|hue": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 660,
-      "priceVnd": 480000
+      "durationMin": 645,
+      "priceVnd": 470000
     },
     {
       "mode": "car",
-      "durationMin": 605,
-      "priceVnd": 2050000
+      "durationMin": 590,
+      "priceVnd": 2010000
     },
     {
       "mode": "train",
-      "durationMin": 825,
-      "priceVnd": 680000
+      "durationMin": 805,
+      "priceVnd": 670000
     },
     {
       "mode": "flight",
@@ -114,8 +114,8 @@
   "da-lat|ha-noi": [
     {
       "mode": "car",
-      "durationMin": 1255,
-      "priceVnd": 4220000
+      "durationMin": 1250,
+      "priceVnd": 4210000
     },
     {
       "mode": "flight",
@@ -126,23 +126,23 @@
   "ha-noi|nha-trang": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 1245,
-      "priceVnd": 900000
+      "durationMin": 1210,
+      "priceVnd": 890000
     },
     {
       "mode": "car",
-      "durationMin": 1140,
-      "priceVnd": 3840000
+      "durationMin": 1110,
+      "priceVnd": 3820000
     },
     {
       "mode": "train",
-      "durationMin": 1540,
-      "priceVnd": 1280000
+      "durationMin": 1530,
+      "priceVnd": 1270000
     },
     {
       "mode": "flight",
       "durationMin": 310,
-      "priceVnd": 1530000
+      "priceVnd": 1520000
     }
   ],
   "ha-noi|ho-chi-minh": [
@@ -189,13 +189,13 @@
   "ha-long|hue": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 730,
-      "priceVnd": 540000
+      "durationMin": 715,
+      "priceVnd": 530000
     },
     {
       "mode": "car",
-      "durationMin": 670,
-      "priceVnd": 2310000
+      "durationMin": 655,
+      "priceVnd": 2270000
     }
   ],
   "da-nang|ha-long": [
@@ -225,15 +225,15 @@
   "da-lat|ha-long": [
     {
       "mode": "car",
-      "durationMin": 1315,
-      "priceVnd": 4480000
+      "durationMin": 1310,
+      "priceVnd": 4470000
     }
   ],
   "ha-long|nha-trang": [
     {
       "mode": "car",
-      "durationMin": 1205,
-      "priceVnd": 4100000
+      "durationMin": 1175,
+      "priceVnd": 4070000
     }
   ],
   "ha-long|ho-chi-minh": [
@@ -263,18 +263,18 @@
   "hue|ninh-binh": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 585,
-      "priceVnd": 420000
+      "durationMin": 565,
+      "priceVnd": 400000
     },
     {
       "mode": "car",
-      "durationMin": 535,
-      "priceVnd": 1780000
+      "durationMin": 515,
+      "priceVnd": 1730000
     },
     {
       "mode": "train",
-      "durationMin": 715,
-      "priceVnd": 590000
+      "durationMin": 695,
+      "priceVnd": 580000
     }
   ],
   "da-nang|ninh-binh": [
@@ -315,24 +315,24 @@
     {
       "mode": "car",
       "durationMin": 1170,
-      "priceVnd": 3950000
+      "priceVnd": 3930000
     }
   ],
   "nha-trang|ninh-binh": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 1165,
+      "durationMin": 1135,
       "priceVnd": 830000
     },
     {
       "mode": "car",
-      "durationMin": 1065,
-      "priceVnd": 3570000
+      "durationMin": 1040,
+      "priceVnd": 3550000
     },
     {
       "mode": "train",
-      "durationMin": 1430,
-      "priceVnd": 1190000
+      "durationMin": 1420,
+      "priceVnd": 1180000
     }
   ],
   "ho-chi-minh|ninh-binh": [
@@ -350,13 +350,13 @@
   "hue|sa-pa": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 980,
+      "durationMin": 960,
       "priceVnd": 700000
     },
     {
       "mode": "car",
-      "durationMin": 900,
-      "priceVnd": 3020000
+      "durationMin": 885,
+      "priceVnd": 2980000
     }
   ],
   "da-nang|sa-pa": [
@@ -387,14 +387,14 @@
     {
       "mode": "car",
       "durationMin": 1535,
-      "priceVnd": 5190000
+      "priceVnd": 5180000
     }
   ],
   "nha-trang|sa-pa": [
     {
       "mode": "car",
-      "durationMin": 1435,
-      "priceVnd": 4820000
+      "durationMin": 1405,
+      "priceVnd": 4790000
     }
   ],
   "ho-chi-minh|sa-pa": [
@@ -407,24 +407,24 @@
   "da-nang|hue": [
     {
       "mode": "bus",
-      "durationMin": 120,
+      "durationMin": 110,
       "priceVnd": 120000
     },
     {
       "mode": "car",
-      "durationMin": 110,
+      "durationMin": 95,
       "priceVnd": 290000
     }
   ],
   "hoi-an|hue": [
     {
       "mode": "bus",
-      "durationMin": 150,
+      "durationMin": 135,
       "priceVnd": 150000
     },
     {
       "mode": "car",
-      "durationMin": 130,
+      "durationMin": 120,
       "priceVnd": 370000
     },
     {
@@ -436,52 +436,52 @@
   "da-lat|hue": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 730,
+      "durationMin": 715,
       "priceVnd": 510000
     },
     {
       "mode": "car",
-      "durationMin": 670,
-      "priceVnd": 2200000
+      "durationMin": 655,
+      "priceVnd": 2180000
     }
   ],
   "hue|nha-trang": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 615,
-      "priceVnd": 430000
+      "durationMin": 570,
+      "priceVnd": 420000
     },
     {
       "mode": "car",
-      "durationMin": 565,
-      "priceVnd": 1820000
+      "durationMin": 525,
+      "priceVnd": 1790000
     },
     {
       "mode": "train",
-      "durationMin": 730,
-      "priceVnd": 610000
+      "durationMin": 720,
+      "priceVnd": 600000
     }
   ],
   "ho-chi-minh|hue": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 885,
+      "durationMin": 870,
       "priceVnd": 660000
     },
     {
       "mode": "car",
-      "durationMin": 810,
-      "priceVnd": 2840000
+      "durationMin": 800,
+      "priceVnd": 2830000
     },
     {
       "mode": "train",
       "durationMin": 1135,
-      "priceVnd": 950000
+      "priceVnd": 940000
     },
     {
       "mode": "flight",
       "durationMin": 235,
-      "priceVnd": 1290000
+      "priceVnd": 1280000
     }
   ],
   "da-nang|hoi-an": [
@@ -500,12 +500,12 @@
     {
       "mode": "sleeper_bus",
       "durationMin": 625,
-      "priceVnd": 450000
+      "priceVnd": 440000
     },
     {
       "mode": "car",
-      "durationMin": 575,
-      "priceVnd": 1910000
+      "durationMin": 570,
+      "priceVnd": 1900000
     },
     {
       "mode": "flight",
@@ -516,23 +516,23 @@
   "da-nang|nha-trang": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 510,
-      "priceVnd": 360000
+      "durationMin": 480,
+      "priceVnd": 350000
     },
     {
       "mode": "car",
-      "durationMin": 470,
-      "priceVnd": 1530000
+      "durationMin": 440,
+      "priceVnd": 1510000
     },
     {
       "mode": "train",
-      "durationMin": 615,
-      "priceVnd": 510000
+      "durationMin": 605,
+      "priceVnd": 500000
     },
     {
       "mode": "flight",
       "durationMin": 265,
-      "priceVnd": 1170000
+      "priceVnd": 1160000
     }
   ],
   "da-nang|ho-chi-minh": [
@@ -560,34 +560,34 @@
   "da-lat|hoi-an": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 615,
+      "durationMin": 610,
       "priceVnd": 430000
     },
     {
       "mode": "car",
-      "durationMin": 565,
-      "priceVnd": 1860000
+      "durationMin": 560,
+      "priceVnd": 1850000
     },
     {
       "mode": "flight",
       "durationMin": 295,
-      "priceVnd": 1170000
+      "priceVnd": 1160000
     }
   ],
   "hoi-an|nha-trang": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 500,
-      "priceVnd": 350000
+      "durationMin": 470,
+      "priceVnd": 340000
     },
     {
       "mode": "car",
-      "durationMin": 460,
-      "priceVnd": 1480000
+      "durationMin": 430,
+      "priceVnd": 1460000
     },
     {
       "mode": "train",
-      "durationMin": 640,
+      "durationMin": 630,
       "priceVnd": 490000
     },
     {
@@ -621,30 +621,30 @@
   "da-lat|nha-trang": [
     {
       "mode": "bus",
-      "durationMin": 200,
-      "priceVnd": 180000
+      "durationMin": 165,
+      "priceVnd": 160000
     },
     {
       "mode": "car",
-      "durationMin": 175,
-      "priceVnd": 440000
+      "durationMin": 145,
+      "priceVnd": 410000
     }
   ],
   "da-lat|ho-chi-minh": [
     {
       "mode": "bus",
-      "durationMin": 270,
-      "priceVnd": 340000
+      "durationMin": 280,
+      "priceVnd": 350000
     },
     {
       "mode": "sleeper_bus",
-      "durationMin": 260,
-      "priceVnd": 200000
+      "durationMin": 270,
+      "priceVnd": 210000
     },
     {
       "mode": "car",
-      "durationMin": 240,
-      "priceVnd": 860000
+      "durationMin": 245,
+      "priceVnd": 890000
     },
     {
       "mode": "flight",
@@ -655,17 +655,17 @@
   "ho-chi-minh|nha-trang": [
     {
       "mode": "sleeper_bus",
-      "durationMin": 380,
+      "durationMin": 355,
       "priceVnd": 290000
     },
     {
       "mode": "car",
-      "durationMin": 350,
-      "priceVnd": 1220000
+      "durationMin": 325,
+      "priceVnd": 1240000
     },
     {
       "mode": "train",
-      "durationMin": 490,
+      "durationMin": 500,
       "priceVnd": 410000
     },
     {

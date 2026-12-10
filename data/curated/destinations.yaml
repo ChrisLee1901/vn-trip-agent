@@ -1,4 +1,5 @@
-# 10 điểm đến (spec §5.2). Toạ độ KHÔNG ghi ở đây: `pnpm bake` lấy từ Nominatim (query) rồi ghi data/destinations.json.
+# 10 điểm đến (spec §5.2). Toạ độ: `pnpm bake` lấy từ Nominatim (query) rồi ghi data/destinations.json,
+# trừ khi ghi tay lat/lon (khi điểm Nominatim lệch khỏi trung tâm thành phố > vài km; toạ độ lấy theo mốc trung tâm trên OSM).
 # province = tên 34 tỉnh sau sáp nhập 2025; tên tỉnh cũ nằm trong aliases.
 - id: ha-noi
   nameVi: Hà Nội
@@ -29,6 +30,11 @@
   nameEn: Hue
   province: Huế
   query: Huế, Việt Nam
+  # Nominatim trả 16.553, 107.69 (đầm phá, cách trung tâm ~17 km). Dùng mốc cầu Trường Tiền / đường Lê Lợi.
+  # Lưu ý: lăng tẩm ở xa trung tâm: Tự Đức/Đồng Khánh ~4,5 km, Thiệu Trị ~5,6 km, Khải Định ~7 km, Minh Mạng ~9 km đường chim bay
+  # (đường bộ ~6–13 km, intraCityMinutes 24–38 phút); lăng Gia Long (chưa có trong dữ liệu) ~15–20 km. Tính tâm theo POI sẽ kéo lệch về phía lăng.
+  lat: 16.4637
+  lon: 107.5909
   aliases: [Thừa Thiên Huế]
 - id: da-nang
   nameVi: Đà Nẵng
@@ -47,12 +53,18 @@
   nameEn: Da Lat
   province: Lâm Đồng
   query: Đà Lạt, Lâm Đồng, Việt Nam
+  # Nominatim trả 11.9083, 108.4572 (cách hồ Xuân Hương ~4 km về phía nam). Dùng mốc chợ Đà Lạt / hồ Xuân Hương.
+  lat: 11.9416
+  lon: 108.4383
   aliases: [Dalat, Lâm Đồng, Đắk Nông, Bình Thuận]
 - id: nha-trang
   nameVi: Nha Trang
   nameEn: Nha Trang
   province: Khánh Hòa
   query: Nha Trang, Khánh Hòa, Việt Nam
+  # Nominatim trả 12.2085, 109.2871 (đảo Hòn Tre, cách trung tâm ~10 km). Dùng mốc Tháp Trầm Hương, đường Trần Phú.
+  lat: 12.2388
+  lon: 109.1967
   aliases: [Khánh Hòa, Ninh Thuận]
 - id: ho-chi-minh
   nameVi: TP. Hồ Chí Minh

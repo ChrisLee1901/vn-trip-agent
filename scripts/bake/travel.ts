@@ -45,7 +45,8 @@ for (const [i, a] of destinations.entries())
   for (const b of destinations.slice(i + 1)) {
     const key = [a.id, b.id].sort().join("|");
     const [x, y] = key.split("|").map((id) => destinations.find((d) => d.id === id) as D);
-    const route = await cached("osrm", key, async () => {
+    // khoá cache gồm toạ độ: sửa tâm điểm đến thì cặp đó tự lấy lại
+    const route = await cached("osrm", `${key}@${x.lat},${x.lon};${y.lat},${y.lon}`, async () => {
       const j = await getJson<{ routes: { distance: number; duration: number }[] }>(
         `https://router.project-osrm.org/route/v1/driving/${x.lon},${x.lat};${y.lon},${y.lat}?overview=false`,
       );

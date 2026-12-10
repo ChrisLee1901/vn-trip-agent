@@ -1,13 +1,13 @@
-// Sinh data/destinations.json từ data/curated/destinations.yaml. Toạ độ: Nominatim (1 req/s, cache file).
+// Sinh data/destinations.json từ data/curated/destinations.yaml. Toạ độ: lat/lon ghi tay nếu có, không thì Nominatim (1 req/s, cache file).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { parse } from "yaml";
 import { z } from "zod";
 import { Destination } from "../../lib/trip/schema.ts";
+import { UA } from "./http.ts";
 
-const UA = "en-trip-agent-bake/0.1 (+https://github.com/ChrisLee1901/vn-trip-agent)";
 const CACHE = "scripts/bake/.cache/nominatim.json";
 
-const Curated = Destination.omit({ lat: true, lon: true }).extend({ query: z.string() }).array();
+const Curated = Destination.partial({ lat: true, lon: true }).extend({ query: z.string() }).array();
 type Coord = { lat: number; lon: number };
 
 const cache: Record<string, Coord> = existsSync(CACHE)
@@ -39,6 +39,6 @@ async function geocode(q: string): Promise<Coord> {
 
 const out: z.infer<typeof Destination>[] = [];
 for (const { query, ...d } of curated)
-  out.push(Destination.parse({ ...d, ...(await geocode(query)) }));
+  out.push(Destination.parse(d.lat !== undefined ? d : { ...d, ...(await geocode(query)) }));
 writeFileSync("data/destinations.json", `${JSON.stringify(out, null, 2)}\n`);
 console.log(`wrote ${out.length} destinations`);

@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import destinations from "../../data/destinations.json";
 import holidays from "../../data/holidays.json";
+import { haversineKm } from "../../lib/data/geo";
 import { Holiday, Poi } from "../../lib/trip/schema";
 import { lintPois } from "./lint";
 
@@ -21,6 +22,16 @@ describe("data/pois", () => {
     expect(pois.length).toBeGreaterThanOrEqual(15);
     expect(pois.filter((p) => p.indoor).length).toBeGreaterThanOrEqual(4);
     expect(pois.every((p) => p.id.startsWith(`${id}:`))).toBe(true);
+  });
+  it.each(destinations.map((d) => d.id))("%s: centre within 6 km of its POI centroid", (id) => {
+    const d = destinations.find((x) => x.id === id) as (typeof destinations)[number];
+    const pois = all.filter((p) => p.destId === id);
+    const c = {
+      lat: pois.reduce((s, p) => s + p.lat, 0) / pois.length,
+      lon: pois.reduce((s, p) => s + p.lon, 0) / pois.length,
+    };
+    // 6 km: Ninh Bình lấy tâm thành phố (ga, bến xe) còn POI dồn về Tràng An/Hoa Lư, lệch ~5,3 km
+    expect(haversineKm(d, c)).toBeLessThan(6);
   });
   it("ids are unique", () => {
     expect(new Set(all.map((p) => p.id)).size).toBe(all.length);
