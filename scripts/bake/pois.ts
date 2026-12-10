@@ -109,6 +109,7 @@ function osmLookup(ref: string): Promise<{ lat: number; lon: number }> {
 }
 
 const all: Poi[] = [];
+const byDest = new Map<string, Poi[]>(); // chỉ ghi file sau khi lintPois sạch
 const missing: string[] = [];
 for (const d of destinations) {
   const yamlFile = `data/curated/pois/${d.id}.yaml`;
@@ -145,12 +146,13 @@ for (const d of destinations) {
         lat: c.lat,
         lon: c.lon,
         source: o ? "osm" : "wikidata",
+        // không có trang Wikivoyage riêng thì dùng trang của điểm đến (hiện là mọi POI)
         wikivoyageUrl: w?.wikivoyage ? wikivoyageUrl(w.wikivoyage) : destPage,
         estimated: { hours: estimatedHours, price: estimatedPrice },
       }),
     );
   }
-  writeFileSync(`data/pois/${d.id}.json`, `${JSON.stringify(out, null, 2)}\n`);
+  byDest.set(d.id, out);
   all.push(...out);
   console.log(`${d.id}: ${out.length} POI`);
 }
@@ -175,5 +177,7 @@ if (errors.length) {
   );
   process.exit(1);
 }
+for (const [id, out] of byDest)
+  writeFileSync(`data/pois/${id}.json`, `${JSON.stringify(out, null, 2)}\n`);
 writeFileSync(RANGE_FILE, `${JSON.stringify(priceRange(all), null, 2)}\n`);
 console.log(`lintPois: ${all.length} POI, 0 errors, ${warnings.length} warnings`);

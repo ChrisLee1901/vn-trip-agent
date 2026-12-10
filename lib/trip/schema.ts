@@ -1,6 +1,7 @@
 import { z } from "zod";
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+// shortcut: không qua nửa đêm (close > open, tối đa 23:59), quán bar bị cắt ≤ 23:30; thêm close "24:xx" nếu cần POI đêm muộn.
 const hhmm = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/);
 const vnd = z.number().int().nonnegative();
 const mode = z.enum(["bus", "sleeper_bus", "train", "flight", "car"]);

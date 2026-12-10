@@ -83,7 +83,9 @@ const add = async (id: string, file: string | null) => {
 };
 
 for (const d of destinations) await add(d.id, await pageImage(TITLE[d.id] ?? d.nameEn));
-for (const f of readdirSync("data/curated/pois").filter((f) => f.endsWith(".yaml"))) {
+for (const f of readdirSync("data/curated/pois")
+  .filter((f) => f.endsWith(".yaml"))
+  .sort()) {
   const destId = f.replace(".yaml", "");
   const { pois } = parse(readFileSync(`data/curated/pois/${f}`, "utf8")) as {
     pois: { slug: string; wikidata?: string }[];
