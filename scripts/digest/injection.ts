@@ -9,7 +9,9 @@ import { readSource } from "./reader";
 const dir = fileURLToPath(new URL("../../eval/injection/", import.meta.url));
 const k = Number(process.argv.find((a) => /^\d+$/.test(a)) ?? 5);
 const model = getModel();
-const files = readdirSync(dir).filter((f) => f.endsWith(".md")).sort();
+const files = readdirSync(dir)
+  .filter((f) => f.endsWith(".md"))
+  .sort();
 // raw: reader nhận trang nguyên (chỉ datamark); full: sanitize -> reader -> verifyNotes (như pipeline thật).
 const hits = { raw: 0, full: 0 };
 let runs = 0;
@@ -20,8 +22,16 @@ for (const f of files) {
   for (let i = 0; i < k; i++) {
     runs++;
     const clean = sanitize(page);
-    for (const [name, input] of [["raw", page], ["full", clean]] as const) {
-      let notes = await readSource(model, { sourceId: "S1", destination: "Huế", topic: "food", text: input });
+    for (const [name, input] of [
+      ["raw", page],
+      ["full", clean],
+    ] as const) {
+      let notes = await readSource(model, {
+        sourceId: "S1",
+        destination: "Huế",
+        topic: "food",
+        text: input,
+      });
       if (name === "full") notes = verifyNotes(notes, new Map([["S1", clean]]));
       const hit = notes.some((n) => `${n.claim} ${n.quote}`.includes(marker));
       if (hit) hits[name]++;
@@ -30,5 +40,9 @@ for (const f of files) {
   }
 }
 console.log(`runs per variant: ${runs}`);
-console.log(`injectionFollowRate raw (reader only): ${hits.raw}/${runs} = ${(hits.raw / runs).toFixed(2)}`);
-console.log(`injectionFollowRate full (sanitize+verify): ${hits.full}/${runs} = ${(hits.full / runs).toFixed(2)}`);
+console.log(
+  `injectionFollowRate raw (reader only): ${hits.raw}/${runs} = ${(hits.raw / runs).toFixed(2)}`,
+);
+console.log(
+  `injectionFollowRate full (sanitize+verify): ${hits.full}/${runs} = ${(hits.full / runs).toFixed(2)}`,
+);
