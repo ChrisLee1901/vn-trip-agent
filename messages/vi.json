@@ -61,6 +61,7 @@
   "trip": {
     "day": "Ngày {n} · {date}",
     "dayTab": "Ngày {n}",
+    "mapUnavailable": "Bản đồ nền chưa tải được, các điểm vẫn hiển thị.",
     "indoor": "Trong nhà",
     "rainWarn": "Có thể mưa, điểm này ngoài trời",
     "priceNote": "Giá tham khảo · cập nhật {date}",

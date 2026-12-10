@@ -61,6 +61,7 @@
   "trip": {
     "day": "Day {n} · {date}",
     "dayTab": "Day {n}",
+    "mapUnavailable": "Base map could not load; points are still shown.",
     "indoor": "Indoor",
     "rainWarn": "Rain likely, this stop is outdoors",
     "priceNote": "Reference price · updated {date}",

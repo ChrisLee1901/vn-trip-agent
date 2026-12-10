@@ -1,6 +1,7 @@
 "use client";
 
 import "maplibre-gl/dist/maplibre-gl.css";
+import { useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
 import MapGL, { Layer, type MapRef, Marker, Source } from "react-map-gl/maplibre";
 import { getPoi } from "@/lib/data";
@@ -34,6 +35,8 @@ export default function TripMap({
   const ref = useRef<MapRef>(null);
   const [ready, setReady] = useState(false);
   const [progress, setProgress] = useState(1);
+  const [failed, setFailed] = useState(false);
+  const t = useTranslations();
 
   const pts = useMemo(
     () =>
@@ -43,6 +46,12 @@ export default function TripMap({
       }),
     [itinerary, activeDay],
   );
+
+  const [seen, setSeen] = useState(pts);
+  if (seen !== pts) {
+    setSeen(pts);
+    setProgress(0); // avoid one frame of the full route before the draw-in starts
+  }
 
   // Fit + draw-in on day change; reduced motion: instant fit, no draw.
   // biome-ignore lint/correctness/useExhaustiveDependencies: `pts` already encodes day and itinerary
@@ -69,9 +78,9 @@ export default function TripMap({
     let raf = 0;
     const start = performance.now();
     const tick = (now: number) => {
-      const t = Math.min(1, Math.max(0, (now - start) / DRAW_MS)); // rAF timestamp can precede `start`
-      setProgress(t);
-      if (t < 1) raf = requestAnimationFrame(tick);
+      const k = Math.min(1, Math.max(0, (now - start) / DRAW_MS)); // rAF timestamp can precede `start`
+      setProgress(k);
+      if (k < 1) raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
@@ -95,7 +104,10 @@ export default function TripMap({
         attributionControl={{ customAttribution: ATTRIBUTION }}
         onLoad={() => setReady(true)}
         // Tiles are external: a failed style must not unmount the DOM markers.
-        onError={() => setReady(true)}
+        onError={() => {
+          setFailed(true);
+          setReady(true);
+        }}
       >
         {pts.length > 1 && (
           <Source id="route" type="geojson" data={line}>
@@ -111,6 +123,7 @@ export default function TripMap({
           <Marker key={`${activeDay}:${p.id}`} longitude={p.lng} latitude={p.lat}>
             <span
               data-testid="poi-marker"
+              data-poi-id={p.id}
               className="grid size-7 place-items-center rounded-full border-2 border-card bg-sea font-mono text-xs text-paper"
             >
               {i + 1}
@@ -118,6 +131,9 @@ export default function TripMap({
           </Marker>
         ))}
       </MapGL>
+      {failed && (
+        <p className="px-3 py-1 text-muted-foreground text-xs">{t("trip.mapUnavailable")}</p>
+      )}
     </div>
   );
 }
