@@ -8,7 +8,8 @@
     "live_locked": "Chat trực tiếp đang khóa. Nhập mã truy cập để mở.",
     "live_wrong_passcode": "Mã truy cập không đúng.",
     "rate_limited": "Bạn gửi hơi nhanh, thử lại sau ít phút.",
-    "bad_request": "Yêu cầu không hợp lệ."
+    "bad_request": "Yêu cầu không hợp lệ.",
+    "network": "Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại."
   },
   "mascot": {
     "idle": "Én đang chờ",
@@ -46,7 +47,8 @@
     "submit_itinerary": "Nộp lịch trình",
     "calling": "Đang gọi {name}…",
     "results": "{count} kết quả",
-    "failed": "Không lấy được kết quả"
+    "failed": "Không lấy được kết quả",
+    "unknown": "Công cụ"
   },
   "weather": {
     "forecast": "dự báo",
@@ -55,5 +57,63 @@
   "replay": {
     "title": "Chuyến mẫu",
     "demo-da-lat": "Đà Lạt 2 ngày"
+  },
+  "trip": {
+    "day": "Ngày {n} · {date}",
+    "indoor": "Trong nhà",
+    "rainWarn": "Có thể mưa, điểm này ngoài trời",
+    "priceNote": "Giá tham khảo · cập nhật {date}",
+    "estimatedHours": "giờ ước tính",
+    "estimatedPrice": "giá ước tính",
+    "estimatedNote": "Giờ/giá ước tính, kiểm tra trước khi đi",
+    "emptyDay": "Ngày này chưa xếp được điểm nào",
+    "emptyDayDropped": "Không xếp được: {names}",
+    "legTicket": "Vé {mode}",
+    "realPrice": "Xem giá thật",
+    "total": "Tổng",
+    "budget": "Ngân sách {amount}",
+    "costNote": "Giá tham khảo, chưa gồm ăn ở",
+    "usd": "≈ {amount} USD",
+    "noItinerary": "Én chưa nộp được lịch trình nào.",
+    "retry": "Nhờ Én thử lại",
+    "retryMessage": "Hãy thử lên lịch trình lại",
+    "fix": "Nhờ Én sửa",
+    "fixMessage": "Hãy sửa các lỗi trong lịch trình",
+    "checked": "Đã kiểm tra",
+    "invalid": "Chưa hợp lệ",
+    "infeasibleTitle": "Ngân sách không đủ cho chuyến này",
+    "infeasibleMin": "Chi phí tối thiểu {min} so với ngân sách {budget} (chưa gồm ăn ở)",
+    "infeasibleHints": "Hãy tăng ngân sách, bớt ngày hoặc đổi điểm đến."
+  },
+  "mode": {
+    "bus": "xe khách",
+    "sleeper_bus": "xe giường nằm",
+    "train": "tàu",
+    "flight": "máy bay",
+    "car": "ô tô"
+  },
+  "violations": {
+    "UNKNOWN_POI": "Ngày {day}: địa điểm {poi} không có trong dữ liệu",
+    "WRONG_CITY": "Ngày {day}: {poi} không thuộc điểm đến của ngày này",
+    "OVER_BUDGET": "Tổng chi phí vượt ngân sách",
+    "CLOSED": "Ngày {day}: {poi} chưa mở cửa hoặc đã đóng cửa vào giờ đã xếp",
+    "CLOSED_weekday": "Ngày {day}: {poi} nghỉ vào {weekday}",
+    "OVERLAP": "Ngày {day}: {poi} không kịp thời gian di chuyển từ điểm trước",
+    "DAY_OVERFLOW": "Ngày {day}: {poi} không xếp vừa trong khung 07:00 đến 22:00",
+    "MISSING_LEG": "Ngày {day}: thiếu chặng di chuyển giữa hai điểm đến",
+    "TET_CLOSED": "Ngày {day}: {poi} đóng cửa dịp Tết",
+    "OUTDOOR_RAIN": "Ngày {day}: {poi} ở ngoài trời, dự báo mưa nhiều",
+    "DUPLICATE_POI": "Ngày {day}: {poi} bị xếp lặp",
+    "INFEASIBLE_BUDGET": "Ngân sách thấp hơn chi phí tối thiểu của chuyến",
+    "NO_HOLIDAY_DATA": "Chưa có dữ liệu lễ/Tết cho năm này, lịch chỉ là gợi ý"
+  },
+  "weekday": {
+    "0": "Chủ nhật",
+    "1": "thứ Hai",
+    "2": "thứ Ba",
+    "3": "thứ Tư",
+    "4": "thứ Năm",
+    "5": "thứ Sáu",
+    "6": "thứ Bảy"
   }
 }
