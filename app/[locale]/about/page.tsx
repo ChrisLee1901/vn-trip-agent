@@ -48,6 +48,10 @@ export default async function About({ params }: { params: Promise<{ locale: stri
           </p>
         )}
       </section>
+      <section className="flex flex-col gap-2">
+        <h2 className="font-display text-xl">{t("mcpTitle")}</h2>
+        <p className="max-w-[68ch]">{t("mcpBody")}</p>
+      </section>
       <Link href="/" className="text-sea underline">
         {t("back")}
       </Link>

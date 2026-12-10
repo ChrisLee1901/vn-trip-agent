@@ -153,6 +153,8 @@
     "evalMeta": "Latest results",
     "evalMetric": "Metric",
     "evalValue": "Value",
+    "mcpTitle": "Use the tools via MCP",
+    "mcpBody": "Én's tools (places, weather, travel, exchange rates, holidays, itinerary check) are also an MCP server at /api/mcp/mcp, no LLM needed. Add it to Claude Desktop or Cursor with npx mcp-remote.",
     "back": "Back to home",
     "metrics": {
       "passAt1": "Pass on first try",

@@ -153,6 +153,8 @@
     "evalMeta": "Kết quả mới nhất",
     "evalMetric": "Chỉ số",
     "evalValue": "Giá trị",
+    "mcpTitle": "Dùng công cụ qua MCP",
+    "mcpBody": "Bộ công cụ của Én (tìm địa điểm, thời tiết, di chuyển, tỷ giá, ngày lễ, kiểm tra lịch trình) cũng là một máy chủ MCP tại /api/mcp/mcp, không cần LLM. Thêm vào Claude Desktop hoặc Cursor bằng npx mcp-remote.",
     "back": "Về trang chủ",
     "metrics": {
       "passAt1": "Đạt ngay lần đầu",
