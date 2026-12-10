@@ -11,6 +11,7 @@ import {
   haversineKm,
   intraCityMinutes,
   isTetPeriod,
+  lastHolidayYear,
   resolveDestination,
 } from "./index";
 import { normalize } from "./normalize";
@@ -135,6 +136,10 @@ describe("holidays", () => {
     expect(hs.at(-1)?.date).toBe("2027-11-24");
     expect(hs.map((h) => h.date)).toEqual(hs.map((h) => h.date).toSorted());
     expect(getHolidays("2027-03-01", "2027-03-31")).toEqual([]);
+  });
+  it("lastHolidayYear marks the end of coverage", () => {
+    expect(lastHolidayYear).toBe(2027);
+    expect(getHolidays(`${lastHolidayYear + 1}-01-01`, `${lastHolidayYear + 1}-12-31`)).toEqual([]);
   });
   it("isTetPeriod", () => {
     expect(isTetPeriod("2027-02-06")).toBe(true);

@@ -91,6 +91,9 @@ export function getTravel(from: string, to: string): TravelOption[] {
 
 const holidays = Holiday.array().parse(holidaysJson); // đã sắp theo ngày lúc bake
 
+/** Năm cuối có dữ liệu lễ (2028 cố ý chưa ghi). Chuyến đi sau năm này: getHolidays/isTetPeriod không biết lễ, phải báo người dùng. */
+export const lastHolidayYear = Number(holidays.at(-1)?.date.slice(0, 4));
+
 /** Ngày lễ trong [start, end] (bao gồm hai đầu), YYYY-MM-DD. Dữ liệu 2026–2027. */
 export function getHolidays(start: string, end: string): Holiday[] {
   return holidays.filter((h) => h.date >= start && h.date <= end);

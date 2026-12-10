@@ -27,7 +27,7 @@ Giá vé và giờ mở cửa là dữ kiện (fact), được trích từ trang
 
 ## Ngày lễ
 
-`data/curated/holidays.yaml`: Bộ luật Lao động 2019 Điều 112 (bản phổ biến pháp luật pbgdpl.cantho.gov.vn), Nghị quyết 28/2026/QH16 (24/11), luật sửa đổi Bộ luật Lao động hiệu lực 01/3/2027 (27/7), các thông báo lịch nghỉ của Bộ Nội vụ và Văn phòng Chính phủ (đưa tin qua hatinh.gov.vn, moj.gov.vn, vneconomy.vn, vtcnews.vn, vietnamplus.vn, cafef.vn). URL nguồn ghi cạnh từng dòng. Các kỳ nghỉ 2027 chưa có thông báo chính thức (1/1, Giỗ Tổ, 30/4–1/5) ghi tạm theo ngày luật định và nghỉ bù, đánh dấu `# provisional:` kèm `provisional: true` (sang JSON thành `Holiday.provisional`). Chưa có dữ liệu 2028.
+`data/curated/holidays.yaml`: Bộ luật Lao động 2019 Điều 112 (bản phổ biến pháp luật pbgdpl.cantho.gov.vn), Nghị quyết 28/2026/QH16 (24/11), luật sửa đổi Bộ luật Lao động hiệu lực 01/3/2027 (27/7), các thông báo lịch nghỉ của Bộ Nội vụ và Văn phòng Chính phủ (đưa tin qua hatinh.gov.vn, moj.gov.vn, vneconomy.vn, vtcnews.vn, vietnamplus.vn, cafef.vn). URL nguồn ghi cạnh từng dòng. Các kỳ nghỉ 2027 chưa có thông báo chính thức (1/1, Giỗ Tổ, 30/4–1/5) ghi tạm theo ngày luật định và nghỉ bù, đánh dấu `# provisional:` kèm `provisional: true` (sang JSON thành `Holiday.provisional`). Chưa có dữ liệu 2028: spec ghi 2026–2028, nhưng chủ dự án quyết định bỏ 2028 cho tới khi Bộ Nội vụ công bố lịch nghỉ (kể cả Tết 2028, mùng 1 = 26/01/2028). Runtime đọc `lastHolidayYear` (hiện 2027) để nhận ra chuyến đi ngoài vùng có dữ liệu.
 
 ## Ước tính của dự án
 
