@@ -1,6 +1,6 @@
 # ADR 0002: Web digest dựng trước bằng Tavily, đọc lúc chat
 
-- Trạng thái: chấp nhận (số đo injection chờ Step 7)
+- Trạng thái: chấp nhận (số đo injection chờ Step 7; rà soát ToS xong 2026-12-10)
 - Ngày: 2026-12-10
 - Liên quan: CLAUDE.md luật 5, 6, 7; `docs/research/reports/Mở rộng context cho model nhỏ.md`; thay cho `web_tips` 3 x 300 token (người dùng chốt 2026-12-03).
 
@@ -19,7 +19,23 @@ Dữ liệu POI là dữ liệu đã bake. Mẹo, sự kiện, món ăn theo mù
 
 `vietnam.travel`, `en.wikivoyage.org`, `vi.wikivoyage.org`, `vnexpress.net`, `tuoitre.vn`, `lonelyplanet.com`: cơ quan du lịch quốc gia, wiki mở có giấy phép rõ, hai báo lớn trong nước và một nguồn du lịch quốc tế. Hostname được kiểm lại trong script (không tin Tavily đã lọc), tối đa 2 kết quả mỗi domain, tối đa 10 nguồn.
 
-Chưa kiểm: ToS và `robots.txt` của từng domain. Việc này làm trước lần chạy thật ở Step 7; domain nào cấm trích lại thì bỏ khỏi `WEB_ALLOWED_DOMAINS` và ghi vào đây. Digest chỉ giữ quote ngắn (tối đa 300 ký tự) kèm link nguồn.
+### Rà soát ToS và robots.txt (2026-12-10)
+
+| Domain | robots.txt | ToS | Ghi chú |
+|---|---|---|---|
+| `en.wikivoyage.org`, `vi.wikivoyage.org` | cho phép bot thường | CC BY-SA 4.0: được trích, phải ghi nguồn + link bài, bản phái sinh giữ cùng giấy phép | Rủi ro thấp. Ghi trong `data/ATTRIBUTION.md`. |
+| `vnexpress.net` | `Allow: /`, cho phép cả `Claude-SearchBot`, `Claude-User`, `ChatGPT-User` | cấm sao chép/xuất bản thương mại khi chưa có văn bản đồng ý; không nhắc scraping, AI hay quy tắc trích dẫn | Rủi ro thấp đến vừa. |
+| `tuoitre.vn` | cho phép, trừ vài đường dẫn (`/tim-kiem.htm`...) | chỉ một câu bản quyền ở footer; chưa đọc "Điều khoản bảo mật" | Rủi ro thấp đến vừa. |
+| `vietnam.travel` | không chặn thư mục nội dung | mục 1B cấm "scraping" và sao chép khi chưa có văn bản đồng ý, chỉ cấp phép dùng cá nhân phi thương mại; mục 3 cấm robot, spider, crawler | **Rủi ro cao.** ToS cấm công cụ tự động. |
+| `lonelyplanet.com` | chặn `GPTBot` và nhiều đường dẫn (`*/restaurants*`, `*/hotels*`, `/thorntree/*`...) | **không đọc được** (HTTP 403) | **Rủi ro cao, chưa kiểm chứng.** |
+
+**Quyết định của chủ dự án (2026-12-10): giữ cả 6 domain**, dù đề xuất rà soát là bỏ `vietnam.travel` và `lonelyplanet.com`. Chấp nhận rủi ro đã nêu; điều kiện kèm theo:
+
+- Dự án là portfolio phi thương mại. Chuyển sang thương mại thì phải rà lại ToS và xin phép từng domain.
+- Chỉ lưu quote ngắn (tối đa 300 ký tự) kèm link nguồn, không thay thế nội dung bài; panel luôn hiện domain và link về nguồn.
+- Có yêu cầu gỡ từ chủ domain thì bỏ domain đó khỏi `WEB_ALLOWED_DOMAINS`, xóa các digest liên quan (`data/web-digests`, Upstash `digest:*`) và ghi vào đây.
+- Việc lấy trang do Tavily thực hiện bằng crawler của họ, không phải script của dự án, nên `robots.txt` không áp lên script; ToS vẫn áp lên việc tái sử dụng nội dung.
+- Chưa kiểm được: ToS Lonely Planet, trang "Điều khoản bảo mật" của Tuổi Trẻ, và phần API (mục 7, 12) của Wikimedia Terms of Use.
 
 ## Mô hình đe dọa
 

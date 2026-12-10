@@ -37,3 +37,7 @@ Giá vé và giờ mở cửa là dữ kiện (fact), được trích từ trang
 ## Font
 
 `assets/fonts/BeVietnamPro-SemiBold.ttf`: Be Vietnam Pro (The Be Vietnam Pro Project Authors), SIL Open Font License 1.1, bản quyền kèm theo ở `assets/fonts/BeVietnamPro-OFL.txt`. Chỉ dùng để vẽ ảnh OG của trang chia sẻ, đóng gói sẵn để runtime không tải font từ máy chủ ngoài.
+
+## Web digest
+
+Nội dung trong `data/web-digests` là quote ngắn (tối đa 300 ký tự) trích từ `vietnam.travel`, Wikivoyage, `vnexpress.net`, `tuoitre.vn`, `lonelyplanet.com`, kèm link về bài gốc; bản quyền thuộc chủ từng trang. Quote từ Wikivoyage (`en.`/`vi.wikivoyage.org`) dùng theo giấy phép CC BY-SA 4.0, tác giả là những người đóng góp Wikivoyage. Tìm kiếm và trích xuất bởi Tavily. Rà soát ToS và quyết định giữ domain: `docs/adr/0002-web-digest.md`.
