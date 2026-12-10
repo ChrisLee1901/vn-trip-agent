@@ -19,6 +19,7 @@
     "live_wrong_passcode": "Mã truy cập không đúng.",
     "rate_limited": "Bạn gửi hơi nhanh, thử lại sau ít phút.",
     "payload_too_large": "Nội dung quá lớn để chia sẻ.",
+    "not_shareable": "Chỉ chia sẻ được lịch hợp lệ.",
     "bad_request": "Yêu cầu không hợp lệ.",
     "network": "Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại."
   },

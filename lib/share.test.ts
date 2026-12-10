@@ -68,6 +68,6 @@ describe("POST /api/trips", () => {
     expect(res.status).toBe(200);
     const { id, url } = await res.json();
     expect(url).toContain(`/trip/${id}`);
-    expect(await loadTrip(id, redis)).toEqual(it);
+    expect(await loadTrip(id, redis)).toEqual({ ...it, title: "Đà Lạt · 2 ngày" });
   });
 });

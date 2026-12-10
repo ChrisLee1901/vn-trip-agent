@@ -32,7 +32,7 @@ describe("POST /api/trips rebuilds server-side (law 7)", () => {
         i.durationMin = 1;
       }
     expect((await post(forged)).status).toBe(200);
-    expect(state.saved).toEqual(real);
+    expect(state.saved).toEqual({ ...real, title: "Đà Lạt · 2 ngày" });
   });
   it("400 on unknown poiId", async () => {
     const bad = validItinerary();

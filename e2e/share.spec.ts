@@ -21,13 +21,19 @@ test("share from replay opens a read-only timeline; script title is text", async
       .first(),
   ).toBeVisible();
 
-  // Hostile title goes through the API verbatim and must render as text, never as markup.
+  // Client title is replaced by the server template: hostile text never reaches the page.
   const title = "<script>window.__pwn=1</script>";
   const res = await request.post("/api/trips", { data: { ...body, title } });
   expect(res.status()).toBe(200);
   await page.goto((await res.json()).url);
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
+  await expect(page.getByRole("heading", { level: 1 })).not.toContainText("script");
   expect(await page.evaluate(() => "__pwn" in window)).toBe(false);
+});
+
+test("POST /api/trips refuses a plan that is not valid", async ({ request }) => {
+  const day = { destId: "da-lat", date: "2026-12-20", items: [], legIn: null };
+  const bad = { title: "x", budgetVnd: 1, days: [day] };
+  expect((await request.post("/api/trips", { data: bad })).status()).toBe(400);
 });
 
 test("unknown trip id is 404", async ({ page }) => {

@@ -64,3 +64,23 @@ it("verifyCitations removes unknown [S#]", () => {
   const d = { sources: [1, 2, 3].map((i) => ({ id: `S${i}` })) } as unknown as WebDigest;
   expect(verifyCitations("xem [S1] và [S9]", d)).toBe("xem [S1] và ");
 });
+
+it("verifyNotes drops claims carrying prices or clock times; committed digests have none", async () => {
+  const { readdirSync, readFileSync } = await import("node:fs");
+  const q = "the night market opens at 5:30 AM near the old bridge";
+  const src = new Map([["S1", q]]);
+  const mk = (claim: string) => ({ claim, quote: q, sourceId: "S1" });
+  expect(
+    verifyNotes(
+      [
+        mk("Night market opens 5:30 AM"),
+        mk("Tickets 150,000 dong"),
+        mk("Night market near the bridge"),
+      ],
+      src,
+    ),
+  ).toHaveLength(1);
+  for (const f of readdirSync("data/web-digests").filter((f) => f.endsWith(".json")))
+    for (const n of JSON.parse(readFileSync(`data/web-digests/${f}`, "utf8")).notes)
+      expect(verifyNotes([n], new Map([[n.sourceId, n.quote]])), f).toHaveLength(1);
+});

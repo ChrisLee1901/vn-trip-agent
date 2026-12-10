@@ -1,7 +1,10 @@
+import { renderTitle } from "@/components/trip/summary";
 import { clientIp, limit } from "@/lib/ratelimit";
 import { saveTrip } from "@/lib/share";
+import { weatherFor } from "@/lib/sources/open-meteo";
 import { scheduleItinerary } from "@/lib/trip/schedule";
 import { Itinerary } from "@/lib/trip/schema";
+import { finalizePlan, validateItinerary } from "@/lib/trip/validate";
 
 const MAX_BYTES = 32 * 1024;
 const json = (body: object, status: number) =>
@@ -35,9 +38,14 @@ export async function POST(req: Request) {
   });
   if (droppedPoiIds.length || itinerary.days.some((d) => !d.items.length))
     return json({ error: "bad_request" }, 400);
+  // Law 7: only a plan that finalizePlan calls "valid" may be shared (false-valid = 0).
+  const r = validateItinerary(itinerary, { weather: await weatherFor(itinerary) });
+  if (finalizePlan(r) !== "valid") return json({ error: "not_shareable" }, 400);
+  const locale = new URL(req.url).searchParams.get("locale") === "en" ? "en" : "vi";
+  // Client title is never stored: it would show unlinted text under our domain.
+  itinerary.title = renderTitle(itinerary, locale);
   try {
     const id = await saveTrip(itinerary);
-    const locale = new URL(req.url).searchParams.get("locale") === "en" ? "en" : "vi";
     return json({ id, url: `${new URL(req.url).origin}/${locale}/trip/${id}` }, 200);
   } catch {
     return json({ error: "share_unavailable" }, 503);
