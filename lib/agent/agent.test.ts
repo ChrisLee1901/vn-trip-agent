@@ -1,7 +1,10 @@
 import { simulateReadableStream } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
 import { describe, expect, it } from "vitest";
+import { weatherFor } from "../sources/open-meteo";
 import { draftDaLat2Days } from "../trip/fixtures";
+import { scheduleItinerary } from "../trip/schedule";
+import { validateItinerary } from "../trip/validate";
 import { createTripAgent, newTurn, type Turn, tripUIStream } from "./agent";
 import { emptyState, loadState, renderStateBlock } from "./state";
 
@@ -249,5 +252,39 @@ describe("tool loop agent", () => {
       expect(status.status).toBe("valid");
       expect(chunks.some((c) => c.type === "data-continue")).toBe(false);
     });
+  });
+});
+
+describe("replan mode", () => {
+  // July is rainy in the climate table (75%), so outdoor stops get OUTDOOR_RAIN.
+  const base = {
+    ...draftDaLat2Days,
+    startDate: "2027-07-14",
+    days: [{ destId: "da-lat", poiIds: ["da-lat:ho-xuan-huong", "da-lat:thac-datanla"] }],
+  };
+  const indoor = {
+    ...base,
+    days: [{ destId: "da-lat", poiIds: ["da-lat:crazy-house", "da-lat:dinh-bao-dai"] }],
+  };
+
+  it("swaps outdoor stops for indoor ones and ends without OUTDOOR_RAIN", async () => {
+    const itinerary = scheduleItinerary(base).itinerary;
+    const before = await validateItinerary(itinerary, { weather: await weatherFor(itinerary) });
+    expect(before.violations.map((v) => v.code)).toContain("OUTDOOR_RAIN");
+
+    const model = scripted([
+      callStep(0, "get_weather", { destination: "Đà Lạt", startDate: "2027-07-14", days: 1 }),
+      callStep(1, "search_places", { destination: "Đà Lạt", indoorOnly: true }),
+      callStep(2, "submit_itinerary", { draft: indoor }),
+    ]);
+    const turn = newTurn(emptyState(`t${seq++}`), Date.now());
+    const agent = createTripAgent({ mode: "replan", itinerary, locale: "vi", model, turn });
+    const chunks: Part[] = [];
+    const reader = tripUIStream(agent, user, undefined, turn).getReader();
+    for (let r = await reader.read(); !r.done; r = await reader.read()) chunks.push(r.value);
+    const status = chunks.find((c) => c.type === "data-plan-status")?.data;
+    expect(model.doStreamCalls).toHaveLength(3);
+    expect(JSON.stringify(model.doStreamCalls[0].prompt)).toContain("OUTDOOR_RAIN");
+    expect(status.violations.map((v: { code: string }) => v.code)).not.toContain("OUTDOOR_RAIN");
   });
 });

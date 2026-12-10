@@ -28,10 +28,21 @@
     "error": "Én ran into an error",
     "sleeping": "Én is asleep"
   },
+  "diff": {
+    "title": "Changes from the previous version",
+    "added": "Added",
+    "removed": "Removed",
+    "moved": "Moved {from} → {to}",
+    "same": "No changes",
+    "keep": "Keep new version",
+    "revert": "Revert"
+  },
   "chat": {
     "placeholder": "Where to, for how many days, and what budget?",
     "locked": "Chat is locked. Watch a sample trip below.",
     "viewSample": "View sample trip",
+    "replan": "Check weather & replan",
+    "replanMessage": "Check the weather and replan the itinerary if it rains",
     "continue": "Continue",
     "continueMessage": "Continue planning the itinerary",
     "send": "Send",

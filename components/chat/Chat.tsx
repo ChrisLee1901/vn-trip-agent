@@ -11,6 +11,7 @@ import { Swallow } from "@/components/mascot/Swallow";
 import { mascotStateFrom } from "@/components/mascot/states";
 import { CostCard } from "@/components/trip/CostCard";
 import { DayTabs } from "@/components/trip/DayTabs";
+import { DiffView } from "@/components/trip/DiffView";
 import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
 import { lintSummary, renderSummary, renderTitle } from "@/components/trip/summary";
 import { Timeline } from "@/components/trip/Timeline";
@@ -18,6 +19,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
 import type { TripUIMessage } from "@/lib/agent/agent";
+import { diffItinerary } from "@/lib/trip/diff";
+import type { Itinerary } from "@/lib/trip/schema";
 import { LiveUnlock } from "./LiveUnlock";
 import { ReplayPicker } from "./ReplayPicker";
 import { StatusBadge, useHealth } from "./StatusBadge";
@@ -51,6 +54,10 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   const [replayId, setReplayId] = useState<string | null>(null);
   const replayRef = useRef<string | null>(null);
   const [text, setText] = useState("");
+  // Replan: the itinerary being replaced rides in the next request; `choice` decides which one shows.
+  const replanRef = useRef<Itinerary | null>(null);
+  const [base, setBase] = useState<Itinerary | null>(null);
+  const [choice, setChoice] = useState<"pending" | "keep" | "revert">("pending");
 
   // One transport: live POST by default, GET replay stream while a replay is selected.
   const transport = useMemo(
@@ -58,12 +65,20 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
       new DefaultChatTransport<TripUIMessage>({
         api: "/api/chat",
         prepareSendMessagesRequest: ({ id, messages }) => ({
-          body: { id, messages, locale, mode: "plan" },
+          body: {
+            id,
+            messages,
+            locale,
+            ...(replanRef.current
+              ? { mode: "replan", itinerary: replanRef.current }
+              : { mode: "plan" }),
+          },
         }),
         // One-shot: a replay GET is used once, later sends go live again.
         fetch: (input, init) => {
           const id = replayRef.current;
           replayRef.current = null;
+          replanRef.current = null;
           return id
             ? fetch(`/api/replay/${id}`, { signal: init?.signal, cache: "no-store" })
             : fetch(input, init);
@@ -82,7 +97,14 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   };
   const send = (v: string) => {
     select(null);
+    setBase(null);
     void sendMessage({ text: v });
+  };
+  const replan = (it: Itinerary) => {
+    replanRef.current = it;
+    send(t("chat.replanMessage"));
+    setBase(it);
+    setChoice("pending");
   };
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -138,7 +160,10 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   });
   const code = error ? errorCode(error) : null;
   const errText = code && (t.has(`errors.${code}`) ? t(`errors.${code}`) : t("errors.llm_dropped"));
-  const itinerary = submitted?.output.itinerary ?? null;
+  const latest = submitted?.output.itinerary ?? null;
+  // A new replan result differs from `base`; before any replan (or after the answer) `base` is not shown.
+  const comparing = !!base && !!latest && latest !== base && choice === "pending" && !busy;
+  const itinerary = choice === "revert" && base ? base : latest;
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col gap-4 p-4">
@@ -199,7 +224,25 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                     itinerary={itinerary}
                     violations={planStatus.violations}
                     estimatedPoiIds={planStatus.estimatedPoiIds}
+                    highlight={comparing && base ? diffItinerary(base, itinerary) : undefined}
                   />
+                  {comparing && base && (
+                    <DiffView
+                      before={base}
+                      after={itinerary}
+                      onKeep={() => setChoice("keep")}
+                      onRevert={() => setChoice("revert")}
+                    />
+                  )}
+                  {!busy && (
+                    <Button
+                      variant="outline"
+                      className="self-start"
+                      onClick={() => replan(itinerary)}
+                    >
+                      {t("chat.replan")}
+                    </Button>
+                  )}
                   <CostCard
                     total={submitted?.output.totalCostVnd ?? 0}
                     budget={itinerary.budgetVnd}

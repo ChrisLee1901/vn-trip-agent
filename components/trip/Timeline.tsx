@@ -12,6 +12,7 @@ import { MotionConfig, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
 import type { ComponentType } from "react";
 import { getPoi } from "@/lib/data";
+import type { DayDiff } from "@/lib/trip/diff";
 import type { Itinerary, Leg } from "@/lib/trip/schema";
 import type { Violation } from "@/lib/trip/validate";
 import { vnd } from "./format";
@@ -31,10 +32,12 @@ export function Timeline({
   itinerary,
   violations = [],
   estimatedPoiIds = [],
+  highlight,
 }: {
   itinerary: Itinerary;
   violations?: Violation[];
   estimatedPoiIds?: string[];
+  highlight?: DayDiff[];
 }) {
   const t = useTranslations();
   const locale = useLocale();
@@ -95,15 +98,19 @@ export function Timeline({
                   const rain = violations.some(
                     (v) => v.code === "OUTDOOR_RAIN" && v.dayIndex === di && v.poiId === item.poiId,
                   );
+                  const added = highlight
+                    ?.find((h) => h.date === day.date)
+                    ?.added.some((a) => a.poiId === item.poiId);
                   return (
                     <motion.li
                       // biome-ignore lint/suspicious/noArrayIndexKey: the same POI can repeat (DUPLICATE_POI), so the id alone is not unique
                       key={`${item.poiId}-${i}`}
                       data-testid="timeline-item"
+                      data-highlight={added ? "added" : undefined}
                       initial={{ opacity: 0, y: 6 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.22, delay: i * 0.05, ease: [0.22, 1, 0.36, 1] }}
-                      className="flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-md border bg-card px-3 py-2"
+                      className={`flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-md border px-3 py-2 ${added ? "border-sea bg-accent" : "bg-card"}`}
                     >
                       <span
                         title={est?.hours ? t("trip.estimatedNote") : undefined}

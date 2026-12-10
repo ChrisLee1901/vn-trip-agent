@@ -69,7 +69,7 @@ export function createTripAgent(opts: {
   const { turn } = opts;
   const replan = opts.mode === "replan" && opts.itinerary;
   const itin = opts.itinerary;
-  const instructions = prompt(replan ? "replan_v1" : "plan_v1")
+  const instructions = prompt(replan ? "replan_v2" : "plan_v1")
     .replace("{{TODAY}}", todayVn())
     .replace("{{LANGUAGE}}", opts.locale === "vi" ? "Vietnamese" : "English")
     .replace(
