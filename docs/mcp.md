@@ -2,7 +2,7 @@
 
 The trip tools are exposed as an MCP server (Streamable HTTP) at `/api/mcp/mcp`. It needs no LLM and works while Kaggle is off.
 
-Tools: `search_places`, `get_weather`, `get_travel`, `convert_currency`, `get_holidays`, `validate_itinerary`. The last one takes an `ItineraryDraft` (ordered `poiId` per day), schedules it and returns the itinerary with violations. Rate limit: same per-IP limit as `/api/chat` (HTTP 429 when exceeded).
+Tools: `search_places`, `get_weather`, `get_travel`, `convert_currency`, `get_holidays`, `validate_itinerary`. The last one takes an `ItineraryDraft` (ordered `poiId` per day), schedules it and returns the itinerary with violations. Rate limit: its own per-IP limit of 30 requests per 10 minutes (HTTP 429 when exceeded); without Upstash it fails closed on Vercel.
 
 ## Claude Desktop / Cursor
 

@@ -5,6 +5,7 @@ const CFG = {
   chat: [8, "10 m"],
   unlock: [5, "10 m"],
   share: [10, "1 h"],
+  mcp: [30, "10 m"],
 } as const;
 type Key = keyof typeof CFG;
 
@@ -20,10 +21,10 @@ const cache = new Map<Key, Ratelimit>();
 
 export async function limit(key: Key, ip: string): Promise<{ success: boolean; reset: number }> {
   const redis = getRedis();
-  // shortcut: không có Upstash thì không rate limit chat/share (chat đã sau live gate); riêng unlock
+  // shortcut: không có Upstash thì không rate limit chat/share (chat đã sau live gate); riêng unlock và mcp
   // fail closed trên Vercel để không brute-force được passcode. Nâng cấp: bắt buộc Upstash khi lên prod.
   if (!redis) {
-    if (key === "unlock" && process.env.VERCEL)
+    if ((key === "unlock" || key === "mcp") && process.env.VERCEL)
       return { success: false, reset: Date.now() + 600_000 };
     return { success: true, reset: 0 };
   }

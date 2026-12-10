@@ -18,6 +18,7 @@
     "live_locked": "Live chat is locked. Enter the access code to unlock.",
     "live_wrong_passcode": "Wrong access code.",
     "rate_limited": "You are sending too fast, try again in a few minutes.",
+    "payload_too_large": "The trip is too large to share.",
     "bad_request": "Invalid request.",
     "network": "Could not reach the server. Check your connection and try again."
   },

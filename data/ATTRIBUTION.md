@@ -33,3 +33,7 @@ Giá vé và giờ mở cửa là dữ kiện (fact), được trích từ trang
 
 - `data/curated/travel.yaml`: hệ số thời gian và giá theo km cho xe khách, xe giường nằm, ô tô, tàu, máy bay là **ước tính tròn số** của dự án, chưa đối chiếu nhà xe, DSVN hay hãng bay. Giá thật chỉ đặt link sang vexere và dsvn.
 - `durationMin`, `indoor`, `closedTet` của POI là đánh giá của người tuyển.
+
+## Font
+
+`assets/fonts/BeVietnamPro-SemiBold.ttf`: Be Vietnam Pro (The Be Vietnam Pro Project Authors), SIL Open Font License 1.1, bản quyền kèm theo ở `assets/fonts/BeVietnamPro-OFL.txt`. Chỉ dùng để vẽ ảnh OG của trang chia sẻ, đóng gói sẵn để runtime không tải font từ máy chủ ngoài.

@@ -1,5 +1,6 @@
 import { clientIp, limit } from "@/lib/ratelimit";
 import { saveTrip } from "@/lib/share";
+import { scheduleItinerary } from "@/lib/trip/schedule";
 import { Itinerary } from "@/lib/trip/schema";
 
 const MAX_BYTES = 32 * 1024;
@@ -22,8 +23,20 @@ export async function POST(req: Request) {
   }
   const it = Itinerary.safeParse(body);
   if (!it.success) return json({ error: "bad_request" }, 400);
+  // Law 7: never trust client hours/prices; keep only poiIds (and leg mode) and reschedule.
+  const { days, ...trip } = it.data;
+  const { itinerary, droppedPoiIds } = scheduleItinerary({
+    ...trip,
+    days: days.map((d) => ({
+      destId: d.destId,
+      poiIds: d.items.map((i) => i.poiId),
+      legMode: d.legIn?.mode,
+    })),
+  });
+  if (droppedPoiIds.length || itinerary.days.some((d) => !d.items.length))
+    return json({ error: "bad_request" }, 400);
   try {
-    const id = await saveTrip(it.data);
+    const id = await saveTrip(itinerary);
     const locale = new URL(req.url).searchParams.get("locale") === "en" ? "en" : "vi";
     return json({ id, url: `${new URL(req.url).origin}/${locale}/trip/${id}` }, 200);
   } catch {

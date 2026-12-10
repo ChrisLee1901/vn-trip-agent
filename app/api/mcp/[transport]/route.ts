@@ -9,7 +9,7 @@ const handler = createMcpHandler(registerTripTools, {
 });
 
 async function guarded(req: Request) {
-  if (!(await limit("chat", clientIp(req))).success)
+  if (!(await limit("mcp", clientIp(req))).success)
     return Response.json({ error: "rate_limited" }, { status: 429 });
   return handler(req);
 }

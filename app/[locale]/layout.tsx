@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Be_Vietnam_Pro, Fraunces } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
@@ -19,6 +20,10 @@ const display = Fraunces({
   variable: "--nf-display",
   display: "swap",
 });
+
+export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
+};
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));

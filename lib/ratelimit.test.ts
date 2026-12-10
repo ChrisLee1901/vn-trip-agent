@@ -23,3 +23,7 @@ it("unlock fails closed on Vercel without redis; chat/share stay open", async ()
   expect((await limit("chat", "a")).success).toBe(true);
   expect((await limit("share", "a")).success).toBe(true);
 });
+it("mcp fails closed on Vercel without redis", async () => {
+  vi.stubEnv("VERCEL", "1");
+  expect((await limit("mcp", "a")).success).toBe(false);
+});
