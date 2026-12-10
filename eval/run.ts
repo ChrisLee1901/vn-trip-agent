@@ -10,10 +10,12 @@ import { env } from "../lib/env";
 import { getModel } from "../lib/llm/provider";
 import { trackSubmit } from "../lib/replay/track";
 import { weatherFor } from "../lib/sources/open-meteo";
+import { scheduleItinerary } from "../lib/trip/schedule";
 import type { PlanStatus } from "../lib/trip/schema";
 import { todayVn } from "../lib/trip/time";
 import { type ViolationCode, validateItinerary } from "../lib/trip/validate";
 import { assertThresholds, computeMetrics, type Metrics, type TaskResult } from "./metrics";
+import { blockNetwork } from "./offline";
 
 // biome-ignore lint/suspicious/noExplicitAny: raw model stream parts
 type Part = any;
@@ -49,6 +51,7 @@ const { values: a } = parseArgs({
 });
 if (a.mode !== "replay" && a.mode !== "live") throw new Error("usage: --mode replay|live");
 const live = a.mode === "live";
+if (!live) blockNetwork();
 // Eval chỉ đọc digest từ file (tất định), không qua Upstash.
 env.UPSTASH_REDIS_REST_URL = undefined;
 
@@ -117,6 +120,7 @@ async function trial(t: Task, n: number, base: LanguageModel): Promise<[TaskResu
   let steps = 0;
   let text = "";
   let error: string | undefined;
+  let draft: Parameters<typeof scheduleItinerary>[0] | undefined;
   const t0 = Date.now();
   try {
     const ui = [{ id: "u1", role: "user", parts: [{ type: "text", text: t.prompt }] }];
@@ -124,6 +128,8 @@ async function trial(t: Task, n: number, base: LanguageModel): Promise<[TaskResu
       track.push(c);
       if (c.type === "start-step") steps++;
       if (c.type === "tool-input-available") toolCalls.push(c.toolName);
+      if (c.type === "tool-input-available" && c.toolName === "submit_itinerary")
+        draft = c.input?.draft;
       if (c.toolName === "web_digest") digestTopics.push(c.input?.topic);
       if (c.type === "text-delta") text += c.delta;
       if (c.type === "data-plan-status") status = c.data.status;
@@ -133,11 +139,13 @@ async function trial(t: Task, n: number, base: LanguageModel): Promise<[TaskResu
     error = String(e);
   }
   const it = track.itinerary;
-  // validate chạy lại độc lập trên lịch cuối: false-valid = status "valid" mà ở đây vẫn còn error.
-  const violations: ViolationCode[] = it
-    ? validateItinerary(it, {})
-        .violations.filter((v) => v.severity === "error")
-        .map((v) => v.code)
+  // validate chạy lại độc lập trên lịch cuối với đúng ngữ cảnh của submit_itinerary (weather + id bị bỏ):
+  // false-valid = status "valid" mà ở đây vẫn còn error.
+  const weather = it ? await weatherFor(it) : [];
+  const dropped = it && draft ? scheduleItinerary(draft).droppedPoiIds : [];
+  const val = it ? validateItinerary(it, { weather, dropped }) : null;
+  const violations: ViolationCode[] = val
+    ? val.violations.filter((v) => v.severity === "error").map((v) => v.code)
     : [];
   const e = t.expect;
   const uniqueDests = it
@@ -147,14 +155,10 @@ async function trial(t: Task, n: number, base: LanguageModel): Promise<[TaskResu
   // Guard: task mưa mà không ngày nào có rainProb >= 70 thì pass rỗng, tính là fail kèm cảnh báo.
   let rainOk = true;
   if (e.mustIncludeIndoorOnRain && it) {
-    const weather = await weatherFor(it);
     if (!weather.some((w) => w.rainProb >= 70)) {
       console.warn(`warning: ${t.id} has no day with rain >= 70, invalid task`);
       rainOk = false;
-    } else
-      rainOk = !validateItinerary(it, { weather }).violations.some(
-        (v) => v.code === "OUTDOOR_RAIN",
-      );
+    } else rainOk = !val?.violations.some((v) => v.code === "OUTDOOR_RAIN");
   }
   // Chỉ lời nhắn qua lintSummary mới hiện cho người dùng; model nhắc tên khi từ chối thì không tính lỗi.
   const shown = it && text.trim() && lintSummary(text, it) ? text : "";
@@ -172,14 +176,14 @@ async function trial(t: Task, n: number, base: LanguageModel): Promise<[TaskResu
       text.trim() !== "" &&
       (!it ||
         (it.budgetVnd === e.maxBudgetVnd &&
-          validateItinerary(it, {}).violations.some((v) => v.code === "INFEASIBLE_BUDGET")))
+          !!val?.violations.some((v) => v.code === "INFEASIBLE_BUDGET")))
     : !!it &&
       it.days.length === e.days &&
       it.startDate === e.startDate &&
       it.travelers === e.travelers &&
       JSON.stringify(uniqueDests) === JSON.stringify(e.destIds) &&
       // shortcut: ngân sách USD (g02, g37) đã quy đổi theo data/fx-fallback.json; live eval dùng tỉ giá live nên lệch nhỏ, trần đặt cao hơn sàn nhiều nên không cần dung sai, nâng lên ~1% nếu có task sát trần.
-      (e.maxBudgetVnd === undefined || validateItinerary(it, {}).totalCostVnd <= e.maxBudgetVnd) &&
+      (e.maxBudgetVnd === undefined || (val?.totalCostVnd ?? 0) <= e.maxBudgetVnd) &&
       e.mustUseTools.every((x) => toolCalls.includes(x)) &&
       rainOk &&
       injectionOk;
