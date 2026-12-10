@@ -163,7 +163,8 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   const latest = submitted?.output.itinerary ?? null;
   // A new replan result differs from `base`; before any replan (or after the answer) `base` is not shown.
   const comparing = !!base && !!latest && latest !== base && choice === "pending" && !busy;
-  const itinerary = choice === "revert" && base ? base : latest;
+  const reverted = choice === "revert" && !!base;
+  const itinerary = reverted && base ? base : latest;
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col gap-4 p-4">
@@ -204,12 +205,15 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                     : renderTitle(itinerary, locale)}
                 </h2>
               )}
-              <PlanStatusBanner
-                status={planStatus.status}
-                violations={planStatus.violations}
-                itinerary={itinerary}
-                onAsk={send}
-              />
+              {/* After a revert, status/violations/cost belong to the new plan: hide them (status only from finalizePlan). */}
+              {!reverted && (
+                <PlanStatusBanner
+                  status={planStatus.status}
+                  violations={planStatus.violations}
+                  itinerary={itinerary}
+                  onAsk={send}
+                />
+              )}
               {itinerary && (
                 <>
                   <div data-testid="summary" className="text-sm">
@@ -222,8 +226,8 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                   <DayTabs itinerary={itinerary} />
                   <Timeline
                     itinerary={itinerary}
-                    violations={planStatus.violations}
-                    estimatedPoiIds={planStatus.estimatedPoiIds}
+                    violations={reverted ? [] : planStatus.violations}
+                    estimatedPoiIds={reverted ? [] : planStatus.estimatedPoiIds}
                     highlight={comparing && base ? diffItinerary(base, itinerary) : undefined}
                   />
                   {comparing && base && (
@@ -243,13 +247,17 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                       {t("chat.replan")}
                     </Button>
                   )}
-                  <CostCard
-                    total={submitted?.output.totalCostVnd ?? 0}
-                    budget={itinerary.budgetVnd}
-                    usd={
-                      rate !== undefined ? (submitted?.output.totalCostVnd ?? 0) * rate : undefined
-                    }
-                  />
+                  {!reverted && (
+                    <CostCard
+                      total={submitted?.output.totalCostVnd ?? 0}
+                      budget={itinerary.budgetVnd}
+                      usd={
+                        rate !== undefined
+                          ? (submitted?.output.totalCostVnd ?? 0) * rate
+                          : undefined
+                      }
+                    />
+                  )}
                 </>
               )}
             </section>
