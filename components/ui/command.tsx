@@ -1,7 +1,7 @@
 "use client";
 
 import { Command as CommandPrimitive } from "cmdk";
-import { cn } from "cn";
+import { cn } from "@/lib/utils";
 import { CheckIcon, SearchIcon } from "lucide-react";
 import type * as React from "react";
 import {
