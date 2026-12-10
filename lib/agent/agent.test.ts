@@ -123,6 +123,29 @@ describe("tool loop agent", () => {
     expect(status.status).toBe("best_effort");
   });
 
+  it("failed submit clears a stale infeasible status", async () => {
+    const tiny = {
+      ...draftDaLat2Days,
+      budgetVnd: 100_000,
+      days: [
+        { destId: "ha-noi", poiIds: ["ha-noi:ho-hoan-kiem", "ha-noi:chua-tran-quoc"] },
+        { destId: "sa-pa", poiIds: ["sa-pa:nha-tho-da", "sa-pa:ho-sa-pa"] },
+      ],
+    };
+    const bad = { ...draftDaLat2Days, days: [{ destId: "da-lat", poiIds: ["da-lat:khong-co"] }] };
+    const model = scripted([
+      callStep(0, "submit_itinerary", { draft: tiny }),
+      callStep(1, "submit_itinerary", { draft: bad }),
+      textStep("xong"),
+    ]);
+    const first = await run(
+      scripted([callStep(0, "submit_itinerary", { draft: tiny }), textStep("x")]),
+    );
+    expect(first.status.status).toBe("infeasible");
+    const { status } = await run(model);
+    expect(status.status).toBe("best_effort");
+  });
+
   it("hung stream ends with llm_dropped in < 1 s", async () => {
     const model = new MockLanguageModelV4({
       doStream: async () => ({
@@ -136,6 +159,9 @@ describe("tool loop agent", () => {
     const t0 = Date.now();
     const { chunks } = await run(model, { chunkMs: 50, firstChunkMs: 50 });
     expect(Date.now() - t0).toBeLessThan(1000);
-    expect(chunks.find((c) => c.type === "error")?.errorText).toBe("llm_dropped");
+    expect(chunks.filter((c) => c.type === "error").map((c) => c.errorText)).toEqual([
+      "llm_dropped",
+    ]);
+    expect(chunks.filter((c) => c.type === "data-plan-status")).toHaveLength(1);
   });
 });

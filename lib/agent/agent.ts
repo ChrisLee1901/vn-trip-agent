@@ -119,6 +119,12 @@ export function tripUIStream(
       };
       for await (const c of stream) {
         if (c.type === "tool-input-available" && c.toolName === SUBMIT) submitIds.add(c.toolCallId);
+        // Submit hỏng (id bịa, timeout tool): bỏ kết quả cũ, không để trạng thái cũ sống sót.
+        if (
+          (c.type === "tool-input-error" && c.toolName === SUBMIT) ||
+          (c.type === "tool-output-error" && submitIds.has(c.toolCallId))
+        )
+          last = null;
         if (c.type === "tool-output-available" && submitIds.has(c.toolCallId)) {
           const o = c.output as {
             error?: string;

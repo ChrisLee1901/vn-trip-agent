@@ -1,0 +1,51 @@
+import { z } from "zod";
+import { getDestinations } from "../data";
+import { Itinerary } from "../trip/schema";
+import { validateItinerary } from "../trip/validate";
+
+export const MAX_BODY = 256 * 1024;
+const MAX_TITLE = 120;
+
+// Chỉ nhận role user/assistant từ client: 'system' bị từ chối (không tiêm được instruction).
+const Message = z.object({
+  id: z.string().max(128).optional(),
+  role: z.enum(["user", "assistant"]),
+  parts: z.array(z.looseObject({ type: z.string() })).max(64),
+});
+
+const Body = z.object({
+  id: z
+    .string()
+    .max(64)
+    .regex(/^[A-Za-z0-9_-]+$/)
+    .optional(),
+  messages: z.array(Message).min(1).max(40),
+  mode: z.enum(["plan", "replan"]).default("plan"),
+  itinerary: z.unknown().optional(),
+  locale: z.enum(["vi", "en"]),
+});
+
+export type ChatBody = Omit<z.infer<typeof Body>, "itinerary"> & { itinerary?: Itinerary };
+
+/** Parse body không tin cậy; trả null nếu sai (route trả 400 bad_request). */
+export function parseChatBody(raw: string): ChatBody | null {
+  if (!raw || raw.length > MAX_BODY) return null;
+  try {
+    const { itinerary: rawIt, ...rest } = Body.parse(JSON.parse(raw));
+    let itinerary: Itinerary | undefined;
+    if (rawIt !== undefined) {
+      itinerary = Itinerary.parse(rawIt);
+      const ids = new Set(getDestinations().map((d) => d.id));
+      // title và destId đi thẳng vào prompt replan: chặn dài/lạ.
+      if (itinerary.title.length > MAX_TITLE) return null;
+      if (itinerary.days.some((d) => !ids.has(d.destId))) return null;
+      // Chạy lại validator: id lạ từ client không được vào prompt.
+      if (validateItinerary(itinerary, {}).violations.some((v) => v.code === "UNKNOWN_POI"))
+        return null;
+    }
+    if (rest.mode === "replan" && !itinerary) return null;
+    return { ...rest, itinerary };
+  } catch {
+    return null;
+  }
+}
