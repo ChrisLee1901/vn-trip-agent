@@ -12,6 +12,7 @@
     "offline": "Én's brain runs on a private server, so it sometimes sleeps. You can still open a sample trip then."
   },
   "errors": {
+    "share_unavailable": "Sharing is unavailable right now.",
     "llm_dropped": "The connection to the model dropped mid-way. Try a sample trip or retry later.",
     "llm_offline": "The model is offline. Try a sample trip.",
     "live_locked": "Live chat is locked. Enter the access code to unlock.",
@@ -36,6 +37,10 @@
     "same": "No changes",
     "keep": "Keep new version",
     "revert": "Revert"
+  },
+  "share": {
+    "button": "Share",
+    "linkLabel": "Share link"
   },
   "chat": {
     "placeholder": "Where to, for how many days, and what budget?",

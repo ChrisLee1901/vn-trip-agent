@@ -13,6 +13,7 @@ import { CostCard } from "@/components/trip/CostCard";
 import { DayTabs } from "@/components/trip/DayTabs";
 import { DiffView } from "@/components/trip/DiffView";
 import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
+import { ShareButton } from "@/components/trip/ShareButton";
 import { lintSummary, renderSummary, renderTitle } from "@/components/trip/summary";
 import { Timeline } from "@/components/trip/Timeline";
 import { Button } from "@/components/ui/button";
@@ -246,6 +247,10 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                     >
                       {t("chat.replan")}
                     </Button>
+                  )}
+                  {/* Shared page has no status banner, so only a valid plan is shareable. */}
+                  {!busy && !reverted && planStatus.status === "valid" && (
+                    <ShareButton itinerary={itinerary} />
                   )}
                   {!reverted && (
                     <CostCard

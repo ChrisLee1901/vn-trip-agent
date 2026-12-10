@@ -12,6 +12,7 @@
     "offline": "Bộ não của Én chạy trên máy chủ riêng nên có lúc ngủ. Khi đó bạn vẫn xem được chuyến mẫu."
   },
   "errors": {
+    "share_unavailable": "Chưa tạo được link chia sẻ lúc này.",
     "llm_dropped": "Kết nối tới mô hình bị ngắt giữa chừng. Bạn xem chuyến mẫu hoặc thử lại sau nhé.",
     "llm_offline": "Mô hình đang tắt. Bạn xem chuyến mẫu nhé.",
     "live_locked": "Chat trực tiếp đang khóa. Nhập mã truy cập để mở.",
@@ -36,6 +37,10 @@
     "same": "Không thay đổi",
     "keep": "Giữ bản mới",
     "revert": "Quay lại"
+  },
+  "share": {
+    "button": "Chia sẻ",
+    "linkLabel": "Liên kết chia sẻ"
   },
   "chat": {
     "placeholder": "Bạn muốn đi đâu, mấy ngày, ngân sách bao nhiêu?",

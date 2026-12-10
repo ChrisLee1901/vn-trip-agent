@@ -1,0 +1,32 @@
+import { clientIp, limit } from "@/lib/ratelimit";
+import { saveTrip } from "@/lib/share";
+import { Itinerary } from "@/lib/trip/schema";
+
+const MAX_BYTES = 32 * 1024;
+const json = (body: object, status: number) =>
+  Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
+
+export async function POST(req: Request) {
+  // shortcut: body is buffered before the size check (Vercel caps it at 4.5 MB), stream-cap if that matters.
+  const declared = Number(req.headers.get("content-length") ?? 0);
+  if (declared > MAX_BYTES) return json({ error: "payload_too_large" }, 413);
+  const raw = await req.text();
+  if (new TextEncoder().encode(raw).length > MAX_BYTES)
+    return json({ error: "payload_too_large" }, 413);
+  if (!(await limit("share", clientIp(req))).success) return json({ error: "rate_limited" }, 429);
+  let body: unknown;
+  try {
+    body = JSON.parse(raw);
+  } catch {
+    return json({ error: "bad_request" }, 400);
+  }
+  const it = Itinerary.safeParse(body);
+  if (!it.success) return json({ error: "bad_request" }, 400);
+  try {
+    const id = await saveTrip(it.data);
+    const locale = new URL(req.url).searchParams.get("locale") === "en" ? "en" : "vi";
+    return json({ id, url: `${new URL(req.url).origin}/${locale}/trip/${id}` }, 200);
+  } catch {
+    return json({ error: "share_unavailable" }, 503);
+  }
+}

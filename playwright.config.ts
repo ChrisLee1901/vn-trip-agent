@@ -13,6 +13,8 @@ export default defineConfig({
       LLM_API_KEY: "test",
       ALLOW_LOCAL_LLM: "1",
       LIVE_PASSCODE: "test-passcode-e2e",
+      UPSTASH_REDIS_REST_URL: "http://127.0.0.1:8090",
+      UPSTASH_REDIS_REST_TOKEN: "test",
     },
   },
   use: { baseURL: "http://localhost:3000" },
