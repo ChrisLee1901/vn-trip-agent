@@ -24,7 +24,6 @@
   "mascot": {
     "idle": "Én đang chờ",
     "thinking": "Én đang suy nghĩ",
-    "tool": "Én đang tra cứu",
     "success": "Én đã lên xong lịch trình",
     "error": "Én gặp lỗi",
     "sleeping": "Én đang ngủ"
@@ -175,5 +174,19 @@
     "note": "Giá và giờ mở cửa chỉ để tham khảo, hãy kiểm tra lại trước khi đi.",
     "about": "Về Én",
     "language": "Ngôn ngữ"
+  },
+  "runs": {
+    "title": "Lịch sử chạy",
+    "recordings": "Bản ghi",
+    "toolCalls": "lần gọi công cụ",
+    "evalTitle": "Kết quả đánh giá mới nhất",
+    "evalPending": "Chưa có kết quả đánh giá. Bảng chỉ hiện sau khi chạy eval thật.",
+    "steps": "bước",
+    "tokens": "token vào / ra",
+    "duration": "Thời gian",
+    "input": "Đầu vào",
+    "output": "Đầu ra",
+    "replay": "Phát lại",
+    "back": "Về danh sách"
   }
 }

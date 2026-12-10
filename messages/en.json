@@ -24,7 +24,6 @@
   "mascot": {
     "idle": "Én is waiting",
     "thinking": "Én is thinking",
-    "tool": "Én is looking things up",
     "success": "Én finished the itinerary",
     "error": "Én ran into an error",
     "sleeping": "Én is asleep"
@@ -175,5 +174,19 @@
     "note": "Prices and opening hours are for reference. Check again before you go.",
     "about": "About Én",
     "language": "Language"
+  },
+  "runs": {
+    "title": "Runs",
+    "recordings": "Recordings",
+    "toolCalls": "tool calls",
+    "evalTitle": "Latest evaluation",
+    "evalPending": "No evaluation results yet. The table appears after a real eval run.",
+    "steps": "steps",
+    "tokens": "tokens in / out",
+    "duration": "Duration",
+    "input": "Input",
+    "output": "Output",
+    "replay": "Replay",
+    "back": "Back to list"
   }
 }
