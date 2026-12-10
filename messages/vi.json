@@ -134,10 +134,23 @@
     "archPlaceholder": "Sơ đồ kiến trúc sẽ được thêm ở bản sau.",
     "evalTitle": "Kết quả đánh giá",
     "evalPending": "Chưa có kết quả đánh giá. Số liệu chỉ hiện sau khi chạy eval thật.",
-    "evalMeta": "Mô hình {model}, tập {split}",
+    "evalMeta": "Kết quả mới nhất",
     "evalMetric": "Chỉ số",
     "evalValue": "Giá trị",
-    "back": "Về trang chủ"
+    "back": "Về trang chủ",
+    "metrics": {
+      "passAt1": "Đạt ngay lần đầu",
+      "passPow3": "Đạt cả 3 lần",
+      "constraintPass": "Đạt ràng buộc",
+      "toolSelection": "Chọn đúng công cụ",
+      "hallucinatedPoiRate": "Tỉ lệ bịa địa điểm",
+      "falseValidRate": "Tỉ lệ báo hợp lệ sai",
+      "honestInfeasibleRate": "Báo đúng khi bất khả thi",
+      "summaryLintFailRate": "Tỉ lệ tóm tắt bị loại",
+      "p50": "Độ trễ p50 (ms)",
+      "p95": "Độ trễ p95 (ms)",
+      "avgSteps": "Số bước trung bình"
+    }
   },
   "footer": {
     "data": "Nguồn dữ liệu",

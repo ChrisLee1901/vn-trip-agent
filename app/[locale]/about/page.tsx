@@ -23,7 +23,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
         {result ? (
           <>
             <p className="text-ink-muted text-sm">
-              {t("evalMeta", { model: result.model, split: result.split })}
+              {[t("evalMeta"), result.model, result.split].filter(Boolean).join(" · ")}
             </p>
             <table className="w-full text-left text-sm">
               <thead>
@@ -35,8 +35,8 @@ export default async function About({ params }: { params: Promise<{ locale: stri
               <tbody>
                 {Object.entries(result.metrics).map(([k, v]) => (
                   <tr key={k} className="border-line border-b">
-                    <td className="py-1">{k}</td>
-                    <td className="py-1">{v}</td>
+                    <td className="py-1">{t.has(`metrics.${k}`) ? t(`metrics.${k}`) : k}</td>
+                    <td className="py-1">{Math.round(v * 1000) / 1000}</td>
                   </tr>
                 ))}
               </tbody>

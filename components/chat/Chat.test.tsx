@@ -107,6 +107,26 @@ it.each([
   expect(screen.queryByRole("status")).toBeNull();
 });
 
+it("suggestions send the prompt when live", async () => {
+  chat.current = base();
+  mount();
+  const first = await screen.findByRole("button", { name: vi.home.s1 });
+  await waitFor(() => expect(first).toBeEnabled());
+  fireEvent.click(first);
+  expect(sendMessage).toHaveBeenCalledWith({ text: vi.home.s1 });
+});
+
+it("suggestions are disabled and the reason is visible when the model is offline", async () => {
+  vitest.stubGlobal(
+    "fetch",
+    vitest.fn(async () => Response.json({ llm: { online: false }, live: false })),
+  );
+  chat.current = base();
+  mount();
+  expect(await screen.findByText(vi.chat.locked)).toBeTruthy();
+  expect(screen.getByRole("button", { name: vi.home.s1 })).toBeDisabled();
+});
+
 it("sample button starts the demo replay", async () => {
   chat.current = { ...base(), status: "error", error: new Error("llm_dropped") };
   mount();

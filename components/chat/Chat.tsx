@@ -231,7 +231,8 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
               key={k}
               variant="outline"
               className="h-auto whitespace-normal text-left"
-              onClick={() => (canChat ? send(t(`home.${k}`)) : setText(t(`home.${k}`)))}
+              disabled={!canChat}
+              onClick={() => send(t(`home.${k}`))}
             >
               {t(`home.${k}`)}
             </Button>

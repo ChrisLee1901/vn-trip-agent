@@ -134,10 +134,23 @@
     "archPlaceholder": "The architecture diagram will be added in a later version.",
     "evalTitle": "Evaluation results",
     "evalPending": "No evaluation results yet. Numbers appear only after a real eval run.",
-    "evalMeta": "Model {model}, {split} split",
+    "evalMeta": "Latest results",
     "evalMetric": "Metric",
     "evalValue": "Value",
-    "back": "Back to home"
+    "back": "Back to home",
+    "metrics": {
+      "passAt1": "Pass on first try",
+      "passPow3": "Pass all 3 trials",
+      "constraintPass": "Constraints met",
+      "toolSelection": "Right tool chosen",
+      "hallucinatedPoiRate": "Invented place rate",
+      "falseValidRate": "False-valid rate",
+      "honestInfeasibleRate": "Honest when infeasible",
+      "summaryLintFailRate": "Summary rejected rate",
+      "p50": "Latency p50 (ms)",
+      "p95": "Latency p95 (ms)",
+      "avgSteps": "Average steps"
+    }
   },
   "footer": {
     "data": "Data sources",
