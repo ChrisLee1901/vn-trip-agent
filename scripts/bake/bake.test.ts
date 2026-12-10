@@ -1,7 +1,8 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import destinations from "../../data/destinations.json";
-import { Poi } from "../../lib/trip/schema";
+import holidays from "../../data/holidays.json";
+import { Holiday, Poi } from "../../lib/trip/schema";
 import { lintPois } from "./lint";
 
 const files = readdirSync("data/pois").filter((f) => f.endsWith(".json"));
@@ -37,5 +38,36 @@ describe("data/pois", () => {
   });
   it("passes lintPois with no errors", () => {
     expect(lintPois(all, "2026-12-10").errors).toEqual([]);
+  });
+});
+
+// Dòng comment `# estimated:` / `# provisional:` trong YAML phải khớp cờ trong JSON (không lệch khi sửa tay).
+describe("YAML markers match JSON flags", () => {
+  it("every POI with a `# estimated:` line has estimated.hours or .price, and only those", () => {
+    const marked = new Set<string>();
+    for (const d of destinations) {
+      let slug = "";
+      for (const line of readFileSync(`data/curated/pois/${d.id}.yaml`, "utf8").split("\n")) {
+        slug = line.match(/- slug: (\S+)/)?.[1] ?? slug;
+        if (/^\s*# estimated:/.test(line)) marked.add(`${d.id}:${slug}`);
+      }
+    }
+    const flagged = all.filter((p) => p.estimated.hours || p.estimated.price).map((p) => p.id);
+    expect(flagged.sort()).toEqual([...marked].sort());
+    expect(marked.size).toBeGreaterThan(0);
+  });
+  it("holiday rows with `# provisional:` are exactly the provisional ones", () => {
+    const marked: string[] = [];
+    let date = "";
+    for (const line of readFileSync("data/curated/holidays.yaml", "utf8").split("\n")) {
+      date = line.match(/date: "([\d-]+)"/)?.[1] ?? date;
+      if (!line.startsWith("#") && line.includes("# provisional:")) marked.push(date);
+    }
+    const flagged = Holiday.array()
+      .parse(holidays)
+      .filter((h) => h.provisional)
+      .map((h) => h.date);
+    expect(flagged).toEqual(marked.sort());
+    expect(marked.length).toBeGreaterThan(0);
   });
 });

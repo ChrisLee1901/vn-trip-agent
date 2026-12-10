@@ -53,7 +53,10 @@ const Curated = z.object({
       lon: true,
       source: true,
       wikivoyageUrl: true,
+      estimated: true,
     }).extend({
+      estimatedHours: z.boolean().default(false), // đi kèm dòng `# estimated: <căn cứ>`
+      estimatedPrice: z.boolean().default(false),
       slug: z.string().regex(/^[a-z0-9-]+$/),
       osm: z
         .string()
@@ -125,7 +128,7 @@ for (const d of destinations) {
   const raw = new Map((JSON.parse(readFileSync(rawFile, "utf8")) as Raw[]).map((r) => [r.ref, r]));
   const destPage = await wikivoyagePage(curated.wikivoyage);
   const out: Poi[] = [];
-  for (const { slug, osm, wikidata: qid, ...p } of curated.pois) {
+  for (const { slug, osm, wikidata: qid, estimatedHours, estimatedPrice, ...p } of curated.pois) {
     const id = `${d.id}:${slug}`;
     const o = osm ? (raw.get(osm) ?? (await osmLookup(osm))) : undefined;
     const w = qid ? await wikidata(qid) : undefined;
@@ -143,6 +146,7 @@ for (const d of destinations) {
         lon: c.lon,
         source: o ? "osm" : "wikidata",
         wikivoyageUrl: w?.wikivoyage ? wikivoyageUrl(w.wikivoyage) : destPage,
+        estimated: { hours: estimatedHours, price: estimatedPrice },
       }),
     );
   }

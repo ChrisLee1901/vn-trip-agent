@@ -20,7 +20,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © junglebosstours.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:ho-hoan-kiem",
@@ -43,7 +47,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:den-ngoc-son",
@@ -66,7 +74,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © junglebosstours.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:lang-bac",
@@ -92,7 +104,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © junglebosstours.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:hoang-thanh-thang-long",
@@ -117,7 +133,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © junglebosstours.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:nha-tu-hoa-lo",
@@ -140,7 +160,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © junglebosstours.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:bao-tang-dan-toc-hoc",
@@ -165,7 +189,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © baolamdong.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:bao-tang-phu-nu",
@@ -188,7 +216,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:bao-tang-my-thuat",
@@ -211,7 +243,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ha-noi:bao-tang-lich-su-quan-su",
@@ -237,7 +273,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © junglebosstours.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:chua-tran-quoc",
@@ -260,7 +300,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:chua-mot-cot",
@@ -283,7 +327,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:ho-tay",
@@ -306,7 +354,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:mua-roi-thang-long",
@@ -329,7 +381,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © junglebosstours.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:cho-dong-xuan",
@@ -352,7 +408,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:cho-dem-pho-co",
@@ -380,7 +440,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © junglebosstours.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:bun-cha-huong-lien",
@@ -403,7 +467,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ha-noi:pho-bat-dan",
@@ -426,6 +494,10 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamnet.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hanoi",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   }
 ]

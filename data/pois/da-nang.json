@@ -20,7 +20,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © giaoduc.net.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-nang:ngu-hanh-son",
@@ -43,7 +47,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-nang:chua-linh-ung-son-tra",
@@ -66,7 +74,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-nang:bao-tang-dieu-khac-cham",
@@ -89,7 +101,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "da-nang:bao-tang-my-thuat",
@@ -112,7 +128,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © baovanhoa.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-nang:cau-rong",
@@ -141,7 +161,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-nang:bien-my-khe",
@@ -164,7 +188,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-nang:cho-han",
@@ -187,7 +215,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-nang:cho-con",
@@ -210,7 +242,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "da-nang:cho-dem-son-tra",
@@ -233,7 +269,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-nang:nha-tho-chinh-toa",
@@ -258,7 +298,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-nang:ban-dao-son-tra",
@@ -281,7 +325,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-nang:mi-quang-1a",
@@ -304,7 +352,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": true
+    }
   },
   {
     "id": "da-nang:cho-dem-helio",
@@ -327,7 +379,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-nang:bao-tang-da-nang",
@@ -350,6 +406,10 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © danangfantasticity.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Nang",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   }
 ]

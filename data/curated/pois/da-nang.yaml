@@ -16,6 +16,7 @@ pois:
     closedTet: false
     indoor: false
     # verified: giá niêm yết 1.000.000đ/vé cáp treo (Giáo dục Việt Nam 08/07/2026; trước đây dùng 900.000đ từ trang bán vé).
+    estimatedHours: true
     # estimated: cáp treo chạy ~08:00–22:00 (mia.vn), dùng 08:00–17:00 cho chuyến ngày; bài báo không ghi giờ.
     provenance:
       {
@@ -55,6 +56,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: nguồn mâu thuẫn (06:00–18:00, 06:00–21:00); category norm: chùa ngoài trời trên núi, dùng 06:00–17:00 (khuyến nghị đến trước 17:00).
     provenance:
       {
@@ -75,6 +77,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giá + giờ theo listing Wikivoyage 2024-08 (nghỉ trưa 11:00–13:30); cùng mức bảo tàng thành phố (Bảo tàng Đà Nẵng 50.000đ, 08:00–17:00, danangfantasticity 2025).
     provenance:
       {
@@ -134,6 +138,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: bãi biển công cộng không thu vé; 05:00–18:00 (hoặc 06:00–18:00) là khung tắm biển ban ngày dùng chung cho các bãi trong bộ dữ liệu.
     provenance:
       {
@@ -172,6 +177,8 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giờ theo chợ trung tâm cùng loại: chợ Bình Tây 06:00–18:00/19:00 (vietnamtourism.com 10/2026), chợ Đông Ba sạp trong nhà ~06:30–18:00 (vietnamtourism.com 10/2026). Giá = cận trên tô mì Quảng 35.000–50.000đ của nguồn dưới.
     provenance:
       {
@@ -229,6 +236,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: điểm ngoài trời mở tự do, không thu vé; khung ban ngày dùng chung cho đồi, bán đảo, làng, điểm ngắm cảnh trong bộ dữ liệu. Đi buổi tối không an toàn.
     provenance:
       {
@@ -248,6 +256,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedPrice: true
     # estimated: giờ 06:00–21:00 theo Michelin Guide (giá ký hiệu ₫); giá = cận trên mì Quảng 35.000–50.000đ của trang vietnamtourism Đà Nẵng (mia.vn cũ ghi 25.000–40.000đ).
     provenance:
       {
@@ -267,6 +276,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: false
+    estimatedHours: true
     # estimated: giờ 17:00–22:30 theo cẩm nang vinwonders/nomadotravel (Foody ghi 17:30–22:00); không thu vé vào.
     provenance:
       {

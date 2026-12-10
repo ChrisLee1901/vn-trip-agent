@@ -19,6 +19,7 @@ const base: Poi = {
   indoor: false,
   source: "osm",
   provenance: { url: "https://example.org", checkedAt: "2026-12", license: "CC BY-SA 4.0" },
+  estimated: { hours: false, price: false },
 };
 const range = { sight: [0, 500_000] } as const;
 const lint = (p: Partial<Poi>, today = "2026-12-10") => lintPois([{ ...base, ...p }], today, range);

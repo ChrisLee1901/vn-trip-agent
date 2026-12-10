@@ -20,7 +20,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-lat:dinh-bao-dai",
@@ -43,7 +47,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © tienphong.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-lat:thien-vien-truc-lam",
@@ -66,7 +74,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-lat:thac-datanla",
@@ -89,7 +101,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "da-lat:langbiang",
@@ -112,7 +128,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-lat:crazy-house",
@@ -135,7 +155,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-lat:cho-da-lat",
@@ -158,7 +182,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-lat:cho-dem-da-lat",
@@ -181,7 +209,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-lat:vuon-hoa-thanh-pho",
@@ -204,7 +236,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "da-lat:chua-linh-phuoc",
@@ -227,7 +263,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-lat:thung-lung-tinh-yeu",
@@ -250,7 +290,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "da-lat:ho-tuyen-lam",
@@ -273,7 +317,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-lat:bao-tang-lam-dong",
@@ -296,7 +344,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vinwonders.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-lat:banh-can-nha-chung",
@@ -319,7 +371,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "da-lat:nem-nuong-ba-hung",
@@ -342,7 +398,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "da-lat:quang-truong-lam-vien",
@@ -365,6 +425,10 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Da_Lat",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   }
 ]

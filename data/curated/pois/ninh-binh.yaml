@@ -72,6 +72,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: vé hang 30.000đ, thuyền 50.000đ tính riêng (Wikivoyage 2024-12); giờ 08:00–16:30 như điểm thuyền/hang cùng vùng (Tam Cốc chuyến cuối 16:30).
     provenance:
       {
@@ -111,6 +113,7 @@ pois:
     closedTet: false
     indoor: false
     # verified: giá 250.000đ từ 1/4/2026 (Báo Văn Hóa 31/03/2026, đã đọc toàn trang; mức cũ 150.000đ khớp bảng giá Sở Du lịch 2025).
+    estimatedHours: true
     # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng (Vietnam Airlines); bài báo không ghi giờ.
     provenance:
       {
@@ -170,6 +173,7 @@ pois:
     closedTet: false
     indoor: false
     # verified: 100.000đ/người lớn theo bảng giá 2025 của Sở Du lịch Ninh Bình (cập nhật 04/03/2025; Wikivoyage ghi 20.000đ, bỏ).
+    estimatedHours: true
     # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư cùng vùng (Vietnam Airlines, MoMo); bảng giá không ghi giờ.
     provenance:
       {
@@ -227,6 +231,8 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: bánh cuốn 25.000–40.000đ ở chợ Ninh Bình (nguồn dưới, cận trên); 06:00–11:00 = buổi chợ sáng, như quán sáng cùng loại (Bánh căn Nhà Chung 06:00–10:00).
     provenance:
       {
@@ -248,6 +254,7 @@ pois:
     closedTet: false
     indoor: false
     # verified: vé vào 100.000đ/người theo bảng giá 2025 của Sở Du lịch Ninh Bình (cập nhật 04/03/2025; bảng không nói có gồm thuyền; cẩm nang Vietnam Airlines ghi 30.000đ, bỏ).
+    estimatedHours: true
     # estimated: giờ 07:00–17:00 như Cố đô Hoa Lư, Tam Cốc cùng vùng; bảng giá không ghi giờ.
     provenance:
       {
@@ -286,6 +293,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: Wikivoyage (sửa 2026-01) ghi mở từ 09:00; khung tối do người tuyển chọn (category norm: quán/không gian buổi tối 17:00–22:00/23:00); priceVnd=0 vì không thu vé vào, đồ uống tính riêng.
     provenance:
       {

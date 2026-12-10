@@ -20,7 +20,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © baovanhoa.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:tam-coc",
@@ -43,7 +47,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:chua-bich-dong",
@@ -66,7 +74,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:dong-thien-cung",
@@ -89,7 +101,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ninh-binh:hang-mua",
@@ -112,7 +128,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © baovanhoa.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:thung-nham",
@@ -135,7 +155,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © baovanhoa.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:chua-bai-dinh",
@@ -158,7 +182,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:co-do-hoa-lu",
@@ -181,7 +209,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:dao-khe-coc",
@@ -204,7 +236,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © dulichninhbinh.com.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:nha-tho-phat-diem",
@@ -227,7 +263,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © localvietnam.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:nha-hang-thang-long",
@@ -250,7 +290,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:cho-rong",
@@ -273,7 +317,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ninh-binh:van-long",
@@ -296,7 +344,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © dulichninhbinh.com.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:den-vua-dinh-tien-hoang",
@@ -319,7 +371,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ninh-binh:chookies-beer-garden",
@@ -342,6 +398,10 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ninh_Binh",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   }
 ]

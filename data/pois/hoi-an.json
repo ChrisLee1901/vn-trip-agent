@@ -20,7 +20,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:hoi-quan-phuc-kien",
@@ -43,7 +47,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:hoi-quan-trieu-chau",
@@ -66,7 +74,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:hoi-quan-quang-trieu",
@@ -89,7 +101,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:quan-cong-mieu",
@@ -112,7 +128,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:nha-co-tan-ky",
@@ -135,7 +155,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:nha-co-phung-hung",
@@ -158,7 +182,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:bao-tang-gom-su-mau-dich",
@@ -181,7 +209,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:bao-tang-van-hoa-dan-gian",
@@ -204,7 +236,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © hoianheritage.danang.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:cho-hoi-an",
@@ -227,7 +263,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:banh-mi-phuong",
@@ -250,7 +290,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "hoi-an:banh-bao-banh-vac",
@@ -273,7 +317,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:cho-dem-nguyen-hoang",
@@ -296,7 +344,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "hoi-an:thuyen-song-hoai",
@@ -319,7 +371,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hoi-an:lang-rau-tra-que",
@@ -342,7 +398,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "hoi-an:bien-cua-dai",
@@ -365,6 +425,10 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hoi_An",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   }
 ]

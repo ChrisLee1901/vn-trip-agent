@@ -15,6 +15,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: vé vịnh 290.000đ theo nguồn dưới (10/2026); 08:00–17:00 là giờ đón/trả tour ngày (category norm, không phải giờ mở cửa chính thức). Tàu tính riêng.
     provenance:
       {
@@ -34,6 +35,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: chỉ tới được bằng tàu tour ngày, khung 08:00–17:00 là giờ đón/trả tour (không phải giờ mở cửa chính thức); đã gồm trong vé vịnh tuyến 2.
     provenance:
       {
@@ -53,6 +55,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: đò nan 50.000đ/người (10/2026), cần vé vịnh tuyến 2; 09:00–16:30 theo lịch tàu tour ngày (tàu ngày thường tới 14:30–16:30).
     provenance:
       {
@@ -72,6 +75,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
+    estimatedHours: true
     # estimated: bảng giá 2026: 40.000đ; T2–T5 08:00–12:00, 13:00–17:00, T6–CN tới 22:00 (nguồn dưới); ngày nghỉ (thứ Hai tuần cuối tháng) trang tự mâu thuẫn nên chưa mô hình.
     provenance:
       {
@@ -91,6 +95,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: không có giờ/giá công bố (được công nhận điểm du lịch, QĐ 3488/QĐ-UBND theo baovanhoa.vn); category norm: công trình triển lãm công cộng, theo Bảo tàng Quảng Ninh kế bên 08:00–17:00, không thu vé.
     provenance:
       {
@@ -110,6 +116,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giá ~380.000đ người lớn; T2–T6 14:00–20:00, cuối tuần 09:00–20:00 theo sunparadiseland 2026 (không phải trang Sun World); dùng khung ngày thường.
     provenance:
       {
@@ -130,6 +138,7 @@ pois:
     closedTet: false
     indoor: false
     # verified: giá 150.000đ/người (VTC News 12/03/2026, mở lại từ 13/3/2026).
+    estimatedHours: true
     # estimated: giờ theo cáp treo Nữ Hoàng cùng khu Sun World (mở chiều–tối), 15:00–22:00; bài báo không ghi giờ.
     provenance:
       {
@@ -149,6 +158,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: bãi biển công cộng không thu vé; 05:00–18:00 (hoặc 06:00–18:00) là khung tắm biển ban ngày dùng chung cho các bãi trong bộ dữ liệu.
     provenance:
       {
@@ -168,6 +178,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: điểm ngoài trời mở tự do, không thu vé; khung ban ngày dùng chung cho đồi, bán đảo, làng, điểm ngắm cảnh trong bộ dữ liệu. Đường lên có thể bị hạn chế, cần kiểm.
     provenance:
       {
@@ -187,6 +198,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
     # estimated: theo chợ Hạ Long I (Lê Thánh Tông) cùng thành phố: mở sáng sớm tới đầu giờ chiều (nguồn dưới).
     provenance:
       {
@@ -206,6 +218,8 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: khu Hòn Gai 80.000–200.000đ/người (nguồn dưới, cận trên); giờ 10:00–21:00 (hoặc gần đó) là category norm quán ăn trưa–tối, như Mì Quảng 1A 06:00–21:00 (Michelin) và Bánh mì Huỳnh Hoa 11:00–21:00 (OSM). Toạ độ: một đoạn phố.
     provenance:
       {
@@ -225,6 +239,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: khoảng 250.000–500.000đ/người (nguồn dưới, cận trên); giờ 10:00–22:00 theo quán hải sản khu du lịch cùng loại (category norm, đóng muộn hơn quán địa phương). Toạ độ theo bãi Bãi Cháy.
     provenance:
       {
@@ -244,6 +260,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
+    estimatedHours: true
     # estimated: category norm: trung tâm thương mại chuỗi Vincom mở 09:30–22:00; không thu vé.
     provenance:
       {
@@ -263,6 +280,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: chỉ tới được bằng tàu tour ngày, khung 08:00–17:00 là giờ đón/trả tour (không phải giờ mở cửa chính thức); đã gồm trong vé vịnh tuyến 2. Ngắm từ tàu.
     provenance:
       {
@@ -282,6 +300,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: đảo nối đất liền bằng đường bộ (Wikivoyage); category norm: mở tự do, 07:00–22:00 bao chuyến tàu sớm và hoạt động buổi tối; vui chơi tính riêng.
     provenance:
       {

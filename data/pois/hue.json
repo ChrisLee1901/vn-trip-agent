@@ -20,7 +20,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © goodmorning-hoian.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "hue:lang-tu-duc",
@@ -43,7 +47,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "hue:lang-minh-mang",
@@ -66,7 +74,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "hue:lang-khai-dinh",
@@ -89,7 +101,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "hue:lang-dong-khanh",
@@ -112,7 +128,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © goodmorning-hoian.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "hue:lang-thieu-tri",
@@ -135,7 +155,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © goodmorning-hoian.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "hue:bao-tang-co-vat",
@@ -158,7 +182,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © goodmorning-hoian.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "hue:cung-an-dinh",
@@ -181,7 +209,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © goodmorning-hoian.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "hue:chua-thien-mu",
@@ -204,7 +236,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "hue:cho-dong-ba",
@@ -227,7 +263,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "hue:cau-truong-tien",
@@ -250,7 +290,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "hue:doi-vong-canh",
@@ -273,7 +317,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "hue:quan-hanh",
@@ -296,7 +344,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hue:quan-chay-thanh-lieu",
@@ -319,7 +371,11 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "hue:bao-tang-ho-chi-minh-hue",
@@ -344,6 +400,10 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © bthcm.hue.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Hue",
+    "estimated": {
+      "hours": false,
+      "price": true
+    }
   }
 ]

@@ -56,9 +56,27 @@
   } # https://hatinh.gov.vn/vi/bai-viet/ngay-van-hoa-viet-nam-2411-nguoi-lao-dong-duoc-nghi-lam-huong-nguyen-luong
 
 # 2027
-- { date: "2027-01-01", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html , https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (thứ Sáu, ngày luật định) # provisional: báo chí + BLLĐ Điều 112, official schedule not yet announced
-- { date: "2027-01-02", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html , https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (cuối tuần liền kề) # provisional: báo chí + BLLĐ Điều 112, official schedule not yet announced
-- { date: "2027-01-03", nameVi: Tết Dương lịch, nameEn: New Year's Day, kind: national } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html , https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (cuối tuần liền kề) # provisional: báo chí + BLLĐ Điều 112, official schedule not yet announced
+- {
+    date: "2027-01-01",
+    nameVi: Tết Dương lịch,
+    nameEn: New Year's Day,
+    kind: national,
+    provisional: true,
+  } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html , https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (thứ Sáu, ngày luật định) # provisional: báo chí + BLLĐ Điều 112, official schedule not yet announced
+- {
+    date: "2027-01-02",
+    nameVi: Tết Dương lịch,
+    nameEn: New Year's Day,
+    kind: national,
+    provisional: true,
+  } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html , https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (cuối tuần liền kề) # provisional: báo chí + BLLĐ Điều 112, official schedule not yet announced
+- {
+    date: "2027-01-03",
+    nameVi: Tết Dương lịch,
+    nameEn: New Year's Day,
+    kind: national,
+    provisional: true,
+  } # https://vtcnews.vn/lich-nghi-tet-duong-lich-va-tet-nguyen-dan-2027-ar1054404.html , https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (cuối tuần liền kề) # provisional: báo chí + BLLĐ Điều 112, official schedule not yet announced
 - { date: "2027-02-04", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc (Thông báo 11483/TB-BNV, 28 tháng Chạp)
 - { date: "2027-02-05", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc
 - { date: "2027-02-06", nameVi: Tết Nguyên đán, nameEn: Lunar New Year (Tet), kind: tet } # https://hatinh.gov.vn/vi/bai-viet/tet-nguyen-dan-2027-cong-chuc-vien-chuc-duoc-nghi-7-ngay-lien-tuc (mùng 1)
@@ -71,23 +89,50 @@
     nameVi: Giỗ Tổ Hùng Vương,
     nameEn: Hung Kings' Commemoration,
     kind: national,
+    provisional: true,
   } # https://www.vietnamplus.vn/to-chuc-chuoi-hoat-dong-van-hoa-nghe-thuat-dip-gio-to-hung-vuong-nam-2027-post1144218.vnp (10/3 âm lịch, thứ Sáu); https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn # provisional: ngày luật định, official schedule not yet announced
 - {
     date: "2027-04-17",
     nameVi: Giỗ Tổ Hùng Vương,
     nameEn: Hung Kings' Commemoration,
     kind: national,
+    provisional: true,
   } # https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (cuối tuần liền kề) # provisional: mẫu 2026 (lễ + cuối tuần liền kề), official schedule not yet announced
 - {
     date: "2027-04-18",
     nameVi: Giỗ Tổ Hùng Vương,
     nameEn: Hung Kings' Commemoration,
     kind: national,
+    provisional: true,
   } # https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (cuối tuần liền kề) # provisional: mẫu 2026 (lễ + cuối tuần liền kề), official schedule not yet announced
-- { date: "2027-04-30", nameVi: Ngày Chiến thắng, nameEn: Reunification Day, kind: national } # BLLĐ Điều 112 (URL đầu file), thứ Sáu; https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn # provisional: ngày luật định, official schedule not yet announced
-- { date: "2027-05-01", nameVi: Quốc tế Lao động, nameEn: International Labour Day, kind: national } # BLLĐ Điều 112 (URL đầu file), thứ Bảy; https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn # provisional: ngày luật định, official schedule not yet announced
-- { date: "2027-05-02", nameVi: Quốc tế Lao động, nameEn: International Labour Day, kind: national } # https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (Chủ nhật liền kề) # provisional: mẫu 2026 (cuối tuần trong kỳ nghỉ), official schedule not yet announced
-- { date: "2027-05-03", nameVi: Quốc tế Lao động, nameEn: International Labour Day, kind: national } # https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (nghỉ bù 1/5 trùng thứ Bảy) # provisional: BLLĐ Điều 111 khoản 3 nghỉ bù, official schedule not yet announced
+- {
+    date: "2027-04-30",
+    nameVi: Ngày Chiến thắng,
+    nameEn: Reunification Day,
+    kind: national,
+    provisional: true,
+  } # BLLĐ Điều 112 (URL đầu file), thứ Sáu; https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn # provisional: ngày luật định, official schedule not yet announced
+- {
+    date: "2027-05-01",
+    nameVi: Quốc tế Lao động,
+    nameEn: International Labour Day,
+    kind: national,
+    provisional: true,
+  } # BLLĐ Điều 112 (URL đầu file), thứ Bảy; https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn # provisional: ngày luật định, official schedule not yet announced
+- {
+    date: "2027-05-02",
+    nameVi: Quốc tế Lao động,
+    nameEn: International Labour Day,
+    kind: national,
+    provisional: true,
+  } # https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (Chủ nhật liền kề) # provisional: mẫu 2026 (cuối tuần trong kỳ nghỉ), official schedule not yet announced
+- {
+    date: "2027-05-03",
+    nameVi: Quốc tế Lao động,
+    nameEn: International Labour Day,
+    kind: national,
+    provisional: true,
+  } # https://cafef.vn/lich-nghi-tet-nghi-le-2027-188261117070446187.chn (nghỉ bù 1/5 trùng thứ Bảy) # provisional: BLLĐ Điều 111 khoản 3 nghỉ bù, official schedule not yet announced
 - {
     date: "2027-07-27",
     nameVi: Ngày Thương binh – Liệt sĩ,

@@ -39,6 +39,10 @@ export const Poi = z.object({
     license: z.string(),
   }),
   wikivoyageUrl: z.string().optional(),
+  // true = con số ước lượng (điểm tương đương hoặc chuẩn theo loại), không phải số chính thức; UI hiện "≈".
+  estimated: z
+    .object({ hours: z.boolean(), price: z.boolean() })
+    .default({ hours: false, price: false }),
 });
 export type Poi = z.infer<typeof Poi>;
 
@@ -63,6 +67,7 @@ export const Holiday = z.object({
   nameVi: z.string(),
   nameEn: z.string(),
   kind: z.enum(["tet", "national"]),
+  provisional: z.boolean().default(false), // true = chưa có thông báo nghỉ chính thức, ghi theo luật định
 });
 export type Holiday = z.infer<typeof Holiday>;
 

@@ -20,7 +20,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © dinhdoclap.gov.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:bao-tang-chung-tich-chien-tranh",
@@ -43,7 +47,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:cho-ben-thanh",
@@ -66,7 +74,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:buu-dien-trung-tam",
@@ -89,7 +101,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:bao-tang-lich-su",
@@ -114,7 +130,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:bao-tang-my-thuat",
@@ -137,7 +157,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:bao-tang-thanh-pho",
@@ -160,7 +184,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:chua-ngoc-hoang",
@@ -183,7 +211,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:dia-dao-cu-chi",
@@ -206,7 +238,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ho-chi-minh:cho-binh-tay",
@@ -229,7 +265,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:saigon-skydeck",
@@ -252,7 +292,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": true
+    }
   },
   {
     "id": "ho-chi-minh:thao-cam-vien",
@@ -275,7 +319,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamairlines.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:cong-vien-tao-dan",
@@ -298,7 +346,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:pho-di-bo-nguyen-hue",
@@ -321,7 +373,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:pho-bui-vien",
@@ -344,7 +400,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": false
+    }
   },
   {
     "id": "ho-chi-minh:banh-mi-huynh-hoa",
@@ -367,7 +427,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © tuoitre.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ho-chi-minh:pho-hoa-pasteur",
@@ -390,6 +454,10 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © guide.michelin.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City",
+    "estimated": {
+      "hours": false,
+      "price": true
+    }
   }
 ]

@@ -3,7 +3,7 @@
 # - priceVnd: vé 1 người lớn, mức cho khách quốc tế nếu có phân biệt; quán ăn = cận trên 1 suất/món chính.
 # - open/close: khung giờ khách vào được; giờ nghỉ trưa không mô hình hoá (ghi chú ở comment).
 # - durationMin, indoor, closedTet: đánh giá của người tuyển, không lấy từ nguồn.
-# - provenance.url: trang đã đọc để lấy giá + giờ. Dòng `# estimated:` = số liệu ước lượng (lấy từ điểm/quán tương đương hoặc chuẩn theo loại, ghi rõ căn cứ), không phải số chính thức của POI đó; cần chủ dự án kiểm lại. Dòng `# verified: <báo, ngày>` = đã đối chiếu với báo/cổng du lịch tỉnh ghi chính số của POI.
+# - provenance.url: trang đã đọc để lấy giá + giờ. Dòng `# estimated:` = số liệu ước lượng (lấy từ điểm/quán tương đương hoặc chuẩn theo loại, ghi rõ căn cứ), không phải số chính thức của POI đó; cần chủ dự án kiểm lại. Đi kèm `estimatedHours: true` (open/close/closedWeekdays) và/hoặc `estimatedPrice: true` (priceVnd) → `Poi.estimated` trong JSON. Giá lấy từ Wikivoyage hoặc cẩm nang mâu thuẫn = estimatedPrice; giờ theo tag OSM hoặc cẩm nang = estimatedHours; "miễn phí" có nguồn ghi = không ước lượng. Dòng `# verified: <báo, ngày>` = đã đối chiếu với báo/cổng du lịch tỉnh ghi chính số của POI.
 wikivoyage: Hanoi
 radiusKm: 15
 pois:
@@ -37,6 +37,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: hồ/quảng trường công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
@@ -52,6 +53,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: giờ đóng 18:00 lấy từ tag OSM opening_hours (Mo-Fr 07:00-18:00); nguồn giá chỉ ghi mở 08:00.
     provenance:
       {
@@ -166,6 +168,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giá 40.000đ theo Wikivoyage (listing 2025-08); giờ theo tag OSM (Mo-Su 08:30-17:00); có nguồn ghi nghỉ thứ Hai, chưa áp.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
@@ -219,6 +223,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: miễn phí (Wikivoyage); giờ 07:00–18:00, mùa đông tới ~17:30 theo cẩm nang vinwonders/vietnamtourism 01/2026; dùng 17:30.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
@@ -234,6 +239,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: hồ/quảng trường công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hanoi", checkedAt: "2026-12", license: "CC BY-SA 4.0" }

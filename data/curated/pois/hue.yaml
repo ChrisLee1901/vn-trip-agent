@@ -92,6 +92,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: giá theo nguồn dưới (vinwonders cũng ghi 100.000đ); giờ 07:00–17:00 như lăng Tự Đức, Khải Định cùng Trung tâm Bảo tồn Di tích Cố đô Huế.
     provenance:
       {
@@ -111,6 +112,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: giá theo nguồn dưới (vinwonders cũng ghi 50.000đ); giờ 07:00–17:00 như lăng Tự Đức, Khải Định cùng Trung tâm Bảo tồn Di tích Cố đô Huế.
     provenance:
       {
@@ -150,6 +152,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: true
+    estimatedHours: true
     # estimated: giá theo nguồn dưới; giờ 07:00–17:00 như các lăng cùng hệ thống di tích Huế (lăng Khải Định 07:00–17:00).
     provenance:
       {
@@ -189,6 +192,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
     # estimated: vietnamtourism.com 10/2026: sạp trong nhà ~06:30–18:00, khu tươi sống từ 04:00–05:00; dùng 06:00–18:00.
     provenance:
       {
@@ -208,6 +212,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: cầu mở 24/7; 18:00–22:00 là khung ngắm đèn buổi tối (category norm, Wikivoyage: đẹp nhất khi lên đèn).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
@@ -223,6 +228,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: điểm ngoài trời mở tự do, không thu vé; khung ban ngày dùng chung cho đồi, bán đảo, làng, điểm ngắm cảnh trong bộ dữ liệu.
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
@@ -238,6 +244,8 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giá Wikivoyage 01/2018 (bánh khoái 20–25k, nem lụi 80k); giờ 10:00–21:00 (hoặc gần đó) là category norm quán ăn trưa–tối, như Mì Quảng 1A 06:00–21:00 (Michelin) và Bánh mì Huỳnh Hoa 11:00–21:00 (OSM).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
@@ -253,6 +261,8 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giá lẩu 50.000đ là ghi chú cũ trên Wikivoyage; giờ 09:00–20:00 cùng nguồn (sửa 2023-01).
     provenance:
       { url: "https://en.wikivoyage.org/wiki/Hue", checkedAt: "2026-12", license: "CC BY-SA 4.0" }
@@ -268,6 +278,7 @@ pois:
     closedWeekdays: [1]
     closedTet: true
     indoor: true
+    estimatedPrice: true
     # estimated: giờ T3–CN 07:30–11:30, 13:00–17:00, nghỉ thứ Hai theo trang chính thức; miễn phí theo Wikivoyage (trang chính thức không ghi giá).
     provenance:
       {

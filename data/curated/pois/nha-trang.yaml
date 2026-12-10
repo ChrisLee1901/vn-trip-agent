@@ -34,6 +34,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: miễn phí, khuôn viên mở cả ngày (nguồn dưới, cẩm nang vinpearl); category norm: chùa mở tự do, miễn phí; 07:00–17:00 như Thiền viện Trúc Lâm (vietnamtourism.com 10/2026) trong bộ dữ liệu.
     provenance:
       {
@@ -53,6 +54,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: giá 22.000đ (nguồn dưới); category norm: điểm ngoài trời mở tự do; khung ban ngày dùng chung cho đồi, bán đảo, làng, điểm ngắm cảnh trong bộ dữ liệu.
     provenance:
       {
@@ -129,6 +131,7 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
     # estimated: giờ theo chợ trung tâm cùng loại: chợ Bình Tây 06:00–18:00/19:00 (vietnamtourism.com 10/2026), chợ Đông Ba sạp trong nhà ~06:30–18:00 (vietnamtourism.com 10/2026).
     provenance:
       {
@@ -149,6 +152,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giờ theo tag OSM (08:00-11:00, 14:00-16:00; nghỉ trưa); miễn phí như nhà thờ chính toà cùng loại (Nhà thờ Chính tòa Đà Nẵng miễn phí, vietnamtourism.com 10/2026).
     provenance:
       {
@@ -168,6 +173,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: bãi biển công cộng không thu vé; 05:00–18:00 (hoặc 06:00–18:00) là khung tắm biển ban ngày dùng chung cho các bãi trong bộ dữ liệu. Toạ độ: Tháp Trầm Hương trên bãi.
     provenance:
       {
@@ -187,6 +193,8 @@ pois:
     closedWeekdays: [0]
     closedTet: false
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: Wikivoyage (sửa 2016) + tag OSM: T2–T6 07:30–11:30, 14:00–17:00, T7 chỉ sáng, nghỉ CN; cẩm nang 2024–2026 ghi vé 20.000–26.000đ.
     provenance:
       {
@@ -225,6 +233,8 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giá 25.000–40.000đ/đĩa theo Wikivoyage (sửa 2023-12, cận trên); giờ 06:00–10:00 như quán bánh căn cùng loại (Bánh căn Nhà Chung, Đà Lạt: tag OSM 06:00-10:00).
     provenance:
       {
@@ -244,6 +254,8 @@ pois:
     closedWeekdays: []
     closedTet: true
     indoor: true
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: giá 50.000–250.000đ (Wikivoyage 2022, cận trên); Wikivoyage ghi 07:00–21:00, tag OSM 11:00-23:00, dùng phần giao.
     provenance:
       {
@@ -263,6 +275,7 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
     # estimated: category norm: công viên công cộng mở tự do; 06:00–22:00 là khung tham quan ngày–tối dùng chung cho mọi hồ, quảng trường trong bộ dữ liệu.
     provenance:
       {
@@ -282,6 +295,8 @@ pois:
     closedWeekdays: []
     closedTet: false
     indoor: false
+    estimatedHours: true
+    estimatedPrice: true
     # estimated: Wikivoyage ghi mở 08:00–23:00, giá 30.000–600.000đ (không ngày sửa); khung tối do người tuyển chọn (category norm: quán/không gian buổi tối 17:00–22:00/23:00); priceVnd=0 vì không thu vé vào, đồ uống tính riêng.
     provenance:
       {

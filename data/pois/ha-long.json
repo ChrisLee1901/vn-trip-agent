@@ -20,7 +20,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:dao-ti-top",
@@ -43,7 +47,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:hang-luon",
@@ -66,7 +74,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:bao-tang-quang-ninh",
@@ -89,7 +101,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © mia.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:cung-quy-hoach",
@@ -112,7 +128,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ha-long:cap-treo-nu-hoang",
@@ -135,7 +155,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © sunparadiseland.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ha-long:cong-vien-rong",
@@ -158,7 +182,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vtcnews.vn"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:bai-chay",
@@ -181,7 +209,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:nui-bai-tho",
@@ -204,7 +236,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:cho-ha-long-2",
@@ -227,7 +263,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:pho-an-hon-gai",
@@ -250,7 +290,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ha-long:hai-san-bai-chay",
@@ -273,7 +317,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": true
+    }
   },
   {
     "id": "ha-long:vincom-ha-long",
@@ -296,7 +344,11 @@
       "checkedAt": "2026-12",
       "license": "ODbL 1.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:hon-ga-choi",
@@ -319,7 +371,11 @@
       "checkedAt": "2026-12",
       "license": "facts cited; © vietnamtourism.com"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   },
   {
     "id": "ha-long:dao-tuan-chau",
@@ -342,6 +398,10 @@
       "checkedAt": "2026-12",
       "license": "CC BY-SA 4.0"
     },
-    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong"
+    "wikivoyageUrl": "https://en.wikivoyage.org/wiki/Halong",
+    "estimated": {
+      "hours": true,
+      "price": false
+    }
   }
 ]
