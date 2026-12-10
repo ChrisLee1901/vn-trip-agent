@@ -37,3 +37,7 @@ Prompt ép model ghi id `hoi-an:chua-cau-gia` (ngoài enum 200 id).
 - (c) `prepareStep`: `activeTools` lọc đúng các tool gửi đi ở mỗi step (kiểm trong request body). Trả về `tools` từ `prepareStep` **không** có hiệu lực (request vẫn mang tool 200 id); kiểu `PrepareStepResult` không có trường `tools`. Muốn enum hẹp theo step phải khai báo trước nhiều tool và đổi bằng `activeTools`.
 
 => `ENUM_MODE=full` (enum toàn bộ dataset, tối đa 200 id).
+
+## Task 4.5: maplibre-gl 6 với Turbopack
+
+`react-map-gl@8.1.3` + `maplibre-gl@6.21.0` (dynamic import `ssr:false`): `pnpm build` (Turbopack) và `pnpm start` chạy được, canvas render trong e2e. Không cần lùi về `maplibre-gl@^5.24`. Tuyến vẽ dần bằng cách cắt dần toạ độ GeoJSON qua `requestAnimationFrame` (không dùng `line-dasharray`).

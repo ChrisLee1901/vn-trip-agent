@@ -60,6 +60,7 @@
   },
   "trip": {
     "day": "Ngày {n} · {date}",
+    "dayTab": "Ngày {n}",
     "indoor": "Trong nhà",
     "rainWarn": "Có thể mưa, điểm này ngoài trời",
     "priceNote": "Giá tham khảo · cập nhật {date}",

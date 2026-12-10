@@ -10,6 +10,7 @@ import { Message, MessageContent } from "@/components/ai-elements/message";
 import { Swallow } from "@/components/mascot/Swallow";
 import { mascotStateFrom } from "@/components/mascot/states";
 import { CostCard } from "@/components/trip/CostCard";
+import { DayTabs } from "@/components/trip/DayTabs";
 import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
 import { lintSummary, renderSummary } from "@/components/trip/summary";
 import { Timeline } from "@/components/trip/Timeline";
@@ -187,6 +188,7 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                       renderSummary(itinerary, locale).map((l) => <p key={l}>{l}</p>)
                     )}
                   </div>
+                  <DayTabs itinerary={itinerary} />
                   <Timeline
                     itinerary={itinerary}
                     violations={planStatus.violations}
