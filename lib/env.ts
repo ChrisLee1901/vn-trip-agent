@@ -40,4 +40,13 @@ export function parseEnv(raw: Record<string, string | undefined>): Env {
   return r.data;
 }
 
-export const env = parseEnv(process.env);
+// A bad LLM_BASE_URL must not crash every importer: drop it so the app runs offline/replay (rule 2). The allowlist still rejects it (rule 3).
+function loadEnv(raw: Record<string, string | undefined>): Env {
+  try {
+    return parseEnv(raw);
+  } catch {
+    return parseEnv({ ...raw, LLM_BASE_URL: undefined });
+  }
+}
+
+export const env = loadEnv(process.env);
