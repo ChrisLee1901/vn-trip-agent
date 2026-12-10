@@ -82,3 +82,18 @@ describe("YAML markers match JSON flags", () => {
     expect(marked.length).toBeGreaterThan(0);
   });
 });
+
+describe("data/ATTRIBUTION.md", () => {
+  it("lists every source host used in provenance and in curated YAML", () => {
+    const md = readFileSync("data/ATTRIBUTION.md", "utf8");
+    const urls = [
+      ...all.map((p) => p.provenance.url),
+      ...[
+        "data/curated/holidays.yaml",
+        ...destinations.map((d) => `data/curated/pois/${d.id}.yaml`),
+      ].flatMap((f) => readFileSync(f, "utf8").match(/https?:\/\/[^\s,)"']+/g) ?? []),
+    ];
+    const hosts = new Set(urls.map((u) => new URL(u).hostname.replace(/^www\./, "")));
+    expect([...hosts].filter((h) => !md.includes(h))).toEqual([]);
+  });
+});
