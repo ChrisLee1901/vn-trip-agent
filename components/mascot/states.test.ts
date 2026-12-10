@@ -20,4 +20,18 @@ describe("mascotStateFrom", () => {
     expect(mascotStateFrom({ ...on, lastSubmitOk: true })).toBe("success"));
   it("error -> error", () => expect(mascotStateFrom({ ...on, chatStatus: "error" })).toBe("error"));
   it("ready -> idle", () => expect(mascotStateFrom(on)).toBe("idle"));
+
+  it("offline beats error", () =>
+    expect(mascotStateFrom({ llmOnline: false, chatStatus: "error" })).toBe("sleeping"));
+  it("error beats lastSubmitOk", () =>
+    expect(mascotStateFrom({ ...on, chatStatus: "error", lastSubmitOk: true })).toBe("error"));
+  it("lastSubmitOk beats streaming", () =>
+    expect(
+      mascotStateFrom({
+        ...on,
+        chatStatus: "streaming",
+        lastPartType: "tool-x",
+        lastSubmitOk: true,
+      }),
+    ).toBe("success"));
 });
