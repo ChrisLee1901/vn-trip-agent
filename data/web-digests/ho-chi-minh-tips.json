@@ -1,0 +1,32 @@
+{
+  "destId": "ho-chi-minh",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:58:00.135Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S2",
+      "url": "https://vietnam.travel/vi/things-to-do/ho-chi-minh-city-itinerary",
+      "domain": "vietnam.travel",
+      "title": "Cuối tuần hoàn hảo tại TP.HCM Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:58:00.135Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Experience local life on Sunday mornings at Tao Dan Park, where residents gather for exercise and socializing under the trees.",
+      "quote": "Bắt đầu ngày Chủ nhật của bạn bằng góc nhìn cận cảnh về cuộc sống thường nhật tại Công viên Tao Đàn ở Quận 3. Mỗi buổi sáng, người dân Việt Nam tụ tập tại đây để tập thể dục, trò chuyện và đá cầu dưới những tán cây.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Enjoy a traditional Vietnamese coffee with condensed milk near the Reunification Palace before exploring its historical exhibits.",
+      "quote": "Hãy kiểm tra bản đồ và nhâm nhi ly cà phê sữa đá tại một trong các quán cà phê xung quanh công viên bên ngoài Dinh Độc Lập trước khi bước vào trong để chiêm ngưỡng di tích lịch sử thời chiến này",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Visit the bustling Tan Dinh Market for fresh produce, street food, and great photography opportunities in the morning.",
+      "quote": "Tiếp tục hành trình khám phá địa phương tại Chợ Tân Định trên đường Hai Bà Trưng, Quận 3. Các khu chợ buổi sáng ở Thành phố Hồ Chí Minh là cơ hội chụp ảnh tuyệt vời, với những loại rau củ tươi sáng, món ăn đường phố hấp dẫn và nông sản vừa hái ở khắp mọi nơi.",
+      "sourceId": "S2"
+    }
+  ]
+}

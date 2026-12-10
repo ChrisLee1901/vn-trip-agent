@@ -1,0 +1,44 @@
+{
+  "destId": "ha-noi",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:33:08.526Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tuoitre.vn/print/5-trai-nghiem-du-lich-ha-noi-ghe-nhieu-lan-van-me-20260412082301949.htm",
+      "domain": "tuoitre.vn",
+      "title": "5 trải nghiệm du lịch Hà Nội đến một lần là nhớ, ghé nhiều lần vẫn mê - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:33:08.526Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/projects/khach-tay-mach-nhau-10-dieu-phai-thu-khi-den-ha-noi-3653451/index.html",
+      "domain": "vnexpress.net",
+      "title": "Khách Tây mách nhau 10 điều phải thử khi đến Hà Nội - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:33:08.526Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Visit Hoan Kiem Lake between 5-7 AM to experience the peaceful morning atmosphere and local exercises.",
+      "quote": "Để cảm nhận hết nhịp sống bên hồ, khung thời gian tuyệt nhất cho du khách là từ 5h-7h sáng. Hà Nội bước vào hè, nền nhiệt cũng dần tăng cao, khoảng thời gian này là lúc người dân thủ đô bắt đầu một ngày mới.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Enjoy authentic local breakfast options like Pho near Hoan Kiem Lake or the Old Quarter.",
+      "quote": "Quanh khu vực hồ Hoàn Kiếm, phố cổ có vô vàn quán phở ngon như phở Sướng, phở bưng Hàng Trống, bát Bát Đàn…",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Watch the sunset at West Lake, with the best views near Thanh Nien Street and Quang Ba Street.",
+      "quote": "Những vị trí đẹp nhất để bắt trọn khoảnh khắc này là đường Thanh Niên (đoạn gần chùa Trấn Quốc), phố Từ Hoa và phố Quảng Bá.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Experience the unique flavor of egg coffee, a local specialty where whipped egg yolk blends with strong espresso.",
+      "quote": "vị béo ngậy của trứng đánh bông hòa quyện với từng giọt cà phê đậm đà",
+      "sourceId": "S2"
+    }
+  ]
+}

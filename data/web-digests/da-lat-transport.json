@@ -1,0 +1,90 @@
+{
+  "destId": "da-lat",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:52:28.603Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/cam-nang-du-lich-da-lat-4455699.html",
+      "domain": "vnexpress.net",
+      "title": "Kinh nghiệm du lịch ĐÀ LẠT 2026 từ A-Z: Top 20+ địa điểm phải đến mới nhất",
+      "fetchedAt": "2026-12-10T14:52:28.603Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/print/san-bay-lien-khuong-dong-cua-da-lat-don-khach-bang-tat-ca-long-hieu-khach-ho-tro-giao-thong-2026030916371983.htm",
+      "domain": "tuoitre.vn",
+      "title": "Sân bay Liên Khương đóng cửa: Đà Lạt đón khách bằng tất cả lòng hiếu khách, hỗ trợ giao thông - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:52:28.603Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://ngoisao.vnexpress.net/den-da-lat-mua-dep-nhat-trong-nam-3093307.html",
+      "domain": "ngoisao.vnexpress.net",
+      "title": "Đến Đà Lạt mùa đẹp nhất trong năm - Ngôi sao",
+      "fetchedAt": "2026-12-10T14:52:28.603Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://tuoitre.vn/tu-thiet-ke-tour-noi-nha-trang---da-lat-559805.htm",
+      "domain": "tuoitre.vn",
+      "title": "Tự thiết kế tour nối Nha Trang - Đà Lạt - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:52:28.603Z"
+    },
+    {
+      "id": "S5",
+      "url": "https://vi.wikivoyage.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+      "domain": "vi.wikivoyage.org",
+      "title": "Đà Lạt – Wikivoyage, cẩm nang du lịch mở",
+      "fetchedAt": "2026-12-10T14:52:28.603Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Travelers from southern provinces can reach Da Lat via overnight sleeper buses for a cost-effective journey.",
+      "quote": "Từ TP HCM cách di chuyển tiết kiệm nhất là xe khách giường nằm chạy đêm sẽ tới Đà Lạt vào sáng sớm.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Glamping is a popular accommodation trend in Da Lat suitable for young people and small families.",
+      "quote": "Cắm trại sang chảnh (glamping) cũng là một xu hướng lưu trú mới của du khách hiện nay khi đến Đà Lạt. Hình thức này thích hợp với giới trẻ, các gia đình nhỏ đi vào dịp cuối tuần, kỳ nghỉ lễ...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Buses with more than 29 seats are banned from the Hoa Binh area and narrow streets to prevent traffic jams.",
+      "quote": "Cơ quan chức năng cấm xe khách trên 29 chỗ vào khu vực Hòa Bình và các tuyến phố hẹp như Phan Bội Châu, Nguyễn Văn Trỗi để tránh ùn tắc giao thông.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Da Lat offers many high-end hotels with good locations due to its status as a famous tourist city.",
+      "quote": "Du lịch Đà Lạt đang bắt đầu vào mùa cao điểm, nhưng vì là một thành phố du lịch nổi tiếng nên không ngạc nhiên khi Đà Lạt sở hữu rất nhiều khách sạn cao cấp với nhiều vị trí đẹp.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Visitors can rent motorbikes, electric bikes, or bicycles in Da Lat to visit local attractions like Xuan Huong Lake.",
+      "quote": "Bạn dễ dàng thuê xe máy ở Đà Lạt để đi chơi với các điều kiện tương tự Nha Trang, ngoài ra có thêm lựa chọn như thuê xe đạp điện hay xe đạp đôi để dạo quanh các điểm đến nổi tiếng của Đà Lạt như Hồ Xuân Hương, Vườn hoa trung tâm...",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "A bus from Da Lat market connects travelers to Lien Khuong Airport.",
+      "quote": "Từ trung tâm Đà Lạt bạn có thể bắt xe buýt lên sân bay Liên Khương tại khu vực chợ Đà Lạt",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "High-quality buses from Nha Trang to Da Lat are available through various operators.",
+      "quote": "Tại Nha Trang trong ngày có rất nhiều tuyến xe buýt chất lượng cao đi Đà Lạt như Phương Trang, Vũ Hương, Mai Linh, Tân Hoàng Long...",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Renting a motorbike is the most economical way to explore Da Lat due to its compact city size.",
+      "quote": "để thuận tiện khám phá nhất bạn nên thuê xe máy ở Đà Lạt sẽ là hình thức tiết kiệm nhất bởi. hành phố Đà Lạt không lớn lắm, và tiện nhất là đi xe máy.",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "A tourist train runs from Da Lat station to Trai Mat station, stopping for sightseeing along the route.",
+      "quote": "Ga Đà lạt ở đường Nguyễn Trãi, cách chợ Đà lạt chỉ 2 km, chạy đến ga Trại Mát chỉ cách đó khoảng 7 km, dừng lại để bạn xuống tham quan, rồi quay về.",
+      "sourceId": "S5"
+    }
+  ]
+}

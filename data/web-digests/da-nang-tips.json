@@ -1,0 +1,107 @@
+{
+  "destId": "da-nang",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:46:02.808Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vietnam.travel/vi/things-to-do/da-nang-itinerary",
+      "domain": "vietnam.travel",
+      "title": "3 ngày hoàn hảo ở Đà Nẵng Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:46:02.808Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.vietnam.travel/vi/things-to-do/da-nang-travel-guides",
+      "domain": "www.vietnam.travel",
+      "title": "Cẩm nang du lịch Đà Nẵng Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:46:02.808Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vnexpress.net/uu-diem-khi-dat-tour-du-lich-trong-ngay-o-da-nang-3938085.html",
+      "domain": "vnexpress.net",
+      "title": "Ưu điểm khi đặt tour du lịch trong ngày ở Đà Nẵng - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:46:02.808Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://tuoitre.vn/du-lich-tu-tuc-den-da-nang-194994.htm",
+      "domain": "tuoitre.vn",
+      "title": "Du lịch tự túc đến Đà Nẵng - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:46:02.808Z"
+    },
+    {
+      "id": "S5",
+      "url": "https://vnexpress.net/cam-nang-cho-chuyen-du-lich-da-nang-3078510.html",
+      "domain": "vnexpress.net",
+      "title": "Cẩm nang cho chuyến du lịch Đà Nẵng - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:46:02.808Z"
+    },
+    {
+      "id": "S6",
+      "url": "https://tuoitre.vn/da-nang-fantasticity-dung-chi-tao-mot-le-hoi-hay-ke-mot-thanh-pho-quanh-nam-100261118115747917.htm",
+      "domain": "tuoitre.vn",
+      "title": "Đà Nẵng Fantasticity: Đừng chỉ tạo một lễ hội, hãy kể một thành phố quanh năm - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:46:02.808Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Take an evening stroll along Bach Dang street to see stone art displays and enjoy the local atmosphere by the Han River.",
+      "quote": "Sau khi tìm hiểu về nền văn hóa cổ xưa, hãy hòa mình vào không gian văn hóa đương đại của Đà Nẵng bằng một buổi dạo bước dọc bờ sông trên đường Bạch Đằng. Đón những cơn gió chiều thổi từ sông Hàn, ngắm nhìn các tác phẩm nghệ thuật bằng đá cẩm thạch được trưng bày dọc bờ sông.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Experience the true soul of Da Nang by enjoying a slow morning at a sidewalk cafe with traditional Vietnamese coffee.",
+      "quote": "Dành một buổi sáng ngồi quán cà phê vỉa hè, nhâm nhi ly cà phê truyền thống Việt Nam và ngắm thành phố thức giấc. Linh hồn thực sự của Đà Nẵng được tìm thấy trong những khoảnh khắc yên bình này.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Da Nang bridges modern life and nature through its iconic bridges connecting the city soul to the sea.",
+      "quote": "Đó là nơi của những cây cầu, không chỉ bằng thép và đá, mà là những cây cầu nối liền giữa tâm hồn và biển cả, giữa nhịp sống hiện đại hối hả và sự tĩnh lặng của núi non.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "You can join day tours to nearby attractions like Hoi An or Cu Lao Cham without needing an advance deposit.",
+      "quote": "Ưu điểm khi đặt tour du lịch trong ngày ở Đà Nẵng Du khách chỉ cần đặt tour trước một ngày, không cần đặt cọc, dịch vụ chất lượng, đưa đón du khách tại nơi nghỉ.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Reputable local travel agencies offer daily tours to destinations like Ba Na Hills and Hue with pickup services.",
+      "quote": "Công ty chuyên tổ chức các tour hàng ngày như Bà Nà Hill, Cù Lao Chàm, Hội An, Núi Thần Tài, Huế và Lý Sơn... được cam kết về chất lượng cũng như giá cả.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The Cham Sculpture Museum is a must-visit attraction in Da Nang.",
+      "quote": "gần bảo tàng điêu khắc Chăm - nơi bạn không thể không đến tham quan khi ở Đà Nẵng.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Song Hanh Hotel offers views of Son Tra Peninsula and is near the beach.",
+      "quote": "khách sạn Sông Hàn (đường Bạch Đằng) thường được chọn vì gần biển, từ đây có thể nhìn thấy bán đảo Sơn Trà",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The best time to visit Da Nang is between February and August to avoid rainstorms.",
+      "quote": "Để tránh những ảnh hưởng của mưa bão thì thời điểm du lịch Đà Nẵng đẹp nhất là từ tháng 2 đến tháng 8 hàng năm.",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "For budget travelers, visiting between January and April offers cooler weather and lower service costs.",
+      "quote": "Tuy nhiên nếu muốn du lịch tiết kiệm thì du khách nên đi vào khoảng tháng 1 đến tháng 4 bởi thời điểm này không khí Đà Nẵng khá mát mẻ, không có bão và nhất là giá dịch vụ mềm hơn so với tầm tháng 6 đến tháng 8.",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "Accommodation options range from city hotels to seaside resorts, with prices varying significantly based on infrastructure.",
+      "quote": "Đà Nẵng là thành phố biển nên ngoài các nhà nghỉ, khách sạn ở trung tâm đô thị thì xung quanh các bãi biển cũng có nhiều khu nghỉ mát cho du khách lựa chọn. Giá phòng nhà nghỉ, khách sạn của Đà Nẵng dựa vào kiến trúc hạ tầng nên chênh lệch khá cao",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "Explore Da Nang's four experience layers: the city, sea, heritage, and nature.",
+      "quote": "4 lớp trải nghiệm: Thành phố, biển, di sản và thiên nhiên",
+      "sourceId": "S6"
+    }
+  ]
+}

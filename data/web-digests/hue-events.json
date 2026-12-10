@@ -1,0 +1,98 @@
+{
+  "destId": "hue",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:42:59.803Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/vnexpress-marathon-hue-mo-man-festival-hue-2026-5058165.html",
+      "domain": "vnexpress.net",
+      "title": "VnExpress Marathon Huế mở màn Festival Huế 2026",
+      "fetchedAt": "2026-12-10T14:42:59.803Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/tag/festival-hue-99366",
+      "domain": "vnexpress.net",
+      "title": "Festival Huế - Tin tức mới nhất 24h qua - Báo VnExpress",
+      "fetchedAt": "2026-12-10T14:42:59.803Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/festival-hue-2014.html",
+      "domain": "tuoitre.vn",
+      "title": "Tin tức, sự kiện liên quan đến festival hue 2014 - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:42:59.803Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://tuoitre.vn/khai-mac-festival-hue-2024-kien-trung-ruc-sang-toa-ngat-tinh-hoa-20240607220553302.htm",
+      "domain": "tuoitre.vn",
+      "title": "Khai mạc Festival Huế 2024: Kiến Trung rực sáng, tỏa ngát tinh hoa - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:42:59.803Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The VnExpress Marathon in Hue offers free entry to major heritage sites, including the Imperial Citadel and royal tombs.",
+      "quote": "VĐV được miễn phí vé vào cửa các điểm tham quan thuộc Trung tâm Bảo tồn Di tích Cố đô Huế trong thời gian diễn ra giải (từ ngày 17-19/4), bao gồm: Đại Nội (Hoàng Cung), các lăng vua...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Runners can explore Hue's cultural landmarks along the marathon route, such as Truong Tien Bridge and the Perfume River.",
+      "quote": "Runner sẽ sải bước qua nhiều biểu tượng đặc trưng của cố đô như cầu Trường Tiền, sông Hương, trường Quốc Học..., trong đó nổi bật là hành trình ôm trọn Kinh thành cổ.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The summer festival includes flower exhibitions and traditional cuisine experiences at Dai Noi after the race.",
+      "quote": "Sau giải đấu, thành phố tiếp tục tổ chức nhiều hoạt động đáng chú ý trong khuôn khổ Lễ hội mùa Hạ như triển lãm hoa phong lan, cây kiểng, đá cảnh ba miền tại Đại Nội, chương trình Hoàng cung Huyền ảo...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The Huế Festival opening ceremony is held at Kiến Trung Palace, featuring performances like dance and traditional drums.",
+      "quote": "Điện Kiến Trung lần đầu là sân khấu khai mạc Festival Huế tối 7/6, với nhiều tiết mục nghệ thuật như hoà tấu, múa, trống, của các nghệ sĩ trong và ngoài nước.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The VnExpress Marathon serves as a sports event opening the Summer Festival series within the Huế Festival 2026.",
+      "quote": "VnExpress Marathon Huế diễn ra từ ngày 17-19/4, là hoạt động thể thao mở màn cho Lễ hội mùa Hạ, thuộc chuỗi sự kiện Festival Huế 2026.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Belgian stilt walkers participated in street performance programs to enliven the streets of Huế.",
+      "quote": "Đoàn nghệ thuật đi cà kheo đến từ Vương quốc Bỉ đã khuấy động đường phố Huế trong chương trình quảng diễn đường phố, chiều 2/5.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The Ao Dai Festival features fashion shows showcasing Vietnamese traditional dress within the Hue Citadel during the annual festival.",
+      "quote": "18 bộ sưu tập với 600 chiếc áo dài Việt đã được trình diễn tại lễ hội áo dài trong khuôn khổ Festival Huế.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Kites from three regions of Vietnam gather for the 'Wings of VN' festival at the Hue Culture Museum.",
+      "quote": "Hơn 180 con diều đến từ ba miền đã hội tụ về Huế để dự liên hoan diều \"Những cánh bay VN\" diễn ra vào sáng 12-4 tại bảo tàng Văn hóa Huế (TP Huế).",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The Hue Bird Festival features singing competitions for more than 600 white-crested laughingthrushes and 120 golden orioles.",
+      "quote": "Hơn 600 con chim chào mào và 120 con chim vành khuyên cùng tranh tài tiếng hót trong Liên hoan chim cảnh Festival Huế 2014 diễn ra ngày 13-4 tại khuôn viên trường THPT Hai Bà Trưng (TP Huế).",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The Hue Festival Week 2024 features performances at Dien Kien Trung Palace and the royal citadel.",
+      "quote": "Tuần lễ Festival Huế 2024 sẽ diễn ra từ nay đến hết ngày 12-6 với hàng loạt chương trình nghệ thuật đặc sắc như đêm nhạc Trịnh Công Sơn (điện Kiến Trung), Dạ yến hoàng cung (sân điện Cần Chánh)",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The festival includes international acts such as French hip-hop and Chinese dragon dance.",
+      "quote": "những tiết mục mang đậm màu sắc truyền thống lẫn hiện đại của các nghệ sĩ quốc tế như biểu diễn hip hop của các nghệ sĩ Pháp, múa rồng truyền thống của Trung Quốc, múa Kobugakudan của Nhật Bản…",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The opening ceremony was held on June 7 at Dien Kien Trung Palace within the Hue Citadel.",
+      "quote": "Tối 7-6, UBND tỉnh Thừa Thiên Huế tổ chức chương trình nghệ thuật khai màn Tuần lễ Festival Huế 2024 với chủ đề \"Khát vọng rạng rỡ ngàn sau\" tại sân khấu điện Kiến Trung.",
+      "sourceId": "S4"
+    }
+  ]
+}

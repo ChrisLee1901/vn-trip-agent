@@ -1,0 +1,27 @@
+{
+  "destId": "hoi-an",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:48:22.928Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/hoi-an-lan-dau-tien-to-chuc-le-hoi-den-long-quoc-te-100260731074951212.htm",
+      "domain": "tuoitre.vn",
+      "title": "Hội An sẽ có Lễ hội Đèn lồng quốc tế, tuần lễ sáng tạo - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:48:22.928Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The International Lantern Festival will take place from December 3 to 6 at the Hoai River square and Old Town streets.",
+      "quote": "Lễ hội diễn ra từ ngày 3 đến 6-12 tại quảng trường sông Hoài, vườn tượng An Hội, dọc sông Hoài và nhiều tuyến phố trong khu phố cổ Hội An.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The Hoai River square will host the opening ceremony with art performances on land and river.",
+      "quote": "Trong 4 ngày diễn ra lễ hội sẽ có hàng loạt hoạt động nổi bật như lễ khai mạc kết hợp trình diễn nghệ thuật trên bờ và dưới sông",
+      "sourceId": "S2"
+    }
+  ]
+}

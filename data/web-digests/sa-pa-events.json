@@ -1,0 +1,95 @@
+{
+  "destId": "sa-pa",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:39:54.783Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/sa-pa-to-chuc-loat-su-kien-trong-le-hoi-mua-he-4577364.html",
+      "domain": "vnexpress.net",
+      "title": "Sa Pa tổ chức loạt sự kiện trong Lễ hội mùa hè",
+      "fetchedAt": "2026-12-10T14:39:54.783Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vietnam.travel/vi/things-to-do/festival-event/sa-pa-autumn-festival-2025",
+      "domain": "vietnam.travel",
+      "title": "Lễ hội Mùa thu Sa Pa 2025 Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:39:54.783Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/le-30-4-len-sa-pa-ngam-hang-trieu-doa-hong-va-kham-pha-van-hoa-vung-cao-20230428113724988.htm",
+      "domain": "tuoitre.vn",
+      "title": "Lễ 30-4: Lên Sa Pa ngắm hàng triệu đóa hồng và khám phá văn ...",
+      "fetchedAt": "2026-12-10T14:39:54.783Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vnexpress.net/le-hoi-mua-vang-o-ban-may-4929876.html",
+      "domain": "vnexpress.net",
+      "title": "Lễ hội mùa vàng ở Bản Mây - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:39:54.783Z"
+    },
+    {
+      "id": "S5",
+      "url": "https://tuoitre.vn/dulichtphcm/trai-nghiem-san-pham-du-lich-moi-sa-pa-lang-le-yeu-tai-festival-du-lich-lao-cai-10737135.htm",
+      "domain": "tuoitre.vn",
+      "title": "Trải nghiệm sản phẩm du lịch mới “Sa Pa lặng lẽ yêu” tại Festival du ...",
+      "fetchedAt": "2026-12-10T14:39:54.783Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The Sa Pa Summer Festival runs from March to June, featuring events like the Rose Festival and temples festivals.",
+      "quote": "Lễ hội mùa hè Sa Pa 2023, kéo dài từ tháng 3 đến hết tháng 6, với nhiều sự kiện như festival hoa hồng Sa Pa, lễ hội đền Mẫu Thượng… đang chờ đón du khách.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Visitors can experience traditional crafts like indigo dyeing and embroidery at the festival.",
+      "quote": "Du khách có thể thử các nghề thủ công truyền thống như nhuộm chàm, thêu thổ cẩm và mặc thử trang phục dân tộc",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The event features fashion shows, cultural performances, and the famous Sa Pa Love Market.",
+      "quote": "Các điểm nhấn bao gồm chương trình biểu diễn thời trang, các tiết mục văn hóa vùng cao và Chợ tình Sa Pa nổi tiếng",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The Fansipan Cable Car Station complex showcases traditional culture with old houses and performances by five ethnic groups.",
+      "quote": "không gian Văn hóa Tây Bắc tại quần thể nhà ga đi cáp treo Fansipan chính thức được khánh thành, với những ngôi nhà cổ được mang về từ các bản làng ở Sa Pa, cùng tinh hoa ẩm thực, sản phẩm thủ công và những điệu hát, điệu múa đặc trưng của 5 dân tộc",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Summer events in Sa Pa include the Tay Bac culture festival and horse racing on the clouds.",
+      "quote": "một loạt các sự kiện sẽ được tổ chức xuyên suốt mùa hè năm nay như: lễ hội đền Mẫu Thượng, mùa giải Vó ngựa trên mây cùng nhiều chương trình ưu đãi",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Visitors can participate in traditional Tay New Rice Festival activities such as blowing rice and pounding glutinous rice with local artists.",
+      "quote": "Du khách được tham gia các hoạt động như thổi cơm, giã cốm. Với sự giúp sức từ các nghệ nhân bản địa, mỗi thao tác của du khách thêm sinh động và đậm chất Sa Pa.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The festival recreates traditional rituals and daily life of seven ethnic groups including H'Mong, Tay, Giay, Red Dao, Thai, and Ha Ni.",
+      "quote": "Lễ hội tái hiện nghi lễ và sinh hoạt truyền thống của 7 dân tộc: H’Mông Sa Pa, H’Mông Điện Biên, Xa Phó, Tày, Giáy, Dao Đỏ, Thái và Hà Nhì.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The Sa Pa Lang Le Yeu tourism experience was presented at the Lao Cai Tourism Festival held in Sa Pa town from August 26-28.",
+      "quote": "Trải nghiệm sản phẩm du lịch mới “Sa Pa lặng lẽ yêu”, giới thiệu điểm đến 8 tỉnh Tây Bắc mở rộng và TP.HCM (tổ chức từ 26 - 28/8 tại thị xã Sa Pa)",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "The Bat Xat Autumn Festival in August 2022 featured activities like off-road driving, paragliding, SUP canoeing, and camping.",
+      "quote": "Năm nay, Bát Xát tổ chức trải nghiệm, tham quan trình diễn lái xe địa hình, dù lượn, chèo thuyền SUP, Camping và tổ chức giải chạy vào mùa lúa vàng",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "The Bat Xat festival included a folk cake day and exhibitions of local agricultural products alongside cultural performances.",
+      "quote": "đêm văn nghệ thi trình diễn trang phục các dân tộc, trưng bày triển lãm ảnh nghệ thuật, ngày hội bánh dân gian các dân tộc, trưng bày và bán các mặt hàng nông sản địa phương",
+      "sourceId": "S5"
+    }
+  ]
+}

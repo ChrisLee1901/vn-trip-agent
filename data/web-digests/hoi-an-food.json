@@ -1,0 +1,39 @@
+{
+  "destId": "hoi-an",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:47:53.130Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vietnam.travel/vi/things-to-do/21-must-try-vietnamese-dishes",
+      "domain": "vietnam.travel",
+      "title": "21 món ăn Việt Nam nhất định phải thử Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:47:53.130Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vietnam.travel/vi/things-to-do/explore-food-hoi-an",
+      "domain": "vietnam.travel",
+      "title": "Khám phá ẩm thực Hội An",
+      "fetchedAt": "2026-12-10T14:47:53.130Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Hoi An's traditional chicken rice features shredded meat with turmeric rice, pickled shallots, and soft-boiled eggs.",
+      "quote": "Cơm gà Hội An truyền thống được rắc lên trên vài lá rau răm và húng lủi để cân bằng lại phần thịt gà tẩm ướp đậm đà cùng trứng non mềm béo.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Cao Lau noodles are unique to Hoi An and use water from the 10th-century Ba Le well mixed with wood ash from Cham Islands.",
+      "quote": "Chúng được cho là làm từ nguồn nước giàu canxi từ giếng Bá Lễ thế kỷ 10. Tro củi từ cây tràm trên các đảo Cù Lao Chàm gần đó được hòa vào nước này.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Chicken rice in Hoi An features shredded chicken, yellow turmeric rice, and local Vietnamese accompaniments like papaya salad.",
+      "quote": "Nhưng ở Hội An, thịt gà được xé phay. Thêm vào đó, các món ăn kèm tươi ngon mang đậm phong cách Việt Nam. Phần cơm dẻo màu vàng thơm nức mùi nước dùng gà và nghệ.",
+      "sourceId": "S2"
+    }
+  ]
+}

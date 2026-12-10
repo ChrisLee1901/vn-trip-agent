@@ -1,0 +1,51 @@
+{
+  "destId": "ha-long",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:36:03.875Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/cam-nang-du-lich-quan-lan-4478816.html",
+      "domain": "vnexpress.net",
+      "title": "Cẩm nang Du lịch đảo QUAN LẠN 2026 từ A-Z: lưu trú, ăn chơi, đặc sản... mới nhất",
+      "fetchedAt": "2026-12-10T14:36:03.875Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://tuoitre.vn/nld/thoi-su/phuong-tien-giao-thong-tang-dot-bien-bai-chay-ket-xe-dai-ca-km-20220626184102111.htm",
+      "domain": "tuoitre.vn",
+      "title": "Phương tiện giao thông tăng đột biến, Bãi Cháy kẹt xe dài cả km",
+      "fetchedAt": "2026-12-10T14:36:03.875Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vietnam.travel/vi/plan-your-trip/transport-within-vietnam",
+      "domain": "vietnam.travel",
+      "title": "Phương tiện di chuyển trong nội địa Việt Nam",
+      "fetchedAt": "2026-12-10T14:36:03.875Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Travelers from Hanoi can reach Ha Long via limousine or bus from My Dinh or Giap Bat bus stations.",
+      "quote": "Nếu không tự lái ôtô hoặc xe máy từ Hà Nội, bạn có thể đi xe limousine, xe khách đến Hạ Long hoặc Cửa Ông, Cẩm Phả tại bến xe Mỹ Đình, Giáp Bát.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Motorbike rentals on islands average 150,000 to 200,000 dong per day depending on whether fuel is included.",
+      "quote": "Giá thuê xe máy trên đảo trung bình 150.000 đồng một ngày (không xăng), nếu có xăng là 200.000 đồng.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Traffic volume increases dramatically on weekends, leading to significant congestion in the Bai Chay ward.",
+      "quote": "Trong 2 ngày 25 và 26-6, trên các tuyến đường thuộc phường Bãi Cháy (TP Hạ Long) đã xảy ra tình trạng tắc nghẽn, do lượng phương tiện tham gia giao thông tăng đột biến.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Cycling is ideal for exploring small towns and coastal destinations in Vietnam.",
+      "quote": "Mặc dù bạn hoàn toàn có thể đạp xe trong các thành phố lớn, các thị trấn nhỏ và điểm đến biển của Việt Nam lại vô cùng lý tưởng cho các chuyến thám hiểm bằng xe đạp.",
+      "sourceId": "S3"
+    }
+  ]
+}

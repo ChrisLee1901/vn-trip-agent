@@ -1,0 +1,76 @@
+{
+  "destId": "nha-trang",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:53:18.839Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/chu-de/mon-ngon-am-thuc-nha-trang-7783",
+      "domain": "vnexpress.net",
+      "title": "Tin tức Món ngon - Ẩm thực Nha Trang mới nhất hôm nay trên ...",
+      "fetchedAt": "2026-12-10T14:53:18.839Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vietnam.travel/vi/things-to-do/21-must-try-vietnamese-dishes",
+      "domain": "vietnam.travel",
+      "title": "21 món ăn Việt Nam nhất định phải thử Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:53:18.839Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://vietnam.travel/vi/things-to-do/must-eat-specialty-dishes-in-nha-trang",
+      "domain": "vietnam.travel",
+      "title": "Các Món Đặc Sản Phải Thử Tại Nha Trang",
+      "fetchedAt": "2026-12-10T14:53:18.839Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Nem nướng is a famous Nha Trang specialty featuring golden grilled pork skewers served with herbs and a distinctive dipping sauce.",
+      "quote": "Xiên nem vàng ruộm, thơm phức, ăn kèm với các loại rau thơm và loại tương đặc trưng tạo nên sức hút kỳ lạ",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Gỏi cá mai is a popular Nha Trang dish available at most seafood restaurants and local eateries.",
+      "quote": "Hầu như nhà hàng hải sản hay quán ăn bình dân chuyên bán đồ biển nào ở Nha Trang cũng có gỏi cá mai",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Bún sứa is a local specialty made with crunchy jellyfish pieces, fish cake, and sweet broth.",
+      "quote": "Món bún làm từ những miếng sứa giòn kết hợp chả cá chan nước dùng ngọt thanh",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Bún chả cá Nha Trang is a local specialty featuring round rice noodles, fish cakes, and squid cake in a light broth.",
+      "quote": "bún chả cá Nha Trang, món ăn từ thành phố ven biển miền Trung này có các nguyên liệu cơ bản, kết hợp thêm chả mực dai giòn, thì là, hành lá phi thơm và cà chua",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Bánh xèo is a savory Vietnamese crepe made with rice flour and turmeric, typically filled with pork, shrimp, and bean sprouts.",
+      "quote": "chiếc bánh xèo mặn này được nhân bằng thịt heo luộc thái mỏng, thịt băm, giá đỗ và tôm",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Bánh mì is a Vietnamese baguette filled with pate, fresh herbs, pickled vegetables, and various meats.",
+      "quote": "Paté và bơ thực vật được phết nhanh lên phần ruột bánh mềm, dẻo, sau đó kẹp thêm đồ chua, rau mùi tươi, thịt ba rọi, chà bông và dưa leo",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Nha Trang is widely recognized for serving the best seafood in Vietnam, often grilled or steamed fresh from tanks.",
+      "quote": "hải sản ở Nha Trang dù được chế biến theo cách nào thì cũng được công nhận rộng rãi là ngon nhất cả nước.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Bun Ca Sua is a local specialty featuring crunchy jellyfish meat in a clear broth with grilled fish cake and fresh herbs.",
+      "quote": "Bún cá sứa là món bún nước lèo với điểm nhấn là thịt sứa giòn sần sật, chả cá nướng và rau sống.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Bo Lac Canh is a famous grilled beef dish named after the restaurant where it originated in Nha Trang.",
+      "quote": "Lạc Cảnh là một quán ăn phục vụ món bò nướng nổi tiếng đến mức tên món ăn đã được đặt theo chính tên của quán.",
+      "sourceId": "S4"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "destId": "ha-long",
+  "topic": "tips",
+  "builtAt": "2026-12-10T14:35:30.474Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/cam-nang-du-lich-ha-long-4457134.html",
+      "domain": "vnexpress.net",
+      "title": "Kinh nghiệm Du lịch HẠ LONG 2026 chi tiết từ A-Z: 10 địa điểm vui chơi, kinh nghiệm ăn uống, lưu trú...",
+      "fetchedAt": "2026-12-10T14:35:30.474Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://ngoisao.vnexpress.net/kinh-nghiem-du-lich-ha-long-dip-2-9-4783739.html",
+      "domain": "ngoisao.vnexpress.net",
+      "title": "Kinh nghiệm du lịch Hạ Long dịp 2/9 - Ngôi sao",
+      "fetchedAt": "2026-12-10T14:35:30.474Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/trai-nghiem-mot-ngay-du-lich-ha-long-an-gi-di-dau-20240604161953276.htm",
+      "domain": "tuoitre.vn",
+      "title": "Trải nghiệm một ngày du lịch Hạ Long ăn gì, đi đâu? - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:35:30.474Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Visit cafes like Sky Bar or Cam Cafe on the beach for beautiful views of Ha Long Bay.",
+      "quote": "Phố biển Hạ Long hiện có nhiều các quán cà phê view đẹp và độc đáo. Một số địa điểm cho du khách tham khảo là Sky Bar, Cam Cafe...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Book restaurants in advance or go during off-peak hours to avoid crowds on weekends.",
+      "quote": "Ngoài ra, khi đi ăn vào ngày cuối tuần cần đặt trước hoặc đi lệch giờ cao điểm để tránh đông đúc.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Ask for prices before ordering or choose restaurants with publicly displayed menus to ensure a complete dining experience.",
+      "quote": "Để trải nghiệm ăn uống được trọn vẹn, du khách nên hỏi giá trước khi gọi đồ hoặc ưu tiên các nhà hàng, quán ăn có niêm yết giá cả công khai, minh bạch.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Book accommodation 1-2 weeks in advance to avoid sold-out rooms and secure better rates during peak seasons.",
+      "quote": "CEO Nguyễn Hữu Hùng khuyến khích nên đặt dịch vụ lưu trú trước 1-2 tuần để tránh tình trạng 'cháy phòng', tiết kiệm chi phí cũng như có nhiều lựa chọn hơn.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Visit Bai Chay, Hon Gai, or the sea embankment for restaurants and cafes with sea views.",
+      "quote": "Một số nhà hàng ăn ngon ở khu vực Bãi Cháy là Hồng Hạnh, Phương Nam, Cua Vàng, Phương Thủy... Ở khu vực Hòn Gai có quán Sam Bà Tị cọc 5, Hương Duyên, Lan Hương...",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The Quang Ninh Museum features a striking black exterior design that attracts many tourists for sightseeing and photography.",
+      "quote": "Thiết kế phá cách, đơn giản mà sang trọng, tòa nhà vuông vức với toàn bộ bề mặt bên ngoài màu đen thu hút rất đông du khách du lịch Hạ Long tới tham quan và chụp ảnh.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "Bai Chay Beach is a highly rated option featuring nearly 1,000 meters of coastline covered in fine white sand.",
+      "quote": "Chúng mình lựa chọn bãi biển Bãi Cháy vì bãi tắm rất gần vịnh Hạ Long, được đánh giá là một trong những bãi biển xanh và đẹp nhất tại thành phố. Bãi biển này có đường bờ biển dài gần 1.000m phủ cát trắng mịn.",
+      "sourceId": "S3"
+    }
+  ]
+}

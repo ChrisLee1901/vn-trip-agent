@@ -1,0 +1,71 @@
+{
+  "destId": "ha-noi",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:33:41.441Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://e.vnexpress.net/news/perspectives/buses-the-way-to-go-for-a-better-hanoi-4486840.html",
+      "domain": "e.vnexpress.net",
+      "title": "Buses, the way to go for a better Hanoi - VnExpress International",
+      "fetchedAt": "2026-12-10T14:33:41.441Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.lonelyplanet.com/articles/getting-around-vietnam",
+      "domain": "www.lonelyplanet.com",
+      "title": "The Best Vietnam Transportation Options - Lonely Planet",
+      "fetchedAt": "2026-12-10T14:33:41.441Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vietnam.travel/vi/plan-your-trip/transport-within-vietnam",
+      "domain": "vietnam.travel",
+      "title": "Phương tiện di chuyển trong nội địa Việt Nam - Vietnam.travel",
+      "fetchedAt": "2026-12-10T14:33:41.441Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The Hanoi bus network is dense with over 1,000 buses and 100 routes, making complaints about lack of coverage usually incorrect.",
+      "quote": "With more than 1,000 buses and 100 routes, the Hanoi bus network is dense.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Travelers are advised to use the Moovit app for planning routes and real-time bus location information.",
+      "quote": "I recommend using the Moovit application instead of Tim Buyt. It lists all the bus routes, can save my preferred places and it even has real time info about the bus location.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Using public transport in Hanoi typically takes twice as long as traveling by motorbike.",
+      "quote": "if you want a less polluted and less congested Hanoi, then you must use public transport, and it will usually take twice as long to go to your destination as it would on a motorbike.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Reputable taxi companies in Hanoi include Mai Linh and Vinasun.",
+      "quote": "If you prefer to travel by taxi, the companies Mai Linh and Vinasun are reputable options.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Rideshare apps like Grab, Xanh SM, or Be offer motorcycle and car transport in Hanoi.",
+      "quote": "Rideshares (sometimes provided by motorcycle) can be booked via Grab, Xanh SM or Be.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Xe om, or motorcycle taxis, provide the fastest way to navigate city traffic in Hanoi.",
+      "quote": "If you have steady nerves, xe om (motorcycle taxis) are the fastest way to navigate city traffic",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Open-tour buses provide reliable daily transport between major Vietnamese destinations including Hanoi.",
+      "quote": "Xe buýt chạy đều đặn và đáng tin cậy giữa các điểm đến hàng đầu như Hà Nội, Huế, Hội An...",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The Reunification Express is a scenic train route connecting Hanoi and Ho Chi Minh City.",
+      "quote": "Đó là tuyến đường sắt nối liền Hà Nội và Thành phố Hồ Chí Minh, do người Pháp hoàn thành vào năm 1936.",
+      "sourceId": "S3"
+    }
+  ]
+}

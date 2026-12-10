@@ -1,0 +1,54 @@
+{
+  "destId": "ninh-binh",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:38:31.994Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vietnam.travel/vi/place-to-go/red-river-delta/ninh-binh",
+      "domain": "vietnam.travel",
+      "title": "Ninh Bình Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:38:31.994Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.lonelyplanet.com/articles/getting-around-vietnam",
+      "domain": "www.lonelyplanet.com",
+      "title": "The Best Vietnam Transportation Options - Lonely Planet",
+      "fetchedAt": "2026-12-10T14:38:31.994Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Travelers can reach Ninh Bình from Hanoi in about 1.5 hours via limousine bus, train, or private car.",
+      "quote": "Chỉ cách Hà Nội 95 km về phía nam, dễ dàng di chuyển bằng xe limousine 1,5 tiếng, tàu hỏa hoặc xe ô tô riêng.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Bicycles are available for rent to explore tranquil lotus ponds and rural landscapes around the limestone peaks.",
+      "quote": "Thuê xe đạp để đi ngang qua những hồ sen yên tĩnh, các đỉnh núi đá vôi và vùng nông thôn thanh bình.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Traditional boats are used to navigate the waterways through limestone caves in Trang An or Tam Coc.",
+      "quote": "Đi thuyền nan truyền thống: Lướt dọc theo dòng sông xuyên qua các hang động đá vôi và qua những cánh đồng lúa xanh mướt ở Tràng An hoặc Tam Cốc.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Mai Linh and Vinasun are reputable taxi companies for travel in the area.",
+      "quote": "If you prefer to travel by taxi, the companies Mai Linh and Vinasun are reputable options.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Grab, Xanh SM, and Be offer rideshare services, including motorcycle options.",
+      "quote": "Rideshares (sometimes provided by motorcycle) can be booked via Grab, Xanh SM or Be.",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "Xe om motorcycle taxis are the fastest way to navigate city traffic but require holding luggage on your lap or back.",
+      "quote": "If you have steady nerves, xe om (motorcycle taxis) are the fastest way to navigate city traffic, but luggage will have to go in your lap or on your back.",
+      "sourceId": "S4"
+    }
+  ]
+}

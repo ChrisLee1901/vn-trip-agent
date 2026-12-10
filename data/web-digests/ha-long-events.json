@@ -1,0 +1,61 @@
+{
+  "destId": "ha-long",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:34:41.594Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vietnam.travel/vi/things-to-do/festival-event/ha-long-carnival-2026",
+      "domain": "vietnam.travel",
+      "title": "Carnaval Hạ Long 2026 - Vietnam.travel",
+      "fetchedAt": "2026-12-10T14:34:41.594Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://muctim.tuoitre.vn/tu-20h-ngay-23-4-bat-dau-dang-ky-ve-carnaval-ha-long-quang-ninh-2026-101260423115835741.htm",
+      "domain": "muctim.tuoitre.vn",
+      "title": "Từ 20h ngày 23-4 bắt đầu đăng ký vé Carnaval Hạ Long, Quảng Ninh 2026",
+      "fetchedAt": "2026-12-10T14:34:41.594Z"
+    },
+    {
+      "id": "S5",
+      "url": "https://vnexpress.net/tag/carnaval-ha-long-234235",
+      "domain": "vnexpress.net",
+      "title": "Carnaval Hạ Long - Tin tức mới nhất 24h qua - Báo VnExpress",
+      "fetchedAt": "2026-12-10T14:34:41.594Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "The Sun Carnival event in Ha Long takes place at Sun Carnival Square in Bai Chay ward from April 25 to May 3, 2026.",
+      "quote": "Carnaval Hạ Long 2026 Ngày25/04/2026 - 03/05/2026 Tại Quảng trường Sun Carnival, phường Bãi Cháy, tỉnh Quảng Ninh",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The festival features colorful parades and spectacular performances blending traditional mining culture with modern coastal vibes.",
+      "quote": "lễ hội mang đến những màn diễu hành đầy màu sắc, các tiết mục biểu diễn hoành tráng và sự hòa quyện hài hòa giữa văn hóa miền mỏ truyền thống, văn hóa miền biển",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "The Carnaval Ha Long 2026 show takes place on April 30 at 8 PM at the 30/10 Square in Ha Long ward.",
+      "quote": "Chương trình diễn ra lúc 20h ngày 30-4 tại Quảng trường 30/10 (phường Hạ Long)",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Sun Group organizes the Carnaval Ha Long event to boost tourism during the April 30 holiday.",
+      "quote": "Sun Group tổ chức loạt sự kiện, lễ hội du lịch dịp 30/4",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "The Ha Long Carnaval features models in Latin costumes and lively parade performances.",
+      "quote": "Các người mẫu trong trang phục đậm chất latin cùng những tiết mục diễu hành sôi động, đậm nét truyền thống... đã làm cho đêm hội đường phố của đất Mỏ trở thành bữa tiệc lôi cuốn người xem.",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "The street festival takes place on Hoang Quoc Viet road with a 10,000-seat stage.",
+      "quote": "Sân khấu và khán đài 10.000 chỗ ngồi đang hoàn tất khâu lắp ráp cuối, tuyến đường Hoàng Quốc Việt được phong tỏa để phục vụ lễ hội đường phố diễn ra vào 20h tối nay.",
+      "sourceId": "S5"
+    }
+  ]
+}

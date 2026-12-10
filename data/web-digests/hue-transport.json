@@ -1,0 +1,44 @@
+{
+  "destId": "hue",
+  "topic": "transport",
+  "builtAt": "2026-12-10T14:44:22.430Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/nhung-diem-nen-den-ben-ngoai-tp-hue-4909656.html",
+      "domain": "vnexpress.net",
+      "title": "Những điểm nên đến bên ngoài TP Huế - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:44:22.430Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/cac-phuong-tien-di-lai-khi-du-lich-o-hue-4632891.html",
+      "domain": "vnexpress.net",
+      "title": "Các phương tiện đi lại khi du lịch ở Huế - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:44:22.430Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Travelers can move around Hue city using motorbikes, bicycles, cyclos, taxis, or on foot.",
+      "quote": "Các điểm trong thành phố Huế có thể di chuyển bằng xe máy, xe đạp, xích lô, taxi hoặc tản bộ",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Huế has about 2,000 cyclos available for fixed routes or private needs.",
+      "quote": "Theo Sở Du lịch Thừa Thiên Huế, hiện thành phố Huế có khoảng hơn 2.000 xích lô của các đơn vị khác nhau, bao gồm cả xe của tư nhân.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Cyclos operate on fixed routes covering areas like Đại Nội and Đông Ba market.",
+      "quote": "Các tuyến cố định thường gồm: quanh Đại Nội, chợ Đông Ba - Đặng Thái Thân - cửa Quảng Đức...",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Travelers can rent motorbikes with delivery to their hotel including helmets and some fuel.",
+      "quote": "Xe máy thuê có thể thông qua lễ tân khách sạn hoặc tại các địa điểm khác trong thành phố, sau đó được giao trực tiếp tại khách sạn, đã bao gồm mũ bảo hiểm, một ít xăng có sẵn...",
+      "sourceId": "S2"
+    }
+  ]
+}

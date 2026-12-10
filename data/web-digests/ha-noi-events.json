@@ -1,0 +1,63 @@
+{
+  "destId": "ha-noi",
+  "topic": "events",
+  "builtAt": "2026-12-10T14:32:20.522Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/dieu-gi-giup-ha-noi-don-luong-khach-cao-nhat-lich-su-4988807.html",
+      "domain": "vnexpress.net",
+      "title": "Điều gì giúp Hà Nội đón lượng khách cao nhất lịch sử? - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:32:20.522Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/4-su-kien-trong-tuan-le-trung-thu-ha-noi-4657018.html",
+      "domain": "vnexpress.net",
+      "title": "4 sự kiện trong tuần lễ Trung thu Hà Nội - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:32:20.522Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/tra-da-via-he-tieng-rao-len-san-khau-be-mac-festival-thang-long-ha-noi-2025-20251116230534318.htm",
+      "domain": "tuoitre.vn",
+      "title": "Trà đá vỉa hè, tiếng rao... lên sân khấu bế mạc Festival Thăng Long - Hà Nội 2025 - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:32:20.522Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://tuoitre.vn/print/khai-mac-festival-thang-long-ha-noi-nam-2025-hua-hen-bua-tiec-di-san-20251107225602452.htm",
+      "domain": "tuoitre.vn",
+      "title": "Khai mạc Festival Thăng Long - Hà Nội năm 2025, hứa hẹn 'bữa tiệc di sản' - Tuổi Trẻ Online",
+      "fetchedAt": "2026-12-10T14:32:20.522Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Travelers can enjoy night tours at historical sites such as Van Mieu-Quoc Tu Giam, Thang Long Imperial Citadel, and Hoa Lo Prison.",
+      "quote": "du khách giờ đây bị thu hút bởi du lịch đêm với các tour đêm tại Văn Miếu - Quốc Tử Giám, Hoàng thành Thăng Long hay Nhà tù Hỏa Lò.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Vietnamese cuisine specialties like pho and bun thang are showcased at a food space located at the Hanoi Children's Palace.",
+      "quote": "Không gian ẩm thực Hà Nội diễn ra tại Cung Thiếu nhiquy tụ 51 gian hàng của các hội nghề nghiệp, nghệ nhân, doanh nghiệp, cơ sở ẩm thực nổi tiếng của Hà Nội và cả nước, giới thiệu các món đặc sản như phở bò, phở gà, bún thang, chả cá, chả cốm",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The festival includes international participation, such as Korean tug-of-war teams performing traditional ceremonies.",
+      "quote": "Festival còn có sự tham gia của cộng đồng quốc tế, với các hội kéo co đến từ Hàn Quốc (Hội kéo co Gijisi, thành phố Dangjin, Hàn Quốc) tham gia trình diễn nghi lễ và trò chơi kéo co.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The Thăng Long - Hà Nội Festival 2025 took place from November 1 to 16, featuring over 30 activities and 5,000 artists.",
+      "quote": "Năm nay Festival diễn ra từ ngày 1 đến 16-11, với hơn 30 hoạt động, hứa hẹn trở thành sự kiện văn hóa - nghệ thuật có quy mô lớn nhất từ trước đến nay của thủ đô, với hơn 5.000 nghệ sĩ, nghệ nhân",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The festival opening ceremony was held at the Thang Long Imperial Citadel on November 7, showcasing traditional cultural heritage.",
+      "quote": "Lễ khai mạc Festival Thăng Long - Hà Nội năm 2025 được tổ chức trọng thể, hoành tráng tối 7-11 tại Hoàng thành Thăng Long, Hà Nội.",
+      "sourceId": "S4"
+    }
+  ]
+}

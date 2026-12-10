@@ -1,0 +1,71 @@
+{
+  "destId": "ha-noi",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:31:30.914Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vnexpress.net/10-mon-ngon-nen-thu-khi-den-ha-noi-dip-2-9-4930604.html",
+      "domain": "vnexpress.net",
+      "title": "Khám phá Chả cá Lã Vọng và Phở Hà Nội - Di sản ẩm thực",
+      "fetchedAt": "2026-12-10T14:31:30.914Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/ba-dai-dien-am-thuc-ha-noi-duoc-cong-nhan-di-san-quoc-gia-4928815.html",
+      "domain": "vnexpress.net",
+      "title": "Ba đại diện ẩm thực Hà Nội được công nhận di sản quốc gia - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:31:30.914Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://vietnam.travel/vi/things-to-do/eating-vietnam-spice-viet",
+      "domain": "vietnam.travel",
+      "title": "Khám phá Việt Nam cùng Spice Viet Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:31:30.914Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Cốm is a seasonal autumn gift in Hanoi, best enjoyed with ripe banana and available as various dishes like sticky rice or cakes.",
+      "quote": "Cốm – thức quà đượm chất thu Hà Nội Tháng 9 cũng là mùa cốm – món quà được ví như \"hồn thu Hà Nội\". Cốm làng Vòng dẻo, xanh non, thơm dịu, thường ăn kèm chuối chín trứng cuốc. Nhiều món ngon từ cốm được nhiều người yêu thích như xôi cốm, chè cốm, cốm xào, chả cốm, bánh cốm...",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Bánh tôm Hồ Tây features fresh shrimp in thin batter fried crispy, served with herbs and dipping sauce near the lake.",
+      "quote": "Đến Hà Nội dịp lễ, bạn đừng quên ghé Hồ Tây thưởng thức bánh tôm, món quà vặt đã trở thành biểu tượng ẩm thực nơi đây. Tôm tươi được bao trong lớp bột mỏng, chiên vàng giòn, khi ăn kèm rau sống, dưa góp và chấm nước mắm pha chua ngọt tạo nên sự cân bằng vị giác.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Phở is a UNESCO-recognized culinary heritage of Hanoi, known for its balanced flavor that is rich yet not greasy.",
+      "quote": "Phở Hà Nội nổi tiếng bởi sự cân bằng tinh tế: béo mà không ngậy, đậm nhưng không gắt. Chính sự hài hòa ấy khiến phở được UNESCO công nhận là \"di sản ẩm thực\", đồng thời lọt vào nhiều bảng xếp hạng món ngon thế giới của CNN, Lonely Planet.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Bánh cuốn Thanh Trì is a traditional Hanoi dish made from rice flour, served cold with fried shallots and dipping sauce.",
+      "quote": "Làng Thanh Trì từ lu gắn liền với nghề làm bánh cuốn, món ăn quen thuộc trong đời sống của người Hà Nội. Bánh được làm từ gạo tẻ ngm qua đêm, xay thành bột, tráng thành lớp mỏng, rắc hành phi. Bánh ăn nguội, không nhn, chấm nước mắm pha, dùng kèm chả quế hoặc chả viên.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Chả cá Lã Vọng is a famous Hanoi specialty grilled with fish, dill, and shrimp paste, served with vermicelli noodles.",
+      "quote": "Về chả cá Lã Vọng - biểu tượng ẩm thực Hà Nội, nguyên liệu được kết hợp từ cá lăng tươi, thì là, hành hoa và mắm tôm. Khi thưởng thức, miếng cá được nướng vàng ruộm ăn kèm bún, rau thơm và bánh đa nướng",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Bát Tràng traditional feasts feature elaborate dishes like squid soup and quail spring rolls, symbolizing abundance.",
+      "quote": "Tên gọi này bắt nguồn từ quan niệm \"trn\" là món quý, tượng trưng cho sự sung túc, đủ đầy. Các bà, các mẹ chăm chút từng món, từ canh măng mực, su hào xào mực đến nem chim cu, tạo nên bản sắc riêng của ẩm thực Bát Tràng.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "The restaurant features beef wrapped in pepper leaves that sizzle on a small charcoal grill, creating a crunchy and spicy crust.",
+      "quote": "những cuốn thịt bò lá lốt (bò lá lốt) được phủ lớp mè và xèo xèo trên một bếp than nhỏ",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The dining experience emphasizes a balance of five flavors, colors, and textures to engage all the senses.",
+      "quote": "Mỗi món ăn là một cuộc phiêu lưu của màu sắc, hương vị, kết cấu và mùi thơm. Người Việt tin rằng mỗi món ăn cần phải đạt sự cân bằng của năm hương vị",
+      "sourceId": "S3"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "destId": "ho-chi-minh",
+  "topic": "food",
+  "builtAt": "2026-12-10T14:56:15.166Z",
+  "model": "qwen",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vietnam.travel/vi/things-to-do/ho-chi-minh-city-cuisine-street-eats-fine-dining",
+      "domain": "vietnam.travel",
+      "title": "Ẩm thực Thành phố Hồ Chí Minh – Từ Món Ăn Đường Phố Đến Ẩm Thực Cao Cấp Vietnam Tourism",
+      "fetchedAt": "2026-12-10T14:56:15.166Z"
+    },
+    {
+      "id": "S2",
+      "url": "https://vnexpress.net/10-thanh-pho-co-am-thuc-ngon-nhat-the-gioi-5087925.html",
+      "domain": "vnexpress.net",
+      "title": "10 thành phố có ẩm thực ngon nhất thế giới - Báo VnExpress Du lịch",
+      "fetchedAt": "2026-12-10T14:56:15.166Z"
+    },
+    {
+      "id": "S3",
+      "url": "https://tuoitre.vn/dulichtphcm/du-lich-am-thuc-tp-hcm-huong-bien-vi-vuon-sac-mau-da-van-hoa-107104434.htm",
+      "domain": "tuoitre.vn",
+      "title": "Du lịch ẩm thực TP.HCM: Hương biển, vị vườn, sắc màu đa văn hóa",
+      "fetchedAt": "2026-12-10T14:56:15.166Z"
+    },
+    {
+      "id": "S4",
+      "url": "https://tuoitre.vn/khai-mac-le-hoi-am-thuc-mon-ngon-he-lo-top-10-mon-ngon-vung-mien-ban-sac-20260326205101483.htm",
+      "domain": "tuoitre.vn",
+      "title": "Khai mạc Lễ hội ẩm thực, món ngon, 'hé lộ' top 10 món ngon vùng miền bản sắc",
+      "fetchedAt": "2026-12-10T14:56:15.166Z"
+    },
+    {
+      "id": "S5",
+      "url": "https://vietnam.travel/vi/things-to-do/eating-vietnam-anthony-bourdain",
+      "domain": "vietnam.travel",
+      "title": "Khám phá ẩm thực Việt Nam cùng Anthony Bourdain",
+      "fetchedAt": "2026-12-10T14:56:15.166Z"
+    }
+  ],
+  "notes": [
+    {
+      "claim": "Street food on Ho Thi Ky street is affordable, with many dishes costing less than 10k VND.",
+      "quote": "Mọi thứ đều vừa ngon vừa có giá cả phải chăng, và bạn hoàn toàn có thể ăn no với mức giá dưới 10k VND/món.",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Banh mi in Ho Chi Minh City features a soft yet crispy baguette filled with pate and fresh herbs.",
+      "quote": "Ổ bánh mì mềm và giòn trước tiên được phết pate và sốt ớt, sau đó nhồi đầy các loại thịt, rau thơm tươi và đồ chua",
+      "sourceId": "S1"
+    },
+    {
+      "claim": "Tourists can enjoy delicious food in Ho Chi Minh City at street-side stalls, bustling markets, and Michelin-starred restaurants.",
+      "quote": "Du khách có thể nếm thử những món ngon nhất ở TP HCM tại các quán ven đường và trong các khu chợ nhộn nhịp, nhà hàng được gắn sao Michelin.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Pho Saigon is a must-try dish for visitors, best enjoyed with Vietnamese coriander, sawtooth herb, and chili.",
+      "quote": "Món ăn du khách nhất định nên thử, được nhiều người gợi ý khi đến đây là phở Sài Gòn, ăn cùng húng quế, ngò gai, ớt.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Food enthusiasts suggest trying snails as a notable dish when visiting Ho Chi Minh City.",
+      "quote": "Món ăn được các thực khách gợi ý nên thử khi đến thành phố là ốc.",
+      "sourceId": "S2"
+    },
+    {
+      "claim": "Con Dao island is known for local specialties such as bang seed jam (mứt hạt bàng).",
+      "quote": "đặc biệt có cả đặc khu Côn Đảo với không ít món bản địa độc đáo, ví dụ như mứt hạt bàng.",
+      "sourceId": "S3"
+    },
+    {
+      "claim": "The Saigontourist Group 2026 food festival features over 500 specialties from hotels and resorts across the country.",
+      "quote": "Hơn 500 món đặc sản ba miền từ các khách sạn, khu nghỉ dưỡng 4 - 5 sao trên cả nước sẽ \"chiêu đãi\" thực khách TP.HCM",
+      "sourceId": "S4"
+    },
+    {
+      "claim": "The Lunch Lady is a famous spot for Bun bo Hue located in an alley in District 1, often attracting both locals and tourists.",
+      "quote": "Bún bò Huế tại The Lunch Lady ở Thành phố Hồ Chí Minh Quán Lunch Lady nổi tiếng (23 Đường Hoàng Sa, Phường Đa Kao, Quận 1, TP.HCM) nằm trong một con hẻm bình dị ở rìa phía bắc Quận 1. Đông đảo tiểu thương Việt Nam và giờ đây là cả khách du lịch, tụ họp tại đây vào khoảng thời gian ăn trưa.",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "Anthony Bourdain loved Vietnamese cuisine for its balance and strong identity without needing flashiness, recommending specific spots in HCMC.",
+      "quote": "Bourdain luôn tôn vinh các nền ẩm thực có bản sắc mạnh mẽ không cần dựa vào sự phô trương để tạo dấu ấn, điều đó giải thích sự tôn kính đặc biệt của ông đối với món ăn Việt Nam. Ẩm thực Việt Nam rất trọn vẹn, mang đến sự hòa quyện cân bằng, đa giác quan về hương vị, kết cấu và mùi thơm.",
+      "sourceId": "S5"
+    },
+    {
+      "claim": "Diners can watch the cooking process at The Lunch Lady by choosing a table near the mobile kitchen.",
+      "quote": "Hãy chọn một chiếc bàn gần khu bếp di động nơi chị Nguyễn Thị Thanh điều phối mọi hoạt động. Đây là những chỗ ngồi thưởng thức một màn trình diễn nghệ thuật hoàn chỉnh với âm thanh của dao chặt thớt đập vào thớt gỗ và tiếng gọi món lớn tiếng.",
+      "sourceId": "S5"
+    }
+  ]
+}
