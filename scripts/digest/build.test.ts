@@ -1,9 +1,17 @@
+import { mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { simulateReadableStream } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
-import { describe, expect, it, vi } from "vitest";
+import { beforeAll, describe, expect, it, vi } from "vitest";
 import { WebDigestSchema } from "../../lib/web/types";
 import { buildDigest } from "./build";
 import { createTavily } from "./tavily";
+
+// Cache file thật (data/web-digests) không được ảnh hưởng test: trỏ sang thư mục rỗng.
+beforeAll(() => {
+  process.env.WEB_DIGEST_DIR = mkdtempSync(join(tmpdir(), "digest-test-"));
+});
 
 const PAGE = "Bún bò Huế là món đặc sản nổi tiếng của cố đô. Cơm hến ăn sáng rất ngon ở Huế.";
 const reader = (notes: object[]) => {
