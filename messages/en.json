@@ -1,6 +1,15 @@
 {
   "home": {
-    "title": "Én: your Vietnam trip planner"
+    "title": "Én: your Vietnam trip planner",
+    "suggestionsLabel": "Ask Én",
+    "s1": "2 days in Da Lat, 3 million VND budget, coffee and pine hills",
+    "s2": "Hanoi to Sa Pa, 4 days, overnight train",
+    "s3": "Tet in Ho Chi Minh City, 3 days, with my parents",
+    "howTitle": "How Én works",
+    "howTool": "Én looks things up in existing data: places, weather, routes, exchange rates. Each lookup shows in the chat so you can follow along.",
+    "howValidator": "Én only picks places. A program works out the times and costs, then a checker reviews opening hours, travel time and budget.",
+    "howFix": "If the plan has errors, Én fixes it and submits again. If it still fails after the last attempt, the plan is labeled invalid instead of passing as a normal one.",
+    "offline": "Én's brain runs on a private server, so it sometimes sleeps. You can still open a sample trip then."
   },
   "errors": {
     "llm_dropped": "The connection to the model dropped mid-way. Try a sample trip or retry later.",
@@ -117,5 +126,23 @@
     "4": "Thursday",
     "5": "Friday",
     "6": "Saturday"
+  },
+  "about": {
+    "title": "About Én",
+    "intro": "Én is a portfolio project: an agent that plans trips in Vietnam. The language model is self-hosted, place data is checked ahead of time, and every plan goes through a checker before you see it.",
+    "archTitle": "Architecture",
+    "archPlaceholder": "The architecture diagram will be added in a later version.",
+    "evalTitle": "Evaluation results",
+    "evalPending": "No evaluation results yet. Numbers appear only after a real eval run.",
+    "evalMeta": "Model {model}, {split} split",
+    "evalMetric": "Metric",
+    "evalValue": "Value",
+    "back": "Back to home"
+  },
+  "footer": {
+    "data": "Data sources",
+    "note": "Prices and opening hours are for reference. Check again before you go.",
+    "about": "About Én",
+    "language": "Language"
   }
 }

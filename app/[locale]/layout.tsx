@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import type { ReactNode } from "react";
+import { SiteFooter } from "@/components/SiteFooter";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
@@ -37,7 +38,10 @@ export default async function LocaleLayout({
     <html lang={locale} className={`${body.variable} ${display.variable}`}>
       <body>
         <NextIntlClientProvider>
-          <TooltipProvider>{children}</TooltipProvider>
+          <TooltipProvider>
+            {children}
+            <SiteFooter />
+          </TooltipProvider>
         </NextIntlClientProvider>
       </body>
     </html>

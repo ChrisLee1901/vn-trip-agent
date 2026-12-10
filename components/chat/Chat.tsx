@@ -223,6 +223,21 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
       )}
       {health && !online && <p className="text-muted-foreground text-sm">{t("chat.locked")}</p>}
       {online && !health?.live && <LiveUnlock onUnlocked={refreshHealth} />}
+      {messages.length === 0 && !busy && (
+        <div className="flex flex-col items-start gap-2">
+          <p className="text-muted-foreground text-sm">{t("home.suggestionsLabel")}</p>
+          {(["s1", "s2", "s3"] as const).map((k) => (
+            <Button
+              key={k}
+              variant="outline"
+              className="h-auto whitespace-normal text-left"
+              onClick={() => (canChat ? send(t(`home.${k}`)) : setText(t(`home.${k}`)))}
+            >
+              {t(`home.${k}`)}
+            </Button>
+          ))}
+        </div>
+      )}
       {(messages.length === 0 || !canChat) && !busy && <ReplayPicker onPick={replay} />}
 
       <form onSubmit={submit} className="flex gap-2">

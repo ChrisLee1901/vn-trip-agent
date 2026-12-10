@@ -1,6 +1,15 @@
 {
   "home": {
-    "title": "Én: trợ lý lịch trình du lịch Việt Nam"
+    "title": "Én: trợ lý lịch trình du lịch Việt Nam",
+    "suggestionsLabel": "Thử hỏi Én",
+    "s1": "Đà Lạt 2 ngày, ngân sách 3 triệu, thích cà phê và đồi thông",
+    "s2": "Hà Nội đi Sa Pa 4 ngày, đi tàu đêm",
+    "s3": "Tết ở TP.HCM, 3 ngày, đi cùng bố mẹ",
+    "howTitle": "Cách Én làm việc",
+    "howTool": "Én tra dữ liệu có sẵn: địa điểm, thời tiết, đường đi, tỷ giá. Mỗi lần tra hiện ngay trong khung chat để bạn theo dõi.",
+    "howValidator": "Én chỉ chọn địa điểm. Giờ giấc và chi phí do chương trình tính, rồi một bộ kiểm tra rà lại giờ mở cửa, thời gian di chuyển và ngân sách.",
+    "howFix": "Lịch có lỗi thì Én sửa rồi nộp lại. Hết lượt mà vẫn lỗi, lịch được gắn nhãn chưa hợp lệ chứ không giả làm lịch chuẩn.",
+    "offline": "Bộ não của Én chạy trên máy chủ riêng nên có lúc ngủ. Khi đó bạn vẫn xem được chuyến mẫu."
   },
   "errors": {
     "llm_dropped": "Kết nối tới mô hình bị ngắt giữa chừng. Bạn xem chuyến mẫu hoặc thử lại sau nhé.",
@@ -117,5 +126,23 @@
     "4": "thứ Năm",
     "5": "thứ Sáu",
     "6": "thứ Bảy"
+  },
+  "about": {
+    "title": "Về Én",
+    "intro": "Én là dự án portfolio: một agent lên lịch trình du lịch Việt Nam. Mô hình ngôn ngữ tự host, dữ liệu địa điểm được kiểm tra trước, và mọi lịch đều qua bộ kiểm tra trước khi hiện ra.",
+    "archTitle": "Kiến trúc",
+    "archPlaceholder": "Sơ đồ kiến trúc sẽ được thêm ở bản sau.",
+    "evalTitle": "Kết quả đánh giá",
+    "evalPending": "Chưa có kết quả đánh giá. Số liệu chỉ hiện sau khi chạy eval thật.",
+    "evalMeta": "Mô hình {model}, tập {split}",
+    "evalMetric": "Chỉ số",
+    "evalValue": "Giá trị",
+    "back": "Về trang chủ"
+  },
+  "footer": {
+    "data": "Nguồn dữ liệu",
+    "note": "Giá và giờ mở cửa chỉ để tham khảo, hãy kiểm tra lại trước khi đi.",
+    "about": "Về Én",
+    "language": "Ngôn ngữ"
   }
 }
