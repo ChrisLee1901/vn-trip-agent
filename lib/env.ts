@@ -45,6 +45,7 @@ function loadEnv(raw: Record<string, string | undefined>): Env {
   try {
     return parseEnv(raw);
   } catch {
+    console.warn("LLM_BASE_URL invalid: LLM offline (replay mode)");
     return parseEnv({ ...raw, LLM_BASE_URL: undefined });
   }
 }

@@ -4,6 +4,7 @@ import { env } from "../env";
 
 // Thinking is off server-side (--reasoning-budget 0). Parallel tool calls off (rule 4).
 export function getModel(f: typeof fetch = fetch): LanguageModel {
+  if (!env.LLM_BASE_URL) throw new Error("llm_offline");
   return createOpenAICompatible({
     name: "kaggle",
     baseURL: `${env.LLM_BASE_URL}/v1`,

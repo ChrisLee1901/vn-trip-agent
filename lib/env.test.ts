@@ -1,4 +1,4 @@
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { parseEnv } from "./env";
 
 describe("parseEnv", () => {
@@ -21,6 +21,7 @@ describe("parseEnv", () => {
 });
 
 describe("env import", () => {
+  afterEach(() => vi.unstubAllEnvs());
   it("bad LLM_BASE_URL does not crash import; llm degrades to offline", async () => {
     vi.resetModules();
     vi.stubEnv("LLM_BASE_URL", "https://evil.com");
@@ -30,6 +31,5 @@ describe("env import", () => {
     const { getLlmStatus } = await import("./llm/status");
     expect((await getLlmStatus(f as never)).online).toBe(false);
     expect(f).not.toHaveBeenCalled();
-    vi.unstubAllEnvs();
   });
 });

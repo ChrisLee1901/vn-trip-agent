@@ -8,6 +8,14 @@ const CFG = {
 } as const;
 type Key = keyof typeof CFG;
 
+// Vercel's edge sets x-real-ip and rewrites x-forwarded-for, so these are not client-spoofable there.
+// Fallback is the last (proxy-appended) hop, never the client-supplied first entry.
+export function clientIp(req: Request): string {
+  const real = req.headers.get("x-real-ip")?.trim();
+  if (real) return real;
+  return req.headers.get("x-forwarded-for")?.split(",").at(-1)?.trim() || "unknown";
+}
+
 const cache = new Map<Key, Ratelimit>();
 
 export async function limit(key: Key, ip: string): Promise<{ success: boolean; reset: number }> {

@@ -24,3 +24,10 @@ it("sends parallel_tool_calls:false and ngrok header", async () => {
   expect(JSON.parse(init.body as string).parallel_tool_calls).toBe(false);
   expect(new Headers(init.headers).get("ngrok-skip-browser-warning")).toBe("true");
 });
+
+it("throws llm_offline when LLM_BASE_URL is missing", async () => {
+  vi.resetModules();
+  vi.doMock("../env", () => ({ env: { LLM_MODEL: "qwen" } }));
+  const { getModel: g } = await import("./provider");
+  expect(() => g()).toThrow("llm_offline");
+});

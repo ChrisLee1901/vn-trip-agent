@@ -1,7 +1,7 @@
 import { createHash, timingSafeEqual } from "node:crypto";
 import { env } from "@/lib/env";
 import { GATE_COOKIE, GATE_MAX_AGE_S, gateSecretOk, signGate } from "@/lib/live-gate";
-import { limit } from "@/lib/ratelimit";
+import { clientIp, limit } from "@/lib/ratelimit";
 
 const sha = (s: string) => createHash("sha256").update(s).digest();
 const json = (body: object, status: number) =>
@@ -10,8 +10,7 @@ const json = (body: object, status: number) =>
 export async function POST(req: Request) {
   const secret = env.LIVE_PASSCODE;
   if (!gateSecretOk(secret)) return json({ error: "live_locked" }, 403);
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
-  if (!(await limit("unlock", ip)).success) return json({ error: "rate_limited" }, 429);
+  if (!(await limit("unlock", clientIp(req))).success) return json({ error: "rate_limited" }, 429);
   const body = await req.json().catch(() => null);
   const passcode = typeof body?.passcode === "string" ? body.passcode : "";
   if (!timingSafeEqual(sha(passcode), sha(secret)))
