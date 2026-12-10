@@ -23,7 +23,7 @@ export const WebSourceSchema = z.object({
 export const WebNoteSchema = z.object({
   claim: z.string().max(200),
   quote: z.string().max(300),
-  sourceId: z.string(),
+  sourceId: z.string().regex(/^S\d+$/),
 });
 export const WebDigestSchema = z.object({
   destId: z.string(),

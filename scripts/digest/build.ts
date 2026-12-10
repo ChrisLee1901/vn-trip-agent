@@ -30,8 +30,6 @@ const TOPIC_QUERY: Record<Topic, string> = {
   transport: "di chuyển phương tiện getting around transport",
 };
 const DAY_MS = 86_400_000;
-const allowed = (host: string) =>
-  WEB_ALLOWED_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`));
 
 type Deps = {
   tavily: TavilyClient;
@@ -65,8 +63,9 @@ export async function buildDigest(
     } catch {
       continue;
     }
-    if (!allowed(host) || (perDomain.get(host) ?? 0) >= 2 || picked.length >= 10) continue;
-    perDomain.set(host, (perDomain.get(host) ?? 0) + 1);
+    const root = WEB_ALLOWED_DOMAINS.find((d) => host === d || host.endsWith(`.${d}`));
+    if (!root || (perDomain.get(root) ?? 0) >= 2 || picked.length >= 10) continue;
+    perDomain.set(root, (perDomain.get(root) ?? 0) + 1);
     picked.push({ url: r.url, title: r.title, domain: host });
   }
   let credits = 1;

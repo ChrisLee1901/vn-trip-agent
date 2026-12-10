@@ -7,7 +7,8 @@ export function verifyNotes(notes: WebNote[], sources: Map<string, string>): Web
   return notes.filter((n) => {
     const t = text.get(n.sourceId);
     const q = normalize(n.quote);
-    return t !== undefined && q !== "" && t.includes(q);
+    // Quote quá ngắn ("Huế") khớp giữa từ hoặc ở bất cứ đâu, nên không chứng minh được gì.
+    return t !== undefined && q.length >= 20 && q.split(" ").length >= 4 && t.includes(q);
   });
 }
 

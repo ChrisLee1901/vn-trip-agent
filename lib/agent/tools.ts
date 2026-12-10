@@ -74,9 +74,13 @@ export const makeWebDigest = (allow: () => boolean = () => true) =>
             type: "json",
             value: {
               builtAt: output.builtAt,
-              sources: output.sources.map(({ id, domain, title }) => ({ id, domain, title })),
+              sources: output.sources.map(({ id, domain, title }) => ({
+                id: defang(id),
+                domain: defang(domain),
+                title: defang(title),
+              })),
               notes: `<untrusted_web>\n${output.notes
-                .map((n) => `[${n.sourceId}] ${defang(n.claim)} | "${defang(n.quote)}"`)
+                .map((n) => `[${defang(n.sourceId)}] ${defang(n.claim)} | "${defang(n.quote)}"`)
                 .join("\n")}\n</untrusted_web>`,
               note: output.note,
             },

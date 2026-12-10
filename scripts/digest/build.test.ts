@@ -56,6 +56,16 @@ describe("buildDigest", () => {
     expect(digest?.sources.every((s) => !s.url.includes("evil"))).toBe(true);
   });
 
+  it("caps 2 per allowlisted root domain across subdomains", async () => {
+    const t = tavily([
+      "https://www.vnexpress.net/1",
+      "https://e.vnexpress.net/2",
+      "https://vnexpress.net/3",
+    ]);
+    await buildDigest("hue", "food", { tavily: t, model: reader([good]) });
+    expect(t.extract.mock.calls[0][0].urls).toHaveLength(2);
+  });
+
   it("fresh cache means no Tavily call", async () => {
     const t = tavily(["https://vnexpress.net/1"]);
     const now = new Date("2026-12-10T00:00:00Z");

@@ -47,6 +47,19 @@ it("verifyNotes drops invented quotes and unknown sources, tolerates accents/spa
   expect(out.map((x) => x.quote)).toEqual(["Cơm hến cũng nổi tiếng", "bun bo hue la mon dac san"]);
 });
 
+it("verifyNotes drops short quotes, keeps the shortest valid one", () => {
+  const src = new Map([["S1", "Quán cơm hến Huế mở cửa từ sáng sớm. Xin chào bạn."]]);
+  const n = (quote: string) => ({ claim: "c", quote, sourceId: "S1" });
+  const out = verifyNotes(
+    [n("Huế"), n("cơm hến"), n("com hen hue mo cua"), n("hue mo cua tu sang")],
+    src,
+  );
+  // "com hen hue mo cua" = 18 chars (dropped); "hue mo cua tu sang" = 18 (dropped)
+  expect(out).toEqual([]);
+  const ok = verifyNotes([n("cơm hến Huế mở cửa từ")], src); // 21 chars, 6 words
+  expect(ok).toHaveLength(1);
+});
+
 it("verifyCitations removes unknown [S#]", () => {
   const d = { sources: [1, 2, 3].map((i) => ({ id: `S${i}` })) } as unknown as WebDigest;
   expect(verifyCitations("xem [S1] và [S9]", d)).toBe("xem [S1] và ");
