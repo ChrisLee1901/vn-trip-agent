@@ -10,6 +10,7 @@ import {
 } from "ai";
 import { getDestinations, resolveDestination } from "../data";
 import { getModel } from "../llm/provider";
+import { agentTelemetry } from "../telemetry";
 import type { Itinerary, PlanStatus } from "../trip/schema";
 import { todayVn } from "../trip/time";
 import { finalizePlan, type Violation } from "../trip/validate";
@@ -100,6 +101,7 @@ export function createTripAgent(opts: {
   return new ToolLoopAgent({
     model: opts.model ?? getModel(),
     instructions,
+    experimental_telemetry: agentTelemetry(),
     tools: { ...tools, web_digest: makeWebDigest(() => ++digestCalls <= DIGEST_CALLS) },
     stopWhen: [
       // đứng đầu để luôn được gọi: cờ này quyết định có ghi data-continue không.

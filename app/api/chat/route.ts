@@ -1,5 +1,6 @@
 import { createUIMessageStreamResponse } from "ai";
 import { cookies } from "next/headers";
+import { after } from "next/server";
 import { createTripAgent, newTurn, tripUIStream } from "@/lib/agent/agent";
 import { parseChatBody } from "@/lib/agent/chat-body";
 import { loadState } from "@/lib/agent/state";
@@ -7,6 +8,7 @@ import { env } from "@/lib/env";
 import { GATE_COOKIE, verifyGate } from "@/lib/live-gate";
 import { getLlmStatus } from "@/lib/llm/status";
 import { clientIp, limit } from "@/lib/ratelimit";
+import { flushTelemetry, withTrace } from "@/lib/telemetry";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -35,10 +37,16 @@ export async function POST(req: Request) {
     const chatId = parsed.id ?? crypto.randomUUID();
     const turn = newTurn(await loadState(chatId), startedAt);
     const agent = createTripAgent({ mode: parsed.mode, itinerary, locale: parsed.locale, turn });
-    return createUIMessageStreamResponse({
-      stream: tripUIStream(agent, parsed.messages, req.signal, turn),
-      headers: { "Cache-Control": "no-store" },
-    });
+    after(flushTelemetry);
+    return withTrace(
+      "chat",
+      { mode: parsed.mode, locale: parsed.locale, model: env.LLM_MODEL },
+      () =>
+        createUIMessageStreamResponse({
+          stream: tripUIStream(agent, parsed.messages, req.signal, turn),
+          headers: { "Cache-Control": "no-store" },
+        }),
+    );
   } catch {
     return json("llm_offline", 503);
   }
