@@ -72,7 +72,7 @@ export function createTripAgent(opts: {
   const { turn } = opts;
   const replan = opts.mode === "replan" && opts.itinerary;
   const itin = opts.itinerary;
-  const instructions = prompt(replan ? "replan_v2" : "plan_v2")
+  const instructions = prompt(replan ? "replan_v2" : "plan_v5")
     .replace("{{TODAY}}", todayVn())
     .replace("{{LANGUAGE}}", opts.locale === "vi" ? "Vietnamese" : "English")
     .replace(
@@ -129,7 +129,10 @@ export function createTripAgent(opts: {
           ...maskOldToolResults(kept, MASK_OPTS, turn.lastInputTokens),
           { role: "user" as const, content: renderStateBlock(turn.state) },
         ],
-        ...(stepNumber >= 12 ? { toolChoice: { type: "tool" as const, toolName: SUBMIT } } : {}),
+        // llama-server bỏ qua toolChoice nên thu hẹp luôn tool; cost: trượt prompt cache ở các step cuối.
+        ...(stepNumber >= 12
+          ? { toolChoice: { type: "tool" as const, toolName: SUBMIT }, activeTools: [SUBMIT] }
+          : {}),
       };
     },
     onStepEnd: async (step) => {

@@ -102,7 +102,14 @@ export function validateItinerary(
           poi.id,
         );
       const wd = weekdayOf(day.date);
-      if (poi.closedWeekdays.includes(wd)) add("CLOSED", i, `closed on weekday ${wd}`, poi.id);
+      // Model không tự tính thứ từ ngày được: nói rõ ngày nào là thứ mấy.
+      if (poi.closedWeekdays.includes(wd))
+        add(
+          "CLOSED",
+          i,
+          `closed on weekday ${wd}; day ${i} (${day.date}) is weekday ${wd}: move it to another day or drop it`,
+          poi.id,
+        );
       if (isTetPeriod(day.date) && poi.closedTet)
         add("TET_CLOSED", i, `${poi.id} closed during Tet`, poi.id);
       // shortcut: isTetPeriod gồm cả kỳ nghỉ hành chính trong khi đa số POI chỉ đóng mùng 1–3; báo thừa, không gây false-valid.
