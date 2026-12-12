@@ -27,3 +27,5 @@ chỉ bắt buộc `ci-ok`.
 ## Không dùng BotID
 
 BotID Basic phải tích hợp code, thêm CSP và bypass cho e2e. `/api/chat`, `/api/live/unlock`, `/api/trips` đã có live gate và rate limit theo IP nên bỏ. Thêm lại nếu thấy lạm dụng.
+
+Preview e2e probe: PR thử để kiểm payload repository_dispatch.
