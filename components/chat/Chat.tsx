@@ -102,6 +102,7 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
     setReplayId(id);
   };
   const send = (v: string) => {
+    window.scrollTo(0, 0); // the mascot and the answer start at the top, not where the chip was
     select(null);
     setBase(null);
     void sendMessage({ text: v });
@@ -120,6 +121,7 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
     send(v);
   };
   const replay = (id: string, label: string) => {
+    window.scrollTo(0, 0);
     select(id);
     clearError?.();
     setMessages([]);
@@ -172,7 +174,7 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
       !busy,
   });
   const empty = messages.length === 0 && !busy;
-  const mascotEl = <Swallow state={mascot} size={empty ? 200 : 56} greet={empty} />;
+  const mascotEl = <Swallow state={mascot} size={empty ? 200 : 160} greet={empty} />;
   const picker =
     (messages.length === 0 || !canChat) && !busy ? <ReplayPicker onPick={replay} /> : null;
   const code = error ? errorCode(error) : null;
@@ -219,12 +221,18 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
           </div>
         </section>
       ) : (
-        <header className="flex items-center gap-3">
-          {mascotEl}
-          <h1 className="flex-1 text-balance font-display text-xl sm:text-2xl">
-            {t("home.title")}
-          </h1>
-          <StatusBadge health={health} />
+        <header className="flex items-center justify-between gap-4">
+          <div className="flex min-w-0 flex-col items-start gap-3">
+            <h1 className="text-balance font-display text-2xl sm:text-3xl">{t("home.title")}</h1>
+            <StatusBadge health={health} />
+          </div>
+          {/* Big companion beside the title: its state is the first thing the eye lands on. */}
+          <div aria-hidden className="flex shrink-0 flex-col items-center">
+            <div className="max-sm:scale-75 max-sm:origin-top-right">{mascotEl}</div>
+            <span className="-mt-3 rounded-full border border-line bg-card px-3 py-1 text-xs sm:text-sm max-sm:-mt-9">
+              {t(`mascot.${mascot}`)}
+            </span>
+          </div>
         </header>
       )}
       <span aria-live="polite" className="sr-only">
