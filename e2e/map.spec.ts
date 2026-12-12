@@ -95,3 +95,18 @@ test("map and timeline share selection", async ({ page }) => {
   await expect(map.locator(".maplibregl-popup")).toHaveCount(0);
   await expect(row).not.toHaveAttribute("aria-current", "true");
 });
+
+test("map: animation pause button toggles", async ({ page }) => {
+  await page.route("**/api/health", (r) =>
+    r.fulfill({ json: { llm: { online: false, model: null }, live: false } }),
+  );
+  await page.route("**/api/replay/*", (r) => r.continue({ url: `${r.request().url()}?speed=4` }));
+  await page.goto("/vi");
+  await page.getByTestId("replay-picker").getByRole("button").first().click();
+  const map = page.getByTestId("trip-map");
+  await expect(map).toBeVisible({ timeout: 30_000 });
+  await map.getByRole("button", { name: "Tạm dừng hiệu ứng" }).click();
+  await expect(map.getByRole("button", { name: "Chạy hiệu ứng" })).toBeVisible();
+  await map.getByRole("button", { name: "Chạy hiệu ứng" }).click();
+  await expect(map.getByRole("button", { name: "Tạm dừng hiệu ứng" })).toBeVisible();
+});
