@@ -42,7 +42,7 @@
     "minisearch": "^7.2.0",
     "motion": "^15.0.2",
     "nanoid": "^6.0.2",
-    "next": "^16.4.6",
+    "next": "^16.5.1",
     "next-intl": "^4.16.2",
     "postcss": "^8.5.34",
     "radix-ui": "^1.8.4",
