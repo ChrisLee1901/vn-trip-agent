@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { CostCard } from "@/components/trip/CostCard";
 import { DayTabs } from "@/components/trip/DayTabs";
+import { TripSelection } from "@/components/trip/selection";
 import { Timeline } from "@/components/trip/Timeline";
 import { loadTrip } from "@/lib/share";
 
@@ -27,8 +28,10 @@ export default async function SharedTrip({ params }: Props) {
   return (
     <main data-testid="shared-trip" className="mx-auto flex w-full max-w-3xl flex-col gap-4 p-4">
       <h1 className="font-display text-3xl">{it.title}</h1>
-      <DayTabs itinerary={it} />
-      <Timeline itinerary={it} headingLevel={2} />
+      <TripSelection>
+        <DayTabs itinerary={it} />
+        <Timeline itinerary={it} headingLevel={2} />
+      </TripSelection>
       <CostCard total={total} budget={it.budgetVnd} />
     </main>
   );

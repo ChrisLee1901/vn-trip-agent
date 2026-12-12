@@ -14,6 +14,7 @@ import { DayTabs } from "@/components/trip/DayTabs";
 import { DiffView } from "@/components/trip/DiffView";
 import { PlanStatusBanner } from "@/components/trip/PlanStatusBanner";
 import { ShareButton } from "@/components/trip/ShareButton";
+import { TripSelection } from "@/components/trip/selection";
 import { lintSummary, renderSummary, renderTitle } from "@/components/trip/summary";
 import { Timeline } from "@/components/trip/Timeline";
 import { WebDigestPanel } from "@/components/trip/WebDigestPanel";
@@ -245,13 +246,15 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
                       renderSummary(itinerary, locale).map((l) => <p key={l}>{l}</p>)
                     )}
                   </div>
-                  <DayTabs itinerary={itinerary} />
-                  <Timeline
-                    itinerary={itinerary}
-                    violations={reverted ? [] : planStatus.violations}
-                    estimatedPoiIds={reverted ? [] : planStatus.estimatedPoiIds}
-                    highlight={comparing && base ? diffItinerary(base, itinerary) : undefined}
-                  />
+                  <TripSelection>
+                    <DayTabs itinerary={itinerary} />
+                    <Timeline
+                      itinerary={itinerary}
+                      violations={reverted ? [] : planStatus.violations}
+                      estimatedPoiIds={reverted ? [] : planStatus.estimatedPoiIds}
+                      highlight={comparing && base ? diffItinerary(base, itinerary) : undefined}
+                    />
+                  </TripSelection>
                   {comparing && base && (
                     <DiffView
                       before={base}

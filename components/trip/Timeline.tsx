@@ -10,12 +10,13 @@ import {
 } from "lucide-react";
 import { MotionConfig, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
-import type { ComponentType } from "react";
+import { type ComponentType, useEffect } from "react";
 import { getPoi } from "@/lib/data";
 import type { DayDiff } from "@/lib/trip/diff";
 import type { Itinerary, Leg } from "@/lib/trip/schema";
 import type { Violation } from "@/lib/trip/validate";
 import { vnd } from "./format";
+import { useSelection } from "./selection";
 
 const modeIcon: Record<Leg["mode"], ComponentType<{ className?: string }>> = {
   bus: BusIcon,
@@ -44,6 +45,15 @@ export function Timeline({
   const H = `h${headingLevel}` as const;
   const t = useTranslations();
   const locale = useLocale();
+  const { sel, select } = useSelection();
+  // Bring the selected row into view (marker click may select one that is off-screen).
+  useEffect(() => {
+    if (!sel) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document
+      .querySelector('[data-testid="timeline-item"][aria-current="true"]')
+      ?.scrollIntoView({ block: "nearest", behavior: reduced ? "auto" : "smooth" });
+  }, [sel]);
   const name = (id: string) => {
     const p = getPoi(id);
     return p ? (locale === "vi" ? p.nameVi : p.nameEn) : id;
@@ -102,16 +112,18 @@ export function Timeline({
                   const added = highlight
                     ?.find((h) => h.date === day.date)
                     ?.added.some((a) => a.poiId === item.poiId);
+                  const on = sel?.day === di && sel.poiId === item.poiId;
                   return (
                     <motion.li
                       // biome-ignore lint/suspicious/noArrayIndexKey: the same POI can repeat (DUPLICATE_POI), so the id alone is not unique
                       key={`${item.poiId}-${i}`}
                       data-testid="timeline-item"
                       data-highlight={added ? "added" : undefined}
+                      aria-current={on ? "true" : undefined}
                       initial={{ opacity: 0, y: 6 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.22, delay: i * 0.05, ease: [0.22, 1, 0.36, 1] }}
-                      className={`flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-md border px-3 py-2 ${added ? "border-sea bg-accent" : "bg-card"}`}
+                      className={`flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-md border px-3 py-2 ${on ? "border-ink bg-accent ring-2 ring-ink" : added ? "border-sea bg-accent" : "bg-card"}`}
                     >
                       <span
                         title={est?.hours ? t("trip.estimatedNote") : undefined}
@@ -120,7 +132,14 @@ export function Timeline({
                         {est?.hours && "≈"}
                         {item.start}
                       </span>
-                      <span className="font-medium">{name(item.poiId)}</span>
+                      <button
+                        type="button"
+                        aria-label={t("trip.showOnMap", { name: name(item.poiId) })}
+                        onClick={() => select({ day: di, poiId: item.poiId })}
+                        className="cursor-pointer rounded-sm text-left font-medium underline-offset-2 hover:underline focus-visible:ring-2 focus-visible:ring-ink"
+                      >
+                        {name(item.poiId)}
+                      </button>
                       <span className="text-muted-foreground text-sm">{item.durationMin}′</span>
                       {est?.hours && (
                         <span className="text-muted-foreground text-xs">
