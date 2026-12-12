@@ -21,3 +21,4 @@ kaggle/bench_cases*(1).jsonl
 kaggle/bench_cases_35b.jsonl
 docs/superpowers/
 docs/research/
+eval/results/partial.jsonl

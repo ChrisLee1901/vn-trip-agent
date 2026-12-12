@@ -18,9 +18,9 @@ test("non-prefixed path goes through locale proxy", async ({ page }) => {
   await expect(page).toHaveURL(/\/vi\/da-lat$/);
 });
 
-test("about page shows eval pending and footer attribution", async ({ page }) => {
+test("about page shows eval table and footer attribution", async ({ page }) => {
   await page.goto("/vi/about");
-  await expect(page.getByTestId("eval-pending")).toBeVisible();
+  await expect(page.getByRole("table")).toBeVisible();
   await expect(page.getByRole("link", { name: "OpenFreeMap" })).toHaveAttribute(
     "rel",
     "noopener noreferrer",

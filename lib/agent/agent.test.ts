@@ -102,6 +102,7 @@ describe("tool loop agent", () => {
       type: "tool",
       toolName: "submit_itinerary",
     });
+    expect(model.doStreamCalls[12].tools?.map((t) => t.name)).toEqual(["submit_itinerary"]);
     expect(model.doStreamCalls[12].toolChoice).toEqual({
       type: "tool",
       toolName: "submit_itinerary",

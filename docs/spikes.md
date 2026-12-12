@@ -41,3 +41,13 @@ Prompt ép model ghi id `hoi-an:chua-cau-gia` (ngoài enum 200 id).
 ## Task 4.5: maplibre-gl 6 với Turbopack
 
 `react-map-gl@8.1.3` + `maplibre-gl@6.21.0` (dynamic import `ssr:false`): `pnpm build` (Turbopack) và `pnpm start` chạy được, canvas render trong e2e. Không cần lùi về `maplibre-gl@^5.24`. Tuyến vẽ dần bằng cách cắt dần toạ độ GeoJSON qua `requestAnimationFrame` (không dùng `line-dasharray`).
+
+## Ngân sách token mỗi step (Task 6.3 Step 4)
+
+Nguồn: `stepInputTokens` của `eval:live` ngày 2026-12-12, model `qwen` (Qwen3.6-35B-A3B Q4, `-c 65536`), `plan_v4`/`plan_v5`. 43 task (15 dev k=1 + 3 dev không dấu + 25 test k=3), 93 trial, 527 step.
+
+| p50 | p95 | max |
+|---|---|---|
+| 6.274 | 8.705 | 10.084 |
+
+Ngưỡng 80% budget bước của 35B-A3B (40k) là 32.000. p95 chỉ bằng khoảng 27% ngưỡng, max bằng khoảng 31% → **không cần** task tóm tắt cuộn (3.6 "Tóm tắt cuộn"). Giới hạn: chỉ đo prompt một lượt chat, chưa đo hội thoại nhiều lượt dài hay web digest lớn.

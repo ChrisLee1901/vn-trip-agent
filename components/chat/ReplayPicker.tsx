@@ -3,8 +3,14 @@
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 
-// shortcut: danh sách cố định (chỉ có demo-da-lat), khi thêm recording thì thêm id vào đây và key replay.<id>.
-export const REPLAYS = ["demo-da-lat"];
+// shortcut: danh sách cố định, khi thêm recording thì thêm id vào đây và key replay.<id>.
+export const REPLAYS = [
+  "demo-da-lat",
+  "demo-ha-noi-sa-pa",
+  "demo-hue-da-nang-hoi-an",
+  "demo-tet-ho-chi-minh",
+  "demo-hoi-an-mua",
+];
 
 export function ReplayPicker({ onPick }: { onPick: (id: string, label: string) => void }) {
   const t = useTranslations("replay");

@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { createTripAgent, newTurn, tripUIStream } from "../lib/agent/agent";
 import { emptyState } from "../lib/agent/state";
@@ -13,19 +13,29 @@ const { values: a } = parseArgs({
     "title-vi": { type: "string" },
     "title-en": { type: "string" },
     locale: { type: "string", default: "vi" },
+    /** Đường dẫn recording gốc: ghi chế độ replan trên lịch của nó. */
+    base: { type: "string" },
   },
   // `pnpm record -- --x` chuyển thêm "--" vào argv; bỏ nó để parseArgs không coi phần sau là positional.
   args: process.argv.slice(2).filter((x) => x !== "--"),
 });
 if (!a.id || !a.prompt)
   throw new Error(
-    'usage: pnpm record -- --id <id> --prompt "<...>" [--title-vi ..] [--title-en ..]',
+    'usage: pnpm record -- --id <id> --prompt "<...>" [--title-vi ..] [--title-en ..] [--base <recording.json>]',
   );
 const locale = a.locale === "en" ? "en" : "vi";
 
 // Ghi từ chính stream mà route chat gửi cho UI (tripUIStream), nên có cả data-plan-status.
 const turn = newTurn(emptyState(`record-${a.id}`), Date.now());
-const agent = createTripAgent({ mode: "plan", locale, turn });
+const base = a.base
+  ? (RecordingSchema.parse(JSON.parse(await readFile(a.base, "utf8"))).itinerary ?? undefined)
+  : undefined;
+const agent = createTripAgent({
+  mode: base ? "replan" : "plan",
+  itinerary: base,
+  locale,
+  turn,
+});
 const stream = tripUIStream(
   agent,
   [{ id: "u1", role: "user", parts: [{ type: "text", text: a.prompt }] }],

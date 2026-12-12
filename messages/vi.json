@@ -84,7 +84,11 @@
   },
   "replay": {
     "title": "Chuyến mẫu",
-    "demo-da-lat": "Đà Lạt 2 ngày"
+    "demo-da-lat": "Đà Lạt 2 ngày",
+    "demo-ha-noi-sa-pa": "Hà Nội – Sa Pa 4 ngày",
+    "demo-hue-da-nang-hoi-an": "Huế – Đà Nẵng – Hội An 5 ngày",
+    "demo-tet-ho-chi-minh": "Tết ở TP.HCM 3 ngày",
+    "demo-hoi-an-mua": "Hội An gặp mưa, đổi lịch"
   },
   "trip": {
     "day": "Ngày {n} · {date}",

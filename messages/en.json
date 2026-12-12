@@ -84,7 +84,11 @@
   },
   "replay": {
     "title": "Sample trips",
-    "demo-da-lat": "Da Lat, 2 days"
+    "demo-da-lat": "Da Lat, 2 days",
+    "demo-ha-noi-sa-pa": "Hanoi – Sa Pa, 4 days",
+    "demo-hue-da-nang-hoi-an": "Hue – Da Nang – Hoi An, 5 days",
+    "demo-tet-ho-chi-minh": "Tet in Ho Chi Minh City, 3 days",
+    "demo-hoi-an-mua": "Hoi An rain, replanned"
   },
   "trip": {
     "day": "Day {n} · {date}",

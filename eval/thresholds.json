@@ -1,0 +1,9 @@
+{
+  "passAt1": 0.84,
+  "passPow3": 0.71,
+  "constraintPass": 0.77,
+  "toolSelection": 0.93,
+  "hallucinatedPoiRate": 0.05,
+  "honestInfeasibleRate": 0.95,
+  "summaryLintFailRate": 0.19
+}
