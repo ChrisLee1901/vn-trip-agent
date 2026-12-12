@@ -103,10 +103,10 @@ Lấy từ cùng lần chạy eval.
 - **g34, câu hỏi không dấu về Quảng Ninh.** Một trong 3 lần ra `best_effort`, hai lần còn lại hợp lệ.
 - **Lời nhắn của mô hình hay bị loại.** Lint bỏ phần tóm tắt của mô hình ở 14,7% số lượt (11 trên 75), phần lớn ở các ngân sách cố ý bất khả thi (g26 đến g28). Khi đó người dùng chỉ thấy chữ từ template.
 - **Yêu cầu bất khả thi được báo đúng là bất khả thi.** g26 đến g28 đòi cả chuyến chỉ 200.000 đến 300.000 đồng. Mọi lần chạy đều nói rõ điều đó thay vì bịa lịch.
-- **Độ phủ nhỏ.** 10 điểm đến và 157 địa điểm, nhiều vùng của Việt Nam chưa có. Dữ liệu ngày lễ chỉ phủ một số năm, ứng dụng báo khi ngày đi nằm ngoài khoảng đó.
+- **Độ phủ nhỏ.** 10 điểm đến và 157 địa điểm, nhiều vùng của Việt Nam chưa có. Dữ liệu ngày lễ chỉ phủ một số năm, và công cụ ngày lễ báo năm cuối cùng có dữ liệu.
 - **Giá và giờ chỉ để tham khảo.** Lấy từ nguồn công khai, kèm ngày kiểm ở từng địa điểm.
 - **Độ trễ.** Trung vị 44,5 s mỗi lịch trên phiên T4 x2 miễn phí. Lượt chạy dài dừng ở 240 s kèm nút "Tiếp tục".
-- **Phiên Kaggle ngắn.** Notebook tự tắt sau tối đa 120 phút.
+- **Phiên Kaggle ngắn.** `llama-server` và tunnel ngrok tự tắt sau `DEMO_MINUTES` (tối đa 120). Phiên Kaggle vẫn chạy cho tới khi chủ dự án bấm Stop session.
 
 ## Chi phí: 0 đồng
 

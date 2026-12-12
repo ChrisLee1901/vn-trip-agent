@@ -4,7 +4,7 @@
 
 Én is a trip-planning agent for Vietnam. You describe a trip in plain language ("3 days in Ho Chi Minh City over Tet, 4 people, about 4 million VND") and it returns a day-by-day itinerary with opening hours, costs, travel legs and a weather check. It is a portfolio project. The language model runs on a free Kaggle GPU, the app runs on Vercel, and the whole thing costs nothing to operate.
 
-Live app: https://vn-trip-agent.vercel.app (the live chat is locked behind a passcode; the sample trips under "Chuyến mẫu" work without it).
+Live app: https://vn-trip-agent.vercel.app (the live chat is locked behind a passcode; the sample trips under "Sample trips" work without it).
 
 ## The problem
 
@@ -105,10 +105,10 @@ These come from the same eval run.
 - **g34, an unaccented query for Quang Ninh.** One of 3 trials ended `best_effort`. The other two were valid.
 - **Model notes get rejected.** The lint dropped the model's summary in 14.7% of runs (11 of 75), mostly on the deliberately impossible budgets (g26 to g28). The user then sees the template text only.
 - **Infeasible requests are reported as infeasible.** g26 to g28 ask for trips on 200,000 to 300,000 VND in total. Every trial said so instead of inventing a plan.
-- **Coverage is small.** 10 destinations and 157 places, so many Vietnamese regions are missing. Holiday data covers a limited range of years, and the app says when a date falls outside it.
+- **Coverage is small.** 10 destinations and 157 places, so many Vietnamese regions are missing. Holiday data covers a limited range of years, and the holiday tool reports where its coverage ends.
 - **Prices and hours are for reference.** They come from public sources at the date shown on each place.
 - **Latency.** Median 44.5 s per plan on a free T4 x2 session. Long runs stop at 240 s with a "Continue" button.
-- **Kaggle sessions are short.** The notebook shuts itself down after at most 120 minutes.
+- **Kaggle sessions are short.** The llama-server and the ngrok tunnel stop themselves after `DEMO_MINUTES` (at most 120). The Kaggle session stays up until the owner clicks Stop session.
 
 ## Cost: 0 VND
 
@@ -134,18 +134,18 @@ The Kaggle notebook is switched on only when the owner is giving a demo or runni
 
 ## Lighthouse
 
-Đo ngày 2026-12-12, device = mobile (mặc định Lighthouse, throttling mô phỏng), bản production chạy local (`pnpm build && pnpm start`), Chromium headless. Lệnh:
+Measured on 2026-12-12, device = mobile (Lighthouse default, simulated throttling), production build running locally (`pnpm build && pnpm start`), headless Chromium. Command:
 
 ```bash
 npx lighthouse http://localhost:3000/<path> --form-factor=mobile --chrome-flags="--headless=new" --only-categories=performance,accessibility
 ```
 
-| Trang           | Performance (3 lần chạy) | Accessibility |
-| --------------- | ------------------------ | ------------- |
-| `/vi`           | 92, 88, 88               | 100           |
-| `/en/trip/<id>` | 92, 89, 95               | 100           |
-| `/vi/runs`      | 100, 100, 100            | 100           |
+| Page            | Performance (3 runs) | Accessibility |
+| --------------- | -------------------- | ------------- |
+| `/vi`           | 92, 88, 88           | 100           |
+| `/en/trip/<id>` | 92, 89, 95           | 100           |
+| `/vi/runs`      | 100, 100, 100        | 100           |
 
-Số đo với map mount trễ 1,5 s (`DayTabs`); biên Performance của `/vi` mỏng (88-92 so với mục tiêu 85).
+Measured with the map mounted 1.5 s late (`DayTabs`). The Performance margin on `/vi` is thin (88-92 against a target of 85).
 
-Mục tiêu: Performance ≥ 85, Accessibility ≥ 95.
+Target: Performance ≥ 85, Accessibility ≥ 95.
