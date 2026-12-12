@@ -1,8 +1,8 @@
 name: preview-e2e
-# repository_dispatch only runs from the default branch's copy of this file.
+# deployment_status only runs from the default branch's copy of this file.
+# repository_dispatch from Vercel never reached GitHub, so we use deployment_status.
 on:
-  repository_dispatch:
-    types: [vercel.deployment.success]
+  deployment_status:
 
 permissions:
   contents: read
@@ -10,24 +10,25 @@ permissions:
 
 jobs:
   smoke:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Preview'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      # Vercel payload: client_payload.url (deployment host, no scheme) and client_payload.git.sha.
+      # deployment_status.environment_url is the preview URL; deployment.sha is the PR head commit.
       # Passed via env, never interpolated into shell.
-      DEPLOY_URL: ${{ github.event.client_payload.url }}
-      DEPLOY_SHA: ${{ github.event.client_payload.git.sha }}
+      DEPLOY_URL: ${{ github.event.deployment_status.environment_url }}
+      DEPLOY_SHA: ${{ github.event.deployment.sha }}
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
       - name: Validate payload
         run: |
           [[ "$DEPLOY_SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "bad sha"; exit 1; }
-          [[ "$DEPLOY_URL" =~ ^[a-z0-9.-]+\.vercel\.app$ ]] || { echo "bad url"; exit 1; }
-          echo "PREVIEW_URL=https://$DEPLOY_URL" >> "$GITHUB_ENV"
+          [[ "$DEPLOY_URL" =~ ^https://[a-z0-9.-]+\.vercel\.app$ ]] || { echo "bad url"; exit 1; }
+          echo "PREVIEW_URL=$DEPLOY_URL" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.client_payload.git.sha }}
+          ref: ${{ github.event.deployment.sha }}
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:

@@ -18,11 +18,10 @@ Production: https://vn-trip-agent.vercel.app (Git integration, nhánh `main`, No
 
 ## Preview e2e
 
-`preview-e2e.yml` chạy khi Vercel gửi `repository_dispatch` `vercel.deployment.success`, cần GitHub secret
+`preview-e2e.yml` chạy khi Vercel báo `deployment_status` thành công cho môi trường Preview, dùng
+`environment_url` và `deployment.sha`, rồi đặt commit status `preview-e2e`. Cần GitHub secret
 `VERCEL_AUTOMATION_BYPASS_SECRET` (Deployment Protection > Protection Bypass for Automation).
-Workflow chỉ hiệu lực sau khi vào `main`. Tên field payload (`client_payload.url`, `client_payload.git.sha`)
-chưa kiểm ở dispatch thật. Nếu status `preview-e2e` không hiện trên PR thì để mức advisory,
-chỉ bắt buộc `ci-ok`.
+`repository_dispatch` của Vercel không bao giờ tới GitHub nên không dùng. Workflow chỉ chạy từ bản trên `main`.
 
 ## Không dùng BotID
 
