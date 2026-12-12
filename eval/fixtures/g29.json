@@ -1,0 +1,468 @@
+{
+  "steps": [
+    [
+      { "type": "stream-start", "warnings": [] },
+      {
+        "type": "response-metadata",
+        "id": "chatcmpl-Mu0LiDW8zG5hEIOFgKii0WDqweD5Ksnj",
+        "modelId": "qwen",
+        "timestamp": "2026-12-12T11:12:02.000Z"
+      },
+      {
+        "type": "tool-input-start",
+        "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv",
+        "toolName": "get_holidays"
+      },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "{" },
+      {
+        "type": "tool-input-delta",
+        "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv",
+        "delta": "\"startDate\":\""
+      },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "2" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "0" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "2" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "7" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "-" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "0" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "2" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "-" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "0" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "1" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "\"" },
+      {
+        "type": "tool-input-delta",
+        "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv",
+        "delta": ",\"endDate\":\""
+      },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "2" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "0" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "2" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "7" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "-" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "0" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "2" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "-" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "2" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "8" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "\"" },
+      { "type": "tool-input-delta", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv", "delta": "}" },
+      { "type": "tool-input-end", "id": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv" },
+      {
+        "type": "tool-call",
+        "toolCallId": "VmVlmKbTKf4fHrMnycxiUJQnPX7HQjfv",
+        "toolName": "get_holidays",
+        "input": "{\"startDate\":\"2027-02-01\",\"endDate\":\"2027-02-28\"}"
+      },
+      {
+        "type": "finish",
+        "finishReason": { "unified": "tool-calls", "raw": "tool_calls" },
+        "usage": {
+          "inputTokens": { "total": 4248, "noCache": 74, "cacheRead": 4174 },
+          "outputTokens": { "total": 57, "text": 57, "reasoning": 0 },
+          "raw": {
+            "prompt_tokens": 4248,
+            "completion_tokens": 57,
+            "total_tokens": 4305,
+            "prompt_tokens_details": { "cached_tokens": 4174 }
+          }
+        },
+        "providerMetadata": { "kaggle": {} }
+      }
+    ],
+    [
+      { "type": "stream-start", "warnings": [] },
+      {
+        "type": "response-metadata",
+        "id": "chatcmpl-hFTGw0gSTmO6c30QrjYGqRTEfzKhK7cH",
+        "modelId": "qwen",
+        "timestamp": "2026-12-12T11:12:14.000Z"
+      },
+      {
+        "type": "tool-input-start",
+        "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g",
+        "toolName": "web_digest"
+      },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "{" },
+      {
+        "type": "tool-input-delta",
+        "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g",
+        "delta": "\"destination\":\""
+      },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "n" },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "\"" },
+      {
+        "type": "tool-input-delta",
+        "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g",
+        "delta": ",\"topic\":\""
+      },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "events" },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "\"" },
+      { "type": "tool-input-delta", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g", "delta": "}" },
+      { "type": "tool-input-end", "id": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g" },
+      {
+        "type": "tool-call",
+        "toolCallId": "bES3wBSYP0tjP3HoKL01mZQnoLKj5J1g",
+        "toolName": "web_digest",
+        "input": "{\"destination\":\"nha-trang\",\"topic\":\"events\"}"
+      },
+      {
+        "type": "finish",
+        "finishReason": { "unified": "tool-calls", "raw": "tool_calls" },
+        "usage": {
+          "inputTokens": { "total": 4631, "noCache": 457, "cacheRead": 4174 },
+          "outputTokens": { "total": 42, "text": 42, "reasoning": 0 },
+          "raw": {
+            "prompt_tokens": 4631,
+            "completion_tokens": 42,
+            "total_tokens": 4673,
+            "prompt_tokens_details": { "cached_tokens": 4174 }
+          }
+        },
+        "providerMetadata": { "kaggle": {} }
+      }
+    ],
+    [
+      { "type": "stream-start", "warnings": [] },
+      {
+        "type": "response-metadata",
+        "id": "chatcmpl-rA78jrKgrYnF7DrXg0OL6Icren9CMIjN",
+        "modelId": "qwen",
+        "timestamp": "2026-12-12T11:12:27.000Z"
+      },
+      {
+        "type": "tool-input-start",
+        "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR",
+        "toolName": "search_places"
+      },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "{" },
+      {
+        "type": "tool-input-delta",
+        "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR",
+        "delta": "\"destination\":\""
+      },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "n" },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "\"" },
+      {
+        "type": "tool-input-delta",
+        "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR",
+        "delta": ",\"limit\":"
+      },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "1" },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "2" },
+      { "type": "tool-input-delta", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR", "delta": "}" },
+      { "type": "tool-input-end", "id": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR" },
+      {
+        "type": "tool-call",
+        "toolCallId": "Yl6L1vQeJ8aWFTSbUff6caxBcIeYijAR",
+        "toolName": "search_places",
+        "input": "{\"destination\":\"nha-trang\",\"limit\":12}"
+      },
+      {
+        "type": "finish",
+        "finishReason": { "unified": "tool-calls", "raw": "tool_calls" },
+        "usage": {
+          "inputTokens": { "total": 5357, "noCache": 1183, "cacheRead": 4174 },
+          "outputTokens": { "total": 42, "text": 42, "reasoning": 0 },
+          "raw": {
+            "prompt_tokens": 5357,
+            "completion_tokens": 42,
+            "total_tokens": 5399,
+            "prompt_tokens_details": { "cached_tokens": 4174 }
+          }
+        },
+        "providerMetadata": { "kaggle": {} }
+      }
+    ],
+    [
+      { "type": "stream-start", "warnings": [] },
+      {
+        "type": "response-metadata",
+        "id": "chatcmpl-NJaLIeNrvfkPmqoXmCqVbPMDhEMEuDBU",
+        "modelId": "qwen",
+        "timestamp": "2026-12-12T11:12:35.000Z"
+      },
+      {
+        "type": "tool-input-start",
+        "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp",
+        "toolName": "get_weather"
+      },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "{" },
+      {
+        "type": "tool-input-delta",
+        "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp",
+        "delta": "\"destination\":\""
+      },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "n" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "\"" },
+      {
+        "type": "tool-input-delta",
+        "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp",
+        "delta": ",\"startDate\":\""
+      },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "2" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "0" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "2" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "7" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "-" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "0" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "2" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "-" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "0" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "9" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "\"" },
+      {
+        "type": "tool-input-delta",
+        "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp",
+        "delta": ",\"days\":"
+      },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "3" },
+      { "type": "tool-input-delta", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp", "delta": "}" },
+      { "type": "tool-input-end", "id": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp" },
+      {
+        "type": "tool-call",
+        "toolCallId": "D1pKVWDXZEmpl4AfIxW1yGxsg5DoXQVp",
+        "toolName": "get_weather",
+        "input": "{\"destination\":\"nha-trang\",\"startDate\":\"2027-02-09\",\"days\":3}"
+      },
+      {
+        "type": "finish",
+        "finishReason": { "unified": "tool-calls", "raw": "tool_calls" },
+        "usage": {
+          "inputTokens": { "total": 6624, "noCache": 6624, "cacheRead": 0 },
+          "outputTokens": { "total": 62, "text": 62, "reasoning": 0 },
+          "raw": {
+            "prompt_tokens": 6624,
+            "completion_tokens": 62,
+            "total_tokens": 6686,
+            "prompt_tokens_details": { "cached_tokens": 0 }
+          }
+        },
+        "providerMetadata": { "kaggle": {} }
+      }
+    ],
+    [
+      { "type": "stream-start", "warnings": [] },
+      {
+        "type": "response-metadata",
+        "id": "chatcmpl-yBjs7jtA8jf2sYZr5urxwoSZD1iZ0Atq",
+        "modelId": "qwen",
+        "timestamp": "2026-12-12T11:12:44.000Z"
+      },
+      {
+        "type": "tool-input-start",
+        "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG",
+        "toolName": "submit_itinerary"
+      },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "{" },
+      {
+        "type": "tool-input-delta",
+        "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG",
+        "delta": "\"draft\":"
+      },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "{\"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "title" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "L" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ịch" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " Tết" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " Nha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " Trang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      {
+        "type": "tool-input-delta",
+        "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG",
+        "delta": "startDate"
+      },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "2" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "2" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "7" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "2" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "9" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "travel" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ers" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " " },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "2" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "budget" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "V" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "nd" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " " },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "5" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "0" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "days" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " [{\"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "dest" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "Id" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "poi" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "Ids" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " [\"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": ":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "th" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ap" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-b" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "a" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "pon" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "agar" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": ":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ch" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ua" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-long" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "son" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"]" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "}," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " {\"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "dest" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "Id" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "poi" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "Ids" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " [\"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": ":h" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "on" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-ch" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ong" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": ":b" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ai" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-b" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ien" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "an" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-ph" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "u" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"]" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "}," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " {\"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "dest" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "Id" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "poi" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "Ids" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " [\"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": ":n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-th" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "o" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ui" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"," },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": " \"" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "n" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ha" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "-tr" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "ang" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": ":" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "vin" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "w" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "onders" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "\"]}" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "]}" },
+      { "type": "tool-input-delta", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG", "delta": "}" },
+      { "type": "tool-input-end", "id": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG" },
+      {
+        "type": "tool-call",
+        "toolCallId": "FwBwI1KKlrJwHnqe0YjRTPs3npicrBsG",
+        "toolName": "submit_itinerary",
+        "input": "{\"draft\":{\"title\": \"Lịch Tết Nha Trang\", \"startDate\": \"2027-02-09\", \"travelers\": 2, \"budgetVnd\": 50000000, \"days\": [{\"destId\": \"nha-trang\", \"poiIds\": [\"nha-trang:thap-ba-ponagar\", \"nha-trang:chua-long-son\"]}, {\"destId\": \"nha-trang\", \"poiIds\": [\"nha-trang:hon-chong\", \"nha-trang:bai-bien-tran-phu\"]}, {\"destId\": \"nha-trang\", \"poiIds\": [\"nha-trang:nha-tho-nui\", \"nha-trang:vinwonders\"]}]}}"
+      },
+      {
+        "type": "finish",
+        "finishReason": { "unified": "tool-calls", "raw": "tool_calls" },
+        "usage": {
+          "inputTokens": { "total": 6839, "noCache": 6839, "cacheRead": 0 },
+          "outputTokens": { "total": 194, "text": 194, "reasoning": 0 },
+          "raw": {
+            "prompt_tokens": 6839,
+            "completion_tokens": 194,
+            "total_tokens": 7033,
+            "prompt_tokens_details": { "cached_tokens": 0 }
+          }
+        },
+        "providerMetadata": { "kaggle": {} }
+      }
+    ]
+  ]
+}

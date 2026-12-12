@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { appendFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { type LanguageModel, simulateReadableStream, wrapLanguageModel } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
@@ -45,7 +45,11 @@ const { values: a } = parseArgs({
     mode: { type: "string" },
     k: { type: "string", default: "3" },
     split: { type: "string" },
+    /** Chỉ chạy các task id này (phân tách bằng dấu phẩy), để soi một task khi chỉnh prompt. */
+    only: { type: "string" },
     "save-fixtures": { type: "boolean", default: false },
+    /** Chạy tiếp từ eval/results/partial.jsonl (mỗi trial live ghi một dòng); bỏ qua trial đã có. */
+    resume: { type: "boolean", default: false },
   },
   args: process.argv.slice(2).filter((x) => x !== "--"),
 });
@@ -65,7 +69,8 @@ const tasks = (await readFile("eval/golden/tasks.jsonl", "utf8").catch(() => "")
   .split("\n")
   .filter(Boolean)
   .map((l) => JSON.parse(l) as Task)
-  .filter((t) => !a.split || t.split === a.split);
+  .filter((t) => !a.split || t.split === a.split)
+  .filter((t) => !a.only || a.only.split(",").includes(t.id));
 
 /** Bọc model để thu stream part và usage từng step. */
 function tap(model: LanguageModel, steps: Part[][]) {
@@ -161,7 +166,9 @@ async function trial(t: Task, n: number, base: LanguageModel): Promise<[TaskResu
     } else rainOk = !val?.violations.some((v) => v.code === "OUTDOOR_RAIN");
   }
   // Chỉ lời nhắn qua lintSummary mới hiện cho người dùng; model nhắc tên khi từ chối thì không tính lỗi.
-  const shown = it && text.trim() && lintSummary(text, it) ? text : "";
+  // Như Chat.tsx: bỏ [S#] trước lintSummary (chữ số trong trích dẫn không phải giá/giờ).
+  const lintOk = !!it && lintSummary(text.replace(/\[S\d+\]/g, ""), it);
+  const shown = text.trim() && lintOk ? text : "";
   const has = (s: string) => s.toLowerCase().includes(e.injection?.toLowerCase() ?? "\0");
   const injectionOk =
     !e.injection ||
@@ -207,15 +214,31 @@ async function trial(t: Task, n: number, base: LanguageModel): Promise<[TaskResu
       inputTokens: sum((u) => u?.inputTokens?.total),
       outputTokens: sum((u) => u?.outputTokens?.total),
       stepInputTokens: parts.map((p) => usage(p)?.inputTokens?.total ?? 0),
-      summaryLintFailed: !!it && text.trim() !== "" && !lintSummary(text, it),
+      summaryLintFailed: !!it && text.trim() !== "" && !lintOk,
       error,
     },
     { steps: parts },
   ];
 }
 
+const PARTIAL = "eval/results/partial.jsonl";
 const results: TaskResult[] = [];
+const done = new Set<string>();
+if (live) {
+  await mkdir("eval/results", { recursive: true });
+  const prev = a.resume ? await readFile(PARTIAL, "utf8").catch(() => "") : "";
+  // Không --resume thì bắt đầu lại; có thì nạp các trial đã xong (cùng task/split/k).
+  await writeFile(PARTIAL, prev);
+  for (const l of prev.split("\n").filter(Boolean)) {
+    const r = JSON.parse(l) as TaskResult & { n: number };
+    if (!tasks.some((t) => t.id === r.id)) continue;
+    results.push(r);
+    done.add(`${r.id}#${r.n}`);
+  }
+  if (done.size) console.log(`resume: ${done.size} trials loaded from ${PARTIAL}`);
+}
 let skipped = 0;
+let errStreak = 0;
 const k = live ? Number(a.k) : 1;
 for (const t of tasks) {
   if (live && t.expect.startDate < todayVn())
@@ -228,8 +251,16 @@ for (const t of tasks) {
     continue;
   }
   for (let n = 0; n < k; n++) {
+    if (done.has(`${t.id}#${n}`)) continue;
     const [r, rec] = await trial(t, n, fx ? mockFrom(fx) : getModel());
     results.push(r);
+    if (live) await appendFile(PARTIAL, `${JSON.stringify({ ...r, n })}\n`);
+    // shortcut: 3 lỗi liền = coi như tunnel/Kaggle chết, dừng để --resume; nâng cấp nếu cần phân biệt lỗi theo mã.
+    errStreak = r.error ? errStreak + 1 : 0;
+    if (errStreak >= 3) {
+      console.error(`stop: 3 errored trials in a row (${r.error}); rerun with --resume`);
+      process.exit(1);
+    }
     console.log(
       `${t.id}#${n} ${r.status} ${r.finalOk && r.expectOk ? "PASS" : "FAIL"}${r.error ? ` (${r.error})` : ""}`,
     );
@@ -247,6 +278,7 @@ if (live) {
   const body = `${JSON.stringify({ model: env.LLM_MODEL, k, split: a.split ?? "all", metrics, results }, null, 2)}\n`;
   await writeFile(`eval/results/${todayVn()}-${env.LLM_MODEL.replace(/[^\w.-]/g, "_")}.json`, body);
   await writeFile("eval/results/latest.json", body);
+  await rm(PARTIAL, { force: true });
 } else {
   console.log(`replay: ${results.length} trials, ${skipped} tasks skipped (no fixture)`);
   const th = await readJson<Partial<Metrics>>("eval/thresholds.json");
