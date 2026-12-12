@@ -32,6 +32,7 @@ const ATTRIBUTION =
   '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors · <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>';
 const DRAW_MS = 900;
 const SINGLE_ZOOM = 12.5;
+const LAP_MS = 7000;
 
 type Pt = {
   id: string;
@@ -140,6 +141,42 @@ export default function TripMap({
     return () => cancelAnimationFrame(raf);
   }, [pts, ready]);
 
+  // A dot travels the route once drawn, looping; written straight to the map source so React does not re-render per frame.
+  // shortcut: constant 7 s lap regardless of route length, tune if long routes feel slow.
+  useEffect(() => {
+    const map = ref.current?.getMap();
+    if (
+      !ready ||
+      failed ||
+      pts.length < 2 ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    )
+      return;
+    let raf = 0;
+    const t0 = performance.now() + DRAW_MS;
+    const tick = (now: number) => {
+      const k = ((now - t0) / LAP_MS) % 1;
+      const src = map?.getSource("dot") as { setData?: (d: unknown) => void } | undefined;
+      if (k >= 0 && src?.setData) {
+        const c = partial(pts, k);
+        src.setData({
+          type: "Feature",
+          properties: {},
+          geometry: { type: "Point", coordinates: c[c.length - 1] },
+        });
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => {
+      cancelAnimationFrame(raf);
+      (map?.getSource("dot") as { setData?: (d: unknown) => void } | undefined)?.setData?.({
+        type: "FeatureCollection",
+        features: [],
+      });
+    };
+  }, [pts, ready, failed]);
+
   const name = (id: string) => {
     const poi = getPoi(id);
     return poi ? (locale === "vi" ? poi.nameVi : poi.nameEn) : id;
@@ -210,6 +247,25 @@ export default function TripMap({
             />
           </Source>
         )}
+        {pts.length > 1 && (
+          <Source id="dot" type="geojson" data={{ type: "FeatureCollection", features: [] }}>
+            <Layer
+              id="dot-halo"
+              type="circle"
+              paint={{ "circle-radius": 9, "circle-color": "#1b6a72", "circle-opacity": 0.25 }}
+            />
+            <Layer
+              id="dot-core"
+              type="circle"
+              paint={{
+                "circle-radius": 4.5,
+                "circle-color": "#f6efe2",
+                "circle-stroke-color": "#1b6a72",
+                "circle-stroke-width": 2,
+              }}
+            />
+          </Source>
+        )}
         <NavigationControl showCompass={false} position="top-right" />
         <FullscreenControl position="top-right" />
         {pts.map((p, i) => {
@@ -221,20 +277,31 @@ export default function TripMap({
               latitude={p.lat}
               style={{ zIndex: on ? 2 : 1 }}
             >
-              <button
-                type="button"
-                data-testid="poi-marker"
-                data-poi-id={p.id}
-                aria-label={`${i + 1}. ${name(p.id)}`}
-                aria-pressed={on}
-                onClick={(e) => {
-                  e.stopPropagation();
-                  select({ day: activeDay, poiId: p.id });
-                }}
-                className={`grid size-9 cursor-pointer place-items-center rounded-full border-2 font-mono text-sm shadow-md outline-none transition-transform focus-visible:ring-2 focus-visible:ring-ink motion-reduce:transition-none ${on ? "scale-125 border-ink bg-ink text-paper" : "border-card bg-sea text-paper hover:scale-110 focus-visible:scale-110"}`}
+              <div
+                className="relative animate-pin-drop motion-reduce:animate-none"
+                style={{ animationDelay: `${Math.min(i * 80, 640)}ms` }}
               >
-                {i + 1}
-              </button>
+                {on && (
+                  <span
+                    aria-hidden
+                    className="absolute inset-0 animate-ping rounded-full bg-sea/50 motion-reduce:hidden"
+                  />
+                )}
+                <button
+                  type="button"
+                  data-testid="poi-marker"
+                  data-poi-id={p.id}
+                  aria-label={`${i + 1}. ${name(p.id)}`}
+                  aria-pressed={on}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    select({ day: activeDay, poiId: p.id });
+                  }}
+                  className={`grid size-9 cursor-pointer place-items-center rounded-full border-2 font-mono text-sm shadow-md outline-none transition-transform focus-visible:ring-2 focus-visible:ring-ink motion-reduce:transition-none ${on ? "scale-125 border-ink bg-ink text-paper" : "border-card bg-sea text-paper hover:scale-110 focus-visible:scale-110"}`}
+                >
+                  {i + 1}
+                </button>
+              </div>
             </Marker>
           );
         })}

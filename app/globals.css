@@ -127,6 +127,7 @@
   --animate-float: float 3.2s var(--ease-in-out) infinite;
   --animate-stamp-in: stamp-in var(--dur-slow) var(--ease-out) both;
   --animate-ink-draw: ink-draw var(--dur-slow) var(--ease-out) both;
+  --animate-pin-drop: pin-drop 420ms var(--ease-out) both;
   --animate-shake: shake var(--dur-base) var(--ease-in-out) both;
 
   @keyframes blink {
@@ -183,6 +184,20 @@
     }
     to {
       stroke-dashoffset: 0;
+    }
+  }
+  @keyframes pin-drop {
+    0% {
+      opacity: 0;
+      transform: translateY(-14px) scale(0.6);
+    }
+    70% {
+      opacity: 1;
+      transform: translateY(2px) scale(1.05);
+    }
+    100% {
+      opacity: 1;
+      transform: none;
     }
   }
   @keyframes shake {
