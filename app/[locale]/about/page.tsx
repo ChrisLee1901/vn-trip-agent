@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { readEvalLatest } from "@/lib/eval-latest";
 import architecture from "../../../docs/diagrams/architecture.svg";
+import sketch from "../../../docs/diagrams/architecture-sketch.png";
 import toolLoop from "../../../docs/diagrams/tool-loop.svg";
 
 export default async function About({ params }: { params: Promise<{ locale: string }> }) {
@@ -16,6 +17,9 @@ export default async function About({ params }: { params: Promise<{ locale: stri
       <p className="max-w-[68ch]">{t("intro")}</p>
       <section className="flex flex-col gap-2">
         <h2 className="font-display text-xl">{t("archTitle")}</h2>
+        <a href={sketch.src} target="_blank" rel="noreferrer">
+          <Image src={sketch} alt={t("sketchAlt")} className="h-auto w-full" />
+        </a>
         <Image src={architecture} alt={t("archAlt")} className="h-auto w-full" />
         <Image src={toolLoop} alt={t("loopAlt")} className="h-auto w-full" />
       </section>

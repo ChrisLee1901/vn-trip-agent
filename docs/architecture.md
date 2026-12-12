@@ -2,7 +2,9 @@
 
 Én is one Next.js 16 app on Vercel plus one self-hosted model on Kaggle.
 
-![Architecture](diagrams/architecture.svg)
+![Full system architecture](diagrams/architecture-sketch.png)
+
+![Architecture, short version](diagrams/architecture.svg)
 
 ## Parts
 

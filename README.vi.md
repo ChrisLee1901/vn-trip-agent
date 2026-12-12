@@ -17,7 +17,9 @@ Hỏi chatbot một lịch trình Việt Nam, nó có thể nhắc một ngôi c
 
 ## Kiến trúc
 
-![Kiến trúc](docs/diagrams/architecture.svg)
+![Kiến trúc toàn hệ thống](docs/diagrams/architecture-sketch.png)
+
+![Kiến trúc, bản rút gọn](docs/diagrams/architecture.svg)
 
 ![Vòng lặp công cụ](docs/diagrams/tool-loop.svg)
 

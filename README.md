@@ -17,7 +17,9 @@ Ask a chatbot for a Vietnam itinerary and it may list a temple that is closed th
 
 ## Architecture
 
-![Architecture](docs/diagrams/architecture.svg)
+![Full system architecture](docs/diagrams/architecture-sketch.png)
+
+![Architecture, short version](docs/diagrams/architecture.svg)
 
 ![Tool loop](docs/diagrams/tool-loop.svg)
 

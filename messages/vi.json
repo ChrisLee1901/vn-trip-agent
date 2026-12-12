@@ -155,6 +155,7 @@
     "title": "Về Én",
     "intro": "Én là dự án portfolio: một agent lên lịch trình du lịch Việt Nam. Mô hình ngôn ngữ tự host, dữ liệu địa điểm được kiểm tra trước, và mọi lịch đều qua bộ kiểm tra trước khi hiện ra.",
     "archTitle": "Kiến trúc",
+    "sketchAlt": "Sơ đồ toàn hệ thống, chia theo namespace: trình duyệt và Claude Desktop vào frontend và các API route trên Vercel; vòng lặp agent dùng mô hình trên Kaggle, dữ liệu bake sẵn, Upstash và nguồn thời tiết, tỷ giá live; script build-time nuôi dữ liệu bake; GitHub Actions deploy lên Vercel. Bấm để mở cỡ đầy đủ.",
     "archAlt": "Sơ đồ kiến trúc: trình duyệt gọi /api/chat trên Vercel, nơi chạy vòng lặp agent. Agent dùng mô hình ngôn ngữ trên Kaggle và các công cụ dữ liệu, mọi lịch đều qua bộ xếp lịch và bộ kiểm tra. Khi Kaggle tắt, trình duyệt phát lại các chuyến đã ghi.",
     "loopAlt": "Sơ đồ vòng lặp công cụ: mô hình chọn công cụ và nộp bản nháp gồm id địa điểm, bộ xếp lịch và bộ kiểm tra xét bản nháp, finalizePlan gán trạng thái. Vi phạm được trả về cho mô hình sửa.",
     "evalTitle": "Kết quả đánh giá",
