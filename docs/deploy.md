@@ -16,12 +16,12 @@ Production: https://vn-trip-agent.vercel.app (Git integration, nhánh `main`, No
 - `/vi/runs` liệt kê 5 recording và kết quả eval mới nhất
 - `POST /api/mcp/mcp` (`tools/list`) trả danh sách tool (`search_places`, `get_weather`, ...)
 
-## Preview e2e
+## Không có preview e2e
 
-`preview-e2e.yml` chạy khi Vercel báo `deployment_status` thành công cho môi trường Preview, dùng
-`environment_url` và `deployment.sha`, rồi đặt commit status `preview-e2e`. Cần GitHub secret
-`VERCEL_AUTOMATION_BYPASS_SECRET` (Deployment Protection > Protection Bypass for Automation).
-`repository_dispatch` của Vercel không bao giờ tới GitHub nên không dùng. Workflow chỉ chạy từ bản trên `main`.
+Đã thử `repository_dispatch` và `deployment_status`: Vercel không tạo GitHub Deployment cho repo này, chỉ đặt
+commit status `Vercel` (không kèm URL preview), nên không event nào tới GitHub. Đã bỏ `preview-e2e`.
+Job `web` trong `ci` chạy e2e với fake LLM trên mỗi PR; `ci-ok` là check bắt buộc duy nhất.
+Muốn có lại: dùng `VERCEL_TOKEN` để tra URL preview từ id deployment, hoặc trigger bằng `status` event.
 
 ## Không dùng BotID
 
