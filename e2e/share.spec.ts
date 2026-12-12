@@ -7,7 +7,7 @@ test("share from replay opens a read-only timeline; script title is text", async
   await page.route("**/api/replay/*", (r) => r.continue({ url: `${r.request().url()}?speed=4` }));
   await page.goto("/vi");
   await expect(page.getByTestId("status-badge")).toHaveAttribute("data-status", /.+/); // hydrated
-  await page.getByTestId("replay-picker").getByRole("button").click();
+  await page.getByTestId("replay-picker").getByRole("button").first().click();
   await expect(page.getByTestId("itinerary-card")).toBeVisible({ timeout: 30_000 });
   const posted = page.waitForRequest(/\/api\/trips\?/);
   await page.getByRole("button", { name: "Chia sẻ" }).click();
