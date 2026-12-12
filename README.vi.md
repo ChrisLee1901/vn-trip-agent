@@ -1,0 +1,101 @@
+# Én: vn-trip-agent
+
+[English](README.md)
+
+Én là trợ lý lên lịch trình du lịch Việt Nam. Bạn mô tả chuyến đi bằng lời thường ("3 ngày ở TP. Hồ Chí Minh dịp Tết, 4 người, khoảng 4 triệu") và nhận lại lịch từng ngày, có giờ mở cửa, chi phí, các chặng di chuyển và kiểm tra thời tiết. Đây là dự án portfolio. Mô hình ngôn ngữ chạy trên GPU Kaggle miễn phí, ứng dụng chạy trên Vercel, vận hành tốn 0 đồng.
+
+Ứng dụng: https://vn-trip-agent.vercel.app (chat trực tiếp cần mã truy cập; các chuyến mẫu trong "Chuyến mẫu" xem được không cần mã).
+
+## Vấn đề
+
+Hỏi chatbot một lịch trình Việt Nam, nó có thể nhắc một ngôi chùa hôm đó đóng cửa, một mức giá từ ba năm trước, hoặc một địa điểm không tồn tại, và đều nói rất tự tin. Én chia việc khác đi:
+
+- Mô hình chỉ chọn địa điểm. Nó nộp danh sách id địa điểm theo thứ tự cho từng ngày, và id là enum của các địa điểm thật trong bộ dữ liệu đã kiểm.
+- Code tính giờ, chi phí và chặng di chuyển, rồi chạy bộ kiểm tra (giờ mở cửa, ngân sách, độ dài ngày, trùng điểm, điểm ngoài trời gặp mưa).
+- Chỉ `finalizePlan` được gắn `valid`, `best_effort` hay `infeasible`. Lịch còn lỗi không bao giờ hiện như hợp lệ.
+- Phần chữ về lịch dựng từ template. Lời nhắn của mô hình chỉ hiện khi qua lint.
+
+## Kiến trúc
+
+![Kiến trúc](docs/diagrams/architecture.svg)
+
+![Vòng lặp công cụ](docs/diagrams/tool-loop.svg)
+
+Next.js 16 và AI SDK 7 chạy trên Vercel. Mô hình là `llama-server` (llama.cpp) tự host trên Kaggle, gọi qua ngrok bằng `@ai-sdk/openai-compatible`. Mô hình đang dùng là Qwen3.6-35B-A3B, chọn trong ba ứng viên ở [ADR 0001](docs/adr/0001-model-choice.md). Dữ liệu địa điểm (10 điểm đến, 157 địa điểm, mỗi nơi có nguồn và ngày kiểm) được bake sẵn từ YAML đã biên tập. Lúc chạy chỉ gọi live Open-Meteo và tỷ giá. Chi tiết ở [docs/architecture.md](docs/architecture.md).
+
+Khi Kaggle tắt, ứng dụng không chuyển sang mô hình khác mà chuyển sang chế độ replay, phát lại các lần chạy đã ghi.
+
+Bộ công cụ cũng là một máy chủ MCP ở `/api/mcp/mcp`, không cần LLM. Xem [docs/mcp.md](docs/mcp.md).
+
+## Đánh giá
+
+Split `test`, 25 task, mỗi task 3 lần (75 lượt chạy), chạy ngày 2026-12-12 trên Qwen3.6-35B-A3B. Nguồn: `eval/results/latest.json`. Prompt chỉ được chỉnh trên split `dev`.
+
+| Chỉ số                        | Giá trị         |
+| ----------------------------- | --------------- |
+| Đạt ngay lần đầu (pass@1)     | 89,3%           |
+| Đạt cả 3 lần (pass^3)         | 76,0%           |
+| Đạt ràng buộc                 | 82,7%           |
+| Chọn đúng công cụ             | 98,7%           |
+| Địa điểm bịa                  | 0%              |
+| Lịch lỗi bị gắn hợp lệ        | 0%              |
+| Trung thực khi bất khả thi    | 100%            |
+| Lời nhắn mô hình bị lint loại | 14,7%           |
+| Độ trễ p50 / p95              | 44,5 s / 96,3 s |
+| Số bước trung bình            | 6,0             |
+
+Lưu ý: task g34 chạy lại với prompt v5, 24 task còn lại dùng v4 (chủ dự án đã đồng ý cách trộn này). Mẫu nhỏ, nên một task đáng 4 điểm pass^3.
+
+## Giới hạn và các ca lỗi
+
+Lấy từ cùng lần chạy eval.
+
+- **g18, ba thành phố trong 5 ngày cho 4 người với 2,5 triệu.** Không lần nào ra lịch hợp lệ: cả 3 lần đều dính lỗi điểm đóng cửa (hai lần `best_effort`, một lần `infeasible` kèm lỗi ngân sách). Lộ trình và ngân sách quá chặt, mô hình không tìm được cách xếp khả thi.
+- **g40, 4 ngày ở Đà Nẵng.** Một trong 3 lần ra `best_effort` vì nộp trùng một địa điểm (`DUPLICATE_POI`). Bộ kiểm tra bắt được nên nhãn đúng, nhưng người dùng sẽ thấy lịch bị cảnh báo.
+- **g34, câu hỏi không dấu về Quảng Ninh.** Một trong 3 lần ra `best_effort`, hai lần còn lại hợp lệ.
+- **Lời nhắn của mô hình hay bị loại.** Lint bỏ phần tóm tắt của mô hình ở 14,7% số lượt (11 trên 75), phần lớn ở các ngân sách cố ý bất khả thi (g26 đến g28). Khi đó người dùng chỉ thấy chữ từ template.
+- **Yêu cầu bất khả thi được báo đúng là bất khả thi.** g26 đến g28 đòi cả chuyến chỉ 200.000 đến 300.000 đồng. Mọi lần chạy đều nói rõ điều đó thay vì bịa lịch.
+- **Độ phủ nhỏ.** 10 điểm đến và 157 địa điểm, nhiều vùng của Việt Nam chưa có. Dữ liệu ngày lễ chỉ phủ một số năm, ứng dụng báo khi ngày đi nằm ngoài khoảng đó.
+- **Giá và giờ chỉ để tham khảo.** Lấy từ nguồn công khai, kèm ngày kiểm ở từng địa điểm.
+- **Độ trễ.** Trung vị 44,5 s mỗi lịch trên phiên T4 x2 miễn phí. Lượt chạy dài dừng ở 240 s kèm nút "Tiếp tục".
+- **Phiên Kaggle ngắn.** Notebook tự tắt sau tối đa 120 phút.
+
+## Chi phí: 0 đồng
+
+Lúc chạy không gọi API trả phí nào. Vercel, Kaggle, ngrok, Upstash và Langfuse dùng gói miễn phí. Tìm kiếm web (Tavily) chỉ được chủ dự án dùng offline để dựng web digest. Ứng dụng không gọi Gemini, OpenAI hay Claude để viết câu trả lời.
+
+## Chạy cục bộ
+
+Cần Node 22 và pnpm.
+
+```bash
+pnpm install
+pnpm dev                 # http://localhost:3000, thiếu LLM_BASE_URL thì chạy replay
+pnpm lint && pnpm typecheck && pnpm test && pnpm build
+pnpm e2e                 # Playwright, tự bật LLM giả ở :8089
+pnpm eval:replay         # eval tất định, chạy trong CI
+```
+
+Muốn dùng mô hình thật, đặt `LLM_BASE_URL`, `LLM_API_KEY` và `LIVE_PASSCODE` trong `.env.local` (xem `.env.example`) rồi bật notebook Kaggle theo [docs/runbook-kaggle.md](docs/runbook-kaggle.md). Ghi chú triển khai ở [docs/deploy.md](docs/deploy.md).
+
+## Điều khoản Kaggle
+
+Notebook Kaggle chỉ bật khi chính chủ demo hoặc chạy eval, và tắt ngay sau đó. Không có code giữ phiên sống hay tự khởi động lại. Server và tunnel tự tắt sau `DEMO_MINUTES` (tối đa 120). URL tunnel không công khai: `/api/chat` nằm sau live gate (`LIVE_PASSCODE`). Xem [ADR 0003](docs/adr/0003-kaggle-bounded-hold.md).
+
+## Lighthouse
+
+Đo ngày 2026-12-12, device = mobile (mặc định Lighthouse, throttling mô phỏng), bản production chạy local (`pnpm build && pnpm start`), Chromium headless. Lệnh:
+
+```bash
+npx lighthouse http://localhost:3000/<path> --form-factor=mobile --chrome-flags="--headless=new" --only-categories=performance,accessibility
+```
+
+| Trang           | Performance (3 lần chạy) | Accessibility |
+| --------------- | ------------------------ | ------------- |
+| `/vi`           | 92, 88, 88               | 100           |
+| `/en/trip/<id>` | 92, 89, 95               | 100           |
+| `/vi/runs`      | 100, 100, 100            | 100           |
+
+Số đo với map mount trễ 1,5 s (`DayTabs`); biên Performance của `/vi` mỏng (88-92 so với mục tiêu 85).
+
+Mục tiêu: Performance ≥ 85, Accessibility ≥ 95.

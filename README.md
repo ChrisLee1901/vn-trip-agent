@@ -1,6 +1,86 @@
 # Én: vn-trip-agent
 
-Trợ lý lịch trình du lịch Việt Nam (README đầy đủ sẽ bổ sung ở Task 8.2).
+[Tiếng Việt](README.vi.md)
+
+Én is a trip-planning agent for Vietnam. You describe a trip in plain language ("3 days in Ho Chi Minh City over Tet, 4 people, about 4 million VND") and it returns a day-by-day itinerary with opening hours, costs, travel legs and a weather check. It is a portfolio project. The language model runs on a free Kaggle GPU, the app runs on Vercel, and the whole thing costs nothing to operate.
+
+Live app: https://vn-trip-agent.vercel.app (the live chat is locked behind a passcode; the sample trips under "Chuyến mẫu" work without it).
+
+## The problem
+
+Ask a chatbot for a Vietnam itinerary and it may list a temple that is closed that day, a price from three years ago, or a place that does not exist, all in a confident tone. Én splits the work differently:
+
+- The model only picks places. It submits an ordered list of place ids per day, and the ids are an enum of real places from a checked dataset.
+- Code computes the times, costs and travel legs, then runs a validator (opening hours, budget, day length, duplicates, rain on outdoor stops).
+- Only `finalizePlan` can mark a plan `valid`, `best_effort` or `infeasible`. A plan with a remaining violation is never shown as valid.
+- The text about the schedule comes from templates. The model's own note is shown only if it passes a lint.
+
+## Architecture
+
+![Architecture](docs/diagrams/architecture.svg)
+
+![Tool loop](docs/diagrams/tool-loop.svg)
+
+Next.js 16 and AI SDK 7 run on Vercel. The model is a self-hosted `llama-server` (llama.cpp) on Kaggle, reached through ngrok with `@ai-sdk/openai-compatible`. The model in use is Qwen3.6-35B-A3B, chosen from three candidates in [ADR 0001](docs/adr/0001-model-choice.md). Place data (10 destinations, 157 places with a source and check date each) is baked ahead of time from curated YAML. Only Open-Meteo and exchange-rate calls are live at runtime. More in [docs/architecture.md](docs/architecture.md).
+
+When Kaggle is off there is no fallback to another model. The app switches to replay mode and plays back recorded runs.
+
+The tools are also an MCP server at `/api/mcp/mcp` that needs no LLM. See [docs/mcp.md](docs/mcp.md).
+
+## Evaluation
+
+Split `test`, 25 tasks, 3 trials each (75 runs), run on 2026-12-12 against Qwen3.6-35B-A3B. Source: `eval/results/latest.json`. Prompts were tuned on the `dev` split only.
+
+| Metric                         | Value           |
+| ------------------------------ | --------------- |
+| Pass on first try (pass@1)     | 89.3%           |
+| Pass all 3 trials (pass^3)     | 76.0%           |
+| Constraints met                | 82.7%           |
+| Right tool chosen              | 98.7%           |
+| Invented places                | 0%              |
+| False-valid plans              | 0%              |
+| Honest when infeasible         | 100%            |
+| Model summary rejected by lint | 14.7%           |
+| Latency p50 / p95              | 44.5 s / 96.3 s |
+| Average steps                  | 6.0             |
+
+Note: task g34 was re-run with prompt v5 and the other 24 with v4 (a mix approved by the project owner). The sample is small, so one task is worth 4 points of pass^3.
+
+## Limits and failure cases
+
+These come from the same eval run.
+
+- **g18, three cities in 5 days for 4 people on 2.5 million VND.** It never produced a valid plan: all 3 trials ended with closed-place violations (two as `best_effort`, one as `infeasible` with a budget violation). The route and budget are tight, and the model did not find a feasible mix.
+- **g40, 4 days in Da Nang.** One of 3 trials ended `best_effort` because the same place was submitted twice (`DUPLICATE_POI`). The validator caught it, so the plan was labelled correctly, but the user would see a flagged plan.
+- **g34, an unaccented query for Quang Ninh.** One of 3 trials ended `best_effort`. The other two were valid.
+- **Model notes get rejected.** The lint dropped the model's summary in 14.7% of runs (11 of 75), mostly on the deliberately impossible budgets (g26 to g28). The user then sees the template text only.
+- **Infeasible requests are reported as infeasible.** g26 to g28 ask for trips on 200,000 to 300,000 VND in total. Every trial said so instead of inventing a plan.
+- **Coverage is small.** 10 destinations and 157 places, so many Vietnamese regions are missing. Holiday data covers a limited range of years, and the app says when a date falls outside it.
+- **Prices and hours are for reference.** They come from public sources at the date shown on each place.
+- **Latency.** Median 44.5 s per plan on a free T4 x2 session. Long runs stop at 240 s with a "Continue" button.
+- **Kaggle sessions are short.** The notebook shuts itself down after at most 120 minutes.
+
+## Cost: 0 VND
+
+No paid API is called at runtime. Vercel, Kaggle, ngrok, Upstash and Langfuse are used on free tiers. Web search (Tavily) is used only offline, by the owner, to build the web digest. The app never calls Gemini, OpenAI or Claude to write answers.
+
+## Run locally
+
+Needs Node 22 and pnpm.
+
+```bash
+pnpm install
+pnpm dev                 # http://localhost:3000, replay mode without LLM_BASE_URL
+pnpm lint && pnpm typecheck && pnpm test && pnpm build
+pnpm e2e                 # Playwright, starts a fake LLM on :8089
+pnpm eval:replay         # deterministic eval, runs in CI
+```
+
+To use a live model, set `LLM_BASE_URL`, `LLM_API_KEY` and `LIVE_PASSCODE` in `.env.local` (see `.env.example`) and start the Kaggle notebook following [docs/runbook-kaggle.md](docs/runbook-kaggle.md). Deployment notes are in [docs/deploy.md](docs/deploy.md).
+
+## Kaggle terms of service
+
+The Kaggle notebook is switched on only when the owner is giving a demo or running the eval, and stopped right after. There is no keep-alive code and no automatic restart. The server and tunnel stop themselves after `DEMO_MINUTES` (at most 120). The tunnel URL is not public: `/api/chat` sits behind a live gate (`LIVE_PASSCODE`). See [ADR 0003](docs/adr/0003-kaggle-bounded-hold.md).
 
 ## Lighthouse
 
