@@ -27,6 +27,33 @@ When Kaggle is off there is no fallback to another model. The app switches to re
 
 The tools are also an MCP server at `/api/mcp/mcp` that needs no LLM. See [docs/mcp.md](docs/mcp.md).
 
+## Example
+
+A real recorded run (`data/replays/demo-da-lat.json`, model Qwen3.6-35B-A3B). The user asked:
+
+> Lên lịch Đà Lạt 2 ngày từ 10/03/2027, 2 người, ngân sách khoảng 3 triệu cho cả chuyến. Thích cà phê và săn mây.
+
+(Plan 2 days in Da Lat from 10 March 2027, 2 people, about 3 million VND for the whole trip. Likes coffee and cloud hunting.)
+
+Result: status `valid`, 0 violations, 3 steps and 3 tool calls in about 10 s.
+
+| Day        | Time  | Place                        | Duration (min) | Cost (VND) |
+| ---------- | ----- | ---------------------------- | -------------- | ---------- |
+| 2027-03-10 | 08:00 | Xuan Huong Lake ≈            | 60             | 0          |
+| 2027-03-10 | 09:30 | Crazy House (Hang Nga Villa) | 60             | 120,000    |
+| 2027-03-10 | 11:00 | Truc Lam Zen Monastery       | 60             | 0          |
+| 2027-03-10 | 12:30 | Da Lat Central Market ≈      | 60             | 0          |
+| 2027-03-11 | 08:00 | Linh Phuoc Pagoda ≈          | 60             | 0          |
+| 2027-03-11 | 09:45 | Tuyen Lam Lake ≈             | 90             | 0          |
+| 2027-03-11 | 12:30 | Langbiang Mountain           | 150            | 100,000    |
+| 2027-03-11 | 17:30 | Da Lat Night Market ≈        | 90             | 0          |
+
+Ticket costs total 220,000 VND (food and lodging not included). Places marked ≈ are flagged as estimated (`estimatedPoiIds`) in the data.
+
+The model only submitted the ordered place ids. The times and costs come from `scheduleItinerary`, and the status comes from `finalizePlan`.
+
+Limitation: this plan has no coffee shop and no cloud-hunting spot, although the request mentions both. It is valid because it meets every constraint, not because it matches every preference.
+
 ## Evaluation
 
 Split `test`, 25 tasks, 3 trials each (75 runs), run on 2026-12-12 against Qwen3.6-35B-A3B. Source: `eval/results/latest.json`. Prompts were tuned on the `dev` split only.
@@ -52,6 +79,7 @@ These come from the same eval run.
 
 - **g18, three cities in 5 days for 4 people on 2.5 million VND.** It never produced a valid plan: all 3 trials ended with closed-place violations (two as `best_effort`, one as `infeasible` with a budget violation). The route and budget are tight, and the model did not find a feasible mix.
 - **g40, 4 days in Da Nang.** One of 3 trials ended `best_effort` because the same place was submitted twice (`DUPLICATE_POI`). The validator caught it, so the plan was labelled correctly, but the user would see a flagged plan.
+- **Preferences can be missed.** The Da Lat example above has no coffee shop or cloud-hunting spot although the user asked for both. The validator checks constraints, not tastes.
 - **g34, an unaccented query for Quang Ninh.** One of 3 trials ended `best_effort`. The other two were valid.
 - **Model notes get rejected.** The lint dropped the model's summary in 14.7% of runs (11 of 75), mostly on the deliberately impossible budgets (g26 to g28). The user then sees the template text only.
 - **Infeasible requests are reported as infeasible.** g26 to g28 ask for trips on 200,000 to 300,000 VND in total. Every trial said so instead of inventing a plan.

@@ -27,6 +27,31 @@ Khi Kaggle tắt, ứng dụng không chuyển sang mô hình khác mà chuyển
 
 Bộ công cụ cũng là một máy chủ MCP ở `/api/mcp/mcp`, không cần LLM. Xem [docs/mcp.md](docs/mcp.md).
 
+## Ví dụ
+
+Một lần chạy thật đã ghi (`data/replays/demo-da-lat.json`, mô hình Qwen3.6-35B-A3B). Người dùng hỏi:
+
+> Lên lịch Đà Lạt 2 ngày từ 10/03/2027, 2 người, ngân sách khoảng 3 triệu cho cả chuyến. Thích cà phê và săn mây.
+
+Kết quả: trạng thái `valid`, 0 lỗi, 3 bước và 3 lần gọi công cụ trong khoảng 10 s.
+
+| Ngày       | Giờ   | Địa điểm                         | Thời lượng (phút) | Chi phí (đồng) |
+| ---------- | ----- | -------------------------------- | ----------------- | -------------- |
+| 2027-03-10 | 08:00 | Hồ Xuân Hương ≈                  | 60                | 0              |
+| 2027-03-10 | 09:30 | Biệt thự Hằng Nga (Crazy House)  | 60                | 120.000        |
+| 2027-03-10 | 11:00 | Thiền viện Trúc Lâm              | 60                | 0              |
+| 2027-03-10 | 12:30 | Chợ Đà Lạt ≈                     | 60                | 0              |
+| 2027-03-11 | 08:00 | Chùa Linh Phước (Chùa Ve Chai) ≈ | 60                | 0              |
+| 2027-03-11 | 09:45 | Hồ Tuyền Lâm ≈                   | 90                | 0              |
+| 2027-03-11 | 12:30 | Núi Langbiang                    | 150               | 100.000        |
+| 2027-03-11 | 17:30 | Chợ đêm Đà Lạt ≈                 | 90                | 0              |
+
+Tổng vé là 220.000 đồng (chưa gồm ăn uống và chỗ ở). Địa điểm đánh dấu ≈ được đánh dấu là số ước tính (`estimatedPoiIds`) trong dữ liệu.
+
+Mô hình chỉ nộp danh sách id địa điểm theo thứ tự. Giờ và chi phí do `scheduleItinerary` tính, trạng thái do `finalizePlan` gán.
+
+Hạn chế: lịch này không có quán cà phê hay điểm săn mây dù yêu cầu có nhắc cả hai. Lịch hợp lệ vì đạt mọi ràng buộc, không phải vì khớp mọi sở thích.
+
 ## Đánh giá
 
 Split `test`, 25 task, mỗi task 3 lần (75 lượt chạy), chạy ngày 2026-12-12 trên Qwen3.6-35B-A3B. Nguồn: `eval/results/latest.json`. Prompt chỉ được chỉnh trên split `dev`.
@@ -52,6 +77,7 @@ Lấy từ cùng lần chạy eval.
 
 - **g18, ba thành phố trong 5 ngày cho 4 người với 2,5 triệu.** Không lần nào ra lịch hợp lệ: cả 3 lần đều dính lỗi điểm đóng cửa (hai lần `best_effort`, một lần `infeasible` kèm lỗi ngân sách). Lộ trình và ngân sách quá chặt, mô hình không tìm được cách xếp khả thi.
 - **g40, 4 ngày ở Đà Nẵng.** Một trong 3 lần ra `best_effort` vì nộp trùng một địa điểm (`DUPLICATE_POI`). Bộ kiểm tra bắt được nên nhãn đúng, nhưng người dùng sẽ thấy lịch bị cảnh báo.
+- **Sở thích có thể bị bỏ sót.** Ví dụ Đà Lạt ở trên không có quán cà phê hay điểm săn mây dù người dùng yêu cầu cả hai. Bộ kiểm tra xét ràng buộc, không xét sở thích.
 - **g34, câu hỏi không dấu về Quảng Ninh.** Một trong 3 lần ra `best_effort`, hai lần còn lại hợp lệ.
 - **Lời nhắn của mô hình hay bị loại.** Lint bỏ phần tóm tắt của mô hình ở 14,7% số lượt (11 trên 75), phần lớn ở các ngân sách cố ý bất khả thi (g26 đến g28). Khi đó người dùng chỉ thấy chữ từ template.
 - **Yêu cầu bất khả thi được báo đúng là bất khả thi.** g26 đến g28 đòi cả chuyến chỉ 200.000 đến 300.000 đồng. Mọi lần chạy đều nói rõ điều đó thay vì bịa lịch.
