@@ -1,7 +1,7 @@
 "use client";
 
 import "maplibre-gl/dist/maplibre-gl.css";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
 import MapGL, { Layer, type MapRef, Marker, Source } from "react-map-gl/maplibre";
 import { getPoi } from "@/lib/data";
@@ -37,6 +37,7 @@ export default function TripMap({
   const [progress, setProgress] = useState(1);
   const [failed, setFailed] = useState(false);
   const t = useTranslations();
+  const locale = useLocale();
 
   const pts = useMemo(
     () =>
@@ -95,7 +96,11 @@ export default function TripMap({
   );
 
   return (
-    <div data-testid="trip-map" className="h-72 overflow-hidden rounded-stamp border border-line">
+    <section
+      data-testid="trip-map"
+      aria-label={t("trip.mapLabel")}
+      className="h-72 overflow-hidden rounded-stamp border border-line"
+    >
       <MapGL
         ref={ref}
         mapStyle={STYLE}
@@ -130,9 +135,20 @@ export default function TripMap({
           </Marker>
         ))}
       </MapGL>
+      {/* text alternative to the canvas; <ul> not <ol> so it stays out of the timeline lists */}
+      <ul className="sr-only">
+        {pts.map((p, i) => {
+          const poi = getPoi(p.id);
+          return (
+            <li key={p.id}>
+              {i + 1}. {poi ? (locale === "vi" ? poi.nameVi : poi.nameEn) : p.id}
+            </li>
+          );
+        })}
+      </ul>
       {failed && (
         <p className="px-3 py-1 text-muted-foreground text-xs">{t("trip.mapUnavailable")}</p>
       )}
-    </div>
+    </section>
   );
 }

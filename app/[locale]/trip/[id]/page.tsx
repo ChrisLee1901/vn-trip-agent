@@ -28,7 +28,7 @@ export default async function SharedTrip({ params }: Props) {
     <main data-testid="shared-trip" className="mx-auto flex w-full max-w-3xl flex-col gap-4 p-4">
       <h1 className="font-display text-3xl">{it.title}</h1>
       <DayTabs itinerary={it} />
-      <Timeline itinerary={it} />
+      <Timeline itinerary={it} headingLevel={2} />
       <CostCard total={total} budget={it.budgetVnd} />
     </main>
   );

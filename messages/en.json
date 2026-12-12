@@ -93,6 +93,7 @@
   "trip": {
     "day": "Day {n} · {date}",
     "dayTab": "Day {n}",
+    "mapLabel": "Itinerary map",
     "mapUnavailable": "Base map could not load; points are still shown.",
     "indoor": "Indoor",
     "rainWarn": "Rain likely, this stop is outdoors",
@@ -154,7 +155,9 @@
     "title": "About Én",
     "intro": "Én is a portfolio project: an agent that plans trips in Vietnam. The language model is self-hosted, place data is checked ahead of time, and every plan goes through a checker before you see it.",
     "archTitle": "Architecture",
-    "archPlaceholder": "The architecture diagram will be added in a later version.",
+    "sketchAlt": "Full system diagram, grouped by namespace: the browser and Claude Desktop reach the frontend and API routes on Vercel; the agent loop uses the Kaggle-hosted model, the baked data, Upstash and live weather and exchange-rate sources; build-time scripts feed the baked data; GitHub Actions deploys to Vercel. Click to open full size.",
+    "archAlt": "Architecture diagram: the browser calls /api/chat on Vercel, which runs the agent loop. The agent uses the language model on Kaggle and the data tools, and every plan goes through the scheduler and validator. When Kaggle is off, the browser plays recorded replays.",
+    "loopAlt": "Tool loop diagram: the model picks tools and submits a draft of place ids, the scheduler and validator check it, and finalizePlan sets the status. Violations go back to the model to fix.",
     "evalTitle": "Evaluation results",
     "evalPending": "No evaluation results yet. Numbers appear only after a real eval run.",
     "evalMeta": "Latest results",

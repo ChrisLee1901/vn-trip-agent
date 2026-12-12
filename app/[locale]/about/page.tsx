@@ -1,6 +1,10 @@
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { readEvalLatest } from "@/lib/eval-latest";
+import architecture from "../../../docs/diagrams/architecture.svg";
+import sketch from "../../../docs/diagrams/architecture-sketch.png";
+import toolLoop from "../../../docs/diagrams/tool-loop.svg";
 
 export default async function About({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -13,10 +17,11 @@ export default async function About({ params }: { params: Promise<{ locale: stri
       <p className="max-w-[68ch]">{t("intro")}</p>
       <section className="flex flex-col gap-2">
         <h2 className="font-display text-xl">{t("archTitle")}</h2>
-        {/* Task 8.2 replaces this placeholder with the diagram */}
-        <p className="rounded-stamp border border-line border-dashed p-4 text-ink-muted">
-          {t("archPlaceholder")}
-        </p>
+        <a href={sketch.src} target="_blank" rel="noreferrer">
+          <Image src={sketch} alt={t("sketchAlt")} className="h-auto w-full" />
+        </a>
+        <Image src={architecture} alt={t("archAlt")} className="h-auto w-full" />
+        <Image src={toolLoop} alt={t("loopAlt")} className="h-auto w-full" />
       </section>
       <section className="flex flex-col gap-2">
         <h2 className="font-display text-xl">{t("evalTitle")}</h2>
