@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { type KeyboardEvent, useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import type { Itinerary } from "@/lib/trip/schema";
+import { useSelection } from "./selection";
 
 const TripMap = dynamic(() => import("./TripMap"), {
   ssr: false,
@@ -15,6 +16,11 @@ const TripMap = dynamic(() => import("./TripMap"), {
 export function DayTabs({ itinerary }: { itinerary: Itinerary }) {
   const t = useTranslations();
   const [sel, setDay] = useState(0);
+  const { sel: picked } = useSelection();
+  // A pick made in the Timeline moves the tabs to that day.
+  useEffect(() => {
+    if (picked) setDay(picked.day);
+  }, [picked]);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   // Mount the heavy map chunk after the text plan is interactive (keeps TBT low on mobile).
   const [mapOn, setMapOn] = useState(false);

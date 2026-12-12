@@ -16,6 +16,7 @@ import MapGL, {
 import { getPoi } from "@/lib/data";
 import type { Itinerary } from "@/lib/trip/schema";
 import { vnd } from "./format";
+import { useSelection } from "./selection";
 
 // maplibre-gl 6 finds its worker with new URL(..., import.meta.url); inside the bundle that resolves to the
 // page URL, so the worker loads HTML and tiles never draw. Pointing at the emitted asset fixes it.
@@ -69,7 +70,8 @@ export default function TripMap({
   const [ready, setReady] = useState(false);
   const [progress, setProgress] = useState(1);
   const [failed, setFailed] = useState(false);
-  const [sel, setSel] = useState<string | null>(null);
+  const { sel: shared, select } = useSelection();
+  const sel = shared?.day === activeDay ? shared.poiId : null;
   const t = useTranslations();
   const locale = useLocale();
 
@@ -121,7 +123,6 @@ export default function TripMap({
   // biome-ignore lint/correctness/useExhaustiveDependencies: fitRoute only reads pts, listed here
   useEffect(() => {
     if (!ready || pts.length === 0) return;
-    setSel(null);
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     fitRoute(reduced);
     if (reduced) {
@@ -146,6 +147,17 @@ export default function TripMap({
   const selPt = pts.find((p) => p.id === sel);
   const selPoi = selPt && getPoi(selPt.id);
 
+  // Seat the selected pin low so its popup opens above it inside the short map box (runs after the day fit).
+  // biome-ignore lint/correctness/useExhaustiveDependencies: selPt is derived from shared + pts, both listed
+  useEffect(() => {
+    if (!ready || !selPt) return;
+    ref.current?.easeTo({
+      center: [selPt.lng, selPt.lat],
+      offset: [0, 60],
+      duration: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 300,
+    });
+  }, [shared, pts, ready]);
+
   const line = useMemo(
     () => ({
       type: "Feature" as const,
@@ -160,7 +172,7 @@ export default function TripMap({
       data-testid="trip-map"
       aria-label={t("trip.mapLabel")}
       className="relative h-72 overflow-hidden rounded-stamp border border-line"
-      onKeyDown={(e) => e.key === "Escape" && setSel(null)}
+      onKeyDown={(e) => e.key === "Escape" && select(null)}
     >
       <MapGL
         ref={ref}
@@ -174,7 +186,7 @@ export default function TripMap({
           "FullscreenControl.Exit": t("trip.mapExitFullscreen"),
           "Popup.Close": t("trip.mapClosePopup"),
         }}
-        onClick={() => setSel(null)}
+        onClick={() => select(null)}
         onLoad={() => setReady(true)}
         // Tiles are external: a failed style must not unmount the DOM markers.
         onError={() => {
@@ -217,16 +229,7 @@ export default function TripMap({
                 aria-pressed={on}
                 onClick={(e) => {
                   e.stopPropagation();
-                  setSel(on ? null : p.id);
-                  // Seat the pin low so the popup opens above it inside the short map box.
-                  if (!on)
-                    ref.current?.easeTo({
-                      center: [p.lng, p.lat],
-                      offset: [0, 60],
-                      duration: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-                        ? 0
-                        : 300,
-                    });
+                  select({ day: activeDay, poiId: p.id });
                 }}
                 className={`grid size-9 cursor-pointer place-items-center rounded-full border-2 font-mono text-sm shadow-md outline-none transition-transform focus-visible:ring-2 focus-visible:ring-ink motion-reduce:transition-none ${on ? "scale-125 border-ink bg-ink text-paper" : "border-card bg-sea text-paper hover:scale-110 focus-visible:scale-110"}`}
               >
@@ -243,7 +246,7 @@ export default function TripMap({
             closeOnClick={false}
             maxWidth="240px"
             className="trip-popup"
-            onClose={() => setSel(null)}
+            onClose={() => select(null)}
           >
             <div className="flex flex-col gap-1 p-3 pr-8">
               <p className="font-medium text-sm">{name(selPt.id)}</p>

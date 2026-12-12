@@ -100,6 +100,7 @@
     "mapFit": "Xem cả lộ trình",
     "mapFullscreen": "Bản đồ toàn màn hình",
     "mapExitFullscreen": "Thoát toàn màn hình",
+    "showOnMap": "Xem trên bản đồ: {name}",
     "mapClosePopup": "Đóng",
     "mapDuration": "{n} phút",
     "category": {

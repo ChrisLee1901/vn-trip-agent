@@ -58,3 +58,40 @@ test("map: marker opens popup with name and cost, Escape closes it, fit button p
   await page.keyboard.press("Escape");
   await expect(popup).toHaveCount(0);
 });
+
+test("map and timeline share selection", async ({ page }) => {
+  await page.route("**/api/health", (r) =>
+    r.fulfill({ json: { llm: { online: false, model: null }, live: false } }),
+  );
+  await page.route("**/api/replay/*", (r) => r.continue({ url: `${r.request().url()}?speed=4` }));
+  await page.goto("/vi");
+  await page.getByTestId("replay-picker").getByRole("button").first().click();
+  const card = page.getByTestId("itinerary-card");
+  await expect(card).toBeVisible({ timeout: 30_000 });
+  await expect(page.locator(".maplibregl-canvas")).toBeVisible({ timeout: 15_000 });
+  const map = page.getByTestId("trip-map");
+
+  // marker -> timeline row
+  await map.getByTestId("poi-marker").nth(1).click();
+  const current = card.locator('[data-testid="timeline-item"][aria-current="true"]');
+  await expect(current).toHaveCount(1);
+  const marked = (await map.getByTestId("poi-marker").nth(1).getAttribute("aria-label")) as string;
+  await expect(current).toContainText(marked.replace(/^\d+\.\s*/, ""));
+
+  // timeline row on day 2 -> tab switch + popup
+  const row = card.locator("ol").nth(1).locator("li").first();
+  const btn = row.getByRole("button", { name: /^Xem trên bản đồ: / });
+  const place = ((await btn.getAttribute("aria-label")) as string).replace(
+    /^Xem trên bản đồ: /,
+    "",
+  );
+  await btn.click();
+  await expect(card.getByRole("tab", { name: "Ngày 2" })).toHaveAttribute("aria-selected", "true");
+  await expect(map.locator(".maplibregl-popup")).toContainText(place);
+  await expect(row).toHaveAttribute("aria-current", "true");
+
+  // same row again clears
+  await btn.click();
+  await expect(map.locator(".maplibregl-popup")).toHaveCount(0);
+  await expect(row).not.toHaveAttribute("aria-current", "true");
+});
