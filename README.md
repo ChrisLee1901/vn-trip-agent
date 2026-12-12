@@ -16,4 +16,6 @@ npx lighthouse http://localhost:3000/<path> --form-factor=mobile --chrome-flags=
 | `/en/trip/<id>` | 92, 89, 95               | 100           |
 | `/vi/runs`      | 100, 100, 100            | 100           |
 
+Số đo với map mount trễ 1,5 s (`DayTabs`); biên Performance của `/vi` mỏng (88-92 so với mục tiêu 85).
+
 Mục tiêu: Performance ≥ 85, Accessibility ≥ 95.

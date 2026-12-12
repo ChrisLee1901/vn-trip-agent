@@ -19,6 +19,7 @@ export function DayTabs({ itinerary }: { itinerary: Itinerary }) {
   // Mount the heavy map chunk after the text plan is interactive (keeps TBT low on mobile).
   const [mapOn, setMapOn] = useState(false);
   useEffect(() => {
+    // shortcut: fixed 1.5s delay to keep TBT low, replace with requestIdleCallback/IntersectionObserver if the map feels late
     const id = setTimeout(() => setMapOn(true), 1500);
     return () => clearTimeout(id);
   }, []);
