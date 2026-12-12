@@ -1,11 +1,21 @@
 "use client";
 
 import "maplibre-gl/dist/maplibre-gl.css";
+import { setWorkerUrl } from "maplibre-gl";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
 import MapGL, { Layer, type MapRef, Marker, Source } from "react-map-gl/maplibre";
 import { getPoi } from "@/lib/data";
 import type { Itinerary } from "@/lib/trip/schema";
+
+// maplibre-gl 6 finds its worker with new URL(..., import.meta.url); inside the bundle that resolves to the
+// page URL, so the worker loads HTML and tiles never draw. Pointing at the emitted asset fixes it.
+// shortcut: relies on the node_modules path, update if maplibre-gl moves the worker file.
+if (typeof window !== "undefined") {
+  setWorkerUrl(
+    new URL("../../node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).href,
+  );
+}
 
 const STYLE = "https://tiles.openfreemap.org/styles/liberty";
 const ATTRIBUTION =

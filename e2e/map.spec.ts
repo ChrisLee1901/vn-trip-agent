@@ -5,6 +5,9 @@ test("replay map: numbered markers per day, switch day", async ({ page }) => {
     r.fulfill({ json: { llm: { online: false, model: null }, live: false } }),
   );
   await page.route("**/api/replay/*", (r) => r.continue({ url: `${r.request().url()}?speed=4` }));
+  // Regression: the bundled worker URL once resolved to the page itself, so tiles never drew.
+  const workers: string[] = [];
+  page.on("worker", (w) => workers.push(w.url()));
   await page.goto("/vi");
   await page.getByTestId("replay-picker").getByRole("button").first().click();
   const card = page.getByTestId("itinerary-card");
@@ -26,4 +29,5 @@ test("replay map: numbered markers per day, switch day", async ({ page }) => {
   const ids2 = await markers.evaluateAll((e) => e.map((x) => x.getAttribute("data-poi-id")));
   expect(ids2.filter((i) => ids1.includes(i))).toEqual([]);
   await expect(page.getByText("OpenFreeMap").first()).toBeVisible();
+  expect(workers.some((u) => /maplibre-gl-worker.*\.mjs$/.test(new URL(u).pathname))).toBe(true);
 });
