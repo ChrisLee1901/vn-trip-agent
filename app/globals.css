@@ -17,6 +17,7 @@
   --stamp-fg: #fffaf0;
   --sea: #1b6a72; /* mực bản đồ */
   --line: #8a8378;
+  --sun: #c98a2b; /* vàng nghệ: điểm nhấn trang trí, không dùng cho chữ */
   --success: #2f6b3a;
   --danger: #b3261e;
   color-scheme: light;
@@ -33,6 +34,7 @@
   --stamp-fg: #15181b;
   --sea: #6fc1c8;
   --line: #7c858b;
+  --sun: #e8b45a;
   --success: #7cc48a;
   --danger: #f2877f;
   color-scheme: dark;
@@ -70,6 +72,7 @@
   --color-stamp: var(--stamp);
   --color-stamp-fg: var(--stamp-fg);
   --color-sea: var(--sea);
+  --color-sun: var(--sun);
   --color-line: var(--line);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -129,6 +132,7 @@
   --animate-ink-draw: ink-draw var(--dur-slow) var(--ease-out) both;
   --animate-pin-drop: pin-drop 420ms var(--ease-out) both;
   --animate-shake: shake var(--dur-base) var(--ease-in-out) both;
+  --animate-rise: rise 600ms var(--ease-out) both;
 
   @keyframes blink {
     50% {
@@ -200,6 +204,12 @@
       transform: none;
     }
   }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
   @keyframes shake {
     20%,
     60% {
@@ -234,7 +244,13 @@ body {
 }
 
 body {
-  background: var(--paper);
+  /* Giấy chấm ô: dấu chấm mờ như sổ tay. */
+  background-color: var(--paper);
+  background-image: radial-gradient(
+    color-mix(in oklch, var(--line) 38%, transparent) 1px,
+    transparent 1.2px
+  );
+  background-size: 24px 24px;
   color: var(--ink);
   font-family: var(--font-sans);
   line-height: 1.6;

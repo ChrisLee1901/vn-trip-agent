@@ -4,7 +4,7 @@ Hướng: **Sổ tay hành trình**. Giấy kem ấm, mực xanh đen, dấu tem
 
 - Genre: editorial. Macrostructure gợi ý cho landing: Long Document (trang sổ tay cuộn dọc). Theme: custom (giấy / mực / tem).
 - Motif: viền tem răng cưa (`--radius-stamp` 2px + viền chấm), dấu bưu điện tròn cho badge trạng thái, đường kẻ mảnh như giấy kẻ ô, đường đi đứt nét trên bản đồ.
-- Mascot Én dùng `--ink` thân, `--accent` chấm má, không gradient.
+- Mascot Én: bộ SVG phẳng trong `public/mascot/` (chim én chàm, khăn rằn ngọc), bảng màu riêng nằm ở `docs/MASCOT.md`. Mỗi trạng thái app ứng với một tư thế (`components/mascot/Swallow.tsx`). Mỗi file tự chuyển động và tự tắt khi `prefers-reduced-motion`.
 
 ## Palette
 
@@ -21,6 +21,7 @@ Contrast tính bằng script (WCAG 2.x, tỷ lệ độ sáng tương đối). C
 | `--surface` | `#EBE2D1` | `#252B30` | nền phụ (= `muted`/`accent` của shadcn) |
 | `--sea` | `#1B6A72` | `#6FC1C8` | link, focus ring, bản đồ |
 | `--line` | `#8A8378` | `#7C858B` | viền, kẻ |
+| `--sun` | `#C98A2B` | `#E8B45A` | điểm nhấn trang trí (số thứ tự, ghim). Không dùng cho chữ cần đọc |
 | `--success` | `#2F6B3A` | `#7CC48A` | trạng thái valid |
 | `--danger` | `#B3261E` | `#F2877F` | lỗi, infeasible |
 
@@ -83,6 +84,7 @@ Khai báo trong `@theme inline` của `app/globals.css`, dùng qua class `animat
 | `animate-float` | mascot `idle`, mascot `sleeping` | tắt |
 | `animate-stamp-in` | dấu tem khi lịch `valid`, badge trạng thái | thời lượng 1ms, hiện thẳng trạng thái cuối |
 | `animate-ink-draw` | vẽ đường đi trên bản đồ, gạch chân | `stroke-dashoffset: 0` ngay (đã vẽ xong) |
+| `animate-rise` | hero, thẻ gợi ý, chip chuyến mẫu xuất hiện lần lượt (`animation-delay` so le) | thời lượng 1ms |
 | `animate-shake` | ô nhập sai passcode, lỗi gửi | tắt |
 
 Cơ chế: các `--dur-*` thu về 1ms, các class lặp vô hạn bị `animation: none`, và khối `*` đặt `animation-duration: 1ms`. Tailwind chỉ phát keyframes của class `animate-*` thực sự được dùng, nên chưa class nào xuất hiện trong CSS build cho tới khi UI dùng chúng.

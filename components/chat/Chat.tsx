@@ -2,12 +2,13 @@
 
 import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport } from "ai";
+import { ArrowUpRight, Send } from "lucide-react";
 import { nanoid } from "nanoid";
-import dynamic from "next/dynamic";
 import { useTranslations } from "next-intl";
 import { type FormEvent, Fragment, useMemo, useRef, useState } from "react";
 import { Conversation, ConversationContent } from "@/components/ai-elements/conversation";
 import { Message, MessageContent } from "@/components/ai-elements/message";
+import { Swallow } from "@/components/mascot/Swallow";
 import { mascotStateFrom } from "@/components/mascot/states";
 import { CostCard } from "@/components/trip/CostCard";
 import { DayTabs } from "@/components/trip/DayTabs";
@@ -27,12 +28,9 @@ import type { Itinerary } from "@/lib/trip/schema";
 import { verifyCitations } from "@/lib/web/verify";
 import { LiveUnlock } from "./LiveUnlock";
 import { ReplayPicker } from "./ReplayPicker";
+import { RouteArt } from "./RouteArt";
 import { StatusBadge, useHealth } from "./StatusBadge";
 import { ToolStep } from "./ToolStep";
-
-const Swallow = dynamic(() => import("@/components/mascot/Swallow").then((m) => m.Swallow), {
-  loading: () => <span className="inline-block size-[72px]" />, // keeps layout stable (no CLS)
-});
 
 type Part = TripUIMessage["parts"][number];
 type SubmitPart = Extract<Part, { type: "tool-submit_itinerary"; state: "output-available" }>;
@@ -173,6 +171,10 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
       last.parts.some((p) => isStatus(p) && p.data.status === "valid") &&
       !busy,
   });
+  const empty = messages.length === 0 && !busy;
+  const mascotEl = <Swallow state={mascot} size={empty ? 200 : 56} greet={empty} />;
+  const picker =
+    (messages.length === 0 || !canChat) && !busy ? <ReplayPicker onPick={replay} /> : null;
   const code = error ? errorCode(error) : null;
   const errText = code && (t.has(`errors.${code}`) ? t(`errors.${code}`) : t("errors.llm_dropped"));
   const latest = submitted?.output.itinerary ?? null;
@@ -182,117 +184,154 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
   const itinerary = reverted && base ? base : latest;
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col gap-4 p-4">
-      <header className="flex items-center justify-between gap-3">
-        <h1 className="font-display text-2xl">{t("home.title")}</h1>
-        <StatusBadge health={health} />
-      </header>
-      <div className="flex items-center gap-3">
-        <Swallow state={mascot} size={72} />
-        <span aria-live="polite" className="sr-only">
-          {t(`mascot.${mascot}`)}
-        </span>
-        {busy && <Spinner aria-label={t("mascot.thinking")} />}
-      </div>
-
-      <Conversation className="min-h-64 flex-1">
-        <ConversationContent>
-          {messages.map((m) => (
-            <Message key={m.id} from={m.role}>
-              <MessageContent>
-                {m.parts.map((p, i) =>
-                  m.role === "user" && p.type === "text" ? (
-                    // biome-ignore lint/suspicious/noArrayIndexKey: parts have no id and never reorder
-                    <p key={i}>{p.text}</p>
-                  ) : m.role === "assistant" && isTool(p) ? (
-                    <Fragment key={p.toolCallId}>
-                      <ToolStep part={p} />
-                      {p.type === "tool-web_digest" &&
-                        p.state === "output-available" &&
-                        !("error" in p.output) && <WebDigestPanel digest={p.output} />}
-                    </Fragment>
-                  ) : null,
-                )}
-              </MessageContent>
-            </Message>
-          ))}
-          {planStatus && (
-            <section
-              data-testid="itinerary-card"
-              className="flex flex-col gap-4 rounded-stamp border border-line bg-card p-4"
+    <main className="mx-auto flex min-h-dvh w-full max-w-4xl flex-col gap-6 p-4 sm:p-6">
+      {empty ? (
+        <section className="grid items-center gap-8 pt-4 md:grid-cols-[1.15fr_1fr] md:pt-10">
+          <div className="flex flex-col items-start gap-5">
+            <div className="animate-rise">
+              <StatusBadge health={health} />
+            </div>
+            <h1
+              className="animate-rise text-balance font-display text-4xl leading-[1.15] md:text-5xl"
+              style={{ animationDelay: "80ms" }}
             >
-              {itinerary && (
-                <h2 className="font-display text-xl">
-                  {lintSummary(itinerary.title, itinerary)
-                    ? itinerary.title
-                    : renderTitle(itinerary, locale)}
-                </h2>
-              )}
-              {/* After a revert, status/violations/cost belong to the new plan: hide them (status only from finalizePlan). */}
-              {!reverted && (
-                <PlanStatusBanner
-                  status={planStatus.status}
-                  violations={planStatus.violations}
-                  itinerary={itinerary}
-                  onAsk={send}
-                />
-              )}
-              {itinerary && (
-                <>
-                  <div data-testid="summary" className="text-sm">
-                    {modelText && lintSummary(citedText.replace(/\[S\d+\]/g, ""), itinerary) ? (
-                      <p>{citedText}</p>
-                    ) : (
-                      renderSummary(itinerary, locale).map((l) => <p key={l}>{l}</p>)
+              {t("home.title")}
+            </h1>
+            <p
+              className="animate-rise max-w-[52ch] text-ink-muted text-lg"
+              style={{ animationDelay: "160ms" }}
+            >
+              {t("home.tagline")}
+            </p>
+          </div>
+          <div
+            className="animate-rise relative mx-auto aspect-[330/230] w-full max-w-sm rounded-stamp border border-line bg-card"
+            style={{ animationDelay: "120ms" }}
+          >
+            <div
+              aria-hidden
+              className="absolute inset-2 rounded-stamp border border-dashed border-line/70"
+            />
+            <div className="absolute inset-x-4 top-6 bottom-3 opacity-50">
+              <RouteArt />
+            </div>
+            <div className="absolute inset-0 grid place-items-center">{mascotEl}</div>
+          </div>
+        </section>
+      ) : (
+        <header className="flex items-center gap-3">
+          {mascotEl}
+          <h1 className="flex-1 text-balance font-display text-xl sm:text-2xl">
+            {t("home.title")}
+          </h1>
+          <StatusBadge health={health} />
+        </header>
+      )}
+      <span aria-live="polite" className="sr-only">
+        {t(`mascot.${mascot}`)}
+      </span>
+      {busy && <Spinner aria-label={t("mascot.thinking")} />}
+
+      {!empty && (
+        <Conversation className="min-h-64 flex-1">
+          <ConversationContent>
+            {messages.map((m) => (
+              <Message key={m.id} from={m.role}>
+                <MessageContent>
+                  {m.parts.map((p, i) =>
+                    m.role === "user" && p.type === "text" ? (
+                      // biome-ignore lint/suspicious/noArrayIndexKey: parts have no id and never reorder
+                      <p key={i}>{p.text}</p>
+                    ) : m.role === "assistant" && isTool(p) ? (
+                      <Fragment key={p.toolCallId}>
+                        <ToolStep part={p} />
+                        {p.type === "tool-web_digest" &&
+                          p.state === "output-available" &&
+                          !("error" in p.output) && <WebDigestPanel digest={p.output} />}
+                      </Fragment>
+                    ) : null,
+                  )}
+                </MessageContent>
+              </Message>
+            ))}
+            {planStatus && (
+              <section
+                data-testid="itinerary-card"
+                className="flex flex-col gap-4 rounded-stamp border border-line bg-card p-4"
+              >
+                {itinerary && (
+                  <h2 className="font-display text-xl">
+                    {lintSummary(itinerary.title, itinerary)
+                      ? itinerary.title
+                      : renderTitle(itinerary, locale)}
+                  </h2>
+                )}
+                {/* After a revert, status/violations/cost belong to the new plan: hide them (status only from finalizePlan). */}
+                {!reverted && (
+                  <PlanStatusBanner
+                    status={planStatus.status}
+                    violations={planStatus.violations}
+                    itinerary={itinerary}
+                    onAsk={send}
+                  />
+                )}
+                {itinerary && (
+                  <>
+                    <div data-testid="summary" className="text-sm">
+                      {modelText && lintSummary(citedText.replace(/\[S\d+\]/g, ""), itinerary) ? (
+                        <p>{citedText}</p>
+                      ) : (
+                        renderSummary(itinerary, locale).map((l) => <p key={l}>{l}</p>)
+                      )}
+                    </div>
+                    <TripSelection>
+                      <DayTabs itinerary={itinerary} />
+                      <Timeline
+                        itinerary={itinerary}
+                        violations={reverted ? [] : planStatus.violations}
+                        estimatedPoiIds={reverted ? [] : planStatus.estimatedPoiIds}
+                        highlight={comparing && base ? diffItinerary(base, itinerary) : undefined}
+                      />
+                    </TripSelection>
+                    {comparing && base && (
+                      <DiffView
+                        before={base}
+                        after={itinerary}
+                        onKeep={() => setChoice("keep")}
+                        onRevert={() => setChoice("revert")}
+                      />
                     )}
-                  </div>
-                  <TripSelection>
-                    <DayTabs itinerary={itinerary} />
-                    <Timeline
-                      itinerary={itinerary}
-                      violations={reverted ? [] : planStatus.violations}
-                      estimatedPoiIds={reverted ? [] : planStatus.estimatedPoiIds}
-                      highlight={comparing && base ? diffItinerary(base, itinerary) : undefined}
-                    />
-                  </TripSelection>
-                  {comparing && base && (
-                    <DiffView
-                      before={base}
-                      after={itinerary}
-                      onKeep={() => setChoice("keep")}
-                      onRevert={() => setChoice("revert")}
-                    />
-                  )}
-                  {!busy && (
-                    <Button
-                      variant="outline"
-                      className="self-start"
-                      onClick={() => replan(itinerary)}
-                    >
-                      {t("chat.replan")}
-                    </Button>
-                  )}
-                  {/* Shared page has no status banner, so only a valid plan is shareable. */}
-                  {!busy && !reverted && planStatus.status === "valid" && (
-                    <ShareButton itinerary={itinerary} />
-                  )}
-                  {!reverted && (
-                    <CostCard
-                      total={submitted?.output.totalCostVnd ?? 0}
-                      budget={itinerary.budgetVnd}
-                      usd={
-                        rate !== undefined
-                          ? (submitted?.output.totalCostVnd ?? 0) * rate
-                          : undefined
-                      }
-                    />
-                  )}
-                </>
-              )}
-            </section>
-          )}
-        </ConversationContent>
-      </Conversation>
+                    {!busy && (
+                      <Button
+                        variant="outline"
+                        className="self-start"
+                        onClick={() => replan(itinerary)}
+                      >
+                        {t("chat.replan")}
+                      </Button>
+                    )}
+                    {/* Shared page has no status banner, so only a valid plan is shareable. */}
+                    {!busy && !reverted && planStatus.status === "valid" && (
+                      <ShareButton itinerary={itinerary} />
+                    )}
+                    {!reverted && (
+                      <CostCard
+                        total={submitted?.output.totalCostVnd ?? 0}
+                        budget={itinerary.budgetVnd}
+                        usd={
+                          rate !== undefined
+                            ? (submitted?.output.totalCostVnd ?? 0) * rate
+                            : undefined
+                        }
+                      />
+                    )}
+                  </>
+                )}
+              </section>
+            )}
+          </ConversationContent>
+        </Conversation>
+      )}
 
       {errText && (
         <div role="alert" className="flex flex-col items-start gap-2 text-danger">
@@ -309,34 +348,55 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
       )}
       {health && !online && <p className="text-muted-foreground text-sm">{t("chat.locked")}</p>}
       {online && !health?.live && <LiveUnlock onUnlocked={refreshHealth} />}
-      {messages.length === 0 && !busy && (
-        <div className="flex flex-col items-start gap-2">
-          <p className="text-muted-foreground text-sm">{t("home.suggestionsLabel")}</p>
-          {(["s1", "s2", "s3"] as const).map((k) => (
-            <Button
-              key={k}
-              variant="outline"
-              className="h-auto whitespace-normal text-left"
-              disabled={!canChat}
-              onClick={() => send(t(`home.${k}`))}
-            >
-              {t(`home.${k}`)}
-            </Button>
-          ))}
-        </div>
+      {empty && !canChat && picker}
+      {empty && (
+        <section className="flex flex-col gap-3">
+          <h2 className="text-ink-muted text-sm">{t("home.suggestionsLabel")}</h2>
+          <div className="grid gap-3 sm:grid-cols-3">
+            {(["s1", "s2", "s3"] as const).map((k, i) => (
+              <Button
+                key={k}
+                variant="outline"
+                className="animate-rise group h-auto flex-col items-start justify-between gap-4 whitespace-normal rounded-stamp bg-card p-4 text-left text-sm leading-relaxed transition-all duration-200 hover:-translate-y-1 hover:rotate-[-0.6deg] hover:border-sea hover:bg-card disabled:hover:translate-y-0 disabled:hover:rotate-0"
+                style={{ animationDelay: `${240 + i * 90}ms` }}
+                disabled={!canChat}
+                onClick={() => send(t(`home.${k}`))}
+              >
+                <span aria-hidden className="font-display text-sun text-xl">
+                  0{i + 1}
+                </span>
+                <span className="text-base">{t(`home.${k}`)}</span>
+                <ArrowUpRight
+                  aria-hidden
+                  className="self-end text-sea transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </Button>
+            ))}
+          </div>
+        </section>
       )}
-      {(messages.length === 0 || !canChat) && !busy && <ReplayPicker onPick={replay} />}
+      {!(empty && !canChat) && picker}
 
-      <form onSubmit={submit} className="flex gap-2">
+      <form
+        onSubmit={submit}
+        className={`z-10 flex items-center gap-2 rounded-xl border border-line bg-card p-2 transition-colors focus-within:border-sea ${empty ? "" : "sticky bottom-3"}`}
+      >
         <Input
           value={text}
           onChange={(e) => setText(e.target.value)}
           disabled={!canChat || busy}
           placeholder={t("chat.placeholder")}
           aria-label={t("chat.placeholder")}
+          className="h-10 border-0 bg-transparent px-3 text-base focus-visible:ring-0 dark:bg-transparent"
         />
-        <Button type="submit" disabled={!canChat || busy}>
+        <Button
+          type="submit"
+          size="lg"
+          className="h-10 gap-2 px-4 transition-transform hover:-translate-y-0.5 active:translate-y-0"
+          disabled={!canChat || busy}
+        >
           {t("chat.send")}
+          <Send aria-hidden />
         </Button>
       </form>
     </main>

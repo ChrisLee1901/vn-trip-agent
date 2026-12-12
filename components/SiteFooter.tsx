@@ -13,7 +13,7 @@ const sources = [
 export async function SiteFooter() {
   const t = await getTranslations("footer");
   return (
-    <footer className="mx-auto flex w-full max-w-3xl flex-col gap-3 border-line border-t p-4 text-ink-muted text-sm">
+    <footer className="mx-auto flex w-full max-w-4xl flex-col gap-3 border-line border-t p-4 text-ink-muted text-sm">
       <p>
         {t("data")}:{" "}
         {sources.map(([name, url], i) => (

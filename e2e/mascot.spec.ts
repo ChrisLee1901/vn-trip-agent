@@ -1,44 +1,29 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 
-// Sample body (outer g) and wing (nested g) transforms over time.
-async function sample(page: Page) {
-  const out = new Set<string>();
-  for (let i = 0; i < 6; i++) {
-    out.add(
-      await page.getByTestId("mascot").evaluate((svg) => {
-        const g = svg.querySelectorAll("g");
-        return [g[0], g[1]].map((n) => getComputedStyle(n).transform).join("|");
-      }),
-    );
-    await page.waitForTimeout(70);
-  }
-  return out;
+// Each app state shows its own pose file. The SVGs animate themselves and carry their own
+// prefers-reduced-motion rule, so the test checks the file, not computed transforms.
+const poses = {
+  idle: "fly",
+  thinking: "think",
+  tool: "think",
+  success: "happy",
+  error: "oops",
+  sleeping: "sleep",
+};
+
+for (const [state, pose] of Object.entries(poses)) {
+  test(`${state}: shows the ${pose} pose and the file loads`, async ({ page, request }) => {
+    await page.goto(`/vi/dev/mascot?state=${state}`);
+    const m = page.getByTestId("mascot");
+    await expect(m).toHaveAttribute("data-state", state);
+    await expect(m).toHaveAttribute("src", `/mascot/en-${pose}.svg`);
+    expect((await request.get(`/mascot/en-${pose}.svg`)).ok()).toBe(true);
+  });
 }
 
-test.describe("reduced motion", () => {
-  test.use({ reducedMotion: "reduce" });
-  for (const state of ["tool", "thinking", "sleeping"]) {
-    test(`${state}: no running animation, static transform`, async ({ page }) => {
-      await page.goto(`/vi/dev/mascot?state=${state}`);
-      const m = page.getByTestId("mascot");
-      await expect(m).toHaveAttribute("data-state", state);
-      await page.waitForTimeout(500);
-      expect(
-        await m.evaluate(
-          (el) =>
-            el.getAnimations({ subtree: true }).filter((a) => a.playState === "running").length,
-        ),
-      ).toBe(0);
-      expect((await sample(page)).size).toBe(1);
-    });
+test("every pose SVG switches its motion off under reduced motion", async ({ request }) => {
+  for (const pose of new Set(Object.values(poses))) {
+    const body = await (await request.get(`/mascot/en-${pose}.svg`)).text();
+    expect(body, pose).toContain("prefers-reduced-motion");
   }
-});
-
-test.describe("no preference", () => {
-  test.use({ reducedMotion: "no-preference" });
-  test("tool: transform changes over time (positive control)", async ({ page }) => {
-    await page.goto("/vi/dev/mascot?state=tool");
-    await expect(page.getByTestId("mascot")).toHaveAttribute("data-state", "tool");
-    expect((await sample(page)).size).toBeGreaterThan(1);
-  });
 });

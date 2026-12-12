@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="enoo-t enoo-d"><title id="enoo-t">Én oops</title><desc id="enoo-d">Én perched, wings drooped, sweating — plan is infeasible, honest refusal.</desc><style>
+.enoo-w{transform-origin:246px 252px}
+.enoo-tail{transform-origin:168px 297px}
+.enoo-sc{transform-origin:262px 182px}
+.enoo-eye{transform-origin:340px 228px}
+.enoo-bird{transform-origin:256px 300px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes enoo-shake{0%,70%,100%{transform:translateX(0)}74%{transform:translateX(-4px)}78%{transform:translateX(4px)}82%{transform:translateX(-3px)}86%{transform:translateX(2px)}90%{transform:translateX(0)}}
+@keyframes enoo-drop{0%{transform:translateY(-6px) scale(.5);opacity:0}20%{opacity:1;transform:translateY(0) scale(1)}90%{opacity:1}100%{transform:translateY(34px);opacity:0}}
+.enoo-bird{transform-origin:256px 400px;animation:enoo-shake 4s infinite}
+.enoo-dr{animation:enoo-drop 2s ease-in infinite}
+.enoo-wn,.enoo-wf{transform:rotate(-52deg)}
+@keyframes enoo-blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+.enoo-eye{animation:enoo-blink 4s infinite}</style><defs>
+<clipPath id="enoo-clip"><path d="M150,284 C150,214 214,160 300,160 C360,160 396,206 394,254 C392,306 346,356 284,364 C214,372 150,344 150,284 Z"/></clipPath>
+<pattern id="enoo-chk" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+  <rect width="24" height="24" fill="#1FA58A"/>
+  <rect width="12" height="12" fill="#E6FAF4"/>
+  <rect x="12" y="12" width="12" height="12" fill="#E6FAF4"/>
+</pattern></defs><path d="M24,402 Q256,410 488,402" stroke="#5A82DB" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" fill="none"/>
+<g class="enoo-bird">
+  
+  <g transform="translate(16,-20) translate(246,252) scale(0.9) translate(-246,-252)"><g class="enoo-w enoo-wf" transform="rotate(-52 246 252)"><path d="M254,238 C214,196 140,170 58,176 Q74,198 100,200 Q106,222 136,226 Q148,246 178,246 Q192,268 220,266 Q236,284 252,280 Z" fill="#1A2D68"/></g></g>
+  <g class="enoo-tail"><path d="M168,276 C130,268 78,252 36,238 C62,262 84,282 104,296 C82,312 58,334 44,356 C96,350 146,334 166,318 Z" fill="#1A2D68"/>
+    <ellipse cx="96" cy="270" rx="8" ry="4.5" transform="rotate(24 96 270)" fill="#FFF2D8"/>
+    <ellipse cx="86" cy="330" rx="8" ry="4.5" transform="rotate(-24 86 330)" fill="#FFF2D8"/></g>
+  <path d="M232,352 L228,392 M228,392 L210,398 M228,392 L242,400" stroke="#C9830F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M270,358 L270,394 M270,394 L252,401 M270,394 L284,401" stroke="#C9830F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g class="enoo-sc"><path d="M262,176 C238,148 204,138 156,152 L170,168 L148,184 C196,180 228,188 254,208 Z" fill="url(#enoo-chk)"/></g>
+  <path d="M150,284 C150,214 214,160 300,160 C360,160 396,206 394,254 C392,306 346,356 284,364 C214,372 150,344 150,284 Z" fill="#2B4BA0"/>
+  <g clip-path="url(#enoo-clip)">
+    <ellipse cx="300" cy="372" rx="170" ry="84" transform="rotate(-10 300 372)" fill="#FFF2D8"/>
+    <ellipse cx="372" cy="284" rx="50" ry="54" fill="#E8572B"/>
+    <ellipse cx="290" cy="186" rx="62" ry="13" transform="rotate(-8 290 186)" fill="#5A82DB" opacity=".6"/>
+    <path d="M276,140 Q338,236 282,392" stroke="url(#enoo-chk)" stroke-width="30" fill="none"/>
+  </g>
+  <circle cx="268" cy="176" r="14" fill="#1FA58A"/>
+  <path d="M388,244 L434,262 Q437,266 432,269 L388,278 Q379,261 388,244 Z" fill="#F8B934"/>
+  <path d="M390,263 L430,265" stroke="#C9830F" stroke-width="3" stroke-linecap="round"/>
+  <g class="enoo-eye"><circle cx="340" cy="230" r="19" fill="#101B3A"/><circle cx="346" cy="223" r="6.5" fill="#fff"/><circle cx="334" cy="237" r="3" fill="#fff"/><path d="M316,204 L356,194" stroke="#101B3A" stroke-width="6" stroke-linecap="round"/></g>
+  <g transform="translate(0,0) translate(246,252) scale(1.1) translate(-246,-252)"><g class="enoo-w enoo-wn" transform="rotate(-52 246 252)"><path d="M254,238 C214,196 140,170 58,176 Q74,198 100,200 Q106,222 136,226 Q148,246 178,246 Q192,268 220,266 Q236,284 252,280 Z" fill="#3F6FD8"/><path d="M254,240 C226,214 186,204 150,208 C168,222 178,236 200,240 C214,250 226,262 252,268 Z" fill="#5A82DB" opacity=".55"/><path d="M206,246 L100,200 M214,254 L136,226 M228,262 L178,246 M244,272 L220,266" stroke="#1A2D68" stroke-width="3" stroke-linecap="round" opacity=".35" fill="none"/></g></g>
+  <path class="enoo-dr" d="M374,170 Q398,204 374,224 Q350,204 374,170Z" fill="#8FD3F5" stroke="#fff" stroke-width="3" style="transform-box:fill-box;transform-origin:center"/>
+</g></svg>

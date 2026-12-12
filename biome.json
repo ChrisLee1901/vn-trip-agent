@@ -7,6 +7,8 @@
       "!.superpowers",
       "!docs",
       "!components/ui",
+      "!public/mascot",
+      "!assets/mascot",
       "!components/ai-elements",
       "!kaggle",
       "!node_modules",

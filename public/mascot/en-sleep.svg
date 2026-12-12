@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="ensl-t ensl-d"><title id="ensl-t">Én sleeping</title><desc id="ensl-d">Én asleep with floating Z's — the model server is off / replay mode.</desc><style>
+.ensl-w{transform-origin:246px 252px}
+.ensl-tail{transform-origin:168px 297px}
+.ensl-sc{transform-origin:262px 182px}
+.ensl-eye{transform-origin:340px 228px}
+.ensl-bird{transform-origin:256px 300px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes ensl-breath{0%,100%{transform:scale(1)}50%{transform:scale(1.035,1.05)}}
+@keyframes ensl-z{0%{transform:translate(0,14px) scale(.6);opacity:0}25%{opacity:1}100%{transform:translate(18px,-46px) scale(1);opacity:0}}
+.ensl-bird{transform-origin:256px 400px;animation:ensl-breath 3s cubic-bezier(.45,0,.55,1) infinite}
+.ensl-z1,.ensl-z2,.ensl-z3{animation:ensl-z 3s ease-out infinite;opacity:0}
+.ensl-z2{animation-delay:1s}.ensl-z3{animation-delay:2s}
+.ensl-wn,.ensl-wf{transform:rotate(-42deg)}</style><defs>
+<clipPath id="ensl-clip"><path d="M150,284 C150,214 214,160 300,160 C360,160 396,206 394,254 C392,306 346,356 284,364 C214,372 150,344 150,284 Z"/></clipPath>
+<pattern id="ensl-chk" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+  <rect width="24" height="24" fill="#1FA58A"/>
+  <rect width="12" height="12" fill="#E6FAF4"/>
+  <rect x="12" y="12" width="12" height="12" fill="#E6FAF4"/>
+</pattern></defs><path d="M24,402 Q256,410 488,402" stroke="#5A82DB" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" fill="none"/>
+<g class="ensl-bird">
+  
+  <g transform="translate(16,-20) translate(246,252) scale(0.9) translate(-246,-252)"><g class="ensl-w ensl-wf" transform="rotate(-42 246 252)"><path d="M254,238 C214,196 140,170 58,176 Q74,198 100,200 Q106,222 136,226 Q148,246 178,246 Q192,268 220,266 Q236,284 252,280 Z" fill="#1A2D68"/></g></g>
+  <g class="ensl-tail"><path d="M168,276 C130,268 78,252 36,238 C62,262 84,282 104,296 C82,312 58,334 44,356 C96,350 146,334 166,318 Z" fill="#1A2D68"/>
+    <ellipse cx="96" cy="270" rx="8" ry="4.5" transform="rotate(24 96 270)" fill="#FFF2D8"/>
+    <ellipse cx="86" cy="330" rx="8" ry="4.5" transform="rotate(-24 86 330)" fill="#FFF2D8"/></g>
+  <path d="M232,352 L228,392 M228,392 L210,398 M228,392 L242,400" stroke="#C9830F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M270,358 L270,394 M270,394 L252,401 M270,394 L284,401" stroke="#C9830F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g class="ensl-sc"><path d="M262,176 C238,148 204,138 156,152 L170,168 L148,184 C196,180 228,188 254,208 Z" fill="url(#ensl-chk)"/></g>
+  <path d="M150,284 C150,214 214,160 300,160 C360,160 396,206 394,254 C392,306 346,356 284,364 C214,372 150,344 150,284 Z" fill="#2B4BA0"/>
+  <g clip-path="url(#ensl-clip)">
+    <ellipse cx="300" cy="372" rx="170" ry="84" transform="rotate(-10 300 372)" fill="#FFF2D8"/>
+    <ellipse cx="372" cy="284" rx="50" ry="54" fill="#E8572B"/>
+    <ellipse cx="290" cy="186" rx="62" ry="13" transform="rotate(-8 290 186)" fill="#5A82DB" opacity=".6"/>
+    <path d="M276,140 Q338,236 282,392" stroke="url(#ensl-chk)" stroke-width="30" fill="none"/>
+  </g>
+  <circle cx="268" cy="176" r="14" fill="#1FA58A"/>
+  <path d="M388,244 L434,262 Q437,266 432,269 L388,278 Q379,261 388,244 Z" fill="#F8B934"/>
+  <path d="M390,263 L430,265" stroke="#C9830F" stroke-width="3" stroke-linecap="round"/>
+  <g><path d="M318,222 Q340,248 362,222" stroke="#101B3A" stroke-width="8" stroke-linecap="round" fill="none"/></g>
+  <g transform="translate(0,0) translate(246,252) scale(1.1) translate(-246,-252)"><g class="ensl-w ensl-wn" transform="rotate(-42 246 252)"><path d="M254,238 C214,196 140,170 58,176 Q74,198 100,200 Q106,222 136,226 Q148,246 178,246 Q192,268 220,266 Q236,284 252,280 Z" fill="#3F6FD8"/><path d="M254,240 C226,214 186,204 150,208 C168,222 178,236 200,240 C214,250 226,262 252,268 Z" fill="#5A82DB" opacity=".55"/><path d="M206,246 L100,200 M214,254 L136,226 M228,262 L178,246 M244,272 L220,266" stroke="#1A2D68" stroke-width="3" stroke-linecap="round" opacity=".35" fill="none"/></g></g>
+  <g transform="translate(392,150) scale(1.5)"><path class="ensl-z1" d="M-10,-10 H10 L-10,10 H10" stroke="#5A82DB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><g transform="translate(424,112) scale(1.1)"><path class="ensl-z2" d="M-10,-10 H10 L-10,10 H10" stroke="#5A82DB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><g transform="translate(448,80) scale(0.8)"><path class="ensl-z3" d="M-10,-10 H10 L-10,10 H10" stroke="#5A82DB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+</g></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="186 110 296 296" role="img" aria-label="Én"><rect x="186" y="110" width="296" height="296" rx="64" fill="#FFF2D8"/><defs>
+<clipPath id="enf-clip"><path d="M150,284 C150,214 214,160 300,160 C360,160 396,206 394,254 C392,306 346,356 284,364 C214,372 150,344 150,284 Z"/></clipPath>
+<pattern id="enf-chk" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+  <rect width="24" height="24" fill="#1FA58A"/>
+  <rect width="12" height="12" fill="#E6FAF4"/>
+  <rect x="12" y="12" width="12" height="12" fill="#E6FAF4"/>
+</pattern></defs>
+<g class="enf-bird">
+  
+  
+  <g class="enf-tail"><path d="M168,276 C130,268 78,252 36,238 C62,262 84,282 104,296 C82,312 58,334 44,356 C96,350 146,334 166,318 Z" fill="#1A2D68"/>
+    <ellipse cx="96" cy="270" rx="8" ry="4.5" transform="rotate(24 96 270)" fill="#FFF2D8"/>
+    <ellipse cx="86" cy="330" rx="8" ry="4.5" transform="rotate(-24 86 330)" fill="#FFF2D8"/></g>
+  
+  <g class="enf-sc"><path d="M262,176 C238,148 204,138 156,152 L170,168 L148,184 C196,180 228,188 254,208 Z" fill="url(#enf-chk)"/></g>
+  <path d="M150,284 C150,214 214,160 300,160 C360,160 396,206 394,254 C392,306 346,356 284,364 C214,372 150,344 150,284 Z" fill="#2B4BA0"/>
+  <g clip-path="url(#enf-clip)">
+    <ellipse cx="300" cy="372" rx="170" ry="84" transform="rotate(-10 300 372)" fill="#FFF2D8"/>
+    <ellipse cx="372" cy="284" rx="50" ry="54" fill="#E8572B"/>
+    <ellipse cx="290" cy="186" rx="62" ry="13" transform="rotate(-8 290 186)" fill="#5A82DB" opacity=".6"/>
+    <path d="M276,140 Q338,236 282,392" stroke="url(#enf-chk)" stroke-width="30" fill="none"/>
+  </g>
+  <circle cx="268" cy="176" r="14" fill="#1FA58A"/>
+  <path d="M388,244 L434,262 Q437,266 432,269 L388,278 Q379,261 388,244 Z" fill="#F8B934"/>
+  <path d="M390,263 L430,265" stroke="#C9830F" stroke-width="3" stroke-linecap="round"/>
+  <g class="enf-eye"><circle cx="340" cy="228" r="23" fill="#101B3A"/><circle cx="348" cy="219" r="8" fill="#fff"/><circle cx="333" cy="236" r="3.5" fill="#fff"/></g>
+  
+  
+</g></svg>
