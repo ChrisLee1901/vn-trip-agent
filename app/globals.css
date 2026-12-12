@@ -265,3 +265,37 @@ h3 {
     transition-duration: 1ms !important;
   }
 }
+
+/* Popup bản đồ: dùng token Én thay màu trắng mặc định của maplibre. */
+.trip-popup .maplibregl-popup-content {
+  background: var(--card);
+  color: var(--ink);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+.trip-popup .maplibregl-popup-close-button {
+  color: var(--ink);
+  font-size: 1.25rem;
+  width: 2rem;
+  height: 2rem;
+}
+.trip-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.trip-popup.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.trip-popup.maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: var(--card);
+}
+.trip-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.trip-popup.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.trip-popup.maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: var(--card);
+}
+.trip-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: var(--card);
+}
+.trip-popup.maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: var(--card);
+}
+.trip-popup {
+  z-index: 5;
+}

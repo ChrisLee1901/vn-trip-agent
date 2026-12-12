@@ -4,9 +4,18 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import { setWorkerUrl } from "maplibre-gl";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
-import MapGL, { Layer, type MapRef, Marker, Source } from "react-map-gl/maplibre";
+import MapGL, {
+  FullscreenControl,
+  Layer,
+  type MapRef,
+  Marker,
+  NavigationControl,
+  Popup,
+  Source,
+} from "react-map-gl/maplibre";
 import { getPoi } from "@/lib/data";
 import type { Itinerary } from "@/lib/trip/schema";
+import { vnd } from "./format";
 
 // maplibre-gl 6 finds its worker with new URL(..., import.meta.url); inside the bundle that resolves to the
 // page URL, so the worker loads HTML and tiles never draw. Pointing at the emitted asset fixes it.
@@ -21,8 +30,22 @@ const STYLE = "https://tiles.openfreemap.org/styles/liberty";
 const ATTRIBUTION =
   '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors · <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>';
 const DRAW_MS = 900;
+const SINGLE_ZOOM = 12.5;
 
-type Pt = { id: string; lng: number; lat: number };
+type Pt = {
+  id: string;
+  lng: number;
+  lat: number;
+  start: string;
+  durationMin: number;
+  costVnd: number;
+};
+
+const endTime = (start: string, min: number) => {
+  const [h, m] = start.split(":").map(Number);
+  const e = (h * 60 + m + min) % 1440;
+  return `${String(Math.floor(e / 60)).padStart(2, "0")}:${String(e % 60).padStart(2, "0")}`;
+};
 
 /** Prefix of the polyline covering `t` (0..1) of its length, measured per vertex (shortcut: equal spacing, not geodesic). */
 function partial(pts: Pt[], t: number): [number, number][] {
@@ -46,6 +69,7 @@ export default function TripMap({
   const [ready, setReady] = useState(false);
   const [progress, setProgress] = useState(1);
   const [failed, setFailed] = useState(false);
+  const [sel, setSel] = useState<string | null>(null);
   const t = useTranslations();
   const locale = useLocale();
 
@@ -53,7 +77,18 @@ export default function TripMap({
     () =>
       (itinerary.days[activeDay]?.items ?? []).flatMap((it): Pt[] => {
         const p = getPoi(it.poiId);
-        return p ? [{ id: it.poiId, lng: p.lon, lat: p.lat }] : [];
+        return p
+          ? [
+              {
+                id: it.poiId,
+                lng: p.lon,
+                lat: p.lat,
+                start: it.start,
+                durationMin: it.durationMin,
+                costVnd: it.costVnd,
+              },
+            ]
+          : [];
       }),
     [itinerary, activeDay],
   );
@@ -64,12 +99,11 @@ export default function TripMap({
     setProgress(0); // avoid one frame of the full route before the draw-in starts
   }
 
-  // Fit + draw-in on day change; reduced motion: instant fit, no draw.
-  useEffect(() => {
+  const fitRoute = (reduced: boolean) => {
     const map = ref.current;
-    if (!ready || !map || pts.length === 0) return;
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (pts.length === 1) map.jumpTo({ center: [pts[0].lng, pts[0].lat], zoom: 14 });
+    if (!map || pts.length === 0) return;
+    // One place: a fixed city-scale zoom so streets and landmarks show; several: fit with room around the pins.
+    if (pts.length === 1) map.jumpTo({ center: [pts[0].lng, pts[0].lat], zoom: SINGLE_ZOOM });
     else {
       const lngs = pts.map((p) => p.lng);
       const lats = pts.map((p) => p.lat);
@@ -78,9 +112,18 @@ export default function TripMap({
           [Math.min(...lngs), Math.min(...lats)],
           [Math.max(...lngs), Math.max(...lats)],
         ],
-        { padding: 48, duration: reduced ? 0 : 500, maxZoom: 15 },
+        { padding: 56, duration: reduced ? 0 : 500, maxZoom: 14 },
       );
     }
+  };
+
+  // Fit + draw-in on day change; reduced motion: instant fit, no draw.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: fitRoute only reads pts, listed here
+  useEffect(() => {
+    if (!ready || pts.length === 0) return;
+    setSel(null);
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    fitRoute(reduced);
     if (reduced) {
       setProgress(1);
       return;
@@ -96,6 +139,13 @@ export default function TripMap({
     return () => cancelAnimationFrame(raf);
   }, [pts, ready]);
 
+  const name = (id: string) => {
+    const poi = getPoi(id);
+    return poi ? (locale === "vi" ? poi.nameVi : poi.nameEn) : id;
+  };
+  const selPt = pts.find((p) => p.id === sel);
+  const selPoi = selPt && getPoi(selPt.id);
+
   const line = useMemo(
     () => ({
       type: "Feature" as const,
@@ -109,13 +159,22 @@ export default function TripMap({
     <section
       data-testid="trip-map"
       aria-label={t("trip.mapLabel")}
-      className="h-72 overflow-hidden rounded-stamp border border-line"
+      className="relative h-72 overflow-hidden rounded-stamp border border-line"
+      onKeyDown={(e) => e.key === "Escape" && setSel(null)}
     >
       <MapGL
         ref={ref}
         mapStyle={STYLE}
         initialViewState={{ longitude: 108.2, latitude: 16, zoom: 4.5 }}
         attributionControl={{ customAttribution: ATTRIBUTION }}
+        locale={{
+          "NavigationControl.ZoomIn": t("trip.mapZoomIn"),
+          "NavigationControl.ZoomOut": t("trip.mapZoomOut"),
+          "FullscreenControl.Enter": t("trip.mapFullscreen"),
+          "FullscreenControl.Exit": t("trip.mapExitFullscreen"),
+          "Popup.Close": t("trip.mapClosePopup"),
+        }}
+        onClick={() => setSel(null)}
         onLoad={() => setReady(true)}
         // Tiles are external: a failed style must not unmount the DOM markers.
         onError={() => {
@@ -126,35 +185,94 @@ export default function TripMap({
         {pts.length > 1 && (
           <Source id="route" type="geojson" data={line}>
             <Layer
+              id="route-casing"
+              type="line"
+              layout={{ "line-cap": "round", "line-join": "round" }}
+              paint={{ "line-color": "#f6efe2", "line-width": 7, "line-opacity": 0.9 }}
+            />
+            <Layer
               id="route-line"
               type="line"
               layout={{ "line-cap": "round", "line-join": "round" }}
-              paint={{ "line-color": "#1b6a72", "line-width": 3, "line-opacity": 0.85 }}
+              paint={{ "line-color": "#1b6a72", "line-width": 3.5, "line-opacity": 0.95 }}
             />
           </Source>
         )}
-        {pts.map((p, i) => (
-          <Marker key={`${activeDay}:${p.id}`} longitude={p.lng} latitude={p.lat}>
-            <span
-              data-testid="poi-marker"
-              data-poi-id={p.id}
-              className="grid size-7 place-items-center rounded-full border-2 border-card bg-sea font-mono text-xs text-paper"
-            >
-              {i + 1}
-            </span>
-          </Marker>
-        ))}
-      </MapGL>
-      {/* text alternative to the canvas; <ul> not <ol> so it stays out of the timeline lists */}
-      <ul className="sr-only">
+        <NavigationControl showCompass={false} position="top-right" />
+        <FullscreenControl position="top-right" />
         {pts.map((p, i) => {
-          const poi = getPoi(p.id);
+          const on = sel === p.id;
           return (
-            <li key={p.id}>
-              {i + 1}. {poi ? (locale === "vi" ? poi.nameVi : poi.nameEn) : p.id}
-            </li>
+            <Marker
+              key={`${activeDay}:${p.id}`}
+              longitude={p.lng}
+              latitude={p.lat}
+              style={{ zIndex: on ? 2 : 1 }}
+            >
+              <button
+                type="button"
+                data-testid="poi-marker"
+                data-poi-id={p.id}
+                aria-label={`${i + 1}. ${name(p.id)}`}
+                aria-pressed={on}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setSel(on ? null : p.id);
+                  // Seat the pin low so the popup opens above it inside the short map box.
+                  if (!on)
+                    ref.current?.easeTo({
+                      center: [p.lng, p.lat],
+                      offset: [0, 60],
+                      duration: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+                        ? 0
+                        : 300,
+                    });
+                }}
+                className={`grid size-9 cursor-pointer place-items-center rounded-full border-2 font-mono text-sm shadow-md outline-none transition-transform focus-visible:ring-2 focus-visible:ring-ink motion-reduce:transition-none ${on ? "scale-125 border-ink bg-ink text-paper" : "border-card bg-sea text-paper hover:scale-110 focus-visible:scale-110"}`}
+              >
+                {i + 1}
+              </button>
+            </Marker>
           );
         })}
+        {selPt && (
+          <Popup
+            longitude={selPt.lng}
+            latitude={selPt.lat}
+            offset={26}
+            closeOnClick={false}
+            maxWidth="240px"
+            className="trip-popup"
+            onClose={() => setSel(null)}
+          >
+            <div className="flex flex-col gap-1 p-3 pr-8">
+              <p className="font-medium text-sm">{name(selPt.id)}</p>
+              <p className="text-sm">
+                {selPt.start}–{endTime(selPt.start, selPt.durationMin)} ·{" "}
+                {t("trip.mapDuration", { n: selPt.durationMin })}
+              </p>
+              <p className="text-sm">{vnd(selPt.costVnd)}</p>
+              {selPoi && (
+                <p className="text-ink-muted text-xs">{t(`trip.category.${selPoi.category}`)}</p>
+              )}
+            </div>
+          </Popup>
+        )}
+      </MapGL>
+      <button
+        type="button"
+        onClick={() => fitRoute(window.matchMedia("(prefers-reduced-motion: reduce)").matches)}
+        className="absolute top-2 left-2 rounded-md border border-line bg-card px-2.5 py-1 text-ink text-sm shadow-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-ink"
+      >
+        {t("trip.mapFit")}
+      </button>
+      {/* text alternative to the canvas; <ul> not <ol> so it stays out of the timeline lists */}
+      <ul className="sr-only">
+        {pts.map((p, i) => (
+          <li key={p.id}>
+            {i + 1}. {name(p.id)}
+          </li>
+        ))}
       </ul>
       {failed && (
         <p className="px-3 py-1 text-muted-foreground text-xs">{t("trip.mapUnavailable")}</p>

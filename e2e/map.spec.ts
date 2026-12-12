@@ -31,3 +31,30 @@ test("replay map: numbered markers per day, switch day", async ({ page }) => {
   await expect(page.getByText("OpenFreeMap").first()).toBeVisible();
   expect(workers.some((u) => /maplibre-gl-worker.*\.mjs$/.test(new URL(u).pathname))).toBe(true);
 });
+
+test("map: marker opens popup with name and cost, Escape closes it, fit button present", async ({
+  page,
+}) => {
+  await page.route("**/api/health", (r) =>
+    r.fulfill({ json: { llm: { online: false, model: null }, live: false } }),
+  );
+  await page.route("**/api/replay/*", (r) => r.continue({ url: `${r.request().url()}?speed=4` }));
+  await page.goto("/vi");
+  await page.getByTestId("replay-picker").getByRole("button").first().click();
+  await expect(page.getByTestId("itinerary-card")).toBeVisible({ timeout: 30_000 });
+  await expect(page.locator(".maplibregl-canvas")).toBeVisible({ timeout: 15_000 });
+
+  const map = page.getByTestId("trip-map");
+  await expect(map.getByRole("button", { name: "Xem cả lộ trình" })).toBeVisible();
+  const marker = map.getByTestId("poi-marker").first();
+  const label = (await marker.getAttribute("aria-label")) as string;
+  await marker.focus();
+  await page.keyboard.press("Enter");
+  const popup = map.locator(".maplibregl-popup");
+  await expect(popup).toBeVisible();
+  await expect(popup).toContainText(label.replace(/^\d+\.\s*/, ""));
+  await expect(popup).toContainText(/\d{2}:\d{2}–\d{2}:\d{2}/);
+  await expect(popup).toContainText("₫");
+  await page.keyboard.press("Escape");
+  await expect(popup).toHaveCount(0);
+});
