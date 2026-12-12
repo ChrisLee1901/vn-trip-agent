@@ -98,6 +98,8 @@
     "mapZoomIn": "Zoom in",
     "mapZoomOut": "Zoom out",
     "mapFit": "Fit route",
+    "mapPlay": "Play animation",
+    "mapPause": "Pause animation",
     "mapFullscreen": "Fullscreen map",
     "mapExitFullscreen": "Exit fullscreen",
     "showOnMap": "Show on map: {name}",

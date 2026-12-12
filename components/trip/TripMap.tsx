@@ -71,6 +71,7 @@ export default function TripMap({
   const [ready, setReady] = useState(false);
   const [progress, setProgress] = useState(1);
   const [failed, setFailed] = useState(false);
+  const [paused, setPaused] = useState(false); // WCAG 2.2.2: looping motion needs a pause control
   const { sel: shared, select } = useSelection();
   const sel = shared?.day === activeDay ? shared.poiId : null;
   const t = useTranslations();
@@ -148,6 +149,7 @@ export default function TripMap({
     if (
       !ready ||
       failed ||
+      paused ||
       pts.length < 2 ||
       window.matchMedia("(prefers-reduced-motion: reduce)").matches
     )
@@ -175,7 +177,7 @@ export default function TripMap({
         features: [],
       });
     };
-  }, [pts, ready, failed]);
+  }, [pts, ready, failed, paused]);
 
   const name = (id: string) => {
     const poi = getPoi(id);
@@ -278,10 +280,10 @@ export default function TripMap({
               style={{ zIndex: on ? 2 : 1 }}
             >
               <div
-                className="relative animate-pin-drop motion-reduce:animate-none"
+                className={`relative motion-reduce:animate-none ${paused ? "" : "animate-pin-drop"}`}
                 style={{ animationDelay: `${Math.min(i * 80, 640)}ms` }}
               >
-                {on && (
+                {on && !paused && (
                   <span
                     aria-hidden
                     className="absolute inset-0 animate-ping rounded-full bg-sea/50 motion-reduce:hidden"
@@ -329,13 +331,22 @@ export default function TripMap({
           </Popup>
         )}
       </MapGL>
-      <button
-        type="button"
-        onClick={() => fitRoute(window.matchMedia("(prefers-reduced-motion: reduce)").matches)}
-        className="absolute top-2 left-2 rounded-md border border-line bg-card px-2.5 py-1 text-ink text-sm shadow-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-ink"
-      >
-        {t("trip.mapFit")}
-      </button>
+      <div className="absolute top-2 left-2 flex gap-2">
+        <button
+          type="button"
+          onClick={() => fitRoute(window.matchMedia("(prefers-reduced-motion: reduce)").matches)}
+          className="rounded-md border border-line bg-card px-2.5 py-1 text-ink text-sm shadow-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-ink"
+        >
+          {t("trip.mapFit")}
+        </button>
+        <button
+          type="button"
+          onClick={() => setPaused((v) => !v)}
+          className="rounded-md border border-line bg-card px-2.5 py-1 text-ink text-sm shadow-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-ink"
+        >
+          {paused ? t("trip.mapPlay") : t("trip.mapPause")}
+        </button>
+      </div>
       {/* text alternative to the canvas; <ul> not <ol> so it stays out of the timeline lists */}
       <ul className="sr-only">
         {pts.map((p, i) => (
