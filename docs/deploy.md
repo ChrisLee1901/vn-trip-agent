@@ -24,6 +24,6 @@ Workflow chỉ hiệu lực sau khi vào `main`. Tên field payload (`client_pay
 chưa kiểm ở dispatch thật. Nếu status `preview-e2e` không hiện trên PR thì để mức advisory,
 chỉ bắt buộc `ci-ok`.
 
-## Chưa làm
+## Không dùng BotID
 
-- BotID: Basic không có công tắc dashboard, phải tích hợp code (`botid`, `withBotId`, `checkBotId()`). Chưa quyết định.
+BotID Basic phải tích hợp code, thêm CSP và bypass cho e2e. `/api/chat`, `/api/live/unlock`, `/api/trips` đã có live gate và rate limit theo IP nên bỏ. Thêm lại nếu thấy lạm dụng.
