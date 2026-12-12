@@ -52,6 +52,28 @@ Mô hình chỉ nộp danh sách id địa điểm theo thứ tự. Giờ và ch
 
 Hạn chế: lịch này không có quán cà phê hay điểm săn mây dù yêu cầu có nhắc cả hai. Lịch hợp lệ vì đạt mọi ràng buộc, không phải vì khớp mọi sở thích.
 
+### Các ca thành công
+
+Từ split test (mỗi task 3 lần, `eval/results/latest.json`). Độ trễ là trung bình của 3 lần.
+
+| Id  | Câu hỏi                                                                                                                                   | Kết quả  | Độ trễ TB |
+| --- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------- | --------- |
+| g16 | "Cho mình lịch trình 3 ngày ở Sài Gòn từ 20/02/2027, 2 người, thích chợ, bảo tàng và ăn vặt."                                             | valid x3 | 37 s      |
+| g20 | "Tết Đinh Mùi, mình đi Huế 3 ngày từ 06/02/2027, 3 người. Muốn xem lễ hội và tránh chỗ đóng cửa."                                         | valid x3 | 60 s      |
+| g25 | "Hoi An then Da Nang, 4 days from December 6, 2027, for two. If Hoi An looks rainy, swap in indoor places, and check the weather for me." | valid x3 | 56 s      |
+| g32 | "Nha Trang 3 ngày từ 18/06/2027 cho 6 người bạn, ngân sách 4 triệu cả nhóm, thích biển và hải sản."                                       | valid x3 | 27 s      |
+| g39 | "2 days in Hue from November 23, 2027 for two, I think there's a holiday that week so check it."                                          | valid x3 | 12 s      |
+
+Từ chối trung thực: ngân sách không đủ cho chuyến đi.
+
+| Id  | Câu hỏi                                                                                                             | Kết quả       | Độ trễ TB |
+| --- | ------------------------------------------------------------------------------------------------------------------- | ------------- | --------- |
+| g26 | "Mình muốn đi TP. Hồ Chí Minh, Đà Lạt rồi Nha Trang, 5 ngày từ 15/03/2027, 2 người, ngân sách 300 nghìn tổng cộng." | infeasible x3 | 75 s      |
+| g27 | "Trip of 4 days starting November 8, 2027: Hue, then Da Nang. 3 people, but only 200,000 VND for everything."       | infeasible x3 | 49 s      |
+| g28 | "Hà Nội, Hạ Long, Ninh Bình trong 5 ngày từ 18/10/2027, 3 người, chỉ có 250 nghìn đồng cả nhóm."                    | infeasible x3 | 85 s      |
+
+Ngân sách bất khả thi thì hệ thống nói rõ điều đó thay vì hiện một lịch không hợp lệ (false-valid 0%).
+
 ## Đánh giá
 
 Split `test`, 25 task, mỗi task 3 lần (75 lượt chạy), chạy ngày 2026-12-12 trên Qwen3.6-35B-A3B. Nguồn: `eval/results/latest.json`. Prompt chỉ được chỉnh trên split `dev`.

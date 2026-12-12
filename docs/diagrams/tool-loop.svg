@@ -36,7 +36,8 @@
     <text x="276" y="128">search, weather, ...</text>
     <text x="496" y="128">ordered poiIds only</text>
     <text x="716" y="128">times, costs, legs</text>
-    <text x="716" y="268">valid / best_effort / infeasible</text>
+    <text x="716" y="266">valid, best_effort,</text>
+    <text x="716" y="279">or infeasible</text>
   </g>
   <g fill="#6b7080" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="10.5">
     <text x="40" y="236">Stops when submit_itinerary returns ok</text>

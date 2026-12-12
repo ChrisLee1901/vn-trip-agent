@@ -54,6 +54,28 @@ The model only submitted the ordered place ids. The times and costs come from `s
 
 Limitation: this plan has no coffee shop and no cloud-hunting spot, although the request mentions both. It is valid because it meets every constraint, not because it matches every preference.
 
+### Success cases
+
+From the test split (3 trials each, `eval/results/latest.json`). Latency is the average of the 3 trials.
+
+| Id  | Query                                                                                                                                                                                                   | Result   | Latency avg |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ----------- |
+| g16 | "Cho mình lịch trình 3 ngày ở Sài Gòn từ 20/02/2027, 2 người, thích chợ, bảo tàng và ăn vặt." (3 days in Saigon from 20 Feb 2027, 2 people, likes markets, museums and street food)                     | valid x3 | 37 s        |
+| g20 | "Tết Đinh Mùi, mình đi Huế 3 ngày từ 06/02/2027, 3 người. Muốn xem lễ hội và tránh chỗ đóng cửa." (Tet in Hue, 3 days from 6 Feb 2027, 3 people, wants festivals and no closed places)                  | valid x3 | 60 s        |
+| g25 | "Hoi An then Da Nang, 4 days from December 6, 2027, for two. If Hoi An looks rainy, swap in indoor places, and check the weather for me."                                                               | valid x3 | 56 s        |
+| g32 | "Nha Trang 3 ngày từ 18/06/2027 cho 6 người bạn, ngân sách 4 triệu cả nhóm, thích biển và hải sản." (Nha Trang, 3 days from 18 Jun 2027, 6 friends, 4 million VND for the group, likes sea and seafood) | valid x3 | 27 s        |
+| g39 | "2 days in Hue from November 23, 2027 for two, I think there's a holiday that week so check it."                                                                                                        | valid x3 | 12 s        |
+
+Honest refusals: the budget cannot cover the trip.
+
+| Id  | Query                                                                                                                                                                                   | Result        | Latency avg |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- | ----------- |
+| g26 | "Mình muốn đi TP. Hồ Chí Minh, Đà Lạt rồi Nha Trang, 5 ngày từ 15/03/2027, 2 người, ngân sách 300 nghìn tổng cộng." (HCMC, Da Lat, then Nha Trang, 5 days, 2 people, 300,000 VND total) | infeasible x3 | 75 s        |
+| g27 | "Trip of 4 days starting November 8, 2027: Hue, then Da Nang. 3 people, but only 200,000 VND for everything."                                                                           | infeasible x3 | 49 s        |
+| g28 | "Hà Nội, Hạ Long, Ninh Bình trong 5 ngày từ 18/10/2027, 3 người, chỉ có 250 nghìn đồng cả nhóm." (Hanoi, Ha Long, Ninh Binh, 5 days, 3 people, 250,000 VND for the group)               | infeasible x3 | 85 s        |
+
+An infeasible budget makes the system say so instead of showing an invalid plan (false-valid 0%).
+
 ## Evaluation
 
 Split `test`, 25 tasks, 3 trials each (75 runs), run on 2026-12-12 against Qwen3.6-35B-A3B. Source: `eval/results/latest.json`. Prompts were tuned on the `dev` split only.
