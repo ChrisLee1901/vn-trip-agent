@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mascot/banner-dark-vi.svg">
+    <img alt="Én — Vietnam trip-planning agent" src="assets/mascot/banner-light-vi.svg" width="100%">
+  </picture>
+</p>
+
 # Én: vn-trip-agent
 
 [English](README.md)
