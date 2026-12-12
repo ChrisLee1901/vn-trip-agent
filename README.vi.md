@@ -36,6 +36,19 @@ Khi Kaggle tắt, ứng dụng không chuyển sang mô hình khác mà chuyển
 
 Bộ công cụ cũng là một máy chủ MCP ở `/api/mcp/mcp`, không cần LLM. Xem [docs/mcp.md](docs/mcp.md).
 
+## Các bước sử dụng
+
+Chụp trên trang thật với chuyến mẫu "Huế - Đà Nẵng - Hội An 5 ngày". Mô hình trên Kaggle đang tắt nên đây là bản phát lại một lần chạy đã ghi (màn hình giống hệt khi chạy trực tiếp).
+
+| Bước | Màn hình |
+|---|---|
+| 1. Mở trang, chọn một chuyến mẫu (chat trực tiếp đang khóa, bộ não đang ngủ). | ![Trang chủ](docs/screenshots/01-landing.jpg) |
+| 2. Én tra cứu địa điểm, thời tiết, đường đi. Mỗi lần gọi công cụ hiện ra ngay khi chạy. | ![Các bước tra cứu](docs/screenshots/02-lookup.jpg) |
+| 3. Lịch được nộp và kiểm tra. Dấu tem ghi "đã kiểm tra", Én vui. | ![Lịch đã kiểm tra](docs/screenshots/03-result.jpg) |
+| 4. Chọn ngày: bản đồ phóng tới các điểm dừng, timeline liệt kê giờ và chi phí. | ![Bản đồ và timeline](docs/screenshots/04-map-timeline.jpg) |
+| 5. Bấm một ghim: bản đồ và timeline đồng bộ với nhau. | ![Popup ghim bản đồ](docs/screenshots/05-map-popup.jpg) |
+| 6. Tổng chi phí so với ngân sách, kèm nút xếp lại và chia sẻ. | ![Thẻ chi phí](docs/screenshots/06-cost.jpg) |
+
 ## Ví dụ
 
 Một lần chạy thật đã ghi (`data/replays/demo-da-lat.json`, mô hình Qwen3.6-35B-A3B). Người dùng hỏi:
