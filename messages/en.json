@@ -93,6 +93,7 @@
   "trip": {
     "day": "Day {n} · {date}",
     "dayTab": "Day {n}",
+    "mapLabel": "Itinerary map",
     "mapUnavailable": "Base map could not load; points are still shown.",
     "indoor": "Indoor",
     "rainWarn": "Rain likely, this stop is outdoors",

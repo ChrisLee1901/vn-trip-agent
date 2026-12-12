@@ -3,11 +3,11 @@
 import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport } from "ai";
 import { nanoid } from "nanoid";
+import dynamic from "next/dynamic";
 import { useTranslations } from "next-intl";
 import { type FormEvent, Fragment, useMemo, useRef, useState } from "react";
 import { Conversation, ConversationContent } from "@/components/ai-elements/conversation";
 import { Message, MessageContent } from "@/components/ai-elements/message";
-import { Swallow } from "@/components/mascot/Swallow";
 import { mascotStateFrom } from "@/components/mascot/states";
 import { CostCard } from "@/components/trip/CostCard";
 import { DayTabs } from "@/components/trip/DayTabs";
@@ -28,6 +28,10 @@ import { LiveUnlock } from "./LiveUnlock";
 import { ReplayPicker } from "./ReplayPicker";
 import { StatusBadge, useHealth } from "./StatusBadge";
 import { ToolStep } from "./ToolStep";
+
+const Swallow = dynamic(() => import("@/components/mascot/Swallow").then((m) => m.Swallow), {
+  loading: () => <span className="inline-block size-[72px]" />, // keeps layout stable (no CLS)
+});
 
 type Part = TripUIMessage["parts"][number];
 type SubmitPart = Extract<Part, { type: "tool-submit_itinerary"; state: "output-available" }>;
@@ -184,6 +188,9 @@ export function Chat({ locale }: { locale: "vi" | "en" }) {
       </header>
       <div className="flex items-center gap-3">
         <Swallow state={mascot} size={72} />
+        <span aria-live="polite" className="sr-only">
+          {t(`mascot.${mascot}`)}
+        </span>
         {busy && <Spinner aria-label={t("mascot.thinking")} />}
       </div>
 

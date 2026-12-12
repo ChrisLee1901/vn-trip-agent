@@ -1,7 +1,6 @@
 "use client";
 
 import { MotionConfig, motion, type Variants } from "motion/react";
-import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import type { MascotState } from "./states";
 
@@ -75,15 +74,13 @@ const box = { transformBox: "fill-box", transformOrigin: "center" } as const;
 
 // Marks: 6 paths. Z / dots share one path that appears for thinking and sleeping.
 export function Swallow({ state, size = 96 }: { state: MascotState; size?: number }) {
-  const t = useTranslations("mascot");
   // useReducedMotion does not re-render after hydration, so read the media query ourselves.
   const [reduce, setReduce] = useState(false);
   useEffect(() => setReduce(matchMedia("(prefers-reduced-motion: reduce)").matches), []);
   return (
     <MotionConfig reducedMotion="user">
       <svg
-        role="img"
-        aria-label={t(state)}
+        aria-hidden="true"
         data-testid="mascot"
         data-state={state}
         width={size}

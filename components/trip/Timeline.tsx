@@ -33,12 +33,15 @@ export function Timeline({
   violations = [],
   estimatedPoiIds = [],
   highlight,
+  headingLevel = 3,
 }: {
   itinerary: Itinerary;
   violations?: Violation[];
   estimatedPoiIds?: string[];
   highlight?: DayDiff[];
+  headingLevel?: 2 | 3; // 2 when the page has no h2 above (shared trip page)
 }) {
+  const H = `h${headingLevel}` as const;
   const t = useTranslations();
   const locale = useLocale();
   const name = (id: string) => {
@@ -62,9 +65,7 @@ export function Timeline({
           const url = leg && ticketUrl(leg.mode);
           return (
             <section key={day.date} className="flex flex-col gap-2">
-              <h3 className="font-display text-lg">
-                {t("trip.day", { n: di + 1, date: day.date })}
-              </h3>
+              <H className="font-display text-lg">{t("trip.day", { n: di + 1, date: day.date })}</H>
               {leg && LegIcon && (
                 <div className="flex items-center gap-2 rounded-md border border-dashed px-3 py-2 text-sm">
                   <LegIcon className="size-4" />
