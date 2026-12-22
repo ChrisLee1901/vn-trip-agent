@@ -1,0 +1,15 @@
+.git
+.env*
+**/.env*
+node_modules
+.next
+out
+coverage
+test-results
+playwright-report
+.superpowers
+docs/*
+!docs/diagrams
+kaggle
+**/*.zip
+*.tsbuildinfo

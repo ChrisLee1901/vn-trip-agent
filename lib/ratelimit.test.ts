@@ -27,3 +27,7 @@ it("mcp fails closed on Vercel without redis", async () => {
   vi.stubEnv("VERCEL", "1");
   expect((await limit("mcp", "a")).success).toBe(false);
 });
+it("unlock fails closed in the Docker image without redis", async () => {
+  vi.stubEnv("RATE_LIMIT_FAIL_CLOSED", "1");
+  expect((await limit("unlock", "a")).success).toBe(false);
+});

@@ -169,3 +169,12 @@ npx lighthouse http://localhost:3000/<path> --form-factor=mobile --chrome-flags=
 Số đo với map mount trễ 1,5 s (`DayTabs`); biên Performance của `/vi` mỏng (88-92 so với mục tiêu 85).
 
 Mục tiêu: Performance ≥ 85, Accessibility ≥ 95.
+
+## Docker
+
+```bash
+docker build -t vn-trip-agent .
+docker run --rm -p 3000:3000 vn-trip-agent   # http://localhost:3000, chế độ replay
+```
+
+CI build image và chạy smoke test; merge vào `main` thì đẩy lên GHCR. Model không nằm trong image. Chưa có Upstash thì mở khóa passcode và MCP bị từ chối.

@@ -4,6 +4,9 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   web:
     runs-on: ubuntu-latest
@@ -34,11 +37,49 @@ jobs:
           python-version: "3.11"
       - run: uv run --locked --project kaggle pytest kaggle/tests -q
 
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t app .
+      - name: Smoke test the container
+        run: |
+          docker run -d --name app -p 3000:3000 app
+          curl -fsS --retry 30 --retry-delay 2 --retry-all-errors http://127.0.0.1:3000/api/health
+          for p in /vi /en/runs /api/replay/demo-da-lat?speed=100; do
+            curl -fsS -o /dev/null "http://127.0.0.1:3000$p"
+          done
+      - if: failure()
+        run: docker logs app
+
   ci-ok:
-    needs: [web, kaggle]
+    needs: [web, kaggle, docker]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Require all jobs to succeed
         run: |
           for r in ${{ join(needs.*.result, ' ') }}; do [ "$r" = success ] || exit 1; done
+
+  # CD: image lên GHCR khi main xanh. Vercel vẫn tự deploy bản web.
+  publish:
+    needs: ci-ok
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build and push to GHCR
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000' }}
+        run: |
+          image="ghcr.io/${GITHUB_REPOSITORY,,}"
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker build --build-arg NEXT_PUBLIC_SITE_URL="$SITE_URL" \
+            --label org.opencontainers.image.source="https://github.com/$GITHUB_REPOSITORY" \
+            -t "$image:$GITHUB_SHA" -t "$image:latest" .
+          docker push "$image:$GITHUB_SHA"
+          docker push "$image:latest"

@@ -150,6 +150,15 @@ pnpm eval:replay         # deterministic eval, runs in CI
 
 To use a live model, set `LLM_BASE_URL`, `LLM_API_KEY` and `LIVE_PASSCODE` in `.env.local` (see `.env.example`) and start the Kaggle notebook following [docs/runbook-kaggle.md](docs/runbook-kaggle.md). Deployment notes are in [docs/deploy.md](docs/deploy.md).
 
+## Docker
+
+```bash
+docker build -t vn-trip-agent .
+docker run --rm -p 3000:3000 vn-trip-agent   # http://localhost:3000, replay mode
+```
+
+CI builds the image and smoke-tests it; a merge to `main` pushes it to GHCR. The model is not in the image. Without Upstash, passcode unlock and MCP are refused.
+
 ## Kaggle terms of service
 
 The Kaggle notebook is switched on only when the owner is giving a demo or running the eval, and stopped right after. There is no keep-alive code and no automatic restart. The server and tunnel stop themselves after `DEMO_MINUTES` (at most 120). The tunnel URL is not public: `/api/chat` sits behind a live gate (`LIVE_PASSCODE`). See [ADR 0003](docs/adr/0003-kaggle-bounded-hold.md).
