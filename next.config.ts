@@ -28,6 +28,8 @@ const securityHeaders = [
 ];
 
 export default createNextIntlPlugin("./i18n/request.ts")({
+  // Chỉ image Docker cần standalone; Vercel tự đóng gói.
+  output: process.env.DOCKER_BUILD ? "standalone" : undefined,
   headers: async () => [{ source: "/:path*", headers: securityHeaders }],
   // Route replay đọc data/replays/*.json bằng fs: phải đưa vào bundle Vercel.
   outputFileTracingIncludes: {

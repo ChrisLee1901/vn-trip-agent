@@ -40,14 +40,14 @@ Bộ công cụ cũng là một máy chủ MCP ở `/api/mcp/mcp`, không cần 
 
 Chụp trên trang thật với chuyến mẫu "Huế - Đà Nẵng - Hội An 5 ngày". Mô hình trên Kaggle đang tắt nên đây là bản phát lại một lần chạy đã ghi (màn hình giống hệt khi chạy trực tiếp).
 
-| Bước | Màn hình |
-|---|---|
-| 1. Mở trang, chọn một chuyến mẫu (chat trực tiếp đang khóa, bộ não đang ngủ). | ![Trang chủ](docs/screenshots/01-landing.jpg) |
-| 2. Én tra cứu địa điểm, thời tiết, đường đi. Mỗi lần gọi công cụ hiện ra ngay khi chạy. | ![Các bước tra cứu](docs/screenshots/02-lookup.jpg) |
-| 3. Lịch được nộp và kiểm tra. Dấu tem ghi "đã kiểm tra", Én vui. | ![Lịch đã kiểm tra](docs/screenshots/03-result.jpg) |
-| 4. Chọn ngày: bản đồ phóng tới các điểm dừng, timeline liệt kê giờ và chi phí. | ![Bản đồ và timeline](docs/screenshots/04-map-timeline.jpg) |
-| 5. Bấm một ghim: bản đồ và timeline đồng bộ với nhau. | ![Popup ghim bản đồ](docs/screenshots/05-map-popup.jpg) |
-| 6. Tổng chi phí so với ngân sách, kèm nút xếp lại và chia sẻ. | ![Thẻ chi phí](docs/screenshots/06-cost.jpg) |
+| Bước                                                                                    | Màn hình                                                    |
+| --------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| 1. Mở trang, chọn một chuyến mẫu (chat trực tiếp đang khóa, bộ não đang ngủ).           | ![Trang chủ](docs/screenshots/01-landing.jpg)               |
+| 2. Én tra cứu địa điểm, thời tiết, đường đi. Mỗi lần gọi công cụ hiện ra ngay khi chạy. | ![Các bước tra cứu](docs/screenshots/02-lookup.jpg)         |
+| 3. Lịch được nộp và kiểm tra. Dấu tem ghi "đã kiểm tra", Én vui.                        | ![Lịch đã kiểm tra](docs/screenshots/03-result.jpg)         |
+| 4. Chọn ngày: bản đồ phóng tới các điểm dừng, timeline liệt kê giờ và chi phí.          | ![Bản đồ và timeline](docs/screenshots/04-map-timeline.jpg) |
+| 5. Bấm một ghim: bản đồ và timeline đồng bộ với nhau.                                   | ![Popup ghim bản đồ](docs/screenshots/05-map-popup.jpg)     |
+| 6. Tổng chi phí so với ngân sách, kèm nút xếp lại và chia sẻ.                           | ![Thẻ chi phí](docs/screenshots/06-cost.jpg)                |
 
 ## Ví dụ
 
@@ -169,3 +169,12 @@ npx lighthouse http://localhost:3000/<path> --form-factor=mobile --chrome-flags=
 Số đo với map mount trễ 1,5 s (`DayTabs`); biên Performance của `/vi` mỏng (88-92 so với mục tiêu 85).
 
 Mục tiêu: Performance ≥ 85, Accessibility ≥ 95.
+
+## Docker
+
+```bash
+docker build -t vn-trip-agent .
+docker run --rm -p 3000:3000 vn-trip-agent   # http://localhost:3000, chế độ replay
+```
+
+CI build image và chạy smoke test; merge vào `main` thì đẩy lên GHCR. Model không nằm trong image. Chưa có Upstash thì mở khóa passcode và MCP bị từ chối.
