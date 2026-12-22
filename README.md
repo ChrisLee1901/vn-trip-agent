@@ -40,14 +40,14 @@ The tools are also an MCP server at `/api/mcp/mcp` that needs no LLM. See [docs/
 
 Captured on the live site with the sample trip "Hue - Da Nang - Hoi An, 5 days". The Kaggle model was asleep, so this is a replay of a recorded run (the same screens a live run shows).
 
-| Step | Screen |
-|---|---|
-| 1. Open the site. Pick a sample trip (live chat is locked and the brain is asleep). | ![Landing page](docs/screenshots/01-landing.jpg) |
+| Step                                                                                | Screen                                                                      |
+| ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| 1. Open the site. Pick a sample trip (live chat is locked and the brain is asleep). | ![Landing page](docs/screenshots/01-landing.jpg)                            |
 | 2. Én looks things up: places, weather, routes. Each tool call shows up as it runs. | ![Tool steps while Én is looking things up](docs/screenshots/02-lookup.jpg) |
-| 3. The plan is submitted and checked. The stamp says "checked" and Én is happy. | ![Checked itinerary](docs/screenshots/03-result.jpg) |
-| 4. Pick a day: the map zooms to its stops and the timeline lists times and costs. | ![Map and timeline](docs/screenshots/04-map-timeline.jpg) |
-| 5. Click a pin: the map and the timeline stay in sync. | ![Map pin popup](docs/screenshots/05-map-popup.jpg) |
-| 6. Total cost against the budget, plus replan and share. | ![Cost card](docs/screenshots/06-cost.jpg) |
+| 3. The plan is submitted and checked. The stamp says "checked" and Én is happy.     | ![Checked itinerary](docs/screenshots/03-result.jpg)                        |
+| 4. Pick a day: the map zooms to its stops and the timeline lists times and costs.   | ![Map and timeline](docs/screenshots/04-map-timeline.jpg)                   |
+| 5. Click a pin: the map and the timeline stay in sync.                              | ![Map pin popup](docs/screenshots/05-map-popup.jpg)                         |
+| 6. Total cost against the budget, plus replan and share.                            | ![Cost card](docs/screenshots/06-cost.jpg)                                  |
 
 ## Example
 
